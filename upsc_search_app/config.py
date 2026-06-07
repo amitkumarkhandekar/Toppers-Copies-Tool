@@ -1,0 +1,62 @@
+"""
+config.py — Central configuration for UPSC Topper Copy Search.
+
+Loads settings from .env file and exposes them as module-level constants.
+Also configures pytesseract at import time.
+"""
+
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+
+# ---------------------------------------------------------------------------
+# Load .env from the same directory as this script
+# ---------------------------------------------------------------------------
+_ENV_PATH = Path(__file__).parent / ".env"
+load_dotenv(_ENV_PATH)
+
+# ---------------------------------------------------------------------------
+# Configuration Constants
+# ---------------------------------------------------------------------------
+
+# Tesseract binary path
+TESSERACT_CMD: str = os.getenv("TESSERACT_CMD", "tesseract")
+
+# Poppler bin folder (Windows requirement for pdf2image)
+POPPLER_PATH: str = os.getenv(
+    "POPPLER_PATH",
+    r"C:\Program Files\poppler\poppler-24.08.0\Library\bin",
+)
+
+# Root folder with topper PDFs
+DATA_ROOT: str = os.getenv(
+    "DATA_ROOT",
+    str(Path(__file__).parent.parent),  # defaults to parent of app folder
+)
+
+# SQLite database path (relative paths resolve from the app folder)
+_db_raw = os.getenv("DB_PATH", "search_index.db")
+DB_PATH: str = (
+    _db_raw
+    if os.path.isabs(_db_raw)
+    else str(Path(__file__).parent / _db_raw)
+)
+
+# OCR settings
+OCR_DPI: int = int(os.getenv("OCR_DPI", "250"))
+OCR_LANG: str = os.getenv("OCR_LANG", "eng")
+
+# OCR Engine and Gemini configuration
+OCR_ENGINE: str = os.getenv("OCR_ENGINE", "tesseract").lower()
+GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
+_keys_raw = os.getenv("GEMINI_API_KEYS", "")
+GEMINI_API_KEYS: list[str] = [k.strip() for k in _keys_raw.split(",") if k.strip()]
+
+# ---------------------------------------------------------------------------
+# Auto-configure pytesseract on import
+# ---------------------------------------------------------------------------
+try:
+    import pytesseract
+    pytesseract.pytesseract.tesseract_cmd = TESSERACT_CMD
+except ImportError:
+    pass  # pytesseract not installed yet — handled at runtime

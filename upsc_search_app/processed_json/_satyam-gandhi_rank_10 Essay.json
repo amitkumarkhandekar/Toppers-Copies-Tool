@@ -1,0 +1,46 @@
+{
+  "candidate_name": "Satyam Gandhi",
+  "extracted_date": "2026-06-07",
+  "processed_documents": [
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Essay\\_satyam-gandhi_rank_10 Essay.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "WHAT DOES IT MEAN TO BE A GLOBAL CITIZEN?",
+          "answer": "Being a global citizen means possessing a strong sense of global solidarity that transcends national boundaries, driven by rapid interconnectedness, porous borders, and shared global concerns rather than narrow national interests. This concept manifests across social, economic, and political spheres: socially through transnational movements (e.g., #BlackLivesMatter, #FridaysForFuture, Arab Spring); economically through multinational corporations and global business tourism; and politically through cosmopolitan rights guaranteed by frameworks like the UNDHR. However, global citizenship faces challenges such as the rise of authoritarian regimes, xenophobia, and backlash from proponents of localized or 'Asian values' who view universalism as cultural imperialism. Ultimately, a true global citizen acts as a 'global warrior' against borderless challenges like climate change, terrorism, and pandemics, working towards Marshall McLuhan's vision of a 'global village' and Mahatma Gandhi's ideal of global peace.",
+          "fodder_material": {
+            "data_definitions": "Global Citizen: An individual who identifies with being part of an emerging world community and whose actions contribute to building this community's values and practices. Cosmopolitanism: The ideology that all human beings belong to a single community, based on a shared morality.",
+            "case_studies": "1. Transnational movements like #BlackLivesMatter (2020) and #FridaysForFuture (2019) demonstrating borderless solidarity.\n2. Serum Institute of India collaborating with Oxford University to manufacture COVID-19 vaccines, showcasing global scientific cooperation.\n3. Lee Kuan Yew's 'Asian Values' formulation as a critique of Western-centric universal human rights.",
+            "mnemonics": "G-VILLAGE: Global solidarity, Value-based cooperation, Interconnectedness, Local-global balance, Liberal rights (UNDHR), Addressing tragedy of the commons, Governance (World Govt), Empathy across borders."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Essay\\_satyam-gandhi_rank_10 Essay.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "LEGISLATIVE MEASURES ALONE ARE NOT ENOUGH TO ENSURE WOMEN'S SAFETY",
+          "answer": "While India possesses an elaborate legislative framework to protect women (including the POSH Act, POCSO Act, and IPC Sections 498A and 504), these laws alone fail to guarantee safety due to political apathy, lack of political will, red-tapism, and deep-seated patriarchal mindsets. True safety requires a multi-pronged approach complementing legal measures with social, economic, and political initiatives. Socially, we must promote girl child education (e.g., Kasturba Gandhi schools) and run awareness campaigns like 'Beti Bachao Beti Padhao'. Economically, empowering women through Self-Help Groups (SHGs) like Lijjat Papad provides financial independence and a voice. Politically, passing the Women's Reservation Bill and reserving seats in local bodies (like Bihar's 50% reservation) is crucial. Administratively, police sensitization, judicial reforms to clear backlogs, and a fundamental 'mental revolution' to replace patriarchal mindsets with egalitarian values are essential to ensure a safe environment.",
+          "fodder_material": {
+            "data_definitions": "NFHS-4 Data: Indicates that 50% of women in India are anaemic, highlighting the intersection of health and safety. Judicial Backlog: Over 2 crore cases pending in lower courts across India, severely delaying justice for women.",
+            "case_studies": "1. The tragic case of Sudha, illustrating how delayed police action and social stigma around dowry lead to suicide.\n2. The Nirbhaya Case (2012) and the subsequent Hyderabad Encounter, highlighting the limits of punitive deterrence and public frustration with judicial delays.\n3. Success of the 'Beti Bachao Beti Padhao' campaign in improving the child sex ratio in Haryana.\n4. Women-led SHGs in Jharkhand making solar lights and the success of Lijjat Papad as models of economic empowerment.",
+            "mnemonics": "S-E-P-A-H-I: Social recognition (SEWA/BBBP), Economic empowerment (SHGs), Political representation (Reservation), Administrative/Judicial reforms, Health interventions (PMMVY), Individual mental revolution."
+          }
+        }
+      ]
+    }
+  ]
+}
