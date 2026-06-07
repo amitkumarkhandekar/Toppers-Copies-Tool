@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Aditya Shrivastav",
+  "candidate_rank": "1",
+  "candidate_year": "2023",
+  "extracted_date": "2026-06-08",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions. (Answer in 150 words)",
+          "answer": "Food security in India has been ascertained through the National Food Security Act, 2013\n\n### Different dimensions of food security:\n- Accessible food\n- Affordable food\n- Right to food\n- Less food inflation\n- Strategic buffer stocks\n\n### NFSA, 2013:\n1) Right to food\n2) Wheat, rice @ Rs 1, 2 per kg\n3) 35kg cereals to Antyodaya.\n\n### India has been fairly successful:\n1) NFSA, covers 80 crore Indians -> right to food to poor.\n2) Accessible food via PDS and fair price shops.",
+          "fodder_material": {
+            "data_definitions": "National Food Security Act (NFSA) 2013 covers up to 75% of the rural population and 50% of the urban population, providing subsidized food grains.",
+            "case_studies": "Tamil Nadu model of end-to-end PDS computerization and GPS tracking of supply vehicles.",
+            "mnemonics": "3As of Food Security: Availability, Accessibility, Affordability."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions. (Answer in 150 words) (Contd.)",
+          "answer": "3) Affordable food @ 1, 2 per kg as shown in box\n4) Strategic buffers for price stability & check food inflation. Eg. OMSS scheme.\n\n### However, there have been challenges:\n1) High food inflation recently Eg. Tomato @ Rs 200/kg.\n2) Overflowing buffer stocks @ 200% of needed\n3) Inclusion & exclusion errors due to ration card -> not accessible\n4) Lack of coverage due to technological glitches - Eg. 2016 Punjab wheat crisis\n\n### Way ahead:\n1) Need here is to provide end to end digitization.\n2) Uphold the GPS tracking to prevent leakage - Tamil Nadu model",
+          "fodder_material": {
+            "data_definitions": "National Food Security Act (NFSA) 2013 covers up to 75% of the rural population and 50% of the urban population, providing subsidized food grains.",
+            "case_studies": "Tamil Nadu model of end-to-end PDS computerization and GPS tracking of supply vehicles.",
+            "mnemonics": "3As of Food Security: Availability, Accessibility, Affordability."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India. (Answer in 150 words)",
+          "answer": "The recent ChatGPT revolution and blockchain based smart contracts have opened reform options.\n\n### Potential to transform agriculture:\n\n#### -> by blockchain:\n1) Peer to peer lending can solve issues around credit\n2) Smart contract can help bring contract farming -> new technology\n3) Cryptocurrency have help to simplify the input costs due to no cascading\n\n#### -> By ChatGPT:\n1) Better prediction of market price & demand -> using Generative AI.",
+          "fodder_material": {
+            "data_definitions": "NSSO data: Only 42% of rural households have internet access, and only 10% are digitally literate.",
+            "case_studies": "Use of 'Harit Dhara' anti-methanogenic feed supplement developed by ICAR.",
+            "mnemonics": "BLOCK-AGRI: Better Lending, Organized Contracts, Cryptocurrency inputs, Knowledge sharing."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India. (Answer in 150 words) (Contd.)",
+          "answer": "2) Better extension services due to int interface.\n3) Can provide necessary knowledge about best practice like Harit Dhara\n\n### However there are challenges:\n1) Lack of digital penetration only 42% internet (NSSO data)\n2) Digital illiteracy - only 10% digitally literate in rural (NSSO data)\n3) Challenges of technology:\n   - can lead to biases\n   - Not traceable cryptocurrency -> can lead to money launder\n\n### Way ahead:\n1) Need to customize the tech usage - link with Soil Health Card\n2) Promote digitization - ramp up BharatNet.\n\nThis will help sustainable agriculture",
+          "fodder_material": {
+            "data_definitions": "NSSO data: Only 42% of rural households have internet access, and only 10% are digitally literate.",
+            "case_studies": "Use of 'Harit Dhara' anti-methanogenic feed supplement developed by ICAR.",
+            "mnemonics": "BLOCK-AGRI: Better Lending, Organized Contracts, Cryptocurrency inputs, Knowledge sharing."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon? (Answer in 150 words)",
+          "answer": "The recent payment by India for UAE oil in rupees shows the acceleration towards de-dollarization.\n\n### Reasons/factors behind this acceleration to de-dollarization:\n1) Russian war in Ukraine & weaponization of trade in dollar -> SWIFT ban\n2) Power of manipulation with the dollar US -> freeze assets\n3) Promotion of own infrastructure Eg. UPI in France.\n4) Dollar loosing its value - lost value quickly during 2021 [10% fall]\n5) High cost of sterilization\n\nHowever complete de-dollarization isn't possible at the moment -",
+          "fodder_material": {
+            "data_definitions": "De-dollarization refers to the process of substituting the US dollar as the primary currency used for trading oil and other commodities.",
+            "case_studies": "India-UAE bilateral agreement to settle trade in local currencies (Rupee-Dirham).",
+            "mnemonics": "SWIFT-P: SWIFT ban, Weaponization of trade, Infrastructure promotion (UPI), Price volatility."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon? (Answer in 150 words) (Contd.)",
+          "answer": "1) Dollar hegemony -> more than 70% reserves of all country in dollar\n2) Mark to market -> all currency exchange rate based on dollar\n3) Large trade volume of dollar -> easily exchangeable -> unlike Russian cancellation of Indian rupees for oil.\n\n### Yet, there are signs of alternative in long term:\n1) Brics mooting gold backed currency\n2) Decreasing dollar reserves as shown for India [Graph: 1999: 80% dollar, 20% Euro; 2019: 60% dollar, 30% Euro]\n3) Increasing Chinese push for Yuan. Eg. India paid for Russian oil in Yuan.\n\nYet, we need to be wary of the new currency emerging since it can lead to trade slowdown.",
+          "fodder_material": {
+            "data_definitions": "De-dollarization refers to the process of substituting the US dollar as the primary currency used for trading oil and other commodities.",
+            "case_studies": "India-UAE bilateral agreement to settle trade in local currencies (Rupee-Dirham).",
+            "mnemonics": "SWIFT-P: SWIFT ban, Weaponization of trade, Infrastructure promotion (UPI), Price volatility."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss. (Answer in 150 words)",
+          "answer": "Recently USA filed a complaint in WTO regarding the rice subsidy of India exceeding 10% (Amber box)\n\n### Reasons for pressure from developed country:\n1) Distorts international trade\n2) Goes against agreed norms (10% Amber)\n3) Leads to violation of rules based order in WTO.\n\n### However there are merits in focusing on policy support for poor:\n1) MSP grants security to farmer from market fluctuations\n2) Food security of 80 crore people in India depends.\n3) In line with the agreed Bali Peace clause.",
+          "fodder_material": {
+            "data_definitions": "WTO Amber Box subsidies are trade-distorting subsidies that must be limited to 10% of the value of agricultural production for developing countries.",
+            "case_studies": "Madhya Pradesh's Bhavantar Bhugtan Yojana (Price Deficit Financing Scheme).",
+            "mnemonics": "MSP-CARE: Market stability, Support for poor, Peace clause, Article 38 welfare."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss. (Answer in 150 words) (Contd.)",
+          "answer": "4) Supports the differentiated responsibility of developed vs developing country.\n5) Uphold Article 38 - welfare state\n6) Uphold the right to food of poor -> reduce malnutrition (SDG-2).\n\n### Yet, there needs certain change:\n1) Need -> MSP becoming fiscal burden (Economic Survey 2021) -> Distorting cropping pattern to wheat/rice -> high fertilizer -> soil having N:P:K = 8:3:1 and urea\n\n### Way ahead -> PM KISAN / WTO compliant:\n1) Move to direct transfer of difference in price. Eg. MP's Bhavantar Bhugtan\n2) Decentralize the MSP -> agroclimatic agriculture\n\nThis would help to make agriculture robust while uphold our domestic and international responsibility",
+          "fodder_material": {
+            "data_definitions": "WTO Amber Box subsidies are trade-distorting subsidies that must be limited to 10% of the value of agricultural production for developing countries.",
+            "case_studies": "Madhya Pradesh's Bhavantar Bhugtan Yojana (Price Deficit Financing Scheme).",
+            "mnemonics": "MSP-CARE: Market stability, Support for poor, Peace clause, Article 38 welfare."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss. (Answer in 150 words)",
+          "answer": "Composite water management Index tells that by 2030, India's water demand would be twice the supply. (NITI Aayog)\n\n### Several initiatives taken:\n- Atal Bhujal Yojana - groundwater\n- Jal Jeevan Mission\n- Har Ghar Jal - Jal Shakti\n- Per drop more crop - PM Krishi Sinchayi.\n\n### Yet, the issues of water availability & quality remain:\n- only 42% households have 24x7 water availability.\n- pollution -> Blue baby syndrome, river like Yamuna.\n- groundwater -> 17% aquifer critical (CGWB data)",
+          "fodder_material": {
+            "data_definitions": "NITI Aayog's Composite Water Management Index (CWMI) warns that India's water demand will exceed supply by 2030.",
+            "case_studies": "Suni Yojana (Sujalam Sufalam Yojana) in Gujarat for water conservation; Nisarga campaign in Maharashtra.",
+            "mnemonics": "JAL-CARE: Jal Jeevan, Atal Bhujal, Leakage control, Circular economy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss. (Answer in 150 words) (Contd.)",
+          "answer": "### Reasons for this:\n1) Power subsidy as in Punjab -> over exploited groundwater\n2) Salinization due to capillary action. Eg. Reh in Punjab/Haryana.\n3) Overuse of subsidized urea -> nitrogen runoff -> eutrophication\n\n### Way ahead to address these issues:\n1) Better storage and management of Monsoon - learn from Gujarat (Suni Yojana)\n2) One Water approach\n3) Circular water economy -> use phytorid wastewater treatment\n4) People campaign -> learn from the Nisarga campaign of Maharashtra\n\nThis would help uphold the value of water and uphold SDG-6 of clean water and sanitation.",
+          "fodder_material": {
+            "data_definitions": "NITI Aayog's Composite Water Management Index (CWMI) warns that India's water demand will exceed supply by 2030.",
+            "case_studies": "Suni Yojana (Sujalam Sufalam Yojana) in Gujarat for water conservation; Nisarga campaign in Maharashtra.",
+            "mnemonics": "JAL-CARE: Jal Jeevan, Atal Bhujal, Leakage control, Circular economy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the major drivers of glacial retreat in the Arctic? Describe the potential impact of the retreat of Arctic glaciers on the ecosystem. (Answer in 150 words)",
+          "answer": "The Arctic glaciers are melting at twice the global average called Arctic amplification.\n\n### Drivers of glacial retreat in Arctic:\n1) Climate change & global warming.\n2) slowing of Atlantic Meridional Overturning circulation.\n3) Recent atmospheric river phenomenon in Alaska.\n4) Black carbon deposition -> low albedo.\n5) Feedbacks -> meltwater feedback, ice albedo feedback.\n6) Cutting of glaciers by Russian ships.\n\n### This is having huge impacts on the ecosystem:\n1) Rising sea levels -> inundation of land.",
+          "fodder_material": {
+            "data_definitions": "Arctic Amplification: The phenomenon where the Arctic warms at more than twice the global average rate.",
+            "case_studies": "Sinking of Jakarta due to rising sea levels; Jacobshavn Glacier retreat in Greenland.",
+            "mnemonics": "MELT-ICE: Meridional circulation slowing, Emissions of black carbon, Low albedo, Temperature rise."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the major drivers of glacial retreat in the Arctic? Describe the potential impact of the retreat of Arctic glaciers on the ecosystem. (Answer in 150 words) (Contd.)",
+          "answer": "land. Eg. Jakarta sinking\n2) Changing jet stream -> weak Rossby waves -> cold wave in Canada\n3) Permafrost melting:\n   - Forest fire in Russia.\n   - Carbon emission in atmosphere.\n4) shifting of earth poles as noted by a study -> polar drift can impact climate.\n5) Loss of biodiversity -> coral loss as in Manila -> linked to glacier melt -> more water -> inundated.\n6) Loss of polar bears -> 2/3 lost.\n\n### Way Ahead:\n1) Human effort to stick to Paris deal - provide climate finance.\n2) Refreeze the Arctic - civil society efforts\n3) Damming of glaciers -> learn from Jacobshavn glacier effort.\n\nThis would help to mute the impact of Arctic melting",
+          "fodder_material": {
+            "data_definitions": "Arctic Amplification: The phenomenon where the Arctic warms at more than twice the global average rate.",
+            "case_studies": "Sinking of Jakarta due to rising sea levels; Jacobshavn Glacier retreat in Greenland.",
+            "mnemonics": "MELT-ICE: Meridional circulation slowing, Emissions of black carbon, Low albedo, Temperature rise."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Space tourism, which was viewed as something straight out of a science fiction movie, is now becoming a reality albeit not without hindrances. What are the challenges associated with space tourism? What measures can be taken to address these challenges? (Answer in 150 words)",
+          "answer": "The recent success of Chandrayaan 3 drew the remark - \"Chanda Mama doorke -> Chanda Mama tour ke\"\n\n### In this light, space tourism is becoming a reality:\n1) Galaxus, a private company providing space vacations.\n2) lowering cost of space travel -> Chandrayaan 3 @ half the budget of Interstellar movie.\n3) Reusable vehicles -> can take human and then bring back. Eg. SpaceX tested it recently.\n4) Increasing demand for space travel is driving the sector.\n\nAlbeit, it comes with hindrances",
+          "fodder_material": {
+            "data_definitions": "Kessler Syndrome: A scenario in which the density of objects in Low Earth Orbit is high enough that collisions initiate a cascade of space debris.",
+            "case_studies": "LUPEX (Lunar Polar Exploration) mission, a joint robotic ultra-cold exploration by ISRO and JAXA.",
+            "mnemonics": "SPACE-T: Safety issues, Pollution (debris), Affordability, Capacity disparity, Exit-entry vehicles."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Space tourism, which was viewed as something straight out of a science fiction movie, is now becoming a reality albeit not without hindrances. What are the challenges associated with space tourism? What measures can be taken to address these challenges? (Answer in 150 words) (Contd.)",
+          "answer": "1) Space debris issue -> Kessler syndrome is a challenge\n2) lack of adequate technology to ensure 100% human survival.\n3) High cost of travel -> lead to inequity\n4) High disparity in space capacity -> India only 4th to land on moon.\n5) Lack of two-way vehicles.\n\n### In this, following measures can help:\n1) Rationalize space tourism via self-destructive debris\n2) Catch the debris via collaboration\n3) Reduce costs via research and development\n4) Outer Space Treaty overhaul to meet current demand & dynamics\n5) Symmetry in powers, via nation to nation collaboration (Eg. LUPEX - Ind-Jap)\n\nThis would help in accessible & space sensitive tourism",
+          "fodder_material": {
+            "data_definitions": "Kessler Syndrome: A scenario in which the density of objects in Low Earth Orbit is high enough that collisions initiate a cascade of space debris.",
+            "case_studies": "LUPEX (Lunar Polar Exploration) mission, a joint robotic ultra-cold exploration by ISRO and JAXA.",
+            "mnemonics": "SPACE-T: Safety issues, Pollution (debris), Affordability, Capacity disparity, Exit-entry vehicles."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Global health experts widely believe that the development of CAR-T cell therapy can be a game changer in the treatment of cancer. How can CAR-T cell therapy overcome the limitations of CRISPR-Cas9 technology? (Answer in 150 words)",
+          "answer": "CAR-T cell therapy (chimeric antigen receptor-T cell) has been the breakthrough which can provide targeted cancer treatment.\n\n### Can be a game changer in cancer treatment:\n1) Reduce or eliminate side effects of chemical therapy.\n2) No induced cancer as happens with radiotherapy.\n3) Long lasting immunity due to memory of T cell\n4) Reduce the duration of treatment\n5) Increase the 5 year survival probability by upto 50%",
+          "fodder_material": {
+            "data_definitions": "CAR-T cell therapy involves genetically engineering a patient's own T cells to express Chimeric Antigen Receptors targeting cancer cells.",
+            "case_studies": "Approval of NexCAR19, India's first indigenous CAR-T cell therapy.",
+            "mnemonics": "CAR-T: Cancer reduction, Accuracy, Replication of cells, Targeted immunity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Global health experts widely believe that the development of CAR-T cell therapy can be a game changer in the treatment of cancer. How can CAR-T cell therapy overcome the limitations of CRISPR-Cas9 technology? (Answer in 150 words) (Contd.)",
+          "answer": "### It can overcome the limitations of CRISPR-Cas9 technology:\n1) Provide boost to innate immunity not given by CRISPR. [Crispr = molecular scissors, Cas9 = nuclease protein -> guide]\n2) No side effects by CAR-T cell -> cannot cause genetic mutations that CRISPR can cause changes in host DNA.\n3) CRISPR needs repetition and arduous procedure to correct each cancer cell DNA -> CAR-T cell just needs to activate some T cells -> then they produce own copies.\n4) CRISPR has higher rate of errors due to lack of efficacious targeting by CAS9 protein -> CAR T cell more accurate -> uses body internal mechanism.\n\nThereby CAR-T cell therapy needs revamp to uphold right to life.",
+          "fodder_material": {
+            "data_definitions": "CAR-T cell therapy involves genetically engineering a patient's own T cells to express Chimeric Antigen Receptors targeting cancer cells.",
+            "case_studies": "Approval of NexCAR19, India's first indigenous CAR-T cell therapy.",
+            "mnemonics": "CAR-T: Cancer reduction, Accuracy, Replication of cells, Targeted immunity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss why the rising deployment of new and emerging technologies by prominent violent extremist organizations demand concerted global efforts. (Answer in 150 words)",
+          "answer": "The recent Kerala Story movie threw light at the role of extremist organizations and their expanding domain.\n\n### New & emerging technologies used:\n- radicalization via social media (Eg. ISIS in Kerala)\n- dark web -> arms smuggling\n- cryptocurrency -> money launder & terrorist funding.\n\n### Yet, not possible to tackle this by one country:\n1) Transnational reach of all technology\n2) VPN and other technology -> difficult to curb by one country\n3) Lack of clarity about role of foreign intermediary -> crypto exchanges, Facebook/whatsapp.\n4) Silos working threatens all as the organized crime is collaborating. Eg. D Company",
+          "fodder_material": {
+            "data_definitions": "Budapest Convention on Cybercrime: The first international treaty addressing internet and computer crime by harmonizing national laws.",
+            "case_studies": "T.K. Viswanathan Committee recommendations on cyber harassment and hate speech.",
+            "mnemonics": "CYBER-TERROR: Cryptocurrency funding, Youth radicalization, Borderless reach, Encryption/VPNs."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss why the rising deployment of new and emerging technologies by prominent violent extremist organizations demand concerted global efforts. (Answer in 150 words) (Contd.)",
+          "answer": "### Therefore, there is a need to join hands and collaborate for global effort:\n1) FATF action for sanction effectiveness via global agreement.\n2) Globally agreed norms for internet usage -> curb social media misuse\n3) Signing of Budapest convention by all for secure cyberspace.\n4) Sharing of critical intelligence to bust online networks.\n5) Policing the cyberspace to curb dark web -> get TOR experienced workforce\n6) Catching extremist content via collaboration of government, social media and people [Tk Vishwanathan Comm]\n\nThis would help to ensure root eradication of terrorism while upholding cyber-surakshit Bharat",
+          "fodder_material": {
+            "data_definitions": "Budapest Convention on Cybercrime: The first international treaty addressing internet and computer crime by harmonizing national laws.",
+            "case_studies": "T.K. Viswanathan Committee recommendations on cyber harassment and hate speech.",
+            "mnemonics": "CYBER-TERROR: Cryptocurrency funding, Youth radicalization, Borderless reach, Encryption/VPNs."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "With the Line of Actual Control (LAC) remaining tense after the Galwan and Yangtse incidents and both India and China ramping up infrastructure in the border areas, discuss the role that ITBP plays in the region. (Answer in 150 words)",
+          "answer": "The Galwan, Tawang and Yangtse incidents have kept the temperature high on LAC since 2020.\n\n### Here we have seen ramping up of border infrastructure:\n- China building roads + settlements near Arunachal border.\n- India building \"vibrant villages\" and strategic roads [22/73 completed - CAG reports]\n\n### Yet, role of ITBP is very important in this light due to:\n1) Important to man the border on foot -> check infiltration, hold border -> don't shift\n2) Ears to ground approach & collaborate with locals.\n3) Capability to fight unarmed as seen in Galwan.",
+          "fodder_material": {
+            "data_definitions": "ITBP (Indo-Tibetan Border Police) is a Central Armed Police Force established in 1962 to guard the 3,488 km Indo-China border.",
+            "case_studies": "Shekatkar Committee recommendations on enhancing border infrastructure and combat capability.",
+            "mnemonics": "BORDER-FIT: Foot patrolling, Infiltration check, Resilient locals, Tactical training."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "With the Line of Actual Control (LAC) remaining tense after the Galwan and Yangtse incidents and both India and China ramping up infrastructure in the border areas, discuss the role that ITBP plays in the region. (Answer in 150 words) (Contd.)",
+          "answer": "in Galwan.\n4) Hiring locals -> genetic ability to live in low oxygen levels.\n\n### Yet, there have been challenges hindering ITBP role:\n1) Lack of adequate cold wear equipment -> as seen with Galwan deaths.\n2) Lack of strategic roads -> caught slow moving.\n3) Lack of adequate ammunitions and logistic support -> multiplicity of forces.\n\n### Way ahead:\n1) Give PPP mode road building beyond BRO capacity (Shekatkar comm)\n2) One border one force -> give assam rifle power to ITBP (Madhav Godbole Comm)\n3) Better training & equipment -> give oxygen masks.\n\nThis would help to uphold sovereignty & see eye to eye with Chinese aggression",
+          "fodder_material": {
+            "data_definitions": "ITBP (Indo-Tibetan Border Police) is a Central Armed Police Force established in 1962 to guard the 3,488 km Indo-China border.",
+            "case_studies": "Shekatkar Committee recommendations on enhancing border infrastructure and combat capability.",
+            "mnemonics": "BORDER-FIT: Foot patrolling, Infiltration check, Resilient locals, Tactical training."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you think there is a need for a shift from 'land productivity' to 'irrigation water productivity' in India? Justify your answer. What are the challenges in making this shift? Explain. (Answer in 250 words)",
+          "answer": "The productivity of agriculture has been low at 60% of that in China + only 130% cropping intensity.\n\n### Land productivity focus has not led to gains:\n1) Due to lack of irrigation as 45% areas are rainfed.\n2) Over irrigation leading to runoff and evaporative wastage.\n3) 62% well and tubewell irrigation -> groundwater crisis.\n4) Degraded lands like in Chambal or in Vidharba.\n5) Irrigation related water wastage -> India has 4% world freshwater for 18% population.",
+          "fodder_material": {
+            "data_definitions": "Irrigation Water Productivity (IWP) is defined as the ratio of crop yield to the total volume of irrigation water applied.",
+            "case_studies": "Gujarat's separate agricultural power feeder system (Jyotigram Yojana) to regulate groundwater extraction.",
+            "mnemonics": "WATER-PRO: Water pricing, Regulated extraction, Organized FPOs, Technology adoption."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you think there is a need for a shift from 'land productivity' to 'irrigation water productivity' in India? Justify your answer. What are the challenges in making this shift? Explain. (Answer in 250 words) (Contd.)",
+          "answer": "6) Land productivity has not been a panacea - 86% farmer small & marginal.\n\n### Therefore, need is to move from land productivity to irrigation water productivity for:\n- Efficient water usage -> via micro irrigation\n- promoting water as an asset\n- water costs down due to circular water approach.\n\n### Challenges associated with irrigation water productivity shift:\n1) High cost of technology -> installing micro irrigation takes 2-3 lakhs per hectare\n2) Lack of adequate technology for one water - phytorid tech missing\n3) Water related disputes - as seen due to forest deficit in Warabandhi scheme",
+          "fodder_material": {
+            "data_definitions": "Irrigation Water Productivity (IWP) is defined as the ratio of crop yield to the total volume of irrigation water applied.",
+            "case_studies": "Gujarat's separate agricultural power feeder system (Jyotigram Yojana) to regulate groundwater extraction.",
+            "mnemonics": "WATER-PRO: Water pricing, Regulated extraction, Organized FPOs, Technology adoption."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you think there is a need for a shift from 'land productivity' to 'irrigation water productivity' in India? Justify your answer. What are the challenges in making this shift? Explain. (Answer in 250 words) (Contd. 2)",
+          "answer": "4) Irrigation bias -> tends to promote rice cultivation -> distort cropping pattern\n5) Irrigation productivity can increase inequality -> don't benefit small/marginal farmer.\n\n### In this light, following measures needed -\n1) Separate agriculture feeder as in Gujarat -> prevent groundwater exploitation\n2) Farmer producer organization based micro irrigation -> distribute costs.\n3) Pani panchayats to solve disputes.\n4) Scheme strengthening - expand PM Krishi Sinchayi Yojana\n5) Provide adequate credit -> leverage Fintech revolution\n\nThis would help to ensure that irrigation water isn't misused and helps promote water sensitive agriculture.",
+          "fodder_material": {
+            "data_definitions": "Irrigation Water Productivity (IWP) is defined as the ratio of crop yield to the total volume of irrigation water applied.",
+            "case_studies": "Gujarat's separate agricultural power feeder system (Jyotigram Yojana) to regulate groundwater extraction.",
+            "mnemonics": "WATER-PRO: Water pricing, Regulated extraction, Organized FPOs, Technology adoption."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals? (Answer in 250 words)",
+          "answer": "Recently Budget 2023 saw the launching of Rs 19700 crore Green Hydrogen Mission.\n\n### Examination of role of Green Hydrogen in energy security:\n\n#### Pros:\n1) Reduce import bill by almost $100 billion by 2047\n2) Reduce dependency on oil import -> atmanirbhar.\n3) 2.5 times more energy density -> more km per kg of hydrogen vs petrol.\n4) Promote use of renewables -> uphold Panchamrit goals.\n5) Indigenous capability -> can export for FOREX\n\n#### Cons:\n1) Highly inflammable -> storage & transport issue.\n2) Import dependence on electrolyzers.\n3) High cost of new tech -> energy intensive electrolysis\n4) Lack of adequate policy/incentives -> slow adoption.",
+          "fodder_material": {
+            "data_definitions": "National Green Hydrogen Mission aims to produce 5 MMT of green hydrogen per annum by 2030, reducing fossil fuel imports.",
+            "case_studies": "Delhi's pilot project running buses on Hydrogen-CNG (HCNG) blends.",
+            "mnemonics": "GREEN-H2: Global leadership, Reduced imports, Emission cuts, Energy density, New jobs."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals? (Answer in 250 words) (Contd.)",
+          "answer": "5) No institutional mechanism to track various types of hydrogen in economy\n\n### The National Green Hydrogen Mission can help to achieve energy goals as -\n1) Help to move faster towards 50% renewable energy and 500 GW non-fossil energy (Panchamrit)\n2) Bring in Rs 8 trillion investment -> green economy.\n3) Generate 6 lakh green jobs.\n4) 50 MMT additional Carbon emissions are forgone.\n5) Build indigenous capability for atmanirbhar & energy goals.\n\nIn this light, we need to promote",
+          "fodder_material": {
+            "data_definitions": "National Green Hydrogen Mission aims to produce 5 MMT of green hydrogen per annum by 2030, reducing fossil fuel imports.",
+            "case_studies": "Delhi's pilot project running buses on Hydrogen-CNG (HCNG) blends.",
+            "mnemonics": "GREEN-H2: Global leadership, Reduced imports, Emission cuts, Energy density, New jobs."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals? (Answer in 250 words) (Contd. 2)",
+          "answer": "Green hydrogen to fulfill its true potential as follows -\n1) Have a strong PLI for electrolyzer manufacturing\n2) Impose Pigovian tax for all the GHG emissions.\n3) Strengthen the carbon trading and carbon credit -> have green hydrogen norms.\n4) Promote HCNG as by Delhi\n5) Tax incentive on green hydrogen run vehicles.\n\nThis would ensure hydrogen from renewable sources becomes the driver for Amritkaal 2047",
+          "fodder_material": {
+            "data_definitions": "National Green Hydrogen Mission aims to produce 5 MMT of green hydrogen per annum by 2030, reducing fossil fuel imports.",
+            "case_studies": "Delhi's pilot project running buses on Hydrogen-CNG (HCNG) blends.",
+            "mnemonics": "GREEN-H2: Global leadership, Reduced imports, Emission cuts, Energy density, New jobs."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India? (Answer in 250 words)",
+          "answer": "The Parliamentary Standing Committee recently observed that the minimum wages in India are leading to cheapening of labour - too low\n\n### In this light, there is a need to transition from minimum wage to living wage for following benefits:\n1) Uphold the constitutional morality of Article 41 -> provide good standard of life.\n2) Eradicate poverty -> still at 22% (MPI report) -> achieve SDG-1\n3) Build human capital by breaking the cycle of deprivation\n4) Promote a good access to health & education as per Tendulkar Committee [Poverty -> Low education -> Low employability -> Low wages -> Poverty]",
+          "fodder_material": {
+            "data_definitions": "Living wage is defined as the minimum income necessary for a worker to meet their basic needs, including food, housing, healthcare, and education.",
+            "case_studies": "Odisha's MUKTA (Mukhyamantri Karma Tatpara Abhiyan) urban employment guarantee scheme.",
+            "mnemonics": "LIVING-W: Welfare state, Inequality reduction, Value of labor, Investment growth."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India? (Answer in 250 words) (Contd.)",
+          "answer": "5) Lead to better social capital and eventually demographic dividend\n6) Reduce government expenditure on welfare -> more capital investment\n\n### However, there are numerous challenges:\n1) Backlash from private players due to increase in costs.\n2) Reducing investment -> can lead to FDI outflow\n3) 90% informal labour segment -> rarely follow the guidelines -> hire at minimum wage only\n4) Expanding Gig economy -> blurring the lines -> daily to hourly or per ride wages.\n5) Lack of government enforcement machinery -> very few inspections.\n6) Lack of budgetary bandwidth to support the transition.\n\nIn this light, the following steps",
+          "fodder_material": {
+            "data_definitions": "Living wage is defined as the minimum income necessary for a worker to meet their basic needs, including food, housing, healthcare, and education.",
+            "case_studies": "Odisha's MUKTA (Mukhyamantri Karma Tatpara Abhiyan) urban employment guarantee scheme.",
+            "mnemonics": "LIVING-W: Welfare state, Inequality reduction, Value of labor, Investment growth."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India? (Answer in 250 words) (Contd. 2)",
+          "answer": "can help improve living conditions:\n1) Urban employment guarantee scheme -> learn from Odisha MUKTA scheme\n2) Expand social security to all -> leverage RAISE framework of NITI Aayog.\n3) Skilling of all labour (Sharada Prasad Comm)\n4) Job creation via MSME reforms (UK Sinha Comm)\n5) Living wages via collaboration with platforms in Gig economy -> govt can provide difference wages.\n6) More labour and employer on ASEEM portal\n\nThis would help to improve the living conditions as we move to $5 trillion economy",
+          "fodder_material": {
+            "data_definitions": "Living wage is defined as the minimum income necessary for a worker to meet their basic needs, including food, housing, healthcare, and education.",
+            "case_studies": "Odisha's MUKTA (Mukhyamantri Karma Tatpara Abhiyan) urban employment guarantee scheme.",
+            "mnemonics": "LIVING-W: Welfare state, Inequality reduction, Value of labor, Investment growth."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer. (Answer in 250 words)",
+          "answer": "The Union Budget through its Saptarishi in 2023 has the ability to impact the present as well as future generations.\n\n### Yet, there has been limited public scrutiny:\n1) No power to public to raise issues -> not put in public domain\n2) Weak opposition -> no debates or deliberation.\n3) 2023 budget passed by guillotine\n4) Lack of public participation -> top down approach.\n5) The concerns of many NGO/pressure group/society not considered -> MSP legalization asked -> no clarification given.",
+          "fodder_material": {
+            "data_definitions": "Guillotine is a parliamentary procedure where undiscussed demands for grants are put to vote together on the last day allotted for discussion.",
+            "case_studies": "NK Singh Committee recommendations on fiscal discipline and medium-term expenditure frameworks.",
+            "mnemonics": "BUDGET-S: Saptarishi priorities, Scrutiny lack, Top-down approach, Social sector cuts."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer. (Answer in 250 words) (Contd.)",
+          "answer": "### Yet, the scrutiny of Budget in the representative democracy happens according to the process -\n1) Representatives in Parliament represent people's demands (by MP)\n2) Budget based on previous year expenditure -> scrutiny by media on MNREGA reduced allocation.\n3) Represents the interests of larger public. Eg. Rs 13 trillion Capex due to NK Singh Committee\n4) Implements the suggestion of various civil society. Eg. Green growth segment shaped by Greenpeace report\n5) Scrutiny by public as the election process ensured direct accountability - in 2024 next.\n\nYet, there is scope to widen",
+          "fodder_material": {
+            "data_definitions": "Guillotine is a parliamentary procedure where undiscussed demands for grants are put to vote together on the last day allotted for discussion.",
+            "case_studies": "NK Singh Committee recommendations on fiscal discipline and medium-term expenditure frameworks.",
+            "mnemonics": "BUDGET-S: Saptarishi priorities, Scrutiny lack, Top-down approach, Social sector cuts."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer. (Answer in 250 words) (Contd. 2)",
+          "answer": "the ambit of the public scrutiny:\n1) Can provide draft budget online for suggestions -> just like done for Data Protection Bill.\n2) Zero base budgeting for better accountability to emergent needs.\n3) Active role of Parliamentary Committee -> need to expand its timely scrutiny\n4) Public representative in Rajya Sabha need more power -> give them power to vote on some segments of budget.\n5) Budget exercise needs to be done more holistically -> restrict extra-budgetary borrowings.\n\nThis would help to make the budget more robust for the needs of developed India by 2047.",
+          "fodder_material": {
+            "data_definitions": "Guillotine is a parliamentary procedure where undiscussed demands for grants are put to vote together on the last day allotted for discussion.",
+            "case_studies": "NK Singh Committee recommendations on fiscal discipline and medium-term expenditure frameworks.",
+            "mnemonics": "BUDGET-S: Saptarishi priorities, Scrutiny lack, Top-down approach, Social sector cuts."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss. (Answer in 250 words)",
+          "answer": "India has the largest number of livestock in the world @ 40 crore and has highest dairy production.\n\n### India has achieved this feat due to following reasons:\n\n#### 1) Cultural reasons:\n- Cow as sacred.\n- Milk important in diet -> high demand.\n\n#### 2) Economic reasons:\n- Low cost of production due to cooperative. Eg. Amul.\n- Large no. of dispersed farmer -> tough competition.\n\n#### 3) Government:\n- Policy like white revolution\n- Promotion of dairy via schemes",
+          "fodder_material": {
+            "data_definitions": "India is the world's largest milk producer, contributing 24% of global milk production, but average yield per animal is low.",
+            "case_studies": "Operation Flood (White Revolution) led by Verghese Kurien and AMUL cooperative model.",
+            "mnemonics": "DAIRY-UP: Desi breed improvement, Animal nutrition, Infrastructure (cold chain), Yield enhancement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss. (Answer in 250 words) (Contd.)",
+          "answer": "like the Harit Dhara.\n\n### Yet, challenges remain to the low productivity of our animals:\n1) Desi breed of cow (Bos indicus) produces 3-4 times less milk than jersey breeds.\n2) Low fodder availability -> low nutrition -> low milk output.\n3) Fodder scams as in Bihar.\n4) Lack of economies of scale -> almost 75% milk farmer have only 2-3 cows/buffalo.\n5) Issues around GHG (Methane) emissions from livestock\n6) Lack of timely milk procurement -> souring of milk.\n7) Lack of adequate processing + sorting infrastructure.\n\nIn this light, the following can",
+          "fodder_material": {
+            "data_definitions": "India is the world's largest milk producer, contributing 24% of global milk production, but average yield per animal is low.",
+            "case_studies": "Operation Flood (White Revolution) led by Verghese Kurien and AMUL cooperative model.",
+            "mnemonics": "DAIRY-UP: Desi breed improvement, Animal nutrition, Infrastructure (cold chain), Yield enhancement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss. (Answer in 250 words) (Contd. 2)",
+          "answer": "help to increase productivity and overall farmer income -\n1) Research and better breeding to increase milk output.\n2) Formation of FPOs - 10,000 envisaged in budget\n3) Post milking infrastructure:\n   - Leverage PPP based cold storage.\n   - Cooperative based sorting/grading\n4) Harit Dhara and use of fodder via channelizing advanced maize (Co-0238) from USA.\n5) Promote the export of A2 milk from Bos Indicus -> in demand abroad due to better gut health.\n\nThis would help make the dairy sector more lucrative and help it lead to place India on global milk map as MILK FACTORY of world.",
+          "fodder_material": {
+            "data_definitions": "India is the world's largest milk producer, contributing 24% of global milk production, but average yield per animal is low.",
+            "case_studies": "Operation Flood (White Revolution) led by Verghese Kurien and AMUL cooperative model.",
+            "mnemonics": "DAIRY-UP: Desi breed improvement, Animal nutrition, Infrastructure (cold chain), Yield enhancement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India? (Answer in 250 words)",
+          "answer": "Climate change is driving various extreme weather events (IPCC report) and India is 7th most vulnerable to these climate extremes.\n\n### Climate change causing crop failures:\n1) Untimely rains destroy crops. Eg. February rains -> destroy wheat in North India (2023)\n2) Droughts due to heat dome as in March -> impact Rabi crop.\n3) Locust attacks as in 2020 due to general global warming\n4) Monsoon variability due to stronger El Nino as in 2010, 2023 -> reduced 18% sugarcane output in India, 2010.\n5) Fires in crops due to various",
+          "fodder_material": {
+            "data_definitions": "National Agriculture Disaster Management Plan (NADMP) aligns with the Sendai Framework to build disaster resilience in farming.",
+            "case_studies": "System of Rice Intensification (SRI) technique adopted in Bihar and Tamil Nadu to reduce water and methane emissions.",
+            "mnemonics": "CLIM-AGRI: Crop diversification, Locust control, Irrigation efficiency, Mitigation of emissions."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India? (Answer in 250 words) (Contd.)",
+          "answer": "heating and lightening.\n6) Disturbed western disturbances cause floods as seen in Himachal 2023.\n\n### Yet, its a two way relation as agriculture too impacts climate change:\n1) Land fallowing converts land into carbon emitter from sink. Eg. Vidharba region.\n2) Flood irrigation causes methane emission. Eg. rice transplantation method.\n3) Nitrogenous fertilizer like urea -> cause N2O release -> exacerbate climate change.\n4) Pesticides lead to anti-microbial and anti-pest resistance -> stronger locusts.\n5) Use of diesel motor and generator for tubewell irrigation:\n   - reduces groundwater level\n   - causes CO2 emission.",
+          "fodder_material": {
+            "data_definitions": "National Agriculture Disaster Management Plan (NADMP) aligns with the Sendai Framework to build disaster resilience in farming.",
+            "case_studies": "System of Rice Intensification (SRI) technique adopted in Bihar and Tamil Nadu to reduce water and methane emissions.",
+            "mnemonics": "CLIM-AGRI: Crop diversification, Locust control, Irrigation efficiency, Mitigation of emissions."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India? (Answer in 250 words) (Contd. 2)",
+          "answer": "In this light, National Agricultural Disaster Management Plan can help:\n1) Create resilience among farming community due to better information\n2) Create capability via mock drills and alternative farming technique. Eg. SRI technique for rice.\n3) Regular disaster audits to mute the impact of flood/drought.\n4) Promote climate resilient crops. Eg. Bahraich has dragonfruit.\n5) Have mobile vans for quick support - save lives and crops via providing water in drought, gypsum in minor floods.\n\nThis would help to promote disaster resilient agriculture via a paradigm shift in agriculture.",
+          "fodder_material": {
+            "data_definitions": "National Agriculture Disaster Management Plan (NADMP) aligns with the Sendai Framework to build disaster resilience in farming.",
+            "case_studies": "System of Rice Intensification (SRI) technique adopted in Bihar and Tamil Nadu to reduce water and methane emissions.",
+            "mnemonics": "CLIM-AGRI: Crop diversification, Locust control, Irrigation efficiency, Mitigation of emissions."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist? (Answer in 250 words)",
+          "answer": "The recent earthquake of 7.8 magnitude in Turkey drew the attention to this looming disaster.\n\n### Delhi is vulnerable along with other regions as -\n1) Moving Himalayas due to moving Indian plate @ 1cm/year.\n2) Delhi lies on the fault line stretching from Aravallis.\n3) Gujarat lies on the intersection of 3 plates just like Turkey\n4) High population density even in zone IV of earthquake vulnerability\n5) Closeness to the Himalayas -> tremors felt even in UP, Bihar.\n6) High vulnerability due to lack of",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework Target G aims to substantially increase the availability of and access to multi-hazard early warning systems.",
+            "case_studies": "Ravi Chopra Committee recommendations on sustainable infrastructure development in the fragile Himalayan region.",
+            "mnemonics": "QUAKE-GAP: Gaps in SDMAs, Audits lacking, Poor building codes, Tourism carrying capacity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist? (Answer in 250 words) (Contd.)",
+          "answer": "compliance to building codes.\n\n### In this light following measures have been taken:\n1) Earthquake early warning system being developed for Target G of Sendai\n2) \"India Quake\" app for better information dissemination.\n3) NDMA guidelines for holistic management of earthquakes.\n4) Disaster resilient infrastructure being promoted - CDRI initiative.\n\n### Yet, there are significant gaps in the earthquake management:\n1) Early warning not accurate due to technology issue\n2) Lack of SDMA capability -> slow response.\n3) Tourism beyond carrying capacity",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework Target G aims to substantially increase the availability of and access to multi-hazard early warning systems.",
+            "case_studies": "Ravi Chopra Committee recommendations on sustainable infrastructure development in the fragile Himalayan region.",
+            "mnemonics": "QUAKE-GAP: Gaps in SDMAs, Audits lacking, Poor building codes, Tourism carrying capacity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist? (Answer in 250 words) (Contd. 2)",
+          "answer": "-> impending disaster (Vikram Saraswat committee)\n4) Lack of disaster resilient infrastructure due to low funding & audit/enforcement.\n\n### Way ahead:\n1) Need to build comprehensive disaster plan with clear targets - time bound.\n2) Network of dedicated clinicians for timely treatment -> save lives.\n3) Less stress on Himalayas -> use TSA assessment for sustainable tourism - Vikram Gaur panel\n4) Harmonious infrastructure in Himalayas - (Ravi Chopra comm)\n\nThis would help to mute the impact on earthquakes and promote safe recovery & minimum losses.",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework Target G aims to substantially increase the availability of and access to multi-hazard early warning systems.",
+            "case_studies": "Ravi Chopra Committee recommendations on sustainable infrastructure development in the fragile Himalayan region.",
+            "mnemonics": "QUAKE-GAP: Gaps in SDMAs, Audits lacking, Poor building codes, Tourism carrying capacity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale? (Answer in 250 words)",
+          "answer": "The recent tokamak reactor of china helped to produce net positive energy from nuclear fusion and set the path for artificial sun.\n\n### Advantages of nuclear fusion:\n\n#### 1) Over Conventional Energy:\n- Not polluting - less GHG emission.\n- Reduce import dependency -> currently $120 billion on oil.\n\n#### 2) Over solar/wind/other renewables:\n- No duck curve challenge -> available at night\n- Large land acquisition not needed - needs 0.2 hectare land per GW - solar needs 20 ha",
+          "fodder_material": {
+            "data_definitions": "Nuclear fusion is the process where two light atomic nuclei combine to form a heavier nucleus, releasing massive amounts of energy.",
+            "case_studies": "International Thermonuclear Experimental Reactor (ITER) project in France, of which India is a member.",
+            "mnemonics": "FUSION-PRO: Pollution-free, Reduced imports, Safety (no meltdown), Infinite fuel."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale? (Answer in 250 words) (Contd.)",
+          "answer": "#### 3) Over nuclear fission:\n- No radioactive waste -> no uranium/plutonium.\n- No risk of accidents like Chernobyl -> automatically stops on disturbance.\n\n### Yet, there are challenges to Nuclear fusion itself -\n1) Very high initial cost -> tokamak reactor costs in multi-billion dollar.\n2) slow return on investment & long profit cycle.\n3) Supply only base load -> cannot be switched on/off at will.\n4) High temperature - millions of centigrade -> need heavy equipment.\n5) Nascent level of technology -> only reached proof of concept.\n\n[Formula: 1H2 + 1H3 -> 2He4 + energy (deuterium + tritium -> helium)]",
+          "fodder_material": {
+            "data_definitions": "Nuclear fusion is the process where two light atomic nuclei combine to form a heavier nucleus, releasing massive amounts of energy.",
+            "case_studies": "International Thermonuclear Experimental Reactor (ITER) project in France, of which India is a member.",
+            "mnemonics": "FUSION-PRO: Pollution-free, Reduced imports, Safety (no meltdown), Infinite fuel."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale? (Answer in 250 words) (Contd. 2)",
+          "answer": "In this light following steps can help:\n1) More investment in R&D & develop local capability\n2) Partnership by leading countries to disperse the cost of production.\n3) Promote skilled manpower -> have a Semicon like Scheme to build workforce.\n4) Build tokamak reactor in PPP basis for better management & technology.\n\nThis would help to power the world at perpetually low cost of power and reduce the environment impact leading to clean energy in SDG-7.",
+          "fodder_material": {
+            "data_definitions": "Nuclear fusion is the process where two light atomic nuclei combine to form a heavier nucleus, releasing massive amounts of energy.",
+            "case_studies": "International Thermonuclear Experimental Reactor (ITER) project in France, of which India is a member.",
+            "mnemonics": "FUSION-PRO: Pollution-free, Reduced imports, Safety (no meltdown), Infinite fuel."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India. (Answer in 250 words)",
+          "answer": "Recent amendments to the Prevention of Money Laundering Act have led to strengthening of Enforcement Directorate to deal with money laundering.\n\n[Amendments (SOME): ED not police -> can arrest without warrant; ECR is not FIR -> no need to disclose contents.]\n\n### PMLA has been effective in tackling money laundering to some level:\n1) Various perpetrators caught. Eg. Recent Pooja Singhal Case.\n2) Stopped black money routing into the system.\n3) Curbed hawala transactions via various raids.\n4) Helped bring information to the law enforcement due to better networking.",
+          "fodder_material": {
+            "data_definitions": "PMLA 2002 was amended in 2019 to widen the definition of 'proceeds of crime' and strengthen the powers of the Enforcement Directorate.",
+            "case_studies": "Pooja Singhal money laundering case investigated by the Enforcement Directorate.",
+            "mnemonics": "PMLA-GAP: Predicate offences, Lack of manpower, Global tax havens, Digital assets (crypto)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India. (Answer in 250 words) (Contd.)",
+          "answer": "Yet, it has shown only little progress until now due to following -\n\n[Placement -> Layering -> Integration -> Money Launder]\n\n1) Weakness in PMLA - not in line with FTA model law - Predicate offence not covered.\n2) Hawala transactions used by legitimate businesses. Eg. Angadias of Gujarat.\n3) Lack of Tax information exchange agreement with key country like Bahamas.\n4) Corruption in public life.\n5) Lack of trained manpower & lack in digital age of:\n   - Cryptocurrency.\n   - Dark Web.\n\nIn this light, following can help strengthen the PMLA and money laundering framework:",
+          "fodder_material": {
+            "data_definitions": "PMLA 2002 was amended in 2019 to widen the definition of 'proceeds of crime' and strengthen the powers of the Enforcement Directorate.",
+            "case_studies": "Pooja Singhal money laundering case investigated by the Enforcement Directorate.",
+            "mnemonics": "PMLA-GAP: Predicate offences, Lack of manpower, Global tax havens, Digital assets (crypto)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India. (Answer in 250 words) (Contd. 2)",
+          "answer": "1) Implement FATF recommendation: Customer Due Diligence - consider requirement.\n2) PR Mehta committee - have centralized database to track suspicious transaction.\n3) Sivaraman Comm - give statutory backed SIT in PMLA - coordinate functioning of agencies.\n4) Venkaswami comm - public awareness to curb money laundering and tax evasion.\n5) Give rational powers to ED to prevent its misuse while allowing it to tackle money laundering menace.\n\nThis would help to ensure clean economy while upholding our economic sovereignty and curb all parallel economy.",
+          "fodder_material": {
+            "data_definitions": "PMLA 2002 was amended in 2019 to widen the definition of 'proceeds of crime' and strengthen the powers of the Enforcement Directorate.",
+            "case_studies": "Pooja Singhal money laundering case investigated by the Enforcement Directorate.",
+            "mnemonics": "PMLA-GAP: Predicate offences, Lack of manpower, Global tax havens, Digital assets (crypto)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats. (Answer in 250 words)",
+          "answer": "India wants to be a net security provider and first responder in the Indian Ocean region.\n\n### Yet, it is facing numerous challenges in the IOR:\n\n#### 1) Chinese inroads:\n- String of pearls theory\n- Coco Island allegedly seeing Chinese buildup.\n- Chinese spy ships near Indian maritime borders (Tianwen I)\n\n#### 2) Piracy related issue, as in Somalia + terrorist infiltration (26/11 attack)\n\n#### 3) Foreign inroads due to increasing cluttering. Eg. US, UK, France in IOR.\n\n#### 4) Nuclearization of the IOR due to deals like AUKUS.",
+          "fodder_material": {
+            "data_definitions": "String of Pearls is a geopolitical theory referring to the network of Chinese military and commercial facilities along its sea lines of communication.",
+            "case_studies": "Project 75I of the Indian Navy to build six advanced conventional submarines with Air Independent Propulsion (AIP).",
+            "mnemonics": "IOR-SAFE: Security provider, Anti-piracy, Foreign inroads check, Enhanced surveillance."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats. (Answer in 250 words) (Contd.)",
+          "answer": "### They have a direct bearing on India's maritime border interests:\n- Relegate India to demoted place in own neighbourhood.\n- Chinese threats in event of 2 front war -> navy to challenge.\n- challenge partnerships as foreign inroads take away partner.\n- Unsafe border as spying can steal critical information.\n- Piracy threatens free and open trade of India.\n\n### Steps taken:\n- Project 75I to have more indigenous scorpene class submarines.\n- QUAD for like minded partnerships.\n- string of diamonds -> Eg. cooperative bases in Djibouti.",
+          "fodder_material": {
+            "data_definitions": "String of Pearls is a geopolitical theory referring to the network of Chinese military and commercial facilities along its sea lines of communication.",
+            "case_studies": "Project 75I of the Indian Navy to build six advanced conventional submarines with Air Independent Propulsion (AIP).",
+            "mnemonics": "IOR-SAFE: Security provider, Anti-piracy, Foreign inroads check, Enhanced surveillance."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya Shrivastav AIR 1 GS3 1.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats. (Answer in 250 words) (Contd. 2)",
+          "answer": "### Yet, need more to have comprehensive security in maritime IOR:\n1) Apex committee to coordinate all maritime operation [Kargil Review Committee]\n2) Drone surveillance - to catch any infiltration.\n3) AI based allocation of resources -> threat perception based.\n4) Laser walls for riverine border and sea based border [Madhukar Gupta Comm]\n5) Manning of borders via use of night vision & other tech.\n\nThis would help to uphold the theme of maritime Surakshit Bharat for heightened internal security.",
+          "fodder_material": {
+            "data_definitions": "String of Pearls is a geopolitical theory referring to the network of Chinese military and commercial facilities along its sea lines of communication.",
+            "case_studies": "Project 75I of the Indian Navy to build six advanced conventional submarines with Air Independent Propulsion (AIP).",
+            "mnemonics": "IOR-SAFE: Security provider, Anti-piracy, Foreign inroads check, Enhanced surveillance."
+          }
+        }
+      ]
+    }
+  ]
+}

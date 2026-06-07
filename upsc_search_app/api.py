@@ -44,7 +44,7 @@ class ProcessRequest(BaseModel):
 
 
 @app.get("/api/process-stream")
-def process_stream(file_path: str, subject: str, candidate_name: str, candidate_rank: str):
+def process_stream(file_path: str, subject: str, candidate_name: str, candidate_rank: str, candidate_year: str):
     """
     Asynchronously runs the OCR extraction and syllabus mapping pipeline for a single file.
     Streams execution logs back to the client in real-time via Server-Sent Events (SSE).
@@ -70,16 +70,18 @@ def process_stream(file_path: str, subject: str, candidate_name: str, candidate_
                 log_cb(f"📚 Subject selected: {subject}")
                 log_cb(f"👤 Candidate Name: {candidate_name}")
                 log_cb(f"🏅 Candidate Rank: {candidate_rank}")
+                log_cb(f"📅 Topper Year: {candidate_year}")
 
                 # 1. Setup API rotator
                 rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
                 if not rotator.has_keys():
                     raise ValueError("No Gemini API Keys configured. Please check your `.env` file.")
 
-                # 2. Extract PDF Text (Files API)
-                log_cb("🔄 Initiating PDF OCR via Gemini Files API...")
-                raw_pages = ocr_engine.ocr_pdf_gemini_files_api(
+                # 2. Run combined OCR and Syllabus Mapping (single request)
+                log_cb("🔄 Initiating combined OCR & Syllabus Mapping via Gemini Files API...")
+                mappings, raw_pages = ocr_engine.ocr_and_map_pdf_gemini(
                     pdf_path=clean_path,
+                    subject=subject,
                     rotator=rotator,
                     log_callback=log_cb
                 )
@@ -87,26 +89,13 @@ def process_stream(file_path: str, subject: str, candidate_name: str, candidate_
                 if not raw_pages:
                     raise ValueError("OCR returned no text content.")
 
-                # Combine text with page markers for syllabus mapping prompt
-                combined_text = ""
-                for page_num, text in raw_pages:
-                    combined_text += f"\n=== PAGE {page_num} ===\n{text}\n"
-
-                # 3. Map Questions to Syllabus
-                log_cb(f"🤖 Generating question syllabus mappings using gemini-3.5-flash...")
-                mappings = ocr_engine.map_questions_to_syllabus(
-                    full_text=combined_text,
-                    subject=subject,
-                    rotator=rotator,
-                    log_callback=log_cb
-                )
-
-                # 4. Save JSON Schema file
+                # 3. Save JSON Schema file
                 log_cb("💾 Serializing syllabus-mapped JSON file...")
                 today_str = datetime.date.today().isoformat()
                 json_path = ocr_engine.save_processed_json(
                     candidate_name=candidate_name,
                     candidate_rank=candidate_rank,
+                    candidate_year=candidate_year,
                     subject=subject,
                     local_file_path=clean_path,
                     extracted_date=today_str,
@@ -114,11 +103,12 @@ def process_stream(file_path: str, subject: str, candidate_name: str, candidate_
                 )
                 log_cb(f"✅ Processed JSON file successfully written to disk at: {json_path}")
 
-                # 5. Storing to SQLite db
+                # 4. Storing to SQLite db
                 log_cb("💾 Saving metadata and building database search index...")
                 success = indexer.index_syllabus_mapped_document(
                     candidate_name=candidate_name,
                     candidate_rank=candidate_rank,
+                    candidate_year=candidate_year,
                     subject=subject,
                     local_file_path=clean_path,
                     extracted_date=today_str,
@@ -168,7 +158,7 @@ def get_documents():
     try:
         docs = conn.execute(
             """
-            SELECT id, file_name, full_path, total_pages, candidate_name, candidate_rank, subject, extracted_date, indexed_at
+            SELECT id, file_name, full_path, total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
             FROM documents
             ORDER BY indexed_at DESC
             """
@@ -216,6 +206,218 @@ def delete_document(doc_id: int):
         return {"status": "success", "message": "Document successfully deleted."}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+
+@app.get("/api/syllabus-subjects")
+def get_syllabus_subjects():
+    """
+    Returns the list of available syllabus subjects.
+    """
+    from syllabus import SYLLABUS
+    return list(SYLLABUS.keys())
+
+
+def normalize_question(q: str) -> str:
+    import re
+    if not q:
+        return ""
+    # Remove trailing "(Contd.)", "(Contd)", "(contd.)", "(contd)", "(Continued)", "(continued)", "(Cont)", "(cont)"
+    cleaned = re.sub(r'\s*\(\s*[Cc]ont(?:d|inued)?\.?\s*\)\s*$', '', q)
+    # Also strip trailing dots or spaces
+    cleaned = cleaned.strip().rstrip('.').strip()
+    return cleaned
+
+
+@app.get("/api/pyq-dashboard")
+def get_pyq_dashboard(subject: str = "GS 1"):
+    """
+    Returns syllabus sections with their PYQs grouped by year,
+    including all topper answers per question. Powers the PYQ Dashboard landing page.
+    """
+    import sqlite3
+    from syllabus import SYLLABUS
+
+    subject_syllabus = SYLLABUS.get(subject, [])
+    db_path = config.DB_PATH
+
+    if not os.path.exists(db_path):
+        # Return empty structure based on syllabus
+        sections = []
+        for s in subject_syllabus:
+            points = []
+            for pt in s.get("points", []):
+                points.append({
+                    "point": pt,
+                    "total_pyqs": 0,
+                    "topper_count": 0,
+                    "questions_by_year": {}
+                })
+            sections.append({
+                "section": s["section"],
+                "points": points
+            })
+        return {"subject": subject, "sections": sections}
+
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        # Fetch all QA mappings for this subject with document info
+        rows = conn.execute(
+            """
+            SELECT
+                d.id AS document_id,
+                d.candidate_name,
+                d.candidate_rank,
+                d.candidate_year,
+                d.file_name,
+                d.total_pages,
+                d.extracted_date,
+                q.page_number,
+                q.syllabus_section,
+                q.syllabus_point,
+                q.question,
+                q.answer,
+                q.data_definitions,
+                q.case_studies,
+                q.mnemonics
+            FROM qa_mappings q
+            JOIN documents d ON d.id = q.document_id
+            WHERE d.subject = ?
+            ORDER BY q.syllabus_section, q.syllabus_point, q.page_number
+            """,
+            (subject,)
+        ).fetchall()
+
+        # Build a lookup: (section, point) → list of qa rows
+        qa_lookup = {}
+        for row in rows:
+            key = (row["syllabus_section"], row["syllabus_point"])
+            if key not in qa_lookup:
+                qa_lookup[key] = []
+            qa_lookup[key].append(dict(row))
+
+        sections = []
+        for s in subject_syllabus:
+            points = []
+            for pt in s.get("points", []):
+                key = (s["section"], pt)
+                qa_rows = qa_lookup.get(key, [])
+
+                # Group by question text (fuzzy: normalize question)
+                question_groups = {}
+                for qa in qa_rows:
+                    q_key = normalize_question(qa["question"])
+                    if q_key not in question_groups:
+                        question_groups[q_key] = {
+                            "question": q_key, # Use normalized question text for the header
+                            "page_number": str(qa["page_number"]),
+                            "data_definitions": qa.get("data_definitions", ""),
+                            "case_studies": qa.get("case_studies", ""),
+                            "mnemonics": qa.get("mnemonics", ""),
+                            "topper_answers_raw": {} # doc_id -> list of pages
+                        }
+                    
+                    doc_id = qa["document_id"]
+                    if doc_id not in question_groups[q_key]["topper_answers_raw"]:
+                        question_groups[q_key]["topper_answers_raw"][doc_id] = []
+                    question_groups[q_key]["topper_answers_raw"][doc_id].append(qa)
+
+                # Process the raw answers to build merged topper answers
+                for q_key, qg in question_groups.items():
+                    topper_answers = []
+                    for doc_id, pages_list in qg["topper_answers_raw"].items():
+                        # Sort pages by page number ascending
+                        pages_list.sort(key=lambda x: x["page_number"])
+                        
+                        # Merge answers
+                        merged_answers = []
+                        page_numbers = []
+                        data_defs = []
+                        cases = []
+                        mnems = []
+                        
+                        first_page = pages_list[0]
+                        candidate_name = first_page["candidate_name"] or "Unknown"
+                        candidate_rank = first_page["candidate_rank"] or ""
+                        candidate_year = first_page["candidate_year"] or ""
+                        extracted_date = first_page["extracted_date"] or ""
+                        
+                        for p in pages_list:
+                            page_numbers.append(str(p["page_number"]))
+                            
+                            # Merge answers with a spacer or page marker if there are multiple pages
+                            if len(pages_list) > 1:
+                                # Add a bold page marker for context
+                                merged_answers.append(f"### Page {p['page_number']}\n{p['answer']}")
+                            else:
+                                merged_answers.append(p["answer"])
+                                
+                            if p.get("data_definitions"):
+                                data_defs.append(p["data_definitions"])
+                            if p.get("case_studies"):
+                                cases.append(p["case_studies"])
+                            if p.get("mnemonics"):
+                                mnems.append(p["mnemonics"])
+                        
+                        # Combine lists into strings
+                        combined_answer = "\n\n".join(merged_answers)
+                        combined_pages = ", ".join(page_numbers)
+                        combined_data_defs = "; ".join(data_defs) if data_defs else ""
+                        combined_cases = "; ".join(cases) if cases else ""
+                        combined_mnems = "; ".join(mnems) if mnems else ""
+                        
+                        topper_answers.append({
+                            "candidate_name": candidate_name,
+                            "candidate_rank": candidate_rank,
+                            "candidate_year": candidate_year,
+                            "answer": combined_answer,
+                            "data_definitions": combined_data_defs,
+                            "case_studies": combined_cases,
+                            "mnemonics": combined_mnems,
+                            "document_id": doc_id,
+                            "page_number": combined_pages, # Can be "20, 21, 22" or "20"
+                            "first_page_number": first_page["page_number"], # Keep first page for split screen link
+                            "extracted_date": extracted_date
+                        })
+                    
+                    qg["topper_answers"] = topper_answers
+                    # Clean up temporary field
+                    del qg["topper_answers_raw"]
+
+                # Group by candidate_year or fallback to extracted_date year
+                questions_by_year = {}
+                for qg in question_groups.values():
+                    year = "Unknown"
+                    if qg["topper_answers"]:
+                        topper_year = qg["topper_answers"][0].get("candidate_year", "")
+                        if topper_year:
+                            year = topper_year
+                        else:
+                            date_str = qg["topper_answers"][0].get("extracted_date", "")
+                            if date_str and len(date_str) >= 4:
+                                year = date_str[:4]
+                    if year not in questions_by_year:
+                        questions_by_year[year] = []
+                    questions_by_year[year].append(qg)
+
+                total_pyqs = len(question_groups)
+                topper_count = len(qa_rows)
+
+                points.append({
+                    "point": pt,
+                    "total_pyqs": total_pyqs,
+                    "topper_count": topper_count,
+                    "questions_by_year": questions_by_year
+                })
+
+            sections.append({
+                "section": s["section"],
+                "points": points
+            })
+
+        return {"subject": subject, "sections": sections}
+    finally:
+        conn.close()
 
 
 @app.get("/api/search")
@@ -272,6 +474,58 @@ def get_page_text(doc_id: int, page_number: int):
     
     text = search.get_page_text(full_path, page_number)
     return {"text": text or "No raw text found."}
+
+
+@app.get("/api/document/{doc_id}")
+def get_document_details(doc_id: int):
+    """
+    Returns the metadata for a single document.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        raise HTTPException(status_code=404, detail="Database not found")
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        doc = conn.execute(
+            """
+            SELECT id, file_name, full_path, total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
+            FROM documents
+            WHERE id = ?
+            """,
+            (doc_id,)
+        ).fetchone()
+        if not doc:
+            raise HTTPException(status_code=404, detail="Document not found")
+        return dict(doc)
+    finally:
+        conn.close()
+
+
+@app.get("/api/document/{doc_id}/page/{page_number}/qa")
+def get_page_qa(doc_id: int, page_number: int):
+    """
+    Returns the Gemini-processed QA mapping(s) and fodder for a specific page.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        raise HTTPException(status_code=404, detail="Database not found")
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute(
+            """
+            SELECT question, answer, data_definitions, case_studies, mnemonics, syllabus_section, syllabus_point
+            FROM qa_mappings
+            WHERE document_id = ? AND page_number = ?
+            """,
+            (doc_id, page_number)
+        ).fetchall()
+        return [dict(r) for r in rows]
+    finally:
+        conn.close()
 
 
 if __name__ == "__main__":

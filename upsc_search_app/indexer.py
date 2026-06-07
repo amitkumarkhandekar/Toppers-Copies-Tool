@@ -42,6 +42,7 @@ CREATE TABLE IF NOT EXISTS documents (
     ocr_engine      TEXT    DEFAULT 'gemini', -- 'tesseract' or 'gemini'
     candidate_name  TEXT,
     candidate_rank  TEXT,
+    candidate_year  TEXT,            -- candidate's rank year
     subject         TEXT,
     extracted_date  TEXT,
     indexed_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP
@@ -175,6 +176,9 @@ def init_db(db_path: str | None = None) -> None:
         if "candidate_rank" not in columns:
             conn.execute("ALTER TABLE documents ADD COLUMN candidate_rank TEXT")
             logger.info("Database migration: Added 'candidate_rank' column to 'documents' table.")
+        if "candidate_year" not in columns:
+            conn.execute("ALTER TABLE documents ADD COLUMN candidate_year TEXT")
+            logger.info("Database migration: Added 'candidate_year' column to 'documents' table.")
             
         conn.commit()
         logger.info("Database schema ready.")
@@ -490,6 +494,7 @@ def delete_document_index(full_path: str, db_path: str | None = None) -> None:
 def index_syllabus_mapped_document(
     candidate_name: str,
     candidate_rank: str,
+    candidate_year: str,
     subject: str,
     local_file_path: str,
     extracted_date: str,
@@ -514,10 +519,10 @@ def index_syllabus_mapped_document(
         # 1. Insert into documents table
         cursor = conn.execute(
             """
-            INSERT INTO documents (folder_path, file_name, full_path, total_pages, ocr_engine, candidate_name, candidate_rank, subject, extracted_date)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            INSERT INTO documents (folder_path, file_name, full_path, total_pages, ocr_engine, candidate_name, candidate_rank, candidate_year, subject, extracted_date)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
-            ("", file_name, full_path, len(raw_pages), "gemini", candidate_name, candidate_rank, subject, extracted_date),
+            ("", file_name, full_path, len(raw_pages), "gemini", candidate_name, candidate_rank, candidate_year, subject, extracted_date),
         )
         doc_id = cursor.lastrowid
         

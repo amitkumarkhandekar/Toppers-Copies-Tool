@@ -260,14 +260,17 @@ def ocr_pdf_gemini_files_api(
             system_instruction = (
                 "You are an expert OCR and text extraction system. Your sole task is to "
                 "transcribe and extract all readable text content from the provided document "
-                "page by page. Do not summarize, explain, comment, or format it as a conversation. "
+                "page by page. Clean up and format the extracted text using clear Markdown, "
+                "preserving bullet points, numbered lists, and headings as they appear in the original handwriting. "
+                "Do not summarize, explain, comment, or format it as a conversation. "
                 "For each page, you MUST print a clear marker '=== PAGE X ===' (where X is the page number "
-                "starting from 1) on a new line, followed by the raw text of that page. "
-                "Output just the raw extracted text."
+                "starting from 1) on a new line, followed by the transcribed text of that page. "
+                "Output just the transcribed text."
             )
             
             prompt = (
                 "Please extract and output all the text content from this document page-by-page. "
+                "Clean up and format it using clear Markdown (e.g. bullets, numbered lists, subheadings). "
                 "Mark the beginning of each page with a '=== PAGE X ===' marker (where X is the 1-indexed page number, e.g. === PAGE 1 ===)."
             )
             
@@ -495,8 +498,13 @@ class MappedQA(BaseModel):
     syllabus_point: str
     qa_pairs: List[QAPair]
 
+class PageTranscript(BaseModel):
+    page_number: int
+    text_content: str
+
 class SyllabusMappingResult(BaseModel):
     processed_documents: List[MappedQA]
+    page_transcripts: List[PageTranscript]
 
 
 def map_questions_to_syllabus(
@@ -530,9 +538,17 @@ def map_questions_to_syllabus(
     You are an expert UPSC mentor and evaluator. Below is the full text of a candidate's handwritten answer copy (which includes page markers like '=== PAGE X ===').
     Your task is to:
     1. Read through the text and extract all the questions written by the candidate (or printed on the paper) and their corresponding handwritten answers.
+       - IMPORTANT: Some answer copies may NOT contain explicit questions at all — the candidate only wrote answers directly. In such cases, you MUST carefully read each answer and INFER or GENERATE a suitable UPSC Mains-style question that the answer is addressing. Use the syllabus context and the answer content to craft a realistic, exam-appropriate question. The generated question should be concise, specific, and match the style of actual UPSC Mains questions (e.g., 'Discuss the role of...', 'Critically examine...', 'What are the challenges...'). Never leave the 'question' field empty or blank.
     2. For each question-answer pair, identify the page number it resides on based on the page markers.
+       - CRITICAL: If an answer spans multiple pages, you MUST split the answer page-by-page. Create a separate mapped entry for each page, containing the question (suffixed with '(Contd.)' on subsequent pages) and ONLY the portion of the answer that is written on that specific page.
+       - EVERY single page in the input text (except pages that are completely blank or have no answers) MUST have at least one entry in the 'processed_documents' output list. If a page contains a continuation of an answer from a previous page, you MUST create a MappedQA entry for this page, with the page_number set to this page's number, the question suffixed with '(Contd.)', and the answer field containing ONLY the text written on this specific page.
+       - The 'answer' field for that page's QA pair MUST ONLY contain text that actually appears on that page in the input. Do not combine or merge text from multiple pages into a single page's answer. Keep them strictly separated by their page markers.
     3. Map each question-answer pair to the most relevant syllabus section and specific syllabus point from the official UPSC syllabus provided below.
-    4. For each question-answer, identify or generate relevant "fodder materials" containing:
+    4. Clean and format the answer text of each page:
+       - Transcribe the text clearly, correcting any minor spelling errors or illegible handwriting.
+       - Structure the text using clear Markdown formatting: use bullet points (-), numbered lists (1., 2.), and subheadings (###) to match the layout of the candidate's original handwritten sheet.
+       - CRITICAL: The 'answer' field in the JSON MUST be formatted as a multi-line Markdown string. You MUST preserve the line breaks (\\n) and include bullet points (-), numbered lists (1., 2.), and headings (###) inside the string value. Do NOT output the answer as a single line or paragraph.
+    5. For each question-answer, identify or generate relevant "fodder materials" containing:
        - 'data_definitions': key facts, data, stats, or structural definitions that can enhance this mains answer.
        - 'case_studies': real-world examples, cases, commissions, or incidents mentioned in the copy or highly relevant to the question.
        - 'mnemonics': mnemonics, acronyms, or keywords used to easily memorize the core points/arguments of the answer. If no mnemonic exists, create an intuitive one.
@@ -542,10 +558,49 @@ def map_questions_to_syllabus(
 
     Instructions for mapping:
     - CRITICAL: If a question is present in the copy but does not have a corresponding handwritten answer (e.g., the candidate skipped it, left it blank, or did not write any response), you MUST skip it entirely. Do NOT extract it or include it in the output.
+    - CRITICAL: If the answer copy does NOT contain any explicit questions (only answers are written), you MUST infer a relevant UPSC Mains-style question from the answer content. Analyze the topic, arguments, and structure of each answer to generate a realistic question. The 'question' field must NEVER be empty — always provide a meaningful question string.
     - Choose the 'syllabus_section' and 'syllabus_point' strictly from the syllabus provided above. Do not invent sections or points.
-    - If a question does not match any point, map it to the closest general point or section.
     - Group QAs that belong to the same page, section, and point together under one 'processed_document' entry.
     - Output only the structured JSON matching the requested schema.
+
+    Example of splitting a multi-page answer:
+    Suppose Page 5 has the start of "Q1. What is inflation?" and the answer starts there.
+    Page 6 has the continuation of the "Q1. What is inflation?" answer.
+    You must output:
+    - A MappedQA entry for page 5:
+      {{
+        "page_number": 5,
+        "syllabus_section": "...",
+        "syllabus_point": "...",
+        "qa_pairs": [
+          {{
+            "question": "Q1. What is inflation?",
+            "answer": "First part of the answer written on Page 5...\\n\\n1. Point one...\\n2. Point two...",
+            "fodder_material": {{
+              "data_definitions": "...",
+              "case_studies": "...",
+              "mnemonics": "..."
+            }}
+          }}
+        ]
+      }}
+    - A MappedQA entry for page 6:
+      {{
+        "page_number": 6,
+        "syllabus_section": "...",
+        "syllabus_point": "...",
+        "qa_pairs": [
+          {{
+            "question": "Q1. What is inflation? (Contd.)",
+            "answer": "Second part of the answer written on Page 6...\\n\\n### Contemporary Relevance:\\n- Item A\\n- Item B",
+            "fodder_material": {{
+              "data_definitions": "...",
+              "case_studies": "...",
+              "mnemonics": "..."
+            }}
+          }}
+        ]
+      }}
 
     Extracted Answer Sheet Text:
     {full_text}
@@ -589,6 +644,7 @@ def map_questions_to_syllabus(
 def save_processed_json(
     candidate_name: str,
     candidate_rank: str,
+    candidate_year: str,
     subject: str,
     local_file_path: str,
     extracted_date: str,
@@ -632,6 +688,7 @@ def save_processed_json(
     json_data = {
         "candidate_name": candidate_name,
         "candidate_rank": candidate_rank,
+        "candidate_year": candidate_year,
         "extracted_date": extracted_date,
         "processed_documents": formatted_docs
     }
@@ -642,4 +699,174 @@ def save_processed_json(
         json.dump(json_data, f, indent=2, ensure_ascii=False)
         
     return str(json_file_path)
+
+
+def ocr_and_map_pdf_gemini(
+    pdf_path: str,
+    subject: str,
+    rotator: GeminiRotator,
+    log_callback: Callable[[str], None] | None = None,
+) -> tuple[list[dict], list[tuple[int, str]]]:
+    """
+    Uploads a PDF file using Google GenAI Files API, prompts Gemini to perform
+    page-by-page OCR transcription and syllabus-mapped QA pair extraction,
+    and returns both the mappings and the page-by-page transcripts.
+    """
+    from google import genai
+    from google.genai import types
+    import json
+    import time
+    from syllabus import SYLLABUS
+    
+    def log(msg: str):
+        logger.info(msg)
+        if log_callback:
+            log_callback(msg)
+
+    # Get syllabus details for the subject
+    subject_syllabus = SYLLABUS.get(subject, [])
+    syllabus_str = json.dumps(subject_syllabus, indent=2)
+
+    prompt = f"""
+    You are an expert UPSC mentor and evaluator. Below is the uploaded candidate's handwritten answer copy.
+    Your task is to perform page-by-page transcription, syllabus mapping, question extraction, and fodder generation in a single pass.
+    
+    CRITICAL INSTRUCTIONS:
+    1. Page-by-Page Transcription:
+       - Transcribe the handwritten text on each page exactly, preserving layout and using clean Markdown formatting (bullets, numbered lists, subheadings).
+       - Skip diagrams, drawings, sketches, or flowcharts entirely. Do not try to transcribe them as text/diagram markers.
+       - Convert any tables in the document into text format (e.g. structured lists, indented descriptions) to ensure they show up clearly on the UI.
+       - Return these transcripts in the `page_transcripts` list, matching page numbers exactly (1-indexed).
+       
+    2. Question Extraction and Syllabus Mapping:
+       - Extract all mains questions written by the candidate (or printed on the paper) and their corresponding handwritten answers.
+       - Map each question-answer pair to the most relevant syllabus section and specific syllabus point from the official UPSC syllabus provided below.
+       
+    3. Multi-page Answer Splitting:
+       - If an answer spans multiple pages, you MUST split the answer page-by-page in the output list.
+       - EVERY single page containing text (except blank pages) MUST have a corresponding MappedQA entry.
+       - For subsequent pages of a continuing answer, create a new MappedQA entry with the page_number set to that page, suffix the question with '(Contd.)', and populate the answer field with ONLY the content written on that specific page.
+       - The 'answer' field inside the JSON MUST be a multi-line Markdown string. Preserve newlines (\\n), bullet points (-), lists, and headings (###). Do NOT output the answer as a single line or paragraph.
+       
+    4. Fodder Materials Generation:
+       - 'data_definitions': key facts, data, stats, or structural definitions that can enhance this mains answer.
+       - 'case_studies': real-world examples, cases, commissions, or incidents mentioned in the copy or highly relevant to the question.
+       - 'mnemonics': mnemonics, acronyms, or keywords used to easily memorize the core points/arguments of the answer. If no mnemonic exists, create an intuitive one.
+
+    Official Syllabus for {subject}:
+    {syllabus_str}
+
+    Instructions for mapping:
+    - CRITICAL: If a question is present in the copy but does not have a corresponding handwritten answer (e.g., the candidate skipped it, left it blank, or did not write any response), you MUST skip it entirely. Do NOT extract it or include it in the output.
+    - Choose the 'syllabus_section' and 'syllabus_point' strictly from the syllabus provided above. Do not invent sections or points.
+    - Group QAs that belong to the same page, section, and point together under one 'processed_document' entry.
+
+    Example of splitting a multi-page answer:
+    Suppose Page 5 has the start of "Q1. What is inflation?" and the answer starts there.
+    Page 6 has the continuation of the "Q1. What is inflation?" answer.
+    You must output:
+    - A MappedQA entry for page 5:
+      {{
+        "page_number": 5,
+        "syllabus_section": "...",
+        "syllabus_point": "...",
+        "qa_pairs": [
+          {{
+            "question": "Q1. What is inflation?",
+            "answer": "First part of the answer written on Page 5...\\n\\n1. Point one...\\n2. Point two...",
+            "fodder_material": {{
+              "data_definitions": "...",
+              "case_studies": "...",
+              "mnemonics": "..."
+            }}
+          }}
+        ]
+      }}
+    - A MappedQA entry for page 6:
+      {{
+        "page_number": 6,
+        "syllabus_section": "...",
+        "syllabus_point": "...",
+        "qa_pairs": [
+          {{
+            "question": "Q1. What is inflation? (Contd.)",
+            "answer": "Second part of the answer written on Page 6...\\n\\n### Contemporary Relevance:\\n- Item A\\n- Item B",
+            "fodder_material": {{
+              "data_definitions": "...",
+              "case_studies": "...",
+              "mnemonics": "..."
+            }}
+          }}
+        ]
+      }}
+    """
+
+    max_retries = max(2, len(rotator.api_keys) * 2)
+    last_error = None
+
+    for attempt in range(max_retries):
+        key = rotator.get_key()
+        key_preview = key[:8] + "..." if key else "None"
+        log(f"🔄 Attempt {attempt + 1}/{max_retries}: Uploading and processing '{Path(pdf_path).name}' using Gemini API Key index {rotator.current_index} ({key_preview})...")
+        
+        uploaded_file = None
+        try:
+            client = genai.Client(api_key=key)
+            uploaded_file = client.files.upload(file=pdf_path)
+            log(f"✅ Uploaded successfully. Backend Name: {uploaded_file.name}")
+            
+            # Wait for file processing
+            log("⏳ Waiting for file processing on Google backend...")
+            start_wait = time.time()
+            uploaded_file = client.files.get(name=uploaded_file.name)
+            while uploaded_file.state.name == "PROCESSING":
+                time.sleep(2.0)
+                uploaded_file = client.files.get(name=uploaded_file.name)
+                if time.time() - start_wait > 300:
+                    raise TimeoutError("Timeout waiting for PDF file processing on Google backend.")
+                
+            if uploaded_file.state.name == "FAILED":
+                raise ValueError(f"Gemini file processing failed: {uploaded_file.error.message}")
+                
+            log("🤖 Gemini is active. Generating combined transcription and syllabus mapping...")
+            
+            response = client.models.generate_content(
+                model="gemini-3.5-flash",
+                contents=[uploaded_file, prompt],
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=SyllabusMappingResult,
+                    temperature=0.0
+                )
+            )
+            
+            result_dict = json.loads(response.text)
+            
+            # Parse page transcripts into list of (page_num, text)
+            page_transcripts = result_dict.get("page_transcripts", [])
+            raw_pages = [(item.get("page_number", 1), item.get("text_content", "")) for item in page_transcripts]
+            # Sort page transcripts by page number
+            raw_pages.sort(key=lambda x: x[0])
+            
+            processed_documents = result_dict.get("processed_documents", [])
+            
+            log(f"🎉 Successfully transcribed and mapped {len(raw_pages)} pages in a single request!")
+            return processed_documents, raw_pages
+            
+        except Exception as e:
+            last_error = e
+            log(f"⚠️ Error with API Key index {rotator.current_index}: {str(e)}")
+            rotator.rotate()
+            time.sleep(1.0)
+            
+        finally:
+            if uploaded_file is not None:
+                try:
+                    log(f"🗑️ Deleting file '{uploaded_file.name}' from Gemini storage...")
+                    client.files.delete(name=uploaded_file.name)
+                    log("✅ Deleted from storage.")
+                except Exception as cleanup_err:
+                    log(f"⚠️ Cleanup failed: {str(cleanup_err)}")
+
+    raise RuntimeError(f"All Gemini API Keys failed or exhausted during combined processing. Last error: {last_error}")
 
