@@ -130,7 +130,26 @@ CREATE TRIGGER IF NOT EXISTS qa_mappings_au AFTER UPDATE ON qa_mappings BEGIN
     INSERT INTO qa_mappings_fts(rowid, question, answer, syllabus_section, syllabus_point, data_definitions, case_studies, mnemonics) 
     VALUES (new.id, new.question, new.answer, new.syllabus_section, new.syllabus_point, new.data_definitions, new.case_studies, new.mnemonics);
 END;
+
 """
+
+
+# ---------------------------------------------------------------------------
+# Progress Tracking Database Schema (separate progress.db)
+# ---------------------------------------------------------------------------
+
+_PROGRESS_SCHEMA_SQL = """
+CREATE TABLE IF NOT EXISTS user_progress (
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    username        TEXT NOT NULL,
+    subject         TEXT NOT NULL,
+    question_text   TEXT NOT NULL,
+    read_date       TEXT NOT NULL, -- Format: YYYY-MM-DD
+    read_timestamp  TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    document_id     INTEGER  -- Optional reference to documents in search_index.db
+);
+"""
+
 
 
 # ---------------------------------------------------------------------------
@@ -213,6 +232,20 @@ def init_db(db_path: str | None = None) -> None:
             
         conn.commit()
         logger.info("Database schema ready.")
+    finally:
+        conn.close()
+
+
+def init_progress_db(db_path: str | None = None) -> None:
+    """Initialize the separate progress tracking database (progress.db)."""
+    db_path = db_path or config.PROGRESS_DB_PATH
+    logger.info("Initializing progress database at: %s", db_path)
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute("PRAGMA journal_mode=WAL")
+        conn.executescript(_PROGRESS_SCHEMA_SQL)
+        conn.commit()
+        logger.info("Progress database initialized successfully.")
     finally:
         conn.close()
 

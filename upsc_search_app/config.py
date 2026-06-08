@@ -42,6 +42,14 @@ DB_PATH: str = (
     else str(Path(__file__).parent / _db_raw)
 )
 
+# Separate progress tracking database
+_progress_db_raw = os.getenv("PROGRESS_DB_PATH", "progress.db")
+PROGRESS_DB_PATH: str = (
+    _progress_db_raw
+    if os.path.isabs(_progress_db_raw)
+    else str(Path(__file__).parent / _progress_db_raw)
+)
+
 # OCR settings
 OCR_DPI: int = int(os.getenv("OCR_DPI", "250"))
 OCR_LANG: str = os.getenv("OCR_LANG", "eng")
@@ -54,6 +62,15 @@ GEMINI_API_KEYS: list[str] = [k.strip() for k in _keys_raw.split(",") if k.strip
 
 # Gemini model selection (defaults to gemini-2.5-flash for stability and high availability)
 GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+
+# Simple Login user credentials dictionary
+_creds_raw = os.getenv("USER_CREDENTIALS", "admin:admin123")
+USER_CREDENTIALS: dict[str, str] = {}
+for pair in _creds_raw.split(","):
+    if ":" in pair:
+        _u, _p = pair.split(":", 1)
+        USER_CREDENTIALS[_u.strip()] = _p.strip()
+
 
 # ---------------------------------------------------------------------------
 # Auto-configure pytesseract on import

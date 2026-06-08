@@ -1989,4 +1989,261 @@ body {
   font-weight: 600;
 }
 
+/* ===========================================================================
+   LOGIN PAGE STYLES (PREMIUM DARK & GLASSMORPHIC)
+   =========================================================================== */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at 50% 30%, #17123a 0%, #06070a 75%);
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.login-card {
+  background: rgba(17, 18, 27, 0.55);
+  border: 1px solid rgba(157, 78, 221, 0.2);
+  border-radius: 20px;
+  padding: 3rem 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 24px 64px 0 rgba(0, 0, 0, 0.6), 0 0 40px 0 rgba(157, 78, 221, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.login-card:hover {
+  border-color: rgba(157, 78, 221, 0.35);
+  box-shadow: 0 24px 64px 0 rgba(0, 0, 0, 0.65), 0 0 50px 0 rgba(157, 78, 221, 0.12);
+}
+
+.login-logo {
+  text-align: center;
+  margin-bottom: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-logo h2 {
+  font-size: 1.55rem;
+  font-weight: 800;
+  margin: 0.75rem 0 0.35rem;
+  background: linear-gradient(135deg, #ffffff 30%, #e0aaff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+}
+
+.login-logo p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 500;
+}
+
+.login-error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  animation: shake 0.4s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.login-btn {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.85rem 1.25rem;
+  font-family: var(--sans);
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 20px rgba(157, 78, 221, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.login-btn:hover:not(:disabled) {
+  opacity: 0.95;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(157, 78, 221, 0.35);
+}
+
+.login-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.login-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 1.25rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.login-footer code {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: var(--mono);
+}
+
+/* ===========================================================================
+   STUDY PROGRESS DASHBOARD
+   =========================================================================== */
+.stats-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: rgba(17, 18, 27, 0.45);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(157, 78, 221, 0.3);
+  box-shadow: 0 10px 25px rgba(157, 78, 221, 0.15);
+}
+
+.stat-card::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  width: 90px;
+  height: 90px;
+  background: radial-gradient(circle, rgba(157, 78, 221, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 0.5rem;
+}
+
+.stat-value {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.stat-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+/* Compare Link Button in PYQ Card */
+.compare-link-btn {
+  transition: all 0.2s ease;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+}
+
+.compare-link-btn:hover {
+  background: rgba(76, 201, 240, 0.12) !important;
+  color: #fff !important;
+}
+
+/* Circular Checkbox/Progress Checkmarks */
+.pyq-card button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pyq-card button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.35);
+}
+
+/* Active Menu Button Sidebar Style */
+.menu-item-btn.active {
+  color: #fff;
+  background: linear-gradient(135deg, rgba(157, 78, 221, 0.15) 0%, rgba(63, 55, 201, 0.15) 100%);
+  border-left: 3px solid var(--primary);
+  border-radius: 0 10px 10px 0;
+  padding-left: calc(0.85rem - 3px);
+}
+
+/* ===========================================================================
+   MODAL DIALOG OVERLAYS
+   =========================================================================== */
+.modal-overlay {
+  animation: fadeIn 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-overlay .panel {
+  animation: slideUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(24px) scale(0.97); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateY(0) scale(1); 
+    opacity: 1; 
+  }
+}
+
+
 

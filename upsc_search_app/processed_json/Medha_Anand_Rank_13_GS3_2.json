@@ -1,0 +1,208 @@
+{
+  "candidate_name": "Medha Anand",
+  "candidate_rank": "13",
+  "candidate_year": "2023",
+  "extracted_date": "2026-06-09 00:49:24",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions.",
+          "answer": "India ranked 107/121 in Global hunger index and 16% of Indians still remain Multidimensionally poor. With NFHS-5 reporting 6 million 'zero food' kids, food security becomes important.\n\n### Dimensions of Food Security:\n- **Accessibility**\n- **Affordability**\n- **Availability**\n- **Calorie security**\n- **Micronutrient security**\n- **Nutrient security**\n\n### India's Status in Terms of Ensuring Food Security:\n1. **Lack of nutrition**: With 57% anaemic women, 37% stunted children and 38% wasted children, nutrient security remains an issue.",
+          "fodder_material": {
+            "data_definitions": "Global Hunger Index: India ranked 107/121. NFHS-5: 6 million 'zero food' kids, 57% anaemic women, 37% stunted children, 38% wasted children.",
+            "case_studies": "POSHAN Abhiyaan, National Food Security Act (NFSA), Project Chaman (horticulture), Eat Right Campaign.",
+            "mnemonics": "3As of Food Security: Availability, Accessibility, Affordability."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions. (Contd.)",
+          "answer": "2. **Triple burden of disease**: With obesity, undernutrition and threat of rare diseases, there remains a triple challenge of food security.\n3. **Poor awareness levels**: Street foods rich in bad cholesterol (HDL) and residues in oil lead to a rise in Non-communicable diseases.\n4. **Shift in dietary patterns**: Shift away from traditional food like millets etc. is a reason for micronutrient deficiency.\n\n### Steps Taken:\n- **POSHAN ABHIYAN** (one cooked meal)\n- **National Food Security Mission**\n- **Project Chaman** (horticulture)\n- **National Millet program**\n- **'Eat Right Campaign'** and **'No Sugar Campaign'**\n\nThus, to ensure a 'Samriddhi' Bharat, 'Swasthya Bharat' is a prerequisite and that requires tandem of government and civil society organisations.",
+          "fodder_material": {
+            "data_definitions": "Triple burden of disease: Coexistence of undernutrition, micronutrient deficiencies, and overweight/obesity.",
+            "case_studies": "Eat Right India Movement by FSSAI, POSHAN Abhiyaan.",
+            "mnemonics": "Samriddhi through Swasthya (Prosperity through Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India.",
+          "answer": "Industry 4.0 has brought in opportunities to enhance agricultural production, make it climate resilient and enhance income using Blockchain and ChatGPT.\n\n### Immense Potential to Transform Agriculture:\n1. **Precision agriculture**: Using laser levellers based on blockchain and micro irrigation systems can enhance productivity and reduce wastage.\n2. **Organic farming**: ChatGPT and Jugalbandi GPT (its local variant) can give suggestions on ways to optimize NPK ratio to 4:2:1 (presently 6.4:4.2:1).\n3. **Agricultural Extension**: Will help in enhancing Seed Replacement Ratio (presently <30%) by disseminating awareness via Agris and e-choupal.",
+          "fodder_material": {
+            "data_definitions": "NPK Ratio: Ideal is 4:2:1, current is 6.4:4.2:1. Seed Replacement Ratio (SRR) in India is currently <30%.",
+            "case_studies": "Jugalbandi GPT (AI-based local language translation for farmers), e-Choupal, Ashok Dalwai Committee on Doubling Farmers' Income.",
+            "mnemonics": "One Drone, One PACS (Government's latest policy for tech integration in primary agricultural credit societies)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India. (Contd.)",
+          "answer": "4. **Price confirmation**: Blockchain can ensure better management of prices in APMC mandis while also showing real-time price in e-NAM.\n5. **TReDS platform**: Can be secured via Blockchain and automatic Negotiable Warehouse Receipts can be given.\n6. **Food wastage**: Food wastage (40-50%) can be reduced by controlling cold storage via blockchain and also ensuring food processing techniques via ChatGPT.\n\n### Other Benefits:\n- Prediction-based tools\n- Data-Driven Policy\n- Ensuring climate resilience\n- Enhancing farmers' income (**Ashok Dalwai Committee**)\n- Securing agri-credit system (**M.K. Jain Committee**)\n\nThus, modern technologies have the power to revolutionise agriculture, in line with the government's latest policy of 'One Drone, One PACS'.",
+          "fodder_material": {
+            "data_definitions": "Food wastage in India: Estimated around 40-50% in cold chains and post-harvest stages.",
+            "case_studies": "TReDS platform, e-NAM integration, M.K. Jain Committee on Agri-credit.",
+            "mnemonics": "One Drone, One PACS."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon?",
+          "answer": "The recent trend of enhanced trade in rupee albeit dollar has led to hopes raised of a potential de-dollarization and breaking of Indian rupee in international market as a new hotshot.\n\n### Factors Leading to Recent Acceleration:\n1. **Enhanced engagement**: With currency swap agreements with Singapore etc., rupee has entered international markets.\n2. **Institutional Mechanism**: With the coming up of NOSTRO and VOSTRO accounts, the institutional setup for rupee use is set.\n3. **Vacuum created by Dollar**: With USA not trading with Iran, the use of Rupee was a requirement.\n4. **Enhanced trade**: With $2.7 trillion...",
+          "fodder_material": {
+            "data_definitions": "India's trade stats: Exports of $770 bn, Imports of $890 bn. Forex reserves: ~$600-800 bn. Inflation: ~6.7%.",
+            "case_studies": "Nostro and Vostro accounts setup for international trade settlement in INR. Vijay Kelkar Committee on Capital Account Convertibility.",
+            "mnemonics": "V-N-C: Vostro-Nostro-Convertibility framework for currency internationalisation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon? (Contd.)",
+          "answer": "...dollar economy, 3rd largest, Export of 770 bn USD, import of 890 bn USD, India has also shown its mettle.\n5. **Strong basics**: With inflation around 6.7%, CAD 2%, forex of 800 bn USD and 20% external Debt, our basics are pretty strong.\n\n### Why the Dollar Might Not Lose Its Dominance Soon:\n1. **Capital Account Convertibility**: Not fully present in India.\n2. **Shocks of External Economy**: Create deeper ripples in the Indian Economy.\n3. **USA's hegemony**: Based on sound principles - good credit rating, investor confidence.\n\n### Way Forward:\n- Make our economy resilient\n- Build strong economic basics\n- Self-sufficiency via Atmanirbhar Bharat\n\nThus, based on the **Vijay Kelkar Committee**, Capital Account convertibility for internationalisation of rupee should be brought in steadily.",
+          "fodder_material": {
+            "data_definitions": "Capital Account Convertibility: The ability to conduct investment transactions without any restrictions.",
+            "case_studies": "Vijay Kelkar Committee recommendations.",
+            "mnemonics": "Atmanirbhar Bharat (Self-reliant India)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss.",
+          "answer": "With WTO pushing us to reduce amber subsidies and developed nations arm twisting to reduce subsidies, conditions are still not ripe.\n\n### Pressure from Developed Nations:\n- Reduced green box subsidies\n- Amber box subsidies based on old data\n- Non-Tariff based discrimination\n- Strict phytosanitary norms to deter import\n- Declaring India's subsidy regime anti-competitive [India had to bring in **RoDTEP scheme**]\n\n### Merit in India Trying to Retain Policy Support:\n1. **Middle Income Trap**: With per capita income of 1,15,000, India needs a significant push to move out of it.",
+          "fodder_material": {
+            "data_definitions": "WTO Subsidy Boxes: Green Box (non-distorting), Amber Box (trade-distorting, subject to limits).",
+            "case_studies": "RoDTEP (Remission of Duties and Taxes on Exported Products) scheme.",
+            "mnemonics": "WTO Box Subsidies: Green, Amber, Blue."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss. (Contd.)",
+          "answer": "2. **Poverty and hunger**: 22% poor (**Tendulkar Committee**), 107/121 rank in hunger index, cases of 'zero food', we need to subsidise our food system.\n3. **Undernourishment leading to rise in DALYs** (Disability Adjusted Life Years): 57% anaemia, 37% stunted and wasted.\n   - *Need*: NFSA, POSHAN Abhiyaan.\n4. **To ensure food security and livelihood security**: (PM SVANIDHI, PM Ann Suraksha Yojana)\n\n### Way Forward:\n- Carry forward 'Agreement on Agriculture'\n- Lobby globally to retain them\n\nThus, to achieve our aim of becoming 'Jagat Guru' we first need to feed our population and achieve SDG 1 and 2.",
+          "fodder_material": {
+            "data_definitions": "Tendulkar Committee: 22% poverty rate. Per capita income: Rs. 1,15,000. Amber Box subsidies vs Green Box subsidies under WTO.",
+            "case_studies": "PM SVANIDHI, PM Ann Suraksha Yojana, NFSA.",
+            "mnemonics": "DALYs: Disability-Adjusted Life Years (used to measure the burden of undernourishment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss.",
+          "answer": "Falkenmark Index highlights us as a water-stressed nation (<1000 m3 water/person) and at least 14 cities are moving towards Day Zero, highlighting water challenges.\n\n### Initiatives to Address Water Needs:\n- **Swajal Yojana**\n- **Su-dhar Yojana**\n- **Amrit Sarovar Yojana**\n- **Metered irrigation in Punjab**\n- **Atal Bhujal Yojana**\n\n### Issue of Water Availability Because:\n1. **Regional variations**: Areas like Vijayawada face droughts.\n2. **Climate variability**: Reducing rains and shifting patterns (50% of agriculture is irrigation dependent).\n3. **Inequality in use of water**: Between ultra-rich and poor.",
+          "fodder_material": {
+            "data_definitions": "Falkenmark Water Stress Index: <1000 m3 water per person. India extracts 26% of the world's groundwater.",
+            "case_studies": "Atal Bhujal Yojana, Swajal Yojana, Amrit Sarovar Yojana, Day Zero crisis in Shimla.",
+            "mnemonics": "WASH: Water, Sanitation, and Hygiene (SDG 6 & 12)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss. (Contd.)",
+          "answer": "4. **Day zero** observed in Shimla.\n5. **Groundwater misuse**: India uses 26% of world's GW extraction.\n\n### Issue of Water Quality:\n1. **Heavy metal contamination**: Uranium and arsenic contamination in Punjab.\n2. **Salt water intrusion** in coastal areas.\n3. **Disposal of e-wastes** lead to poor water quality.\n4. **Eutrophication** leads to water with fertilizers.\n\n### Way Forward:\n1. Mandatory Rainwater harvesting.\n2. Utilize best practices from Japan and Israel.\n3. Community participation.\n4. Involvement of civil society and Gram Panchayats.\n\nWater is the most misused natural resource and it's time we start using it effectively in line with WASH and SDG 12.",
+          "fodder_material": {
+            "data_definitions": "Groundwater extraction: India is the largest user of groundwater in the world, extracting more than China and the US combined.",
+            "case_studies": "Uranium and arsenic contamination in Punjab, Day Zero in Shimla.",
+            "mnemonics": "WASH (Water, Sanitation, and Hygiene)."
+          }
+        }
+      ]
+    }
+  ]
+}

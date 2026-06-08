@@ -31,7 +31,8 @@ import {
   Key,
   RefreshCw,
   CheckCircle,
-  AlertCircle
+  AlertCircle,
+  LogOut
 } from 'lucide-react';
 
 const API_BASE = "http://127.0.0.1:8000";
@@ -40,6 +41,74 @@ function AppInner() {
   const location = useLocation();
   const navigate = useNavigate();
   const [stats, setStats] = useState({ documents: 0, pages: 0 });
+
+  // User session and progress tracking states
+  const [currentUser, setCurrentUser] = useState(() => localStorage.getItem("upsc_current_user") || "");
+  const [readQuestions, setReadQuestions] = useState({});
+  const [profileOpen, setProfileOpen] = useState(false);
+
+  const fetchProgressStatus = async () => {
+    if (!currentUser) return;
+    try {
+      const res = await fetch(`${API_BASE}/api/progress/status?username=${encodeURIComponent(currentUser)}`);
+      if (res.ok) {
+        const data = await res.json();
+        setReadQuestions(data);
+      }
+    } catch (err) {
+      console.error("Failed to fetch progress status:", err);
+    }
+  };
+  useEffect(() => {
+    fetchProgressStatus();
+    const channel = new BroadcastChannel('upsc_progress_channel');
+    channel.onmessage = (event) => {
+      if (event.data === 'update') {
+        fetchProgressStatus();
+      }
+    };
+    return () => {
+      channel.close();
+    };
+  }, [currentUser]);
+
+  const toggleQuestionRead = async (questionText, subject, docId = null) => {
+    const isRead = !!readQuestions[questionText];
+    const endpoint = isRead ? '/api/progress/mark-unread' : '/api/progress/mark-read';
+    const payload = isRead 
+      ? { username: currentUser, question_text: questionText }
+      : { username: currentUser, subject, question_text: questionText, document_id: docId };
+
+    try {
+      const res = await fetch(`${API_BASE}${endpoint}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        setReadQuestions(prev => {
+          const next = { ...prev };
+          if (isRead) {
+            delete next[questionText];
+          } else {
+            const today = new Date().toISOString().split('T')[0];
+            next[questionText] = today;
+          }
+          return next;
+        });
+        
+        // Broadcast the update to other tabs (like CopyViewer)
+        const channel = new BroadcastChannel('upsc_progress_channel');
+        channel.postMessage('update');
+        channel.close();
+      } else {
+        console.error("Failed to toggle read state:", await res.text());
+      }
+    } catch (err) {
+      console.error("Failed to toggle read state:", err);
+    }
+  };
+
 
   // Lift subject state up
   const [subjects, setSubjects] = useState(["GS 1", "GS 2", "GS 3", "GS 4", "Essay"]);
@@ -80,6 +149,18 @@ function AppInner() {
 
   const currentPath = location.pathname;
   const port = window.location.port;
+
+  // Gate app access for unauthenticated users
+  if (!currentUser) {
+    return (
+      <main style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+        <LoginScreen onLoginSuccess={(username) => {
+          localStorage.setItem("upsc_current_user", username);
+          setCurrentUser(username);
+        }} />
+      </main>
+    );
+  }
 
   // Standalone pages
   if (currentPath === '/viewer' || currentPath === '/answers') {
@@ -133,6 +214,10 @@ function AppInner() {
               <Search size={18} />
               <span>Global Search</span>
             </Link>
+            <Link to="/progress" className={`menu-item ${currentPath === '/progress' ? 'active' : ''}`}>
+              <BarChart3 size={18} />
+              <span>Progress Dashboard</span>
+            </Link>
             <Link to="/dataprocessing" className={`menu-item ${currentPath === '/dataprocessing' || currentPath === '/processing' ? 'active' : ''}`}>
               <Play size={18} />
               <span>Indexing Portal</span>
@@ -143,34 +228,126 @@ function AppInner() {
             </Link>
           </div>
 
-          <div className="menu-group">
-            <div className="menu-label">ACCOUNT</div>
-            <button className="menu-item-btn" onClick={() => alert("Settings coming soon!")}>
-              <Settings size={18} />
-              <span>Settings</span>
-            </button>
-            <button className="menu-item-btn" onClick={() => alert("Help & Support coming soon!")}>
-              <HelpCircle size={18} />
-              <span>Help & Support</span>
-            </button>
-          </div>
         </div>
       </aside>
 
       {/* Main Content Area */}
       <div className="main-content">
         {/* Top Header */}
-        <header className="top-header">
-          <div style={{ flex: 1 }} />
+        <header className="top-header" style={{ position: 'relative' }}>
+          <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+            Welcome back, <span style={{ color: 'var(--primary)', fontWeight: 600 }}>{currentUser === 'admin' ? 'Aarav Sharma' : currentUser}</span>
+          </div>
 
-          <div className="header-actions">
+          <div className="header-actions" style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
             <div className="theme-toggle">
               <button className="theme-btn" title="Light Theme"><Sun size={15} /></button>
               <button className="theme-btn active" title="Dark Theme"><Moon size={15} /></button>
             </div>
-            <button className="icon-action-btn" title="Notifications">
+            
+            <button className="icon-action-btn" title="Notifications" style={{ background: 'transparent', border: 'none', color: 'var(--text)', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <Bell size={18} />
             </button>
+
+            {/* Vertical separator */}
+            <div style={{ height: '24px', width: '1px', background: 'var(--glass-border)' }} />
+
+            {/* Profile Section */}
+            <div 
+              className="header-profile"
+              onClick={() => setProfileOpen(!profileOpen)}
+              style={{ 
+                display: 'flex', 
+                alignItems: 'center', 
+                gap: '0.75rem', 
+                cursor: 'pointer',
+                userSelect: 'none',
+                padding: '0.25rem 0.5rem',
+                borderRadius: '8px',
+                transition: 'background 0.2s',
+              }}
+            >
+              {/* Avatar circle */}
+              <div style={{ 
+                width: '36px', 
+                height: '36px', 
+                borderRadius: '50%', 
+                background: 'linear-gradient(135deg, var(--primary), var(--secondary))', 
+                color: '#fff', 
+                display: 'flex', 
+                alignItems: 'center', 
+                justifyContent: 'center',
+                fontWeight: 700,
+                fontSize: '1rem',
+                boxShadow: '0 0 10px rgba(157, 78, 221, 0.2)'
+              }}>
+                {(currentUser || 'A')[0].toUpperCase()}
+              </div>
+
+              {/* User text details */}
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.1rem', textAlign: 'left' }}>
+                <span style={{ fontSize: '0.88rem', fontWeight: 700, color: '#fff' }}>
+                  {currentUser === 'admin' ? 'Aarav Sharma' : currentUser}
+                </span>
+                <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)' }}>
+                  IAS Aspirant
+                </span>
+              </div>
+
+              {/* Chevron */}
+              <ChevronDown size={14} style={{ color: 'var(--text-muted)', transform: profileOpen ? 'rotate(180deg)' : 'none', transition: 'transform 0.2s' }} />
+            </div>
+
+            {/* Dropdown Menu */}
+            {profileOpen && (
+              <div style={{
+                position: 'absolute',
+                top: '100%',
+                right: '2rem',
+                marginTop: '0.5rem',
+                background: 'rgba(15, 16, 25, 0.98)',
+                border: '1px solid var(--glass-border)',
+                borderRadius: '8px',
+                boxShadow: '0 8px 32px 0 rgba(0, 0, 0, 0.5)',
+                padding: '0.5rem',
+                minWidth: '160px',
+                zIndex: 100,
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.25rem'
+              }}>
+                <div style={{ padding: '0.5rem 0.75rem', fontSize: '0.78rem', color: 'var(--text-muted)', borderBottom: '1px solid rgba(255,255,255,0.05)', marginBottom: '0.25rem' }}>
+                  Logged in as <b>{currentUser}</b>
+                </div>
+                <button 
+                  onClick={() => {
+                    localStorage.removeItem("upsc_current_user");
+                    setCurrentUser("");
+                    setProfileOpen(false);
+                  }}
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '0.5rem',
+                    padding: '0.6rem 0.75rem',
+                    background: 'transparent',
+                    border: 'none',
+                    borderRadius: '6px',
+                    color: 'var(--danger)',
+                    cursor: 'pointer',
+                    width: '100%',
+                    textAlign: 'left',
+                    fontFamily: 'var(--sans)',
+                    fontSize: '0.85rem',
+                    fontWeight: 600,
+                    transition: 'background 0.2s'
+                  }}
+                >
+                  <LogOut size={14} />
+                  <span>Sign Out</span>
+                </button>
+              </div>
+            )}
           </div>
         </header>
 
@@ -185,10 +362,30 @@ function AppInner() {
                   setSelectedSubject={setSelectedSubject} 
                   subjects={subjects} 
                   setSubjects={setSubjects} 
+                  readQuestions={readQuestions}
+                  toggleQuestionRead={toggleQuestionRead}
                 />
               } 
             />
-            <Route path="/search" element={<SearchPortal />} />
+            <Route 
+              path="/search" 
+              element={
+                <SearchPortal 
+                  readQuestions={readQuestions} 
+                  toggleQuestionRead={toggleQuestionRead} 
+                />
+              } 
+            />
+            <Route 
+              path="/progress" 
+              element={
+                <ProgressDashboard 
+                  currentUser={currentUser} 
+                  readQuestions={readQuestions} 
+                  fetchProgressStatus={fetchProgressStatus} 
+                />
+              } 
+            />
             <Route path="/dataprocessing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
             <Route path="/processing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
             <Route path="/database" element={<DatabasePortal />} />
@@ -198,6 +395,7 @@ function AppInner() {
       </div>
     </div>
   );
+
 }
 
 function App() {
@@ -211,7 +409,7 @@ function App() {
 /* ===========================================================================
    PYQ DASHBOARD — Main Landing Page
    =========================================================================== */
-function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjects }) {
+function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjects, readQuestions, toggleQuestionRead }) {
   const [dashboardData, setDashboardData] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
   const [expandedPoints, setExpandedPoints] = useState({}); // key: `${sIdx}-${pIdx}` -> bool
@@ -270,8 +468,21 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                   const key = `${sIdx}-${pIdx}`;
                   const isExpanded = expandedPoints[key];
                   
+                  // Compute coverage: count read questions under this point
+                  const allQuestionsInPoint = [];
+                  if (pt.questions_by_year) {
+                    Object.values(pt.questions_by_year).forEach(questions => {
+                      questions.forEach(q => {
+                        if (q.question) allQuestionsInPoint.push(q.question);
+                      });
+                    });
+                  }
+                  const totalQs = allQuestionsInPoint.length;
+                  const doneQs = allQuestionsInPoint.filter(q => !!readQuestions[q]).length;
+                  const isCovered = totalQs > 0 && doneQs === totalQs;
+
                   return (
-                    <div key={pIdx} className="point-accordion-item" style={{ background: 'rgba(7, 8, 12, 0.4)', borderRadius: '8px', border: '1px solid var(--border)', overflow: 'hidden' }}>
+                    <div key={pIdx} className="point-accordion-item" style={{ background: isCovered ? 'rgba(16, 185, 129, 0.04)' : 'rgba(7, 8, 12, 0.4)', borderRadius: '8px', border: isCovered ? '1px solid rgba(16, 185, 129, 0.3)' : '1px solid var(--border)', overflow: 'hidden', transition: 'all 0.3s ease' }}>
                       {/* Accordion Header (Clickable point row) */}
                       <div 
                         onClick={() => togglePoint(key)}
@@ -287,10 +498,23 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                         }}
                       >
                         <div style={{ flex: 1, fontSize: '0.96rem', fontWeight: '500', color: isExpanded ? '#fff' : 'var(--text)', lineHeight: '1.5' }}>
+                          {isCovered && <span style={{ marginRight: '0.5rem' }}>✅</span>}
                           {pt.point}
                         </div>
                         
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexShrink: 0 }}>
+                          {totalQs > 0 && (
+                            <span style={{
+                              fontSize: '0.72rem',
+                              fontWeight: 700,
+                              padding: '0.15rem 0.55rem',
+                              borderRadius: '6px',
+                              background: isCovered ? 'rgba(16, 185, 129, 0.15)' : (doneQs > 0 ? 'rgba(245, 158, 11, 0.12)' : 'rgba(255,255,255,0.04)'),
+                              color: isCovered ? 'var(--success)' : (doneQs > 0 ? 'var(--warning)' : 'var(--text-muted)')
+                            }}>
+                              {isCovered ? 'Covered' : `${doneQs}/${totalQs} Done`}
+                            </span>
+                          )}
                           <span className="pyq-count-badge">{pt.total_pyqs} Questions</span>
                           <span style={{ color: 'var(--text-muted)', display: 'flex', alignItems: 'center' }}>
                             {isExpanded ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
@@ -316,17 +540,53 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
 
                                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
                                     {questions.map((q, qIdx) => (
-                                      <div key={qIdx} className="pyq-card" style={{ background: 'rgba(7, 8, 12, 0.6)', border: '1px solid rgba(157, 78, 221, 0.15)', borderRadius: '8px', padding: '1.25rem' }}>
-                                        {/* Question Type Badge */}
-                                        <div className="pyq-card-type">
-                                          <Bookmark size={11} />
-                                          Question
+                                      <div 
+                                        key={qIdx} 
+                                        className="pyq-card" 
+                                        style={{ 
+                                          background: readQuestions[q.question] ? 'rgba(16, 185, 129, 0.04)' : 'rgba(7, 8, 12, 0.6)', 
+                                          border: readQuestions[q.question] ? '1px solid rgba(16, 185, 129, 0.4)' : '1px solid rgba(157, 78, 221, 0.15)', 
+                                          borderRadius: '8px', 
+                                          padding: '1.25rem',
+                                          boxShadow: readQuestions[q.question] ? '0 0 15px rgba(16, 185, 129, 0.08)' : 'none',
+                                          transition: 'all 0.2s ease'
+                                        }}
+                                      >
+                                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                                          {/* Question Type Badge */}
+                                          <div className="pyq-card-type">
+                                            <Bookmark size={11} />
+                                            Question
+                                          </div>
+                                          
+                                          {/* Circular checkbox toggle */}
+                                          <button 
+                                            onClick={() => toggleQuestionRead(q.question, selectedSubject)}
+                                            style={{
+                                              background: readQuestions[q.question] ? 'var(--success)' : 'transparent',
+                                              border: `2px solid ${readQuestions[q.question] ? 'var(--success)' : 'var(--text-muted)'}`,
+                                              borderRadius: '50%',
+                                              width: '20px',
+                                              height: '20px',
+                                              display: 'flex',
+                                              alignItems: 'center',
+                                              justifyContent: 'center',
+                                              cursor: 'pointer',
+                                              padding: 0,
+                                              color: '#fff',
+                                              transition: 'all 0.2s ease'
+                                            }}
+                                            title={readQuestions[q.question] ? "Mark as Unread" : "Mark as Read"}
+                                          >
+                                            {readQuestions[q.question] && <CheckCircle size={12} />}
+                                          </button>
                                         </div>
 
                                         {/* Question Text */}
                                         <div className="pyq-card-question" style={{ fontSize: '1.02rem', fontWeight: '600', color: '#fff', margin: '0.5rem 0' }}>
                                           Q. {q.question}
                                         </div>
+
 
                                         {/* Meta Tags */}
                                         <div className="pyq-card-meta" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginTop: '0.75rem', flexWrap: 'wrap' }}>
@@ -1347,23 +1607,231 @@ function ProcessingPortal({ onProcessComplete }) {
    PORTAL 3: Database Manager
    =========================================================================== */
 function DatabasePortal() {
+  const [dbTab, setDbTab] = useState('copies'); // 'copies' | 'progress'
+
+  // Copies State (existing)
   const [documents, setDocuments] = useState([]);
   const [expandedDoc, setExpandedDoc] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
-
-  // Filters state
   const [filterName, setFilterName] = useState('');
   const [filterYear, setFilterYear] = useState('All');
   const [filterSubject, setFilterSubject] = useState('All');
-
-  // Multi-select state
   const [selectedDocIds, setSelectedDocIds] = useState([]);
-
-  // Sorting state
   const [sortField, setSortField] = useState('indexed_at');
   const [sortOrder, setSortOrder] = useState('desc');
 
-  // Compute unique years from indexed documents
+  // Progress Records State
+  const [progressRecords, setProgressRecords] = useState([]);
+  const [isProgressLoading, setIsProgressLoading] = useState(false);
+  const [filterProgressUser, setFilterProgressUser] = useState('');
+  const [filterProgressSubject, setFilterProgressSubject] = useState('All');
+
+  // Create progress record state
+  const [isCreatingProgress, setIsCreatingProgress] = useState(false);
+  const [createUsername, setCreateUsername] = useState('admin');
+  const [createSubject, setCreateSubject] = useState('GS 1');
+  const [createQuestion, setCreateQuestion] = useState('');
+  const [createDate, setCreateDate] = useState(() => new Date().toISOString().split('T')[0]);
+
+  // Edit progress record state
+  const [editingRecord, setEditingRecord] = useState(null);
+  const [editUsername, setEditUsername] = useState('');
+  const [editSubject, setEditSubject] = useState('GS 1');
+  const [editQuestion, setEditQuestion] = useState('');
+  const [editDate, setEditDate] = useState('');
+
+  // Fetch copies
+  const fetchDocuments = async () => {
+    setIsLoading(true);
+    try {
+      const res = await fetch(`${API_BASE}/api/documents`);
+      const data = await res.json();
+      setDocuments(data);
+      setSelectedDocIds([]);
+    } catch (err) {
+      console.error("Failed to fetch documents:", err);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  // Fetch progress records
+  const fetchProgressRecords = async () => {
+    setIsProgressLoading(true);
+    try {
+      let url = `${API_BASE}/api/progress/records?`;
+      if (filterProgressUser) url += `username=${encodeURIComponent(filterProgressUser)}&`;
+      if (filterProgressSubject && filterProgressSubject !== 'All') url += `subject=${encodeURIComponent(filterProgressSubject)}&`;
+      const res = await fetch(url);
+      if (res.ok) {
+        const data = await res.json();
+        setProgressRecords(data);
+      }
+    } catch (err) {
+      console.error("Failed to fetch progress records:", err);
+    } finally {
+      setIsProgressLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchDocuments();
+  }, []);
+
+  useEffect(() => {
+    if (dbTab === 'progress') {
+      fetchProgressRecords();
+    }
+  }, [dbTab, filterProgressUser, filterProgressSubject]);
+
+  useEffect(() => {
+    const channel = new BroadcastChannel('upsc_progress_channel');
+    channel.onmessage = (event) => {
+      if (event.data === 'update') {
+        if (dbTab === 'progress') {
+          fetchProgressRecords();
+        }
+      }
+    };
+    return () => {
+      channel.close();
+    };
+  }, [dbTab, filterProgressUser, filterProgressSubject]);
+
+  const handleDelete = async (id, name) => {
+    if (!confirm(`Are you sure you want to delete the index for candidate "${name}"?`)) {
+      return;
+    }
+    try {
+      const res = await fetch(`${API_BASE}/api/documents/${id}`, { method: 'DELETE' });
+      const data = await res.json();
+      if (data.status === 'success') {
+        alert("Index deleted successfully!");
+        fetchDocuments();
+      } else {
+        alert("Delete failed: " + data.detail);
+      }
+    } catch (err) {
+      console.error("Delete call failed:", err);
+    }
+  };
+
+  const handleBatchDelete = async () => {
+    if (selectedDocIds.length === 0) {
+      alert("No documents selected!");
+      return;
+    }
+    if (!confirm(`Are you sure you want to delete the selected ${selectedDocIds.length} copies?`)) {
+      return;
+    }
+    try {
+      const res = await fetch(`${API_BASE}/api/documents/batch-delete`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ doc_ids: selectedDocIds })
+      });
+      const data = await res.json();
+      if (res.ok && data.status === 'success') {
+        alert(data.message);
+        fetchDocuments();
+      } else {
+        alert("Batch deletion failed: " + (data.detail || "Unknown error"));
+      }
+    } catch (err) {
+      console.error("Batch delete call failed:", err);
+    }
+  };
+  const handleProgressDelete = async (id) => {
+    if (!confirm("Are you sure you want to delete this preparation progress record?")) {
+      return;
+    }
+    try {
+      const res = await fetch(`${API_BASE}/api/progress/records/${id}`, { method: 'DELETE' });
+      if (res.ok) {
+        fetchProgressRecords();
+        const channel = new BroadcastChannel('upsc_progress_channel');
+        channel.postMessage('update');
+        channel.close();
+      } else {
+        alert("Delete failed: " + await res.text());
+      }
+    } catch (err) {
+      console.error(err);
+    }
+  };
+
+  const handleCreateSubmit = async (e) => {
+    e.preventDefault();
+    if (!createQuestion.trim() || !createUsername.trim()) {
+      alert("Please fill in all fields!");
+      return;
+    }
+    try {
+      const res = await fetch(`${API_BASE}/api/progress/records`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          username: createUsername.trim(),
+          subject: createSubject,
+          question_text: createQuestion.trim(),
+          read_date: createDate
+        })
+      });
+      if (res.ok) {
+        setIsCreatingProgress(false);
+        setCreateQuestion('');
+        fetchProgressRecords();
+        const channel = new BroadcastChannel('upsc_progress_channel');
+        channel.postMessage('update');
+        channel.close();
+      } else {
+        alert("Failed to create record: " + await res.text());
+      }
+    } catch (err) {
+      console.error(err);
+    }
+  };
+
+  const handleEditSubmit = async (e) => {
+    e.preventDefault();
+    if (!editQuestion.trim() || !editUsername.trim()) {
+      alert("Please fill in all fields!");
+      return;
+    }
+    try {
+      const res = await fetch(`${API_BASE}/api/progress/records/${editingRecord.id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          username: editUsername.trim(),
+          subject: editSubject,
+          question_text: editQuestion.trim(),
+          read_date: editDate,
+          document_id: editingRecord.document_id
+        })
+      });
+      if (res.ok) {
+        setEditingRecord(null);
+        fetchProgressRecords();
+        const channel = new BroadcastChannel('upsc_progress_channel');
+        channel.postMessage('update');
+        channel.close();
+      } else {
+        alert("Failed to update record: " + await res.text());
+      }
+    } catch (err) {
+      console.error(err);
+    }
+  };
+
+  const startEdit = (rec) => {
+    setEditingRecord(rec);
+    setEditUsername(rec.username);
+    setEditSubject(rec.subject);
+    setEditQuestion(rec.question_text);
+    setEditDate(rec.read_date);
+  };
+
   const uniqueYears = useMemo(() => {
     const years = new Set();
     documents.forEach(doc => {
@@ -1374,7 +1842,6 @@ function DatabasePortal() {
     return Array.from(years).sort((a, b) => b.localeCompare(a));
   }, [documents]);
 
-  // Compute unique subjects from indexed documents
   const uniqueSubjects = useMemo(() => {
     const subs = new Set();
     documents.forEach(doc => {
@@ -1385,7 +1852,6 @@ function DatabasePortal() {
     return Array.from(subs).sort();
   }, [documents]);
 
-  // Filter documents based on inputs
   const filteredDocuments = useMemo(() => {
     return documents.filter(doc => {
       const matchesName = !filterName || doc.candidate_name.toLowerCase().includes(filterName.toLowerCase());
@@ -1395,15 +1861,12 @@ function DatabasePortal() {
     });
   }, [documents, filterName, filterYear, filterSubject]);
 
-  // Helper to format/fall back date and time to show both date and time
   const getDisplayDate = (doc) => {
     if (!doc) return '';
     const extDate = doc.extracted_date || '';
-    // If extracted_date already contains both date and time (e.g. from new scans)
     if (extDate.includes(' ') && extDate.length > 10) {
       return extDate;
     }
-    // Otherwise, convert SQLite's UTC indexed_at to local time
     if (doc.indexed_at) {
       const utcStr = doc.indexed_at;
       const match = utcStr.match(/^(\d{4})-(\d{2})-(\d{2})\s(\d{2}):(\d{2}):(\d{2})$/);
@@ -1420,7 +1883,6 @@ function DatabasePortal() {
     return extDate;
   };
 
-  // Sort filtered documents
   const sortedDocuments = useMemo(() => {
     const sorted = [...filteredDocuments];
     sorted.sort((a, b) => {
@@ -1449,102 +1911,29 @@ function DatabasePortal() {
       }
 
       if (typeof valA === 'string') {
-        return sortOrder === 'asc' 
-          ? valA.localeCompare(valB) 
-          : valB.localeCompare(valA);
+        return sortOrder === 'asc' ? valA.localeCompare(valB) : valB.localeCompare(valA);
       } else {
-        return sortOrder === 'asc' 
-          ? valA - valB 
-          : valB - valA;
+        return sortOrder === 'asc' ? valA - valB : valB - valA;
       }
     });
     return sorted;
   }, [filteredDocuments, sortField, sortOrder]);
 
-  const fetchDocuments = async () => {
-    setIsLoading(true);
-    try {
-      const res = await fetch(`${API_BASE}/api/documents`);
-      const data = await res.json();
-      setDocuments(data);
-      setSelectedDocIds([]); // Clear selection when records reload
-    } catch (err) {
-      console.error("Failed to fetch documents:", err);
-    } finally {
-      setIsLoading(false);
-    }
-  };
-
-  useEffect(() => {
-    fetchDocuments();
-  }, []);
-
-  const handleDelete = async (id, name) => {
-    if (!confirm(`Are you sure you want to delete the index for candidate "${name}"?`)) {
-      return;
-    }
-
-    try {
-      const res = await fetch(`${API_BASE}/api/documents/${id}`, { method: 'DELETE' });
-      const data = await res.json();
-      if (data.status === 'success') {
-        alert("Index deleted successfully!");
-        fetchDocuments();
-      } else {
-        alert("Delete failed: " + data.detail);
-      }
-    } catch (err) {
-      console.error("Delete call failed:", err);
-    }
-  };
-
-  const handleBatchDelete = async () => {
-    if (selectedDocIds.length === 0) {
-      alert("No documents selected!");
-      return;
-    }
-    
-    if (!confirm(`Are you sure you want to delete the selected ${selectedDocIds.length} copies?`)) {
-      return;
-    }
-    
-    try {
-      const res = await fetch(`${API_BASE}/api/documents/batch-delete`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ doc_ids: selectedDocIds })
-      });
-      const data = await res.json();
-      if (res.ok && data.status === 'success') {
-        alert(data.message);
-        fetchDocuments();
-      } else {
-        alert("Batch deletion failed: " + (data.detail || "Unknown error"));
-      }
-    } catch (err) {
-      console.error("Batch delete call failed:", err);
-      alert("Error deleting documents: " + err.message);
-    }
-  };
-
   const handleSelectAll = (e) => {
     if (e.target.checked) {
-      const allFilteredIds = filteredDocuments.map(doc => doc.id);
-      setSelectedDocIds(allFilteredIds);
+      setSelectedDocIds(filteredDocuments.map(doc => doc.id));
     } else {
       setSelectedDocIds([]);
     }
   };
 
   const handleSelectDoc = (id) => {
-    setSelectedDocIds(prev => 
-      prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]
-    );
+    setSelectedDocIds(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]);
   };
 
   const handleSort = (field) => {
     if (sortField === field) {
-      sortOrder === 'asc' ? setSortOrder('desc') : setSortOrder('asc');
+      setSortOrder(sortOrder === 'asc' ? 'desc' : 'asc');
     } else {
       setSortField(field);
       setSortOrder('asc');
@@ -1552,270 +1941,354 @@ function DatabasePortal() {
   };
 
   const toggleExpand = (id) => {
-    if (expandedDoc === id) {
-      setExpandedDoc(null);
-    } else {
-      setExpandedDoc(id);
-    }
+    setExpandedDoc(expandedDoc === id ? null : id);
   };
 
   const isAllSelected = filteredDocuments.length > 0 && selectedDocIds.length === filteredDocuments.length;
 
   return (
     <div className="panel">
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem' }}>
+      {/* Tab Switcher Headers */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem', marginBottom: '1.5rem' }}>
         <div>
-          <h2 className="portal-title">📊 Database Index Manager</h2>
-          <p className="portal-subtitle">Browse all processed UPSC copies, examine their question mappings, and delete index files.</p>
+          <h2 className="portal-title">📊 Database Portal</h2>
+          <p className="portal-subtitle">Manage raw indexed copies and user preparation progress logs.</p>
         </div>
-        {selectedDocIds.length > 0 && (
-          <button 
-            className="btn-icon-danger" 
-            onClick={handleBatchDelete}
-            style={{ 
-              width: 'auto', 
-              height: 'auto', 
-              padding: '0.6rem 1.2rem', 
-              display: 'flex', 
-              alignItems: 'center', 
-              gap: '0.5rem',
-              fontSize: '0.9rem',
-              fontWeight: '600'
-            }}
-          >
-            <Trash2 size={16} />
-            Delete Selected ({selectedDocIds.length})
+        
+        {dbTab === 'copies' && selectedDocIds.length > 0 && (
+          <button className="btn-icon-danger" onClick={handleBatchDelete} style={{ width: 'auto', height: 'auto', padding: '0.6rem 1.2rem', display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', fontWeight: '600', marginTop: 0 }}>
+            <Trash2 size={16} /> Delete Selected ({selectedDocIds.length})
+          </button>
+        )}
+        
+        {dbTab === 'progress' && (
+          <button className="btn-primary" onClick={() => setIsCreatingProgress(true)} style={{ width: 'auto', height: 'auto', padding: '0.6rem 1.2rem', display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', fontWeight: '600', marginTop: 0 }}>
+            Log Manual Progress
           </button>
         )}
       </div>
-      
-      {isLoading ? (
-        <div style={{ display: 'flex', justifyContent: 'center', padding: '4rem' }}>
-          <Loader size={36} className="animate-spin" color="var(--primary)" />
-        </div>
-      ) : documents.length === 0 ? (
-        <div className="empty-view">
-          <div className="empty-icon">📊</div>
-          <div className="empty-title">No documents indexed yet</div>
-          <p>Navigate to the <b>⚙️ Indexing Portal</b> tab to process your first topper copy.</p>
-        </div>
-      ) : (
-        <>
-          {/* Filters Row */}
-          <div className="filter-bar" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap', background: 'rgba(255, 255, 255, 0.02)', padding: '1rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
-            {/* Search by Topper Name */}
-            <div className="input-group" style={{ flex: '1 1 200px', marginBottom: 0 }}>
-              <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Topper Name</label>
-              <input
-                type="text"
-                className="text-input"
-                placeholder="Search topper name..."
-                value={filterName}
-                onChange={(e) => setFilterName(e.target.value)}
-                style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }}
-              />
-            </div>
 
-            {/* Filter by Subject */}
-            <div className="input-group" style={{ flex: '1 1 150px', marginBottom: 0 }}>
-              <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Subject</label>
-              <select
-                className="select-input"
-                value={filterSubject}
-                onChange={(e) => setFilterSubject(e.target.value)}
-                style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem', background: 'rgba(0, 0, 0, 0.4)' }}
-              >
-                <option value="All">All Subjects</option>
-                {uniqueSubjects.map(sub => (
-                  <option key={sub} value={sub}>{sub}</option>
-                ))}
-              </select>
-            </div>
+      {/* Sub tabs row */}
+      <div style={{ display: 'flex', gap: '1.5rem', borderBottom: '1px solid var(--glass-border)', paddingBottom: '0.75rem', marginBottom: '1.5rem' }}>
+        <button 
+          className={`viewer-tab-btn ${dbTab === 'copies' ? 'active' : ''}`}
+          onClick={() => setDbTab('copies')}
+          style={{ fontSize: '0.96rem', paddingBottom: '0.5rem', cursor: 'pointer' }}
+        >
+          📚 Indexed Topper Copies ({documents.length})
+        </button>
+        <button 
+          className={`viewer-tab-btn ${dbTab === 'progress' ? 'active' : ''}`}
+          onClick={() => setDbTab('progress')}
+          style={{ fontSize: '0.96rem', paddingBottom: '0.5rem', cursor: 'pointer' }}
+        >
+          📈 Study Progress Records ({progressRecords.length})
+        </button>
+      </div>
 
-            {/* Filter by Year */}
-            <div className="input-group" style={{ flex: '1 1 120px', marginBottom: 0 }}>
-              <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Year</label>
-              <select
-                className="select-input"
-                value={filterYear}
-                onChange={(e) => setFilterYear(e.target.value)}
-                style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem', background: 'rgba(0, 0, 0, 0.4)' }}
-              >
-                <option value="All">All Years</option>
-                {uniqueYears.map(yr => (
-                  <option key={yr} value={yr}>{yr}</option>
-                ))}
-              </select>
-            </div>
-
-            {/* Reset Button */}
-            {(filterName || filterSubject !== 'All' || filterYear !== 'All') && (
-              <div style={{ display: 'flex', alignItems: 'flex-end' }}>
-                <button
-                  className="viewer-btn"
-                  onClick={() => {
-                    setFilterName('');
-                    setFilterSubject('All');
-                    setFilterYear('All');
-                  }}
-                  style={{ padding: '0.55rem 1rem', fontSize: '0.85rem', height: '36px', borderRadius: '10px' }}
-                >
-                  Reset
-                </button>
-              </div>
-            )}
+      {dbTab === 'copies' ? (
+        isLoading ? (
+          <div style={{ display: 'flex', justifyContent: 'center', padding: '4rem' }}>
+            <Loader size={36} className="animate-spin" color="var(--primary)" />
           </div>
-
-          {sortedDocuments.length === 0 ? (
-            <div className="empty-view" style={{ padding: '3rem 1rem' }}>
-              <div className="empty-icon">🔍</div>
-              <div className="empty-title">No Matching Records</div>
-              <p>No indexed topper copies match your filters. Try resetting or adjusting your search.</p>
+        ) : documents.length === 0 ? (
+          <div className="empty-view">
+            <div className="empty-icon">📊</div>
+            <div className="empty-title">No documents indexed yet</div>
+            <p>Navigate to the <b>⚙️ Indexing Portal</b> tab to process your first topper copy.</p>
+          </div>
+        ) : (
+          <>
+            {/* Filters Row */}
+            <div className="filter-bar" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap', background: 'rgba(255, 255, 255, 0.02)', padding: '1rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
+              <div className="input-group" style={{ flex: '1 1 200px', marginBottom: 0 }}>
+                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Topper Name</label>
+                <input type="text" className="text-input" placeholder="Search topper name..." value={filterName} onChange={(e) => setFilterName(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }} />
+              </div>
+              <div className="input-group" style={{ flex: '1 1 150px', marginBottom: 0 }}>
+                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Subject</label>
+                <select className="select-input" value={filterSubject} onChange={(e) => setFilterSubject(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem', background: 'rgba(0, 0, 0, 0.4)' }}>
+                  <option value="All">All Subjects</option>
+                  {uniqueSubjects.map(sub => <option key={sub} value={sub}>{sub}</option>)}
+                </select>
+              </div>
+              <div className="input-group" style={{ flex: '1 1 120px', marginBottom: 0 }}>
+                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Year</label>
+                <select className="select-input" value={filterYear} onChange={(e) => setFilterYear(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem', background: 'rgba(0, 0, 0, 0.4)' }}>
+                  <option value="All">All Years</option>
+                  {uniqueYears.map(yr => <option key={yr} value={yr}>{yr}</option>)}
+                </select>
+              </div>
+              {(filterName || filterSubject !== 'All' || filterYear !== 'All') && (
+                <div style={{ display: 'flex', alignItems: 'flex-end' }}>
+                  <button className="viewer-btn" onClick={() => { setFilterName(''); setFilterSubject('All'); setFilterYear('All'); }} style={{ padding: '0.55rem 1rem', fontSize: '0.85rem', height: '36px', borderRadius: '10px' }}>Reset</button>
+                </div>
+              )}
             </div>
-          ) : (
-            <div className="db-table-wrapper">
-              <table className="db-table">
-                <thead>
-                  <tr>
-                    <th style={{ width: '40px', padding: '1rem 0.5rem 1rem 1.25rem' }}>
-                      <input 
-                        type="checkbox" 
-                        checked={isAllSelected}
-                        onChange={handleSelectAll}
-                        style={{ cursor: 'pointer', scale: '1.15' }}
-                      />
-                    </th>
-                    <th 
-                      onClick={() => handleSort('candidate_name')} 
-                      style={{ cursor: 'pointer', userSelect: 'none' }}
-                    >
-                      Candidate Name {sortField === 'candidate_name' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}
-                    </th>
-                    <th 
-                      onClick={() => handleSort('subject')} 
-                      style={{ cursor: 'pointer', userSelect: 'none' }}
-                    >
-                      Subject {sortField === 'subject' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}
-                    </th>
-                    <th 
-                      onClick={() => handleSort('file_name')} 
-                      style={{ cursor: 'pointer', userSelect: 'none' }}
-                    >
-                      File Name {sortField === 'file_name' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}
-                    </th>
-                    <th 
-                      onClick={() => handleSort('total_pages')} 
-                      style={{ cursor: 'pointer', userSelect: 'none' }}
-                    >
-                      Scanned Pages {sortField === 'total_pages' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}
-                    </th>
-                    <th 
-                      onClick={() => handleSort('pdf_total_pages')} 
-                      style={{ cursor: 'pointer', userSelect: 'none' }}
-                    >
-                      Total Pages {sortField === 'pdf_total_pages' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}
-                    </th>
-                    <th 
-                      onClick={() => handleSort('extracted_date')} 
-                      style={{ cursor: 'pointer', userSelect: 'none' }}
-                    >
-                      Extracted Date {sortField === 'extracted_date' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}
-                    </th>
-                    <th style={{ textAlign: 'right' }}>Actions</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {sortedDocuments.map((doc) => (
-                    <React.Fragment key={doc.id}>
-                      <tr>
-                        <td style={{ padding: '1rem 0.5rem 1rem 1.25rem' }}>
-                          <input 
-                            type="checkbox" 
-                            checked={selectedDocIds.includes(doc.id)}
-                            onChange={() => handleSelectDoc(doc.id)}
-                            style={{ cursor: 'pointer', scale: '1.1' }}
-                          />
-                        </td>
-                        <td><b>👤 {doc.candidate_name} {doc.candidate_rank ? `(Rank ${doc.candidate_rank})` : ''} {doc.candidate_year ? `(${doc.candidate_year})` : ''}</b></td>
-                        <td><span className="subject-badge">{doc.subject}</span></td>
-                        <td style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>{doc.file_name}</td>
-                        <td>📃 {doc.total_pages} pages</td>
-                        <td>📄 {doc.pdf_total_pages || doc.total_pages || '?'} pages</td>
-                        <td>{getDisplayDate(doc)}</td>
-                        <td style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', borderBottom: 'none', padding: '0.75rem 1.25rem' }}>
-                          <button 
-                            className="nav-btn"
-                            style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem' }}
-                            onClick={() => toggleExpand(doc.id)}
-                          >
-                            {expandedDoc === doc.id ? (
-                              <>
-                                <ChevronUp size={12} /> Hide Mappings
-                              </>
-                            ) : (
-                              <>
-                                <ChevronDown size={12} /> View Mappings ({doc.qa_mappings?.length || 0})
-                              </>
-                            )}
-                          </button>
-                          <button 
-                            className="btn-icon-danger"
-                            onClick={() => handleDelete(doc.id, doc.candidate_name)}
-                            title="Delete index"
-                          >
-                            <Trash2 size={14} />
-                          </button>
-                        </td>
-                      </tr>
 
-                      {/* Expanded view for mappings */}
-                      {expandedDoc === doc.id && (
-                        <tr className="expanded-row">
-                          <td colSpan={7} style={{ padding: '1rem 2rem' }}>
-                            <div className="db-details-panel">
-                              <h5 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#fff' }}>
-                                📚 UPSC Syllabus Question-to-Point Mappings
-                              </h5>
-                              
-                              {doc.qa_mappings && doc.qa_mappings.length > 0 ? (
-                                <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                                  {doc.qa_mappings.map((qa, index) => (
-                                    <div key={index} className="db-qa-item">
-                                      <div className="db-qa-header">
-                                        <span>📃 Page {qa.page_number}</span>
-                                        <span>📍 {qa.syllabus_section} — {qa.syllabus_point}</span>
-                                      </div>
-                                      <div className="db-q-text">Q: {qa.question}</div>
-                                      <div className="db-a-text">A: {qa.answer}</div>
-                                      
-                                      {/* Fodder details */}
-                                      <div style={{ background: 'rgba(76, 201, 240, 0.02)', padding: '0.75rem', borderRadius: '8px', borderLeft: '2px solid var(--accent)', fontSize: '0.82rem' }}>
-                                        <div style={{ marginBottom: '0.4rem', color: 'var(--accent)', fontWeight: 600 }}>📝 Mains Fodder:</div>
-                                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                                          <div><b>Definitions/Data:</b> {qa.data_definitions || "N/A"}</div>
-                                          <div><b>Case Studies:</b> {qa.case_studies || "N/A"}</div>
-                                          <div><b>Mnemonics:</b> <i>{qa.mnemonics || "N/A"}</i></div>
-                                        </div>
-                                      </div>
-                                    </div>
-                                  ))}
-                                </div>
-                              ) : (
-                                <div style={{ fontStyle: 'italic', color: 'var(--text-muted)' }}>
-                                  No question mappings extracted. Try re-indexing with the Gemini API to construct mappings.
-                                </div>
-                              )}
-                            </div>
+            {sortedDocuments.length === 0 ? (
+              <div className="empty-view" style={{ padding: '3rem 1rem' }}>
+                <div className="empty-icon">🔍</div>
+                <div className="empty-title">No Matching Records</div>
+                <p>No indexed topper copies match your filters.</p>
+              </div>
+            ) : (
+              <div className="db-table-wrapper">
+                <table className="db-table">
+                  <thead>
+                    <tr>
+                      <th style={{ width: '40px', padding: '1rem 0.5rem 1rem 1.25rem' }}><input type="checkbox" checked={isAllSelected} onChange={handleSelectAll} style={{ cursor: 'pointer', scale: '1.15' }} /></th>
+                      <th onClick={() => handleSort('candidate_name')} style={{ cursor: 'pointer', userSelect: 'none' }}>Candidate Name {sortField === 'candidate_name' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}</th>
+                      <th onClick={() => handleSort('subject')} style={{ cursor: 'pointer', userSelect: 'none' }}>Subject {sortField === 'subject' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}</th>
+                      <th onClick={() => handleSort('file_name')} style={{ cursor: 'pointer', userSelect: 'none' }}>File Name {sortField === 'file_name' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}</th>
+                      <th>Scanned Pages</th>
+                      <th>Total Pages</th>
+                      <th onClick={() => handleSort('extracted_date')} style={{ cursor: 'pointer', userSelect: 'none' }}>Extracted Date {sortField === 'extracted_date' ? (sortOrder === 'asc' ? '▲' : '▼') : '↕'}</th>
+                      <th style={{ textAlign: 'right' }}>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {sortedDocuments.map((doc) => (
+                      <React.Fragment key={doc.id}>
+                        <tr>
+                          <td style={{ padding: '1rem 0.5rem 1rem 1.25rem' }}><input type="checkbox" checked={selectedDocIds.includes(doc.id)} onChange={() => handleSelectDoc(doc.id)} style={{ cursor: 'pointer', scale: '1.1' }} /></td>
+                          <td><b>👤 {doc.candidate_name} {doc.candidate_rank ? `(Rank ${doc.candidate_rank})` : ''} {doc.candidate_year ? `(${doc.candidate_year})` : ''}</b></td>
+                          <td><span className="subject-badge">{doc.subject}</span></td>
+                          <td style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>{doc.file_name}</td>
+                          <td>📃 {doc.total_pages} pages</td>
+                          <td>📄 {doc.pdf_total_pages || doc.total_pages || '?'} pages</td>
+                          <td>{getDisplayDate(doc)}</td>
+                          <td style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', borderBottom: 'none', padding: '0.75rem 1.25rem' }}>
+                            <button className="nav-btn" style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem' }} onClick={() => toggleExpand(doc.id)}>
+                              {expandedDoc === doc.id ? <><ChevronUp size={12} /> Hide Mappings</> : <><ChevronDown size={12} /> View Mappings ({doc.qa_mappings?.length || 0})</>}
+                            </button>
+                            <button className="btn-icon-danger" onClick={() => handleDelete(doc.id, doc.candidate_name)} title="Delete index"><Trash2 size={14} /></button>
                           </td>
                         </tr>
-                      )}
-                    </React.Fragment>
-                  ))}
-                </tbody>
-              </table>
+                        {expandedDoc === doc.id && (
+                          <tr className="expanded-row">
+                            <td colSpan={8} style={{ padding: '1rem 2rem' }}>
+                              <div className="db-details-panel">
+                                <h5 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#fff', marginBottom: '1rem' }}>📚 UPSC Syllabus Question-to-Point Mappings</h5>
+                                {doc.qa_mappings && doc.qa_mappings.length > 0 ? (
+                                  <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                                    {doc.qa_mappings.map((qa, index) => (
+                                      <div key={index} className="db-qa-item">
+                                        <div className="db-qa-header">
+                                          <span>📃 Page {qa.page_number}</span>
+                                          <span>📍 {qa.syllabus_section} — {qa.syllabus_point}</span>
+                                        </div>
+                                        <div className="db-q-text">Q: {qa.question}</div>
+                                        <div className="db-a-text">A: {qa.answer}</div>
+                                        <div style={{ background: 'rgba(76, 201, 240, 0.02)', padding: '0.75rem', borderRadius: '8px', borderLeft: '2px solid var(--accent)', fontSize: '0.82rem' }}>
+                                          <div style={{ marginBottom: '0.4rem', color: 'var(--accent)', fontWeight: 600 }}>📝 Mains Fodder:</div>
+                                          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+                                            <div><b>Definitions/Data:</b> {qa.data_definitions || "N/A"}</div>
+                                            <div><b>Case Studies:</b> {qa.case_studies || "N/A"}</div>
+                                            <div><b>Mnemonics:</b> <i>{qa.mnemonics || "N/A"}</i></div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    ))}
+                                  </div>
+                                ) : <div style={{ fontStyle: 'italic', color: 'var(--text-muted)' }}>No question mappings extracted.</div>}
+                              </div>
+                            </td>
+                          </tr>
+                        )}
+                      </React.Fragment>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </>
+        )
+      ) : (
+        /* User Progress Tab Content */
+        isProgressLoading ? (
+          <div style={{ display: 'flex', justifyContent: 'center', padding: '4rem' }}>
+            <Loader size={36} className="animate-spin" color="var(--primary)" />
+          </div>
+        ) : (
+          <>
+            {/* Progress Filters Bar */}
+            <div className="filter-bar" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap', background: 'rgba(255, 255, 255, 0.02)', padding: '1rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
+              <div className="input-group" style={{ flex: '1 1 200px', marginBottom: 0 }}>
+                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Username</label>
+                <input type="text" className="text-input" placeholder="Filter by username..." value={filterProgressUser} onChange={(e) => setFilterProgressUser(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }} />
+              </div>
+              <div className="input-group" style={{ flex: '1 1 180px', marginBottom: 0 }}>
+                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Subject</label>
+                <select className="select-input" value={filterProgressSubject} onChange={(e) => setFilterProgressSubject(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem', background: 'rgba(0, 0, 0, 0.4)' }}>
+                  <option value="All">All Subjects</option>
+                  <option value="GS 1">GS 1</option>
+                  <option value="GS 2">GS 2</option>
+                  <option value="GS 3">GS 3</option>
+                  <option value="GS 4">GS 4</option>
+                  <option value="Essay">Essay</option>
+                  <option value="Anthropology Paper 1">Anthropology Paper 1</option>
+                  <option value="Anthropology Paper 2">Anthropology Paper 2</option>
+                </select>
+              </div>
+              {(filterProgressUser || filterProgressSubject !== 'All') && (
+                <div style={{ display: 'flex', alignItems: 'flex-end' }}>
+                  <button className="viewer-btn" onClick={() => { setFilterProgressUser(''); setFilterProgressSubject('All'); }} style={{ padding: '0.55rem 1rem', fontSize: '0.85rem', height: '36px', borderRadius: '10px' }}>Reset</button>
+                </div>
+              )}
             </div>
-          )}
-        </>
+
+            {progressRecords.length === 0 ? (
+              <div className="empty-view" style={{ padding: '3rem 1rem' }}>
+                <div className="empty-icon">📈</div>
+                <div className="empty-title">No Progress Logs Found</div>
+                <p>No study progress logs match your filters. Mark questions as read or log progress manually.</p>
+              </div>
+            ) : (
+              <div className="db-table-wrapper">
+                <table className="db-table">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>User</th>
+                      <th>Subject</th>
+                      <th>Question Mapped</th>
+                      <th>Source Topper</th>
+                      <th>Date Completed</th>
+                      <th>Timestamp</th>
+                      <th style={{ textAlign: 'right' }}>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {progressRecords.map((rec) => (
+                      <tr key={rec.id}>
+                        <td><code>#{rec.id}</code></td>
+                        <td><b>👤 {rec.username}</b></td>
+                        <td><span className="subject-badge" style={{ border: '1px solid var(--glass-border)' }}>{rec.subject}</span></td>
+                        <td style={{ maxWidth: '320px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={rec.question_text}>
+                          {rec.question_text}
+                        </td>
+                        <td>{rec.candidate_name ? `👤 ${rec.candidate_name}` : <span style={{ color: 'var(--text-muted)', fontStyle: 'italic' }}>Manual Entry</span>}</td>
+                        <td>📅 {rec.read_date}</td>
+                        <td style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{rec.read_timestamp}</td>
+                        <td style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', borderBottom: 'none', padding: '0.75rem 1.25rem' }}>
+                          <button className="nav-btn" style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem' }} onClick={() => startEdit(rec)}>Edit</button>
+                          <button className="btn-icon-danger" onClick={() => handleProgressDelete(rec.id)} title="Delete record"><Trash2 size={14} /></button>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </>
+        )
+      )}
+
+      {/* Manual log overlay modal */}
+      {isCreatingProgress && (
+        <div className="modal-overlay" style={{
+          position: 'fixed',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          background: 'rgba(0,0,0,0.85)',
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          zIndex: 1000,
+          backdropFilter: 'blur(8px)'
+        }}>
+          <div className="panel" style={{ width: '90%', maxWidth: '550px', background: 'var(--bg)', border: '1px solid rgba(157, 78, 221, 0.35)', padding: '2rem', borderRadius: '12px' }}>
+            <h3 style={{ margin: '0 0 1.25rem 0', color: '#fff', fontSize: '1.1rem', fontWeight: 700 }}>➕ Add Progress Record</h3>
+            <form onSubmit={handleCreateSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                <div className="input-group" style={{ marginBottom: 0 }}>
+                  <label className="input-label">User</label>
+                  <input type="text" className="text-input" value={createUsername} onChange={(e) => setCreateUsername(e.target.value)} required />
+                </div>
+                <div className="input-group" style={{ marginBottom: 0 }}>
+                  <label className="input-label">Subject</label>
+                  <select className="select-input" value={createSubject} onChange={(e) => setCreateSubject(e.target.value)}>
+                    <option value="GS 1">GS 1</option>
+                    <option value="GS 2">GS 2</option>
+                    <option value="GS 3">GS 3</option>
+                    <option value="GS 4">GS 4</option>
+                    <option value="Essay">Essay</option>
+                    <option value="Anthropology Paper 1">Anthropology Paper 1</option>
+                    <option value="Anthropology Paper 2">Anthropology Paper 2</option>
+                  </select>
+                </div>
+              </div>
+              <div className="input-group" style={{ marginBottom: 0 }}>
+                <label className="input-label">Read Date</label>
+                <input type="date" className="text-input" value={createDate} onChange={(e) => setCreateDate(e.target.value)} required />
+              </div>
+              <div className="input-group" style={{ marginBottom: 0 }}>
+                <label className="input-label">Question Text</label>
+                <textarea className="text-input" rows={4} value={createQuestion} onChange={(e) => setCreateQuestion(e.target.value)} required placeholder="Type question details..." style={{ fontFamily: 'var(--sans)', resize: 'vertical' }} />
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem', marginTop: '0.5rem' }}>
+                <button type="button" className="viewer-btn" onClick={() => setIsCreatingProgress(false)}>Cancel</button>
+                <button type="submit" className="btn-primary" style={{ marginTop: 0 }}>Log Record</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+
+      {/* Edit overlay modal */}
+      {editingRecord && (
+        <div className="modal-overlay" style={{
+          position: 'fixed',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          background: 'rgba(0,0,0,0.85)',
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          zIndex: 1000,
+          backdropFilter: 'blur(8px)'
+        }}>
+          <div className="panel" style={{ width: '90%', maxWidth: '550px', background: 'var(--bg)', border: '1px solid rgba(76, 201, 240, 0.35)', padding: '2rem', borderRadius: '12px' }}>
+            <h3 style={{ margin: '0 0 1.25rem 0', color: '#fff', fontSize: '1.1rem', fontWeight: 700 }}>✏️ Edit Progress Record</h3>
+            <form onSubmit={handleEditSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                <div className="input-group" style={{ marginBottom: 0 }}>
+                  <label className="input-label">User</label>
+                  <input type="text" className="text-input" value={editUsername} onChange={(e) => setEditUsername(e.target.value)} required />
+                </div>
+                <div className="input-group" style={{ marginBottom: 0 }}>
+                  <label className="input-label">Subject</label>
+                  <select className="select-input" value={editSubject} onChange={(e) => setEditSubject(e.target.value)}>
+                    <option value="GS 1">GS 1</option>
+                    <option value="GS 2">GS 2</option>
+                    <option value="GS 3">GS 3</option>
+                    <option value="GS 4">GS 4</option>
+                    <option value="Essay">Essay</option>
+                    <option value="Anthropology Paper 1">Anthropology Paper 1</option>
+                    <option value="Anthropology Paper 2">Anthropology Paper 2</option>
+                  </select>
+                </div>
+              </div>
+              <div className="input-group" style={{ marginBottom: 0 }}>
+                <label className="input-label">Read Date</label>
+                <input type="date" className="text-input" value={editDate} onChange={(e) => setEditDate(e.target.value)} required />
+              </div>
+              <div className="input-group" style={{ marginBottom: 0 }}>
+                <label className="input-label">Question Text</label>
+                <textarea className="text-input" rows={4} value={editQuestion} onChange={(e) => setEditQuestion(e.target.value)} required style={{ fontFamily: 'var(--sans)', resize: 'vertical' }} />
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem', marginTop: '0.5rem' }}>
+                <button type="button" className="viewer-btn" onClick={() => setEditingRecord(null)}>Cancel</button>
+                <button type="submit" className="btn-primary" style={{ marginTop: 0 }}>Save Changes</button>
+              </div>
+            </form>
+          </div>
+        </div>
       )}
     </div>
   );
@@ -2054,7 +2527,7 @@ function FormatAnswer({ text }) {
 /* ===========================================================================
    PORTAL 2: Full-Text Global Search
    =========================================================================== */
-function SearchPortal() {
+function SearchPortal({ readQuestions, toggleQuestionRead }) {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
@@ -2428,8 +2901,8 @@ function SearchPortal() {
                                 <div 
                                   key={mapIdx} 
                                   style={{ 
-                                    background: 'rgba(0, 0, 0, 0.2)', 
-                                    border: '1px solid rgba(255, 255, 255, 0.03)', 
+                                    background: readQuestions[mapping.question] ? 'rgba(16, 185, 129, 0.02)' : 'rgba(0, 0, 0, 0.2)', 
+                                    border: readQuestions[mapping.question] ? '1px solid rgba(16, 185, 129, 0.25)' : '1px solid rgba(255, 255, 255, 0.03)', 
                                     borderRadius: '8px', 
                                     overflow: 'hidden' 
                                   }}
@@ -2448,14 +2921,42 @@ function SearchPortal() {
                                       transition: 'all 0.2s ease'
                                     }}
                                   >
-                                    <div style={{ flex: 1 }}>
-                                      <div style={{ fontWeight: 600, color: '#fff', fontSize: '0.88rem' }}>
-                                        {mapping.question}
-                                      </div>
-                                      <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.25rem', fontSize: '0.72rem' }}>
-                                        <span style={{ color: 'var(--text-muted)' }}>
-                                          📍 {mapping.syllabus_section} ({mapping.syllabus_point})
-                                        </span>
+                                    <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem', flex: 1 }}>
+                                      {/* Circular checkmark toggle button */}
+                                      <button 
+                                        onClick={(e) => {
+                                          e.stopPropagation();
+                                          toggleQuestionRead(mapping.question, doc.subject || "GS 1", doc.id);
+                                        }}
+                                        style={{
+                                          background: readQuestions[mapping.question] ? 'var(--success)' : 'transparent',
+                                          border: `2px solid ${readQuestions[mapping.question] ? 'var(--success)' : 'var(--text-muted)'}`,
+                                          borderRadius: '50%',
+                                          width: '18px',
+                                          height: '18px',
+                                          display: 'flex',
+                                          alignItems: 'center',
+                                          justifyContent: 'center',
+                                          cursor: 'pointer',
+                                          padding: 0,
+                                          marginTop: '0.15rem',
+                                          color: '#fff',
+                                          flexShrink: 0,
+                                          transition: 'all 0.2s ease'
+                                        }}
+                                        title={readQuestions[mapping.question] ? "Mark as Unread" : "Mark as Read"}
+                                      >
+                                        {readQuestions[mapping.question] && <CheckCircle size={10} />}
+                                      </button>
+                                      <div style={{ flex: 1 }}>
+                                        <div style={{ fontWeight: 600, color: '#fff', fontSize: '0.88rem' }}>
+                                          {mapping.question}
+                                        </div>
+                                        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.25rem', fontSize: '0.72rem' }}>
+                                          <span style={{ color: 'var(--text-muted)' }}>
+                                            📍 {mapping.syllabus_section} ({mapping.syllabus_point})
+                                          </span>
+                                        </div>
                                       </div>
                                     </div>
                                     
@@ -2753,6 +3254,71 @@ function CopyViewer() {
   const [copied, setCopied] = useState(false);
   const [activeTab, setActiveTab] = useState('gemini'); // 'gemini' | 'raw'
   const [evaluations, setEvaluations] = useState({});
+  const [isQuestionRead, setIsQuestionRead] = useState(false);
+  const checkReadStatus = async () => {
+    if (!urlQuestion) return;
+    try {
+      const username = localStorage.getItem("upsc_current_user") || "admin";
+      const res = await fetch(`${API_BASE}/api/progress/status?username=${encodeURIComponent(username)}`);
+      if (res.ok) {
+        const data = await res.json();
+        const qNorm = urlQuestion.trim();
+        const hasMatch = Object.keys(data).some(qText => {
+          const k1 = qText.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+          const k2 = qNorm.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+          return k1 === k2;
+        });
+        setIsQuestionRead(hasMatch);
+      }
+    } catch (err) {
+      console.error("Failed to check question read status:", err);
+    }
+  };
+
+  useEffect(() => {
+    checkReadStatus();
+    
+    const channel = new BroadcastChannel('upsc_progress_channel');
+    channel.onmessage = (event) => {
+      if (event.data === 'update') {
+        checkReadStatus();
+      }
+    };
+    return () => {
+      channel.close();
+    };
+  }, [urlQuestion]);
+
+  const toggleQuestionRead = async () => {
+    if (!urlQuestion) return;
+    const username = localStorage.getItem("upsc_current_user") || "admin";
+    const endpoint = isQuestionRead ? '/api/progress/mark-unread' : '/api/progress/mark-read';
+    const subject = docInfo?.subject || 'GS 1';
+    
+    const payload = isQuestionRead
+      ? { username, question_text: urlQuestion }
+      : { username, subject, question_text: urlQuestion, document_id: docId ? parseInt(docId, 10) : null };
+      
+    try {
+      const res = await fetch(`${API_BASE}${endpoint}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        setIsQuestionRead(!isQuestionRead);
+        
+        // Broadcast the update to other tabs (like the main tab)
+        const channel = new BroadcastChannel('upsc_progress_channel');
+        channel.postMessage('update');
+        channel.close();
+      } else {
+        console.error("Failed to toggle read state in CopyViewer:", await res.text());
+      }
+    } catch (err) {
+      console.error("Failed to toggle read state in CopyViewer:", err);
+    }
+  };
 
   // Drag to scroll state & ref for image viewer
   const containerRef = useRef(null);
@@ -3002,14 +3568,41 @@ function CopyViewer() {
           <div style={{ 
             fontSize: '0.85rem', 
             color: 'var(--text-muted)', 
-            maxWidth: '35%', 
+            maxWidth: '45%', 
             overflow: 'hidden', 
             textOverflow: 'ellipsis', 
             whiteSpace: 'nowrap',
             borderLeft: '1px solid var(--border)',
-            paddingLeft: '1rem'
+            paddingLeft: '1rem',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.75rem'
           }} title={urlQuestion}>
-            <b>Target Q:</b> {urlQuestion}
+            <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
+              <b>Target Q:</b> {urlQuestion}
+            </span>
+            <button
+              onClick={toggleQuestionRead}
+              style={{
+                background: isQuestionRead ? 'var(--success)' : 'transparent',
+                border: `2px solid ${isQuestionRead ? 'var(--success)' : 'var(--text-muted)'}`,
+                color: isQuestionRead ? '#fff' : 'var(--text)',
+                padding: '0.25rem 0.6rem',
+                borderRadius: '6px',
+                cursor: 'pointer',
+                fontSize: '0.75rem',
+                fontWeight: 600,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.3rem',
+                whiteSpace: 'nowrap',
+                transition: 'all 0.2s ease',
+                flexShrink: 0
+              }}
+            >
+              {isQuestionRead ? <CheckCircle size={12} /> : null}
+              {isQuestionRead ? 'Marked ✅' : 'Mark as Done'}
+            </button>
           </div>
         )}
 
@@ -3287,4 +3880,619 @@ function CopyViewer() {
   );
 }
 
+
+/* ===========================================================================
+   LOGIN COMPONENT
+   =========================================================================== */
+function LoginScreen({ onLoginSuccess }) {
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
+  const [isLoading, setIsLoading] = useState(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!username.trim() || !password.trim()) {
+      setError("Please fill in all fields.");
+      return;
+    }
+    setError('');
+    setIsLoading(true);
+    try {
+      const res = await fetch(`${API_BASE}/api/login`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username, password })
+      });
+      if (res.ok) {
+        const data = await res.json();
+        onLoginSuccess(data.username);
+      } else {
+        const errData = await res.json();
+        setError(errData.detail || "Invalid credentials.");
+      }
+    } catch (err) {
+      setError("Server connection failed.");
+      console.error(err);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  return (
+    <div className="login-wrapper">
+      <div className="login-card">
+        <div className="login-logo">
+          <img src="/favicon.svg" alt="UPSC Prep Logo" style={{ width: '48px', height: '48px', marginBottom: '1rem', filter: 'drop-shadow(0 0 12px rgba(157, 78, 221, 0.6))' }} />
+          <h2>UPSC Toppers Copies Portal</h2>
+          <p>Login to track progress & analyze questions</p>
+        </div>
+        
+        {error && (
+          <div className="login-error">
+            <AlertCircle size={16} />
+            <span>{error}</span>
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+          <div className="input-group">
+            <label className="input-label">Username</label>
+            <input 
+              type="text" 
+              className="text-input" 
+              placeholder="Enter username" 
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
+              disabled={isLoading}
+              required
+            />
+          </div>
+          
+          <div className="input-group">
+            <label className="input-label">Password</label>
+            <input 
+              type="password" 
+              className="text-input" 
+              placeholder="Enter password" 
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              disabled={isLoading}
+              required
+            />
+          </div>
+
+          <button type="submit" className="login-btn" disabled={isLoading}>
+            {isLoading ? <Loader size={18} className="animate-spin" /> : "Sign In"}
+          </button>
+        </form>
+
+        <div className="login-footer">
+          <Info size={14} />
+          <span>Use credentials pre-configured in your <code>.env</code> file.</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
+/* ===========================================================================
+   STUDY PROGRESS DASHBOARD COMPONENT
+   =========================================================================== */
+function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) {
+  const [stats, setStats] = useState(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [subjectFilter, setSubjectFilter] = useState('All');
+  const [trendType, setTrendType] = useState('day'); // 'day' | 'week' | 'month'
+
+  const fetchDashboardStats = async () => {
+    setIsLoading(true);
+    try {
+      const res = await fetch(`${API_BASE}/api/progress/dashboard?username=${encodeURIComponent(currentUser)}`);
+      if (res.ok) {
+        const data = await res.json();
+        setStats(data);
+      }
+    } catch (err) {
+      console.error("Failed to fetch progress stats:", err);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchDashboardStats();
+  }, [currentUser, readQuestions]);
+
+
+
+  // Calculate study streak
+  const calculateStreak = (dailyStats) => {
+    if (!dailyStats || dailyStats.length === 0) return 0;
+    const readDates = new Set(dailyStats.map(d => d.date));
+    let streak = 0;
+    let checkDate = new Date();
+    
+    // Check today
+    let todayStr = checkDate.toISOString().split('T')[0];
+    if (readDates.has(todayStr)) {
+      streak = 1;
+      checkDate.setDate(checkDate.getDate() - 1);
+      while (readDates.has(checkDate.toISOString().split('T')[0])) {
+        streak++;
+        checkDate.setDate(checkDate.getDate() - 1);
+      }
+    } else {
+      // Check yesterday
+      checkDate.setDate(checkDate.getDate() - 1);
+      let yesterdayStr = checkDate.toISOString().split('T')[0];
+      if (readDates.has(yesterdayStr)) {
+        streak = 1;
+        checkDate.setDate(checkDate.getDate() - 1);
+        while (readDates.has(checkDate.toISOString().split('T')[0])) {
+          streak++;
+          checkDate.setDate(checkDate.getDate() - 1);
+        }
+      }
+    }
+    return streak;
+  };
+
+  const streak = stats ? calculateStreak(stats.daily_stats) : 0;
+
+  const navigate = useNavigate();
+
+  if (isLoading && !stats) {
+    return (
+      <div style={{ display: 'flex', justifyContent: 'center', padding: '6rem' }}>
+        <Loader size={36} className="animate-spin" color="var(--primary)" />
+      </div>
+    );
+  }
+
+  // Reusable Sparkline Component
+  const Sparkline = ({ points, color }) => {
+    const width = 100;
+    const height = 30;
+    if (!points || points.length === 0) return null;
+    const min = Math.min(...points);
+    const max = Math.max(...points);
+    const range = max - min || 1;
+    const pathPoints = points.map((val, idx) => {
+      const x = (idx / (points.length - 1)) * width;
+      const y = height - ((val - min) / range) * (height - 6) - 3;
+      return `${x},${y}`;
+    });
+    
+    return (
+      <svg width={width} height={height} style={{ overflow: 'visible' }}>
+        <polyline
+          fill="none"
+          stroke={color}
+          strokeWidth="2.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          points={pathPoints.join(' ')}
+        />
+      </svg>
+    );
+  };
+
+  // Reusable Mini Circular Ring for Subject Table
+  const MiniProgressRing = ({ percentage, color }) => {
+    const r = 8;
+    const c = 2 * Math.PI * r;
+    const offset = c - (percentage / 100) * c;
+    return (
+      <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+        <svg width="20" height="20" viewBox="0 0 20 20" style={{ transform: 'rotate(-90deg)', flexShrink: 0 }}>
+          <circle cx="10" cy="10" r={r} fill="transparent" stroke={color} strokeWidth="2.5" strokeDasharray={c} strokeDashoffset={offset} strokeLinecap="round" />
+        </svg>
+        <span style={{ fontSize: '0.82rem', fontWeight: 600, color: '#fff' }}>{percentage}%</span>
+      </div>
+    );
+  };
+
+  // Reusable SVG Trend Chart Component
+  const TrendChart = () => {
+    const getTrendData = () => {
+      const counts = [];
+      const labels = [];
+
+      const toISOFormat = (date) => {
+        const y = date.getFullYear();
+        const m = String(date.getMonth() + 1).padStart(2, '0');
+        const d = String(date.getDate()).padStart(2, '0');
+        return `${y}-${m}-${d}`;
+      };
+
+      if (trendType === 'day') {
+        for (let i = 6; i >= 0; i--) {
+          const d = new Date();
+          d.setDate(d.getDate() - i);
+          const dateStr = toISOFormat(d);
+          const label = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+          labels.push(label);
+          const match = stats?.daily_stats?.find(x => x.date === dateStr);
+          counts.push(match ? match.count : 0);
+        }
+      } else if (trendType === 'week') {
+        for (let i = 5; i >= 0; i--) {
+          const d = new Date();
+          const day = d.getDay();
+          const diff = d.getDate() - day + (day === 0 ? -6 : 1) - (i * 7);
+          const monday = new Date(d.setDate(diff));
+          const dateStr = toISOFormat(monday);
+          const label = monday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+          labels.push(`W/o ${label}`);
+          const match = stats?.weekly_stats?.find(x => x.week_start === dateStr);
+          counts.push(match ? match.count : 0);
+        }
+      } else if (trendType === 'month') {
+        for (let i = 5; i >= 0; i--) {
+          const d = new Date();
+          d.setMonth(d.getMonth() - i);
+          d.setDate(1);
+          const dateStr = toISOFormat(d);
+          const label = d.toLocaleDateString('en-US', { month: 'short', year: '2-digit' });
+          labels.push(label);
+          const match = stats?.monthly_stats?.find(x => x.month_start === dateStr);
+          counts.push(match ? match.count : 0);
+        }
+      }
+      return { counts, labels };
+    };
+
+    const { counts, labels } = getTrendData();
+    const width = 500;
+    const height = 150;
+    const paddingLeft = 30;
+    const paddingRight = 15;
+    const paddingTop = 15;
+    const paddingBottom = 25;
+    
+    const chartWidth = width - paddingLeft - paddingRight;
+    const chartHeight = height - paddingTop - paddingBottom;
+    
+    const maxCount = Math.max(...counts, 4);
+    
+    const ticks = [];
+    for (let i = 0; i <= 4; i++) {
+      ticks.push(Math.round((maxCount / 4) * i));
+    }
+    
+    return (
+      <div style={{ position: 'relative', width: '100%', marginTop: '0.5rem' }}>
+        <svg viewBox={`0 0 ${width} ${height}`} width="100%" height="180px" style={{ display: 'block', overflow: 'visible' }}>
+          {ticks.map((tick, idx) => {
+            const y = paddingTop + chartHeight - (tick / maxCount) * chartHeight;
+            return (
+              <g key={idx}>
+                <line 
+                  x1={paddingLeft} 
+                  y1={y} 
+                  x2={width - paddingRight} 
+                  y2={y} 
+                  stroke="rgba(255, 255, 255, 0.05)" 
+                  strokeWidth="1" 
+                  strokeDasharray="4 4" 
+                />
+                <text 
+                  x={paddingLeft - 8} 
+                  y={y + 3} 
+                  fill="var(--text-muted)" 
+                  fontSize="9" 
+                  textAnchor="end"
+                  style={{ fontFamily: 'var(--mono)' }}
+                >
+                  {tick}
+                </text>
+              </g>
+            );
+          })}
+          
+          {counts.map((val, idx) => {
+            const barWidth = 24;
+            const x = paddingLeft + (idx / (counts.length - 1)) * (chartWidth - barWidth) + barWidth / 2;
+            const barHeight = (val / maxCount) * chartHeight;
+            const y = paddingTop + chartHeight - barHeight;
+            
+            return (
+              <g key={idx}>
+                <rect
+                  x={x - barWidth / 2}
+                  y={y}
+                  width={barWidth}
+                  height={Math.max(barHeight, 2)}
+                  rx="4"
+                  fill="url(#trendBarGrad)"
+                  opacity={val > 0 ? 0.85 : 0.15}
+                  style={{ transition: 'all 0.3s ease' }}
+                />
+                <text 
+                  x={x} 
+                  y={height - 5} 
+                  fill="var(--text-muted)" 
+                  fontSize="9" 
+                  textAnchor="middle"
+                  style={{ fontFamily: 'var(--sans)' }}
+                >
+                  {labels[idx]}
+                </text>
+              </g>
+            );
+          })}
+          
+          <defs>
+            <linearGradient id="trendBarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="var(--primary)" />
+              <stop offset="100%" stopColor="var(--accent)" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    );
+  };
+
+  const getTrendData = () => {
+    const counts = [];
+    const labels = [];
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date();
+      d.setDate(d.getDate() - i);
+      const dateStr = d.toISOString().split('T')[0];
+      const label = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      labels.push(label);
+      const match = stats?.daily_stats?.find(x => x.date === dateStr);
+      counts.push(match ? match.count : 0);
+    }
+    return { counts, labels };
+  };
+
+
+
+  // Helper to resolve dynamic metrics from DB per subject
+  const getSubjectMetrics = (subKey) => {
+    const s = stats?.subject_stats?.[subKey] || { points_covered: 0, points_total: 0, questions_read: 0, questions_total: 0 };
+    const pctCovered = s.points_total > 0 ? Math.round((s.points_covered / s.points_total) * 100) : 0;
+    const pyqsPct = s.questions_total > 0 ? Math.round((s.questions_read / s.questions_total) * 100) : 0;
+    
+    return {
+      pctCovered,
+      pyqsSolvedText: `${s.questions_read}/${s.questions_total}`,
+      pyqsPct,
+      score: pyqsPct > 0 ? 65 : 0
+    };
+  };
+
+  const tableData = [
+    { name: 'GS 1', ...getSubjectMetrics('GS 1') },
+    { name: 'GS 2', ...getSubjectMetrics('GS 2') },
+    { name: 'GS 3', ...getSubjectMetrics('GS 3') },
+    { name: 'GS 4', ...getSubjectMetrics('GS 4') },
+    { name: 'Essay', ...getSubjectMetrics('Essay') },
+    { name: 'Anthropology Paper 1', ...getSubjectMetrics('Anthropology Paper 1') },
+    { name: 'Anthropology Paper 2', ...getSubjectMetrics('Anthropology Paper 2') },
+  ];
+
+  // Dynamic statistics calculations
+  const pyqsSolved = subjectFilter === 'All'
+    ? (stats?.total_read || 0)
+    : (stats?.subject_stats?.[subjectFilter]?.questions_read || 0);
+
+  const totalQuestions = subjectFilter === 'All'
+    ? Object.values(stats?.subject_stats || {}).reduce((acc, curr) => acc + (curr.questions_total || 0), 0)
+    : (stats?.subject_stats?.[subjectFilter]?.questions_total || 0);
+
+  const progressPercentage = totalQuestions > 0 ? Math.round((pyqsSolved / totalQuestions) * 100) : 0;
+
+  // Circular doughnut properties
+  const circRadius = 54;
+  const circCircumference = 2 * Math.PI * circRadius;
+  const circOffset = circCircumference - (progressPercentage / 100) * circCircumference;
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+      {/* Top Header Selector Row */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1.5rem' }}>
+        <div>
+          <h2 className="portal-title">📈 Progress Dashboard</h2>
+          <p className="portal-subtitle" style={{ margin: 0 }}>Track your preparation journey and analyze performance.</p>
+        </div>
+        
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
+          {/* Subject Selector */}
+          <div style={{ display: 'flex', alignItems: 'center', background: 'rgba(0, 0, 0, 0.4)', border: '1px solid var(--glass-border)', borderRadius: '10px', padding: '0 0.75rem', height: '42px' }}>
+            <BookOpen size={16} color="var(--primary)" style={{ marginRight: '0.5rem' }} />
+            <select 
+              value={subjectFilter}
+              onChange={(e) => setSubjectFilter(e.target.value)}
+              style={{ background: 'transparent', border: 'none', color: '#fff', fontSize: '0.88rem', fontWeight: 600, outline: 'none', cursor: 'pointer', fontFamily: 'var(--sans)' }}
+            >
+              <option value="All">All Subjects</option>
+              <option value="GS 1">GS 1</option>
+              <option value="GS 2">GS 2</option>
+              <option value="GS 3">GS 3</option>
+              <option value="GS 4">GS 4</option>
+              <option value="Essay">Essay</option>
+              <option value="Anthropology Paper 1">Anthropology Paper 1</option>
+              <option value="Anthropology Paper 2">Anthropology Paper 2</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      {/* 2 Stats Cards Row */}
+      <div className="stats-overview" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1.25rem' }}>
+        {/* PYQs Solved Card */}
+        <div className="stat-card" style={{ display: 'flex', gap: '1rem', flexDirection: 'column', background: 'rgba(17, 18, 27, 0.45)' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
+              <span className="stat-label">PYQs Solved</span>
+              <span className="stat-value" style={{ color: '#fff' }}>{pyqsSolved}</span>
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Total Questions</span>
+            </div>
+            <div style={{ background: 'rgba(76, 201, 240, 0.08)', border: '1px solid rgba(76, 201, 240, 0.2)', borderRadius: '10px', width: '40px', height: '40px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <FileText size={18} color="var(--accent)" />
+            </div>
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: '0.25rem' }}>
+            <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
+              <span>Total questions read</span>
+            </div>
+            <Sparkline points={getTrendData().counts} color="var(--accent)" />
+          </div>
+        </div>
+
+        {/* Study Streak Card */}
+        <div className="stat-card" style={{ display: 'flex', gap: '1rem', flexDirection: 'column', background: 'rgba(17, 18, 27, 0.45)' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
+              <span className="stat-label">Study Streak</span>
+              <span className="stat-value" style={{ color: '#fff' }}>{stats?.streak || 0} Day{stats?.streak !== 1 ? 's' : ''}</span>
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Consecutive Days</span>
+            </div>
+            <div style={{ background: 'rgba(245, 158, 11, 0.08)', border: '1px solid rgba(245, 158, 11, 0.2)', borderRadius: '10px', width: '40px', height: '40px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <Award size={18} color="var(--warning)" />
+            </div>
+          </div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: '0.25rem' }}>
+            <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
+              <span>Keep the momentum up!</span>
+            </div>
+            <Sparkline points={getTrendData().counts} color="var(--warning)" />
+          </div>
+        </div>
+      </div>
+
+      {/* Row 2: Overall Progress & Trend Chart */}
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.6fr', gap: '1.5rem' }}>
+        {/* Overall Progress Circle */}
+        <div className="panel" style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', position: 'relative' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <h3 style={{ margin: 0, color: '#fff', fontSize: '1.05rem', fontWeight: 700 }}>Overall Progress</h3>
+            <select style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '6px', color: 'var(--text-muted)', fontSize: '0.75rem', padding: '0.2rem 0.5rem', outline: 'none' }}>
+              <option>Last 30 Days</option>
+            </select>
+          </div>
+          
+          <div style={{ display: 'flex', alignItems: 'center', gap: '2rem', marginTop: '0.5rem', flexWrap: 'wrap' }}>
+            <div style={{ position: 'relative', width: '130px', height: '130px', flexShrink: 0 }}>
+              <svg width="130" height="130" viewBox="0 0 130 130" style={{ transform: 'rotate(-90deg)' }}>
+                <circle
+                  cx="65"
+                  cy="65"
+                  r={circRadius}
+                  fill="transparent"
+                  stroke="rgba(255, 255, 255, 0.04)"
+                  strokeWidth="10"
+                />
+                <circle
+                  cx="65"
+                  cy="65"
+                  r={circRadius}
+                  fill="transparent"
+                  stroke="url(#doughnutGrad)"
+                  strokeWidth="10"
+                  strokeDasharray={circCircumference}
+                  strokeDashoffset={circOffset}
+                  strokeLinecap="round"
+                />
+                <defs>
+                  <linearGradient id="doughnutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="var(--primary)" />
+                    <stop offset="100%" stopColor="var(--accent)" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
+                <span style={{ fontSize: '1.5rem', fontWeight: 800, color: '#fff' }}>{progressPercentage}%</span>
+                <span style={{ fontSize: '0.65rem', color: 'var(--text-muted)', textAlign: 'center', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Overall</span>
+              </div>
+            </div>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', flex: 1, minWidth: '140px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.85rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                  <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: 'var(--accent)' }} />
+                  <span style={{ color: 'var(--text-muted)' }}>PYQs Solved</span>
+                </div>
+                <span style={{ fontWeight: 700, color: '#fff' }}>{pyqsSolved}/{totalQuestions}</span>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '0.85rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                  <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: 'var(--success)' }} />
+                  <span style={{ color: 'var(--text-muted)' }}>Study Streak</span>
+                </div>
+                <span style={{ fontWeight: 700, color: '#fff' }}>{stats?.streak || 0} Day{stats?.streak !== 1 ? 's' : ''}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Progress Trend Chart */}
+        <div className="panel" style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <h3 style={{ margin: 0, color: '#fff', fontSize: '1.05rem', fontWeight: 700 }}>Progress Trend</h3>
+            <select 
+              value={trendType}
+              onChange={(e) => setTrendType(e.target.value)}
+              style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '6px', color: 'var(--text-muted)', fontSize: '0.75rem', padding: '0.2rem 0.5rem', outline: 'none', cursor: 'pointer' }}
+            >
+              <option value="day">Day-wise</option>
+              <option value="week">Week-wise</option>
+              <option value="month">Month-wise</option>
+            </select>
+          </div>
+          
+          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', fontSize: '0.7rem', color: 'var(--text-muted)', marginBottom: '0.5rem', borderBottom: '1px solid rgba(255,255,255,0.03)', paddingBottom: '0.5rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+              <span style={{ width: '12px', height: '12px', background: 'var(--primary)', borderRadius: '3px' }} />
+              <span>Questions Solved ({trendType === 'day' ? 'Daily' : trendType === 'week' ? 'Weekly' : 'Monthly'})</span>
+            </div>
+          </div>
+
+          <TrendChart />
+        </div>
+      </div>
+
+      {/* Row 3: Subject-wise progress */}
+      <div className="panel" style={{ padding: '1.25rem 1.5rem' }}>
+        <h3 style={{ margin: '0 0 1.25rem 0', color: '#fff', fontSize: '1.05rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <Layers size={18} color="var(--primary)" />
+          Subject-wise Progress
+        </h3>
+        <div className="db-table-wrapper" style={{ margin: 0 }}>
+          <table className="db-table" style={{ fontSize: '0.85rem' }}>
+            <thead>
+              <tr>
+                <th style={{ padding: '0.75rem 0.5rem', width: '40%' }}>Subject / Paper</th>
+                <th style={{ padding: '0.75rem 0.5rem', width: '60%' }}>PYQs Solved</th>
+              </tr>
+            </thead>
+            <tbody>
+              {tableData.map((row) => (
+                <tr key={row.name} style={{ background: row.name === subjectFilter ? 'rgba(157, 78, 221, 0.04)' : 'transparent' }}>
+                  <td style={{ padding: '0.85rem 0.5rem', fontWeight: 600, color: '#fff' }}>{row.name}</td>
+                  <td style={{ padding: '0.85rem 0.5rem' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                      <div style={{ flex: 1, background: 'rgba(255,255,255,0.03)', height: '6px', borderRadius: '3px', overflow: 'hidden' }}>
+                        <div style={{ width: `${row.pyqsPct}%`, height: '100%', background: 'var(--accent)', borderRadius: '3px' }} />
+                      </div>
+                      <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)', width: '65px', textAlign: 'right' }}>{row.pyqsSolvedText} ({row.pyqsPct}%)</span>
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
 export default App;
+

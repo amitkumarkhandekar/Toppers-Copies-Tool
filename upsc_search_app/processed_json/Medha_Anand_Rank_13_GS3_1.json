@@ -1,0 +1,508 @@
+{
+  "candidate_name": "Medha Anand",
+  "candidate_rank": "13",
+  "candidate_year": "2023",
+  "extracted_date": "2026-06-09 00:46:20",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Highlighting different kinds of cyberthreats faced by India, evaluate the current status of cybersecurity framework in the country.",
+          "answer": "Cyberthreats are the emerging security challenges grappling India with likes of Pegasus, etc and threat costing around USD 20 billion in next five years.\n\n### Kind of threats to cybersecurity -:\n1. **Phishing attacks** on computer networks.\n2. **Money Extortion** by blocking computer networks. *Ex- UK's NHS was targeted.*\n3. **Spying** on security personnels etc. *Ex- Pegasus.*\n4. **Hacking** of critical database. *Ex- reports of China interfering with defence systems across India.*\n5. **Viruses, Malwares** being installed across Critical Infrastructure. *Ex- Power Units etc.*\n6. **India's rank** on cyber security Index is 10/194, but considering huge population which is digitally illiterate, can create disaster.",
+          "fodder_material": {
+            "data_definitions": "Cybersecurity refers to the practice of defending computers, servers, mobile devices, electronic systems, networks, and data from malicious attacks.",
+            "case_studies": "Pegasus spyware incident, UK's NHS WannaCry ransomware attack, Kerala's Cyberdome project.",
+            "mnemonics": "NCIIPC (National Critical Information Infrastructure Protection Centre), I4C (Indian Cyber Crime Coordination Centre)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Highlighting different kinds of cyberthreats faced by India, evaluate the current status of cybersecurity framework in the country. (Contd.)",
+          "answer": "### Current framework of cybersecurity in India -:\n1. India is not yet a member of **Budapest Convention**.\n2. **NCIIPC, I4C, National Cybersecurity Centre** are the institutional bodies created to safeguard cyber security.\n3. **National Cybersecurity strategy** and **CERT-In** ensure digital safety for digital nagriks.\n4. **State led initiatives**. *Ex- Kerala's Cyber Dome Project.*\n5. **Awareness campaigns** to ensure frequent software upgradation is done by people.\n\nCybersecurity challenges are the emerging threats that may deter a nation's growth story, joining Budapest Convention can help tread the path.",
+          "fodder_material": {
+            "data_definitions": "Budapest Convention is the first international treaty addressing Internet and computer crime by harmonizing national laws, improving investigative techniques, and increasing cooperation among nations.",
+            "case_studies": "Kerala's Cyber Dome Project as a successful state-led collaborative cybersecurity initiative.",
+            "mnemonics": "C-I-N-A (CERT-In, I4C, NCIIPC, Awareness campaigns)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Often criticised as draconian by human rights activists, AFSPA is justified as a necessary evil by its supporters. Critically appraise the utility of Armed Forces Special Powers Act in light of the prevailing security situation.",
+          "answer": "Armed Forces Special Powers Act was legislated to govern \"disturbed areas\" by giving more powers to the armed forces in checking those areas.\n\n### Reasons for imposing AFSPA -\n1. **National Security** - To protect chicken neck's corridor from disintegrating.\n2. **History of violence** - Assertion of Ethnic identities (like Nagas, Kukis) often ended in strife => more power to armed forces.\n3. **Peace in the area** could be maintained by ensuring deterrence. *Ex- Power to search etc led to discipline in living.*\n4. **International threat from China** - Imperative to give our forces more powers.",
+          "fodder_material": {
+            "data_definitions": "AFSPA (Armed Forces Special Powers Act) grants special powers to the Indian Armed Forces to maintain public order in 'disturbed areas'.",
+            "case_studies": "Chicken's Neck Corridor (Siliguri Corridor) security concerns; ethnic clashes involving Nagas and Kukis in Northeast India.",
+            "mnemonics": "N-H-P-I (National security, History of violence, Peace maintenance, International threat)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Often criticised as draconian by human rights activists, AFSPA is justified as a necessary evil by its supporters. Critically appraise the utility of Armed Forces Special Powers Act in light of the prevailing security situation. (Contd.)",
+          "answer": "### Issues with Afspa -:\n1. Cases of **Police brutality** and complaints of heinous crimes like Rape.\n2. **Police Excesses** led to the likes of Irom Sharmilla of Manipur to go for a fast unto death.\n3. **2nd ARC recommended** that the law should be scrapped.\n4. With signing of **Naga peace accords**, NE has become more peaceful.\n\nTrue peace and order requires economic development, focus on connectivity (*Ex- emphasis on NE in UDAN-4 scheme*) will give better results.",
+          "fodder_material": {
+            "data_definitions": "2nd Administrative Reforms Commission (ARC) recommended the repeal of AFSPA, suggesting that its provisions be incorporated into the Unlawful Activities (Prevention) Act (UAPA).",
+            "case_studies": "Irom Sharmila's 16-year hunger strike against AFSPA in Manipur.",
+            "mnemonics": "P-P-A-N (Police brutality, Police excesses, ARC recommendation, Naga peace accords)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Money laundering is a global problem that cannot be solved by isolated responses. Discuss the statement and also suggest ways to curb the menace.",
+          "answer": "Money Laundering refers to the induction of illegal black money into the money supply to make it white while avoiding tax authorities gaze.\n\n### Global Solutions to Money Laundering:\n1. A **UN convention** led to countries evolving their anti money laundering Act. India evolved Prevention of Money Laundering Act, 1992.\n2. Money laundering involves **staging, placing and integrating** requiring international support to carry it.\n3. Ways like **Hawala, connection to drug trafficking, organized crimes** require international cooperation.\n4. **Financial Action Task Force (FATF)'s** main aim is to prevent money laundering.\n5. **Vienna Convention** also ensures that countries come forward to curb it.",
+          "fodder_material": {
+            "data_definitions": "Money laundering is the process of concealing the origins of money obtained illegally by passing it through a complex sequence of banking transfers or commercial transactions.",
+            "case_studies": "FATF (Financial Action Task Force) grey-listing and black-listing mechanism to enforce compliance on anti-money laundering standards.",
+            "mnemonics": "P-L-I (Placement, Layering/Staging, Integration - the three stages of money laundering)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Money laundering is a global problem that cannot be solved by isolated responses. Discuss the statement and also suggest ways to curb the menace. (Contd.)",
+          "answer": "### Ways to curb it -\n1. **Stringent laws** - Recently SC upheld stringent provisions of PMLA. *Ex-*\n   - (a) ECIR (FIR types) not to be made available to accused.\n   - (b) Burden of proof lies on accused and \"twin conditions\" for bail have been reinstated.\n   - (c) Self incrimination allowed.\n   - (d) Proximate offences will also be counted as offences.\n2. **International cooperation** to cut cross border money laundering.\n3. **FATF** to frequently declare its grey and black lists.\n\nMoney laundering is directly related to organized crimes, drug and human trafficking and thus required to be curbed to ensure economic peace and progress.",
+          "fodder_material": {
+            "data_definitions": "PMLA (Prevention of Money Laundering Act, 2002) is an Act of the Parliament of India enacted to prevent money-laundering and to provide for confiscation of property derived from money-laundering.",
+            "case_studies": "Supreme Court's landmark judgment in Vijay Madanlal Choudhary v. Union of India (2022) upholding the constitutional validity of PMLA provisions.",
+            "mnemonics": "E-B-S-P (ECIR non-disclosure, Burden of proof, Self-incrimination, Proximate offences)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) India needs modern armed forces and younger, leaner battle-ready soldiers to tackle security challenges of 21st century. In this perspective, evaluate the Agnipath scheme.",
+          "answer": "Agnipath scheme was recently launched by the govt to recruit \"Agniveers\" in which youth in the age group 17 1/2 to 23 yrs would be recruited for armed forces.\n\n### Features of Agnipath scheme -:\n1. Post these years of training, **12 lakh Rupee package** to be given => head start for entrepreneurship.\n2. A **\"10+2\" equivalent degree** to be awarded.\n3. Some **PSU's** to give more preference to Agniveers in recruitment process.\n\n### Significance of Agnipath Scheme:\n1. A **younger, dynamic force**, well versed with technological development.\n2. Could go well with the **Integrated commands** that the govt is planning to come up with.\n3. **Sino-Pak axis** holds danger to our security. Younger recruits can be instantly",
+          "fodder_material": {
+            "data_definitions": "Agnipath Scheme is a tour of duty style scheme launched by the Government of India for recruitment of soldiers below the rank of commissioned officers into the three services of the armed forces.",
+            "case_studies": "Sino-Pak collusive threat requiring rapid mobilization and leaner, tech-savvy forces.",
+            "mnemonics": "P-D-P (Package of 12 Lakhs, Degree equivalent, PSU preference)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) India needs modern armed forces and younger, leaner battle-ready soldiers to tackle security challenges of 21st century. In this perspective, evaluate the Agnipath scheme. (Contd.)",
+          "answer": "mobilized in case of danger.\n4. **Changing geostrategic conditions** require leaner forces => would be easy to deploy them within 12-48 hours.\n\n### Issues -:\n1. Can make the population **militant** due to high number of trained people.\n2. **Knowledge of use of weapon** can lead to lone wolf attacks.\n3. **Radicalization of youth** can turn demographic dividend into a disaster.\n\nThus, the govt needs to carefully tread its path in deciding the future course of this scheme to ensure peace and tranquility in the country.",
+          "fodder_material": {
+            "data_definitions": "Demographic dividend refers to the growth in an economy that is the resultant of a change in the age structure of a country's population.",
+            "case_studies": "Concerns regarding post-demobilization rehabilitation of Agniveers and potential security risks of highly trained unemployed youth.",
+            "mnemonics": "M-L-R (Militant population risk, Lone wolf attacks, Radicalization risk)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Examine the linkages between terrorism and organized crime. Present a case for breaking the illicit bond between the two.",
+          "answer": "Terrorism refers to the act of terrifying people to show strength by radicalized people. Organized crimes refers to crimes that have a planned itinerary.\n\n### Linkages between organized crime and terrorism:\n1. **Organized crime acts as a feeder** to terrorism. *Ex- Supply of funds, resources, manpower through drug trafficking.*\n2. **Radicalizes the younger generation**. *Ex- criminals can be easily undertaken under the gambit of terror activities.*\n3. **Deviance is often glamorised**. *Ex- Organized crime can often lead to people becoming powerful, which can further go on to become terrorist.*",
+          "fodder_material": {
+            "data_definitions": "Organized crime is a category of transnational, national, or local groupings of highly centralized enterprises run by criminals to engage in illegal activity, most commonly for profit.",
+            "case_studies": "Golden Crescent (Iran-Afghanistan-Pakistan) and Golden Triangle (Myanmar-Laos-Thailand) drug trafficking routes feeding terror networks in India.",
+            "mnemonics": "F-R-G (Feeder to terrorism, Radicalization of youth, Glamorization of deviance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Examine the linkages between terrorism and organized crime. Present a case for breaking the illicit bond between the two. (Contd.)",
+          "answer": "### Ways of breaking the bond between the two -\n1. **Choke funding** of Organized Crimes by apt policy measures. *Ex- Prevention of Money Laundering Act, UAPA, etc.*\n2. **Internationally accepted definition** of Organized crime and terrorism should be adopted.\n3. **Notorious areas** like Golden crescent and Golden triangle should receive higher global attention.\n4. **Radicalization of youth** by organizations like IS, JeM etc should be closely watched.\n\nThe easiest and the most long term method of breaking the unholy nexus between Organised Crime and Terrorism is Economic Prosperity and inclusive growth.",
+          "fodder_material": {
+            "data_definitions": "UAPA (Unlawful Activities Prevention Act) is India's primary anti-terror legislation aimed at effective prevention of unlawful activities associations in India.",
+            "case_studies": "Choking of terror funding networks in Jammu & Kashmir through NIA (National Investigation Agency) crackdowns.",
+            "mnemonics": "C-D-A-R (Choke funding, Definition standardization, Area focus, Radicalization watch)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Despite being seminal to the security and integrity of the country, Central Armed Police Forces (CAPFs) themselves face a plethora of challenges. Discuss the statement, suggesting ways to ameliorate their problems.",
+          "answer": "Central Armed Police Forces (CAPF) comprises of seven cadres of forces like CISF, BSF, etc which ensure safety and security of India.\n\n### Challenges faced by CAPF -\n1. **Harsh work culture**\n   - less sleep available\n   - hectic work schedule\n   - lack of grievance redressal avenues.",
+          "fodder_material": {
+            "data_definitions": "Central Armed Police Forces (CAPF) refers to uniform nomenclature of seven security forces in India under the authority of Ministry of Home Affairs.",
+            "case_studies": "High rates of suicide and voluntary retirement (VRS) among CAPF personnel due to prolonged deployment in harsh conditions.",
+            "mnemonics": "S-H-G (Sleep deprivation, Hectic schedule, Grievance redressal lack)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Despite being seminal to the security and integrity of the country, Central Armed Police Forces (CAPFs) themselves face a plethora of challenges. Discuss the statement, suggesting ways to ameliorate their problems. (Contd.)",
+          "answer": "2. **Issues with modernization**\n   - lack effective weapon technology\n   - less funds available for modernization\n3. **Infrastructural bottlenecks**\n   - Issues with effective training\n   - less workforce over the available vacancies.\n4. **Difficult to coordinate** between the seven cadres within the CAPF.\n5. **Most cadres are dominated by IPS officers**, demotivating the officers of the cadres.\n\n### Suggestions for making CAPF a better place -\n1. **Modernization of workforce** is the need of the hour.\n2. As per **Joshi Committee recommendations** cadre heads should belong to the same",
+          "fodder_material": {
+            "data_definitions": "Joshi Committee on CAPF reforms recommended improving the promotional avenues and working conditions of cadre officers to reduce dependence on IPS deputation.",
+            "case_studies": "Deputation issues and cadre conflict between direct-entry CAPF officers and IPS officers.",
+            "mnemonics": "M-I-C-D (Modernization issues, Infrastructural bottlenecks, Coordination difficulty, Dominance of IPS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Despite being seminal to the security and integrity of the country, Central Armed Police Forces (CAPFs) themselves face a plethora of challenges. Discuss the statement, suggesting ways to ameliorate their problems. (Contd.)",
+          "answer": "cadre and not to the IPS only.\n3. **Infrastructural bottlenecks** should be solved by enhancing funding.\n4. **Work life balance** needs to be maintained for officers.\n5. **Easy coordination** to be maintained between the seven cadres.\n\nThus, to ensure that CAPF is able to guarantee security for the nation all bottlenecks related to it need to be resolved.",
+          "fodder_material": {
+            "data_definitions": "Work-life balance in security forces refers to policies ensuring adequate rest, family time, and psychological support to reduce stress-induced casualties.",
+            "case_studies": "MHA's initiative to ensure CAPF jawans spend at least 100 days with their families annually.",
+            "mnemonics": "C-F-W-C (Cadre leadership, Funding enhancement, Work-life balance, Coordination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) What are the reasons behind continuation of insurgency in the North-Eastern region of the country? Highlight the government initiatives to check insurgency in North-East. Also, recommend measures required to deal with this threat.",
+          "answer": "North East India is infamous for insurgency and remaining disturbed for plethora of reasons. Its integrity is essential for maintaining territorial sovereignty of India.\n\n### Reasons behind continuation of insurgency in North East India -\n1. **Issue of tribal identity** - Various identities like Naga, Kukis, Bodos etc keep on infighting.\n2. **External hand** - Some violence is often state sponsored. *Ex- China's policy of Salami slicing etc.*\n3. **Scarce Resources** and poor economic development leads to groups fighting for survival.\n4. **Historical agreements** remain unfulfilled. *Ex- Recently Assam Peace Accord was signed.*",
+          "fodder_material": {
+            "data_definitions": "Insurgency is an active revolt or uprising against an established authority or government, often characterized by guerrilla warfare.",
+            "case_studies": "Salami slicing tactics by China along the LAC; historical ethnic conflicts between Nagas and Kukis in Manipur.",
+            "mnemonics": "I-E-S-H (Identity issues, External hand, Scarce resources, Historical agreements unfulfilled)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) What are the reasons behind continuation of insurgency in the North-Eastern region of the country? Highlight the government initiatives to check insurgency in North-East. Also, recommend measures required to deal with this threat. (Contd.)",
+          "answer": "5. **Lack of Political will** - various factions belonging to different leaders often put their own interests above the interest of the nation.\n\n### Govt initiatives to check infighting in NE:\n**A) Focus on Development -**\n1. **PM Gram Sadak Yojana** to ensure connectivity.\n2. **MSP for tribal produce** to ensure growth.\n3. **UDAN-4.0** to focus on air corridors in the North East.\n4. **Centrally sponsored schemes** often have a 90:10 fund distribution (Centre : State).\n5. **Scholarship schemes** for encouraging education. *Ex- Vishwesarya etc.*\n6. **Ek Bharat Shrestha Bharat** often uses one NE state with other states to encourage cultural mixup.\n7. **Brand ambassadors** for sports often nominated from NE. *Ex- Mirabai Chanu etc.*\n\n**B) Resolution based -**\n8. **Assam Peace Accord's** clause 6 was recently relooked into.\n9. **Bodo Peace Process** was started to ensure peace across the region.\n10. **Talks with factions** like ICSN(K) etc.",
+          "fodder_material": {
+            "data_definitions": "Clause 6 of the Assam Accord (1985) provides constitutional, legislative, and administrative safeguards to protect, preserve, and promote the cultural, social, and linguistic identity and heritage of the Assamese people.",
+            "case_studies": "Bodo Peace Accord (2020) which established the Bodoland Territorial Region with enhanced financial and administrative powers.",
+            "mnemonics": "P-M-U-S-E (PMGSY, MSP, UDAN, Scholarship, Ek Bharat Shrestha Bharat)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) What are the reasons behind continuation of insurgency in the North-Eastern region of the country? Highlight the government initiatives to check insurgency in North-East. Also, recommend measures required to deal with this threat. (Contd.)",
+          "answer": "### Measures to deal with the threat -\n**A) Infrastructural:**\n1. **proper border fencing**. *Ex- BOLD-QIT.*\n2. **Ensure least infiltration** from across the border.\n3. **Road connectivity**. *Ex- BBIN project.*\n\n**B) Development:**\n4. **Ensure economic growth** and inclusivity in growth outcomes.\n5. **Diversify employment opportunities**. *Ex- focus on sports, recreational facilities etc.*\n\n**C) Cultural Integration:**\n6. **Ek Bharat Shrestha Bharat** to be further expanded.\n\nThus, NE region with its people, mineral resources, strategic location holds huge potential for making India a \"Vishwa Guru\" and this potential must be tapped.",
+          "fodder_material": {
+            "data_definitions": "BOLD-QIT (Border Electronically Dominated QRT Interception Technique) is a project under CIBMS (Comprehensive Integrated Border Management System) to install technical systems along the riverine borders.",
+            "case_studies": "BBIN (Bangladesh, Bhutan, India, Nepal) Motor Vehicles Agreement aimed at facilitating regional passenger and cargo traffic.",
+            "mnemonics": "I-D-C (Infrastructure, Development, Cultural integration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) In what ways fake news has impacted internal security of the country? How can fake news be identified and controlled?",
+          "answer": "Fake News refers to the baseless news that is floated in the public, often to invoke people's sentiments and disturb peace in an area.\n\n### Fake News and its impact on Internal Security -\n1. **Leads to misinformation**. *Ex- Juhi Chawla fighting a case against 5G Network and getting penalised by the court.*",
+          "fodder_material": {
+            "data_definitions": "Fake news is false or misleading information presented as news, often with the aim of damaging the reputation of a person or entity, or making money through advertising revenue.",
+            "case_studies": "Juhi Chawla's 5G lawsuit which was dismissed by the Delhi High Court with costs, citing it as a publicity stunt based on unverified claims.",
+            "mnemonics": "M-I-S (Misinformation, Instability, Sentiments)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) In what ways fake news has impacted internal security of the country? How can fake news be identified and controlled? (Contd.)",
+          "answer": "2. **Disturbs peace of an area**. *Ex- Mob lynching of a person in UP, wrongly accused of carrying beef.*\n3. **Hurting religious sentiments** causing infighting between two groups. *Ex- India's diversity holds huge potential for this.*\n4. **Fake News in disturbed areas** can create havoc. *Ex- Riots in New Delhi flared up due to fake news.*\n\n### Identifying fake News:\n1. **Control sources of fake News** - Digital media has made spread of fake news very easy => must be checked. *Ex- Twitter marks some tweets as suspicious, WhatsApp shows some messages as \"forwarded many times\" etc.*\n2. **News spreading by word of mouth** can be stopped by keeping local Khabris. *Ex- Delhi govt's initiatives to involve shopkeepers etc as its Eyes and Ears.*",
+          "fodder_material": {
+            "data_definitions": "Mob lynching refers to acts of targeted violence by a large group of people (mob) resulting in injury or death, often fueled by rumors or fake news on social media.",
+            "case_studies": "Delhi Police's 'Eyes and Ears' scheme involving local vendors, shopkeepers, and auto-drivers to report suspicious activities and rumors.",
+            "mnemonics": "D-H-F (Disturbs peace, Hurting sentiments, Flare-up of riots)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) In what ways fake news has impacted internal security of the country? How can fake news be identified and controlled? (Contd.)",
+          "answer": "3. A **toll free number** where citizens can verify any local nuisance they are hearing.\n\n### Controlling fake News:\n1. **Social media intermediaries** to be held reasonably accountable for the content on their platform.\n2. **Exemption from \"safe harbour\"** provision in case of emergency.\n3. **Use of IT Act and Telegraph Act** to control internet services in case of spread of fake news.\n\nFake News can be life threatening (*Ex- Mob lynching*) and thus should be controlled at the earliest to ensure internal security.",
+          "fodder_material": {
+            "data_definitions": "Safe Harbour protection under Section 79 of the IT Act, 2000 exempts social media intermediaries from liability for third-party data or communication links hosted by them, subject to certain conditions.",
+            "case_studies": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 regulating social media intermediaries.",
+            "mnemonics": "A-S-I (Accountability of intermediaries, Safe harbour exemption, IT Act usage)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Internal Security of the country is a shared responsibility between the citizens and the government. With the help of the map given below, describe various internal security challenges to the country. What steps should be taken to strengthen the internal security situation?",
+          "answer": "### Key Internal Security Challenges (as mapped):\n1. **Pakistani infiltration** along the western border.\n2. **China-based havoc** and threats along the northern border.\n3. **Regionalism demands** causing internal friction.\n4. **Unemployment leading to Maoism** in the Red Corridor.\n5. **Infighting in tribes** in the Northeast.\n6. **Tamil movement against Hindi** and border susceptibility to threats in the South.",
+          "fodder_material": {
+            "data_definitions": "Red Corridor is the region in the eastern, central and southern parts of India that experiences considerable Naxalite–Maoist insurgency.",
+            "case_studies": "Cross-border infiltration in Jammu & Kashmir; Left Wing Extremism (LWE) in Bastar, Chhattisgarh.",
+            "mnemonics": "P-C-R-M-T (Pakistani infiltration, China threat, Regionalism, Maoism, Tribal infighting)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Internal Security of the country is a shared responsibility between the citizens and the government. With the help of the map given below, describe various internal security challenges to the country. What steps should be taken to strengthen the internal security situation? (Contd.)",
+          "answer": "Internal Security requires close coordination between the government and Indian citizens. Any breakage in the link can cause huge security challenges for India.\n\n### Shared Responsibility Matrix:\n\n| Government Responsibility | Citizen Responsibility |\n| :--- | :--- |\n| - Ensure peace by targeting anti-social elements | - Ensure they don't spread any fake news |\n| - Policy reforms to curb fake news (*Ex- Social Media Policy*) | - Ensure scarcity of resources don't lead to infighting b/w castes and religion |\n| - Dedicated policies for target areas (*Ex- SAMADHAN for Maoist Areas*) | - Break the barrier (*Ex- report Naxalism to the govt*) |\n| - Ensure equitable development policy using taxpayers money | - Ensure that they don't disturb peace of a region on mere hearsay |\n| - Prevent Radicalization by fringe elements by choking funds to these extremist organizations | - Be the eyes and ears of the police |\n| - Ensure adequate distribution of income to reduce relative alienation | |",
+          "fodder_material": {
+            "data_definitions": "SAMADHAN is the Ministry of Home Affairs' comprehensive strategy to combat Left Wing Extremism (S-Smart Leadership, A-Aggressive Strategy, M-Motivation and Training, A-Actionable Intelligence, D-Dashboard Based KPIs, H-Harnessing Technology, A-Action Plan for Each Theatre, N-No Access to Financing).",
+            "case_studies": "Community policing initiatives like 'Janamaithri' in Kerala to bridge the gap between citizens and police.",
+            "mnemonics": "S-A-M-A-D-H-A-N (MHA's LWE strategy acronym)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Internal Security of the country is a shared responsibility between the citizens and the government. With the help of the map given below, describe various internal security challenges to the country. What steps should be taken to strengthen the internal security situation? (Contd.)",
+          "answer": "### Steps to strengthen internal security -\n1. **POLICING REFORMS -**\n   - (a) Ensure various security agencies work in tandem to control internal security issues.\n   - (b) More funding to be given to these agencies.\n   - (c) Ensure that modern technology is present with police agencies.\n2. **Cultural Integration -**\n   - (d) *Ex- Cricket matches b/w groups of different religion, caste to promote harmony.*\n   - (e) Ensure schemes like Ek Bharat, Shreshtha Bharat lead to cultural mixup.\n\nPeace and Internal security go hand in hand with Economic Development of a region and hence hold great deal of importance.",
+          "fodder_material": {
+            "data_definitions": "Policing reforms in India refer to the ongoing efforts to modernize, democratize, and improve the efficiency of police forces, as recommended by the Prakash Singh Supreme Court judgment (2006).",
+            "case_studies": "Ek Bharat Shreshtha Bharat scheme launched to promote engagement and mutual understanding between people of different states/UTs.",
+            "mnemonics": "P-C-E (Policing reforms, Cultural integration, Economic development)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Though Naxalism is showing a downward trend, it is not only thriving in its core areas of influence but also changing its form. Analysing the reason for its retreat, underline the factors behind its continuance. Also, discuss measures towards eliminating LWE from the country altogether.",
+          "answer": "Naxalism refers to the internal security threat which started from the Naxalbari uprising and is based on the philosophy of Maoism.\n\n### Reducing Naxalism + thriving in core area + changing form:\n- **Reducing** -> surrender schemes -> monetary rewards on reporting Naxals -> Economic Development gaining prominence -> people moving out for different occupations => Core demand of poor Land Reforms doesn't hold ground.",
+          "fodder_material": {
+            "data_definitions": "Naxalism is an informal name given to communist insurgencies in India, originating from the village of Naxalbari in West Bengal (1967).",
+            "case_studies": "Surrender-cum-Rehabilitation Policy of various state governments (e.g., Chhattisgarh, Odisha) offering monetary incentives and livelihood support to surrendered cadres.",
+            "mnemonics": "S-M-E-L (Surrender schemes, Monetary rewards, Economic development, Land reforms irrelevance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Though Naxalism is showing a downward trend, it is not only thriving in its core areas of influence but also changing its form. Analysing the reason for its retreat, underline the factors behind its continuance. Also, discuss measures towards eliminating LWE from the country altogether. (Contd.)",
+          "answer": "### Thriving in core area:\n- due to presence of ideology\n- supported by intellectuals (*Ex- Urban Naxals*)\n- funds supply is still in abundance\n\n### Changing its form:\n- changing from guerrilla warfare to more modern warfare strategies\n- create problem in developmental goals. *Ex- not allowing road construction*\n- Target on armed forces => show of strength.\n- anti-govt features still continues.\n\n### Ways of Eliminating Maoism/Naxalism -\n1. **Police strategy** like SAMADHAN, SMART police to be provided full support.\n2. **Ensure Economic growth** and development to lead to equitable developmental goals.\n3. **Surrender Policy** holds huge results as it would reduce their workers.\n4. **Choke funding** to ensure they aren't able to realise their goals.",
+          "fodder_material": {
+            "data_definitions": "SMART Policing (Strict and Sensitive, Modern and Mobile, Alert and Accountable, Reliable and Responsive, Techno-savvy and Trained) was introduced by PM Narendra Modi in 2014.",
+            "case_studies": "The phenomenon of 'Urban Naxalism' referring to intellectual support networks in urban centers aiding the underground movement.",
+            "mnemonics": "I-I-F (Ideology, Intellectual support, Funding abundance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Medha_Anand_Rank_13_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Though Naxalism is showing a downward trend, it is not only thriving in its core areas of influence but also changing its form. Analysing the reason for its retreat, underline the factors behind its continuance. Also, discuss measures towards eliminating LWE from the country altogether. (Contd.)",
+          "answer": "5. **large scale crackdown** on Red corridor areas to ensure peace.\n6. **Awareness campaigns** to pull out the radicalized youth from Naxalism.\n7. **Ensure cultural integration** of such areas to develop a sense of Indianness among such people.\n8. **Infrastructure** to connect such areas is a must for holistic development.\n\nThus, Maoism in the form of Naxalism is a huge impediment on the growth story of India as it diverts funds from developmental goals to curbing insurgency and thereby needs to be tamed.",
+          "fodder_material": {
+            "data_definitions": "Left Wing Extremism (LWE) is a form of armed insurgency against the state, driven by radical Maoist ideology aiming to overthrow the government through violent revolution.",
+            "case_studies": "Greyhounds of Andhra Pradesh - a highly successful elite counter-insurgency force that effectively neutralized Naxalism in the state.",
+            "mnemonics": "C-A-I-I (Crackdown, Awareness, Integration, Infrastructure)."
+          }
+        }
+      ]
+    }
+  ]
+}

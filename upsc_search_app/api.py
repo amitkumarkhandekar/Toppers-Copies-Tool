@@ -32,8 +32,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Initialize Database Schema
+# Initialize Database Schemas
 indexer.init_db()
+indexer.init_progress_db()
 
 
 class ProcessRequest(BaseModel):
@@ -1041,7 +1042,484 @@ Here is the data to analyze:
         conn.close()
 
 
+class LoginRequest(BaseModel):
+    username: str
+    password: str
+
+
+@app.post("/api/login")
+def login(req: LoginRequest):
+    username = req.username.strip()
+    password = req.password.strip()
+    if username in config.USER_CREDENTIALS and config.USER_CREDENTIALS[username] == password:
+        return {"status": "success", "username": username}
+    raise HTTPException(status_code=401, detail="Invalid username or password")
+
+
+class MarkReadRequest(BaseModel):
+    username: str
+    subject: str
+    question_text: str
+    document_id: int | None = None
+    read_date: str | None = None
+
+
+@app.post("/api/progress/mark-read")
+def mark_read(req: MarkReadRequest):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        # Determine read_date
+        read_date = req.read_date
+        if not read_date:
+            import datetime
+            read_date = datetime.date.today().isoformat()
+            
+        # Avoid duplicate progress entry for the same question on the same date for the same user
+        existing = conn.execute(
+            """
+            SELECT 1 FROM user_progress 
+            WHERE username = ? AND question_text = ? AND read_date = ?
+            """,
+            (req.username, req.question_text, read_date)
+        ).fetchone()
+        
+        if not existing:
+            conn.execute(
+                """
+                INSERT INTO user_progress (username, subject, question_text, read_date, document_id)
+                VALUES (?, ?, ?, ?, ?)
+                """,
+                (req.username, req.subject, req.question_text, read_date, req.document_id)
+            )
+            conn.commit()
+        return {"status": "success", "message": "Marked as read"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+class MarkUnreadRequest(BaseModel):
+    username: str
+    question_text: str
+
+
+@app.post("/api/progress/mark-unread")
+def mark_unread(req: MarkUnreadRequest):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute(
+            """
+            DELETE FROM user_progress 
+            WHERE username = ? AND question_text = ?
+            """,
+            (req.username, req.question_text)
+        )
+        conn.commit()
+        return {"status": "success", "message": "Marked as unread"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+@app.get("/api/progress/status")
+def get_progress_status(username: str):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    if not os.path.exists(db_path):
+        return {}
+    
+    conn = sqlite3.connect(db_path)
+    try:
+        rows = conn.execute(
+            "SELECT DISTINCT question_text, read_date FROM user_progress WHERE username = ?",
+            (username,)
+        ).fetchall()
+        return {r[0]: r[1] for r in rows}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+@app.get("/api/progress/dashboard")
+def get_progress_dashboard(username: str):
+    import sqlite3
+    import datetime
+
+    empty_result = {
+        "total_read": 0,
+        "today_read": 0,
+        "streak": 0,
+        "subject_stats": {},
+        "daily_stats": [],
+        "recent_history": []
+    }
+
+    progress_db = config.PROGRESS_DB_PATH
+    index_db = config.DB_PATH
+
+    # Open progress database
+    if not os.path.exists(progress_db):
+        return empty_result
+
+    pconn = sqlite3.connect(progress_db)
+    pconn.row_factory = sqlite3.Row
+    try:
+        today_str = datetime.date.today().isoformat()
+
+        # 1. Total unique questions read
+        total_row = pconn.execute(
+            "SELECT COUNT(DISTINCT question_text) FROM user_progress WHERE username = ?",
+            (username,)
+        ).fetchone()
+        total_read = total_row[0] if total_row else 0
+
+        # 2. Today's read
+        today_row = pconn.execute(
+            "SELECT COUNT(DISTINCT question_text) FROM user_progress WHERE username = ? AND read_date = ?",
+            (username, today_str)
+        ).fetchone()
+        today_read = today_row[0] if today_row else 0
+
+        # 3. Subject stats — read counts and syllabus coverage computed dynamically
+        # Fetch all read questions for this user to check subset matching
+        read_questions = set()
+        rq_rows = pconn.execute(
+            "SELECT DISTINCT question_text FROM user_progress WHERE username = ?",
+            (username,)
+        ).fetchall()
+        for r in rq_rows:
+            if r["question_text"]:
+                read_questions.add(r["question_text"])
+
+        # Fetch questions from search_index.db grouped by point
+        questions_by_sub_point = {}  # (subject, section, point) -> set of normalized questions
+        all_db_questions_by_sub = {}  # subject -> set of normalized questions
+        topper_answers_read = 0
+
+        if os.path.exists(index_db):
+            iconn = sqlite3.connect(index_db)
+            iconn.row_factory = sqlite3.Row
+            try:
+                rows = iconn.execute(
+                    """
+                    SELECT d.subject, qa.syllabus_section, qa.syllabus_point, qa.question
+                    FROM qa_mappings qa
+                    JOIN documents d ON qa.document_id = d.id
+                    """
+                ).fetchall()
+                for r in rows:
+                    sub = r["subject"]
+                    sec = r["syllabus_section"]
+                    pt = r["syllabus_point"]
+                    q_raw = r["question"]
+                    q_norm = normalize_question(q_raw)
+                    
+                    if q_norm in read_questions:
+                        topper_answers_read += 1
+                        
+                    if sub:
+                        if sub not in all_db_questions_by_sub:
+                            all_db_questions_by_sub[sub] = set()
+                        all_db_questions_by_sub[sub].add(q_norm)
+                        
+                        key = (sub, sec, pt)
+                        if key not in questions_by_sub_point:
+                            questions_by_sub_point[key] = set()
+                        questions_by_sub_point[key].add(q_norm)
+            finally:
+                iconn.close()
+
+        # Load complete syllabus points per subject
+        from syllabus import SYLLABUS
+        subject_points = {}
+        for sub, sections in SYLLABUS.items():
+            pts_list = []
+            for sec in sections:
+                for pt in sec.get("points", []):
+                    pts_list.append((sec["section"], pt))
+            subject_points[sub] = pts_list
+
+        # Get count of distinct read questions per subject from user_progress
+        subject_reads = {}
+        sub_read_rows = pconn.execute(
+            """
+            SELECT subject, COUNT(DISTINCT question_text) as read_cnt
+            FROM user_progress
+            WHERE username = ?
+            GROUP BY subject
+            """,
+            (username,)
+        ).fetchall()
+        for r in sub_read_rows:
+            sub = r["subject"]
+            if sub:
+                subject_reads[sub] = r["read_cnt"]
+
+        subject_stats = {}
+        for sub, pts in subject_points.items():
+            total_points = len(pts)
+            covered_points = 0
+            
+            # Check how many points are covered
+            for sec, pt in pts:
+                key = (sub, sec, pt)
+                pt_questions = questions_by_sub_point.get(key, set())
+                # A syllabus point is covered if it has questions and all of them are read
+                if pt_questions and pt_questions.issubset(read_questions):
+                    covered_points += 1
+            
+            sub_db_questions = all_db_questions_by_sub.get(sub, set())
+            read_sub_questions = subject_reads.get(sub, 0)
+            total_questions = max(len(sub_db_questions), read_sub_questions)
+            
+            subject_stats[sub] = {
+                "points_covered": covered_points,
+                "points_total": total_points,
+                "questions_read": read_sub_questions,
+                "questions_total": total_questions
+            }
+
+        # 4. Fetch all daily counts for the user to aggregate day/week/month stats
+        daily_rows = pconn.execute(
+            """
+            SELECT read_date, COUNT(DISTINCT question_text) as count
+            FROM user_progress
+            WHERE username = ?
+            GROUP BY read_date
+            ORDER BY read_date ASC
+            """,
+            (username,)
+        ).fetchall()
+
+        import collections
+        import datetime
+
+        daily_stats = []
+        weekly_counts = collections.Counter()
+        monthly_counts = collections.Counter()
+
+        for r in daily_rows:
+            d_str = r["read_date"]
+            count = r["count"]
+            if not d_str:
+                continue
+            
+            daily_stats.append({
+                "date": d_str,
+                "count": count
+            })
+
+            try:
+                dt = datetime.date.fromisoformat(d_str)
+            except ValueError:
+                continue
+
+            # Week grouping (Monday of the week)
+            monday = dt - datetime.timedelta(days=dt.weekday())
+            monday_str = monday.isoformat()
+            weekly_counts[monday_str] += count
+
+            # Month grouping (First of the month)
+            month_first = dt.replace(day=1)
+            month_first_str = month_first.isoformat()
+            monthly_counts[month_first_str] += count
+
+        # Convert week/month counters to sorted lists
+        weekly_stats = []
+        for w_str, count in sorted(weekly_counts.items()):
+            weekly_stats.append({
+                "week_start": w_str,
+                "count": count
+            })
+
+        monthly_stats = []
+        for m_str, count in sorted(monthly_counts.items()):
+            monthly_stats.append({
+                "month_start": m_str,
+                "count": count
+            })
+
+        # 5. Compute streak from daily data
+        streak = 0
+        read_dates_set = set(d["date"] for d in daily_stats)
+        check_date = datetime.date.today()
+        today_iso = check_date.isoformat()
+        if today_iso in read_dates_set:
+            streak = 1
+            check_date -= datetime.timedelta(days=1)
+            while check_date.isoformat() in read_dates_set:
+                streak += 1
+                check_date -= datetime.timedelta(days=1)
+        else:
+            check_date -= datetime.timedelta(days=1)
+            if check_date.isoformat() in read_dates_set:
+                streak = 1
+                check_date -= datetime.timedelta(days=1)
+                while check_date.isoformat() in read_dates_set:
+                    streak += 1
+                    check_date -= datetime.timedelta(days=1)
+
+        # 6. Recent history
+        recent_history = []
+        recent_rows = pconn.execute(
+            """
+            SELECT id, subject, question_text, read_date, read_timestamp, document_id
+            FROM user_progress
+            WHERE username = ?
+            ORDER BY read_timestamp DESC, id DESC
+            LIMIT 10
+            """,
+            (username,)
+        ).fetchall()
+        for r in recent_rows:
+            recent_history.append({
+                "id": r["id"],
+                "subject": r["subject"],
+                "question_text": r["question_text"],
+                "read_date": r["read_date"],
+                "read_timestamp": r["read_timestamp"],
+                "document_id": r["document_id"]
+            })
+
+        return {
+            "total_read": total_read,
+            "today_read": today_read,
+            "streak": streak,
+            "topper_answers_read": topper_answers_read,
+            "subject_stats": subject_stats,
+            "daily_stats": daily_stats,
+            "weekly_stats": weekly_stats,
+            "monthly_stats": monthly_stats,
+            "recent_history": recent_history
+        }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        pconn.close()
+
+
+@app.get("/api/progress/records")
+def get_progress_records(username: str = None, subject: str = None):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    if not os.path.exists(db_path):
+        return []
+    
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        query = "SELECT id, username, subject, question_text, read_date, read_timestamp, document_id FROM user_progress WHERE 1=1"
+        params = []
+        if username:
+            query += " AND username = ?"
+            params.append(username)
+        if subject and subject != "All":
+            query += " AND subject = ?"
+            params.append(subject)
+            
+        query += " ORDER BY read_timestamp DESC, id DESC"
+        rows = conn.execute(query, params).fetchall()
+        
+        result = []
+        for r in rows:
+            candidate_name = ""
+            if r["document_id"]:
+                doc_row = conn.execute("SELECT candidate_name FROM documents WHERE id = ?", (r["document_id"],)).fetchone()
+                if doc_row:
+                    candidate_name = doc_row[0]
+            item = dict(r)
+            item["candidate_name"] = candidate_name
+            result.append(item)
+        return result
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+class ProgressRecordCreate(BaseModel):
+    username: str
+    subject: str
+    question_text: str
+    read_date: str
+    document_id: int | None = None
+
+
+@app.post("/api/progress/records")
+def create_progress_record(req: ProgressRecordCreate):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute(
+            """
+            INSERT INTO user_progress (username, subject, question_text, read_date, document_id)
+            VALUES (?, ?, ?, ?, ?)
+            """,
+            (req.username.strip(), req.subject.strip(), req.question_text.strip(), req.read_date.strip(), req.document_id)
+        )
+        conn.commit()
+        return {"status": "success", "message": "Progress record created."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+class ProgressRecordUpdate(BaseModel):
+    username: str
+    subject: str
+    question_text: str
+    read_date: str
+    document_id: int | None = None
+
+
+@app.put("/api/progress/records/{record_id}")
+def update_progress_record(record_id: int, req: ProgressRecordUpdate):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute(
+            """
+            UPDATE user_progress
+            SET username = ?, subject = ?, question_text = ?, read_date = ?, document_id = ?
+            WHERE id = ?
+            """,
+            (req.username.strip(), req.subject.strip(), req.question_text.strip(), req.read_date.strip(), req.document_id, record_id)
+        )
+        conn.commit()
+        return {"status": "success", "message": "Progress record updated."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+@app.delete("/api/progress/records/{record_id}")
+def delete_progress_record(record_id: int):
+    import sqlite3
+    db_path = config.PROGRESS_DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute("DELETE FROM user_progress WHERE id = ?", (record_id,))
+        conn.commit()
+        return {"status": "success", "message": "Progress record deleted."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
 if __name__ == "__main__":
     import uvicorn
     # Run uvicorn on port 8000
     uvicorn.run("api:app", host="127.0.0.1", port=8000, reload=True)
+
