@@ -1,0 +1,353 @@
+"""
+batch_processor.py — Batch Folder Scanner & Processor for UPSC Topper Copies.
+
+Scans a folder hierarchy structured as:
+    Root > Subject (GS 1, GS 2, ...) > Year (2019, 2023, ...) > PDFs
+
+Auto-parses candidate metadata (name, rank, subject, year) from folder
+paths and filenames, generates unique copy IDs, and processes only
+un-indexed files through the Gemini OCR + Syllabus Mapping pipeline.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+import re
+import datetime
+from pathlib import Path
+from dataclasses import dataclass, asdict
+from typing import Callable
+
+import config
+import ocr_engine
+import indexer
+
+logger = logging.getLogger(__name__)
+
+_cancel_requested = False
+
+def request_cancel():
+    global _cancel_requested
+    _cancel_requested = True
+    logger.info("Batch scan cancellation request received.")
+
+def reset_cancel():
+    global _cancel_requested
+    _cancel_requested = False
+    logger.info("Batch scan cancellation flag reset.")
+
+
+# ---------------------------------------------------------------------------
+# Subject Folder Name Mapping
+# ---------------------------------------------------------------------------
+
+_SUBJECT_MAP = {
+    "gs 1": "GS 1",
+    "gs1": "GS 1",
+    "gs 2": "GS 2",
+    "gs2": "GS 2",
+    "gs 3": "GS 3",
+    "gs3": "GS 3",
+    "gs 4": "GS 4",
+    "gs4": "GS 4",
+    "ethics": "GS 4",
+    "essay": "Essay",
+    "anthropology": "Anthropology Paper 1",
+    "anthroplogy": "Anthropology Paper 1",  # common typo
+    "anthropology paper 1": "Anthropology Paper 1",
+    "anthropology paper 2": "Anthropology Paper 2",
+}
+
+
+# ---------------------------------------------------------------------------
+# Data structures
+# ---------------------------------------------------------------------------
+
+@dataclass
+class CopyInfo:
+    """Metadata for a discovered PDF file in the batch folder."""
+    pdf_path: str           # absolute path to the PDF
+    filename: str           # PDF filename
+    copy_uid: str           # unique identifier derived from filename
+    subject: str            # detected subject (e.g., "GS 1")
+    year: str               # detected year (e.g., "2023")
+    candidate_name: str     # parsed candidate name
+    candidate_rank: str     # parsed rank (may be empty)
+    is_indexed: bool        # whether this copy is already in the database
+
+
+# ---------------------------------------------------------------------------
+# Filename Parsing
+# ---------------------------------------------------------------------------
+
+def parse_candidate_info(filename_stem: str) -> tuple[str, str]:
+    """
+    Parse candidate name and rank from a PDF filename stem.
+    
+    Handles multiple naming conventions:
+        - "Aditya Shrivastav AIR 1 GS1 1"  -> ("Aditya Shrivastav", "1")
+        - "Pakshal Secretry Rank 8"         -> ("Pakshal Secretry", "8")
+        - "vishakha-yadav_Ethics_rank_6_2019" -> ("Vishakha Yadav", "6")
+        - "DEEPALI MAHTO Rank 36 (2025)"    -> ("Deepali Mahto", "36")
+        - "Srujana Gudelli_AIR-55 (2025)"   -> ("Srujana Gudelli", "55")
+        - "GS1 FLT1 Animesh AIR2"          -> ("Animesh", "2")
+        - "Vishakha Yadav Gs1"              -> ("Vishakha Yadav", "")
+    
+    Returns:
+        (candidate_name, candidate_rank) tuple.
+    """
+    # Normalize: replace underscores and hyphens with spaces
+    normalized = filename_stem.replace('_', ' ').replace('-', ' ')
+    
+    # Remove year patterns like (2025) or (2019)
+    normalized = re.sub(r'\(\s*\d{4}\s*\)', '', normalized)
+    
+    # Remove common suffixes/noise tokens (subject codes, test numbers)
+    # Remove tokens like GS1, GS2, GS 1, Ethics, Essay, FLT1, FLT2, etc.
+    noise_tokens = [
+        r'\bGS\s*\d\b', r'\bEthics\b', r'\bEssay\b', r'\bFLT\s*\d+\b',
+        r'\bTest\s*\d+\b', r'\bPaper\s*\d*\b', r'\bAnthropology\b', r'\bAnthro\b',
+    ]
+    cleaned = normalized
+    for pattern in noise_tokens:
+        cleaned = re.sub(pattern, '', cleaned, flags=re.IGNORECASE)
+    
+    # Try to extract rank: look for "Rank N", "AIR N", "AIR-N", "Rank_N"
+    rank = ""
+    name = ""
+    
+    # Pattern 1: "Name Rank/AIR N" (with possible spaces/punctuation)
+    rank_match = re.search(r'(.*?)\s*(?:Rank|AIR)\s*[\s\-_]*(\d+)', cleaned, re.IGNORECASE)
+    if rank_match:
+        name = rank_match.group(1).strip()
+        rank = rank_match.group(2).strip()
+    else:
+        # No rank found — use everything as name
+        name = cleaned.strip()
+    
+    # Clean up the name: remove trailing numbers, extra spaces
+    name = re.sub(r'\s+\d+\s*$', '', name)  # Remove trailing numbers like "1", "2"
+    name = re.sub(r'\s+', ' ', name).strip()  # Collapse whitespace
+    
+    # Title case the name
+    if name:
+        name = name.title()
+    
+    return name, rank
+
+
+def _detect_subject(folder_name: str) -> str:
+    """Map a folder name to a standardized subject string."""
+    key = folder_name.strip().lower()
+    return _SUBJECT_MAP.get(key, folder_name.strip())
+
+
+# ---------------------------------------------------------------------------
+# Folder Scanning
+# ---------------------------------------------------------------------------
+
+def scan_folder(root_path: str) -> list[CopyInfo]:
+    """
+    Walk the folder structure Root > Subject > Year > PDFs and return
+    a list of CopyInfo objects with parsed metadata.
+    
+    Expected structure:
+        Topper Copies/
+        ├── GS 1/
+        │   ├── 2019/
+        │   │   └── Vishakha Yadav Gs1.pdf
+        │   └── 2023/
+        │       └── Aditya Shrivastav AIR 1 GS1 1.pdf
+        ├── Essay/
+        │   └── 2023/
+        │       └── AIR 2 & Animesh Pradhan Essay Test 01.pdf
+        └── ...
+    """
+    root = Path(root_path)
+    if not root.exists() or not root.is_dir():
+        logger.error("Batch scan: Root folder does not exist: %s", root_path)
+        return []
+    
+    copies: list[CopyInfo] = []
+    
+    # Walk: Root > Subject folders > Year folders > PDF files
+    for subject_dir in sorted(root.iterdir()):
+        if not subject_dir.is_dir():
+            continue
+        
+        subject = _detect_subject(subject_dir.name)
+        
+        for year_dir in sorted(subject_dir.iterdir()):
+            if not year_dir.is_dir():
+                continue
+            
+            # Check if the folder name is a valid year (4 digits)
+            year = year_dir.name.strip()
+            if not re.match(r'^\d{4}$', year):
+                logger.warning("Skipping non-year folder: %s", year_dir)
+                continue
+            
+            # Find all PDFs in this year folder
+            for pdf_file in sorted(year_dir.glob("*.pdf")):
+                filename_stem = pdf_file.stem
+                copy_uid = indexer.generate_copy_uid(filename_stem)
+                candidate_name, candidate_rank = parse_candidate_info(filename_stem)
+                is_indexed = indexer.check_and_verify_copy_indexed(copy_uid, str(pdf_file.resolve()))
+                
+                copies.append(CopyInfo(
+                    pdf_path=str(pdf_file.resolve()),
+                    filename=pdf_file.name,
+                    copy_uid=copy_uid,
+                    subject=subject,
+                    year=year,
+                    candidate_name=candidate_name,
+                    candidate_rank=candidate_rank,
+                    is_indexed=is_indexed,
+                ))
+    
+    logger.info("Batch scan found %d PDF files in: %s", len(copies), root_path)
+    return copies
+
+
+# ---------------------------------------------------------------------------
+# Batch Processing Pipeline
+# ---------------------------------------------------------------------------
+
+def run_batch_processing(
+    root_path: str,
+    log_callback: Callable[[str], None] | None = None,
+    model_name: str | None = None,
+) -> dict:
+    """
+    Runs the full batch processing pipeline:
+    1. Scans the folder hierarchy for PDFs.
+    2. Skips already-indexed copies.
+    3. Processes each un-indexed PDF through the Gemini OCR + Syllabus Mapping pipeline.
+    4. Indexes results into the SQLite database.
+    
+    Returns a summary dict with counts.
+    """
+    def log(msg: str):
+        logger.info(msg)
+        if log_callback:
+            log_callback(msg)
+    
+    log(f"📂 Starting batch scan of folder: {root_path}")
+    copies = scan_folder(root_path)
+    
+    total = len(copies)
+    skipped = 0
+    processed = 0
+    failed = 0
+    
+    if total == 0:
+        log("⚠️ No PDF files found in the folder structure. Ensure the folder follows Subject > Year > PDF layout.")
+        return {"total": 0, "processed": 0, "skipped": 0, "failed": 0}
+    
+    # Count already indexed
+    unindexed = [c for c in copies if not c.is_indexed]
+    already_indexed = total - len(unindexed)
+    
+    log(f"📊 Found {total} total PDFs. {already_indexed} already indexed, {len(unindexed)} new to process.")
+    
+    if not unindexed:
+        log("✅ All copies are already indexed. Nothing to do!")
+        return {"total": total, "processed": 0, "skipped": already_indexed, "failed": 0}
+    
+    # Setup API rotator
+    rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
+    if not rotator.has_keys():
+        log("❌ No Gemini API Keys configured. Please check your .env file.")
+        return {"total": total, "processed": 0, "skipped": already_indexed, "failed": len(unindexed)}
+    
+    for idx, copy in enumerate(unindexed, start=1):
+        if _cancel_requested:
+            log("🛑 Cancellation requested by user. Aborting batch processing.")
+            failed += len(unindexed) - idx + 1
+            break
+            
+        log(f"\n{'='*60}")
+        log(f"📄 [{idx}/{len(unindexed)}] Processing: {copy.filename}")
+        log(f"   Subject: {copy.subject} | Year: {copy.year} | Name: {copy.candidate_name} | Rank: {copy.candidate_rank or 'N/A'}")
+        log(f"   Copy UID: {copy.copy_uid}")
+        
+        # Check if all keys are exhausted before starting
+        available = rotator.get_available_count()
+        if available == 0:
+            log(f"🔒 All API keys are on cooldown. Stopping batch processing at file {idx}/{len(unindexed)}.")
+            failed += len(unindexed) - idx + 1
+            break
+        
+        log(f"   🔑 {available}/{len(rotator.api_keys)} API keys available")
+        
+        try:
+            # Run the combined OCR + Syllabus Mapping pipeline
+            mappings, raw_pages = ocr_engine.ocr_and_map_pdf_gemini(
+                pdf_path=copy.pdf_path,
+                subject=copy.subject,
+                rotator=rotator,
+                log_callback=log_callback,
+                model_name=model_name
+            )
+            
+            if not raw_pages:
+                log(f"⚠️ OCR returned no text for {copy.filename}. Skipping indexing.")
+                failed += 1
+                continue
+            
+            # Save JSON file
+            today_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            json_path = ocr_engine.save_processed_json(
+                candidate_name=copy.candidate_name,
+                candidate_rank=copy.candidate_rank,
+                candidate_year=copy.year,
+                subject=copy.subject,
+                local_file_path=copy.pdf_path,
+                extracted_date=today_str,
+                processed_documents=mappings
+            )
+            log(f"💾 JSON saved: {json_path}")
+            
+            # Index into SQLite
+            success = indexer.index_syllabus_mapped_document(
+                candidate_name=copy.candidate_name,
+                candidate_rank=copy.candidate_rank,
+                candidate_year=copy.year,
+                subject=copy.subject,
+                local_file_path=copy.pdf_path,
+                extracted_date=today_str,
+                processed_documents=mappings,
+                raw_pages=raw_pages,
+                copy_uid=copy.copy_uid
+            )
+            
+            if success:
+                processed += 1
+                log(f"✅ Successfully processed and indexed: {copy.filename}")
+            else:
+                failed += 1
+                log(f"❌ Failed to index: {copy.filename}")
+                
+        except RuntimeError as e:
+            if "cooldown" in str(e).lower():
+                log(f"🔒 All API keys exhausted. Stopping batch processing.")
+                failed += len(unindexed) - idx + 1
+                break
+            log(f"❌ Error processing {copy.filename}: {str(e)}")
+            failed += 1
+        except Exception as e:
+            log(f"❌ Unexpected error processing {copy.filename}: {str(e)}")
+            failed += 1
+    
+    summary = {
+        "total": total,
+        "processed": processed,
+        "skipped": already_indexed,
+        "failed": failed,
+    }
+    log(f"\n{'='*60}")
+    log(f"🏁 Batch processing complete!")
+    log(f"   Total: {total} | Processed: {processed} | Skipped: {already_indexed} | Failed: {failed}")
+    
+    return summary

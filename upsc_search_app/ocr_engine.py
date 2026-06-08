@@ -83,36 +83,204 @@ def ocr_image(image: Image.Image, lang: str | None = None) -> str:
 # ---------------------------------------------------------------------------
 
 class GeminiRotator:
-    """Manages rotation over multiple Gemini API keys to handle rate limits and errors."""
+    """Manages rotation over multiple Gemini API keys with 24-hour cooldown on quota exhaustion."""
+    
+    _COOLDOWN_FILE = Path(__file__).parent / "api_key_cooldowns.json"
+    _DISABLED_FILE = Path(__file__).parent / "api_key_disabled.json"
+    _COOLDOWN_HOURS = 24
+
     def __init__(self, api_keys: list[str]):
+        import json
+        import datetime
         # Strip and filter empty keys
         self.api_keys = [k.strip() for k in api_keys if k.strip()]
         self.current_index = 0
+        # Cooldown dict: key_preview -> ISO expiry timestamp
+        self._cooldowns: dict[str, str] = {}
+        self._load_cooldowns()
+        # Disabled keys set
+        self._disabled: set[str] = set()
+        self._load_disabled()
+
+    def _key_id(self, key: str) -> str:
+        """Short deterministic identifier for a key (first 12 chars)."""
+        return key[:12] if key else "unknown"
+
+    def _load_cooldowns(self) -> None:
+        """Load persisted cooldown state from disk."""
+        import json
+        import datetime
+        try:
+            if self._COOLDOWN_FILE.exists():
+                with open(self._COOLDOWN_FILE, "r") as f:
+                    raw = json.load(f)
+                now = datetime.datetime.now(datetime.timezone.utc)
+                # Only keep non-expired entries
+                self._cooldowns = {
+                    k: v for k, v in raw.items()
+                    if datetime.datetime.fromisoformat(v) > now
+                }
+                self._save_cooldowns()
+        except Exception as e:
+            logger.warning("Failed to load API key cooldowns: %s", e)
+            self._cooldowns = {}
+
+    def _save_cooldowns(self) -> None:
+        """Persist cooldown state to disk."""
+        import json
+        try:
+            with open(self._COOLDOWN_FILE, "w") as f:
+                json.dump(self._cooldowns, f, indent=2)
+        except Exception as e:
+            logger.warning("Failed to save API key cooldowns: %s", e)
+
+    def _load_disabled(self) -> None:
+        """Load persisted disabled state from disk."""
+        import json
+        try:
+            if self._DISABLED_FILE.exists():
+                with open(self._DISABLED_FILE, "r") as f:
+                    self._disabled = set(json.load(f))
+            else:
+                self._disabled = set()
+        except Exception as e:
+            logger.warning("Failed to load disabled API keys: %s", e)
+            self._disabled = set()
+
+    def _save_disabled(self) -> None:
+        """Persist disabled state to disk."""
+        import json
+        try:
+            with open(self._DISABLED_FILE, "w") as f:
+                json.dump(list(self._disabled), f, indent=2)
+        except Exception as e:
+            logger.warning("Failed to save disabled API keys: %s", e)
+
+    def is_disabled(self, key: str) -> bool:
+        """Check if a key is manually disabled."""
+        kid = self._key_id(key)
+        return kid in self._disabled
+
+    def toggle_disable(self, index: int) -> bool:
+        """Toggles the disabled state of a key by index. Returns the new disabled state."""
+        if 0 <= index < len(self.api_keys):
+            key = self.api_keys[index]
+            kid = self._key_id(key)
+            if kid in self._disabled:
+                self._disabled.remove(kid)
+                self._save_disabled()
+                return False
+            else:
+                self._disabled.add(kid)
+                self._save_disabled()
+                return True
+        raise ValueError("Invalid key index")
+
+    def mark_exhausted(self, key: str) -> None:
+        """Mark a key as exhausted for 24 hours."""
+        import datetime
+        expiry = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=self._COOLDOWN_HOURS)
+        kid = self._key_id(key)
+        self._cooldowns[kid] = expiry.isoformat()
+        self._save_cooldowns()
+        logger.warning("🔒 API Key %s... marked as EXHAUSTED until %s", kid[:8], expiry.strftime("%Y-%m-%d %H:%M UTC"))
+
+    def is_exhausted(self, key: str) -> bool:
+        """Check if a key is currently on cooldown."""
+        import datetime
+        kid = self._key_id(key)
+        expiry_str = self._cooldowns.get(kid)
+        if not expiry_str:
+            return False
+        expiry = datetime.datetime.fromisoformat(expiry_str)
+        if datetime.datetime.now(datetime.timezone.utc) >= expiry:
+            # Cooldown expired, remove it
+            del self._cooldowns[kid]
+            self._save_cooldowns()
+            return False
+        return True
 
     def get_key(self) -> str | None:
+        """Get the current active (non-exhausted and not disabled) key, or None if all exhausted/disabled."""
         if not self.api_keys:
             return None
-        return self.api_keys[self.current_index]
+        # Try to find a non-exhausted and non-disabled key starting from current_index
+        for _ in range(len(self.api_keys)):
+            key = self.api_keys[self.current_index]
+            if not self.is_disabled(key) and not self.is_exhausted(key):
+                return key
+            # Skip to next key
+            self.current_index = (self.current_index + 1) % len(self.api_keys)
+        return None  # All keys are exhausted or disabled
 
     def rotate(self) -> str | None:
+        """Move to the next available (non-exhausted and not disabled) API key."""
         if not self.api_keys:
             return None
-        # Move to next key index
+        # Move to next index first
         self.current_index = (self.current_index + 1) % len(self.api_keys)
-        logger.info("Rotated to Gemini API key index %d: %s...", self.current_index, self.get_key()[:10] if self.get_key() else "")
-        return self.get_key()
+        # Find next non-exhausted and non-disabled key
+        for _ in range(len(self.api_keys)):
+            key = self.api_keys[self.current_index]
+            if not self.is_disabled(key) and not self.is_exhausted(key):
+                logger.info("Rotated to Gemini API key index %d: %s...", self.current_index, key[:10] if key else "")
+                return key
+            self.current_index = (self.current_index + 1) % len(self.api_keys)
+        logger.warning("⚠️ All API keys are currently on cooldown or manually disabled!")
+        return None
 
     def has_keys(self) -> bool:
         return len(self.api_keys) > 0
 
+    def get_available_count(self) -> int:
+        """Returns the number of keys NOT currently on cooldown and NOT disabled."""
+        return sum(1 for k in self.api_keys if not self.is_disabled(k) and not self.is_exhausted(k))
 
-def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator) -> str:
+    def get_key_statuses(self) -> list[dict]:
+        """Returns status info for all keys (for the API key status panel)."""
+        import datetime
+        statuses = []
+        now = datetime.datetime.now(datetime.timezone.utc)
+        for i, key in enumerate(self.api_keys):
+            kid = self._key_id(key)
+            is_disabled = kid in self._disabled
+            expiry_str = self._cooldowns.get(kid)
+            if expiry_str:
+                expiry = datetime.datetime.fromisoformat(expiry_str)
+                if now >= expiry:
+                    status = "active"
+                    remaining = None
+                else:
+                    status = "exhausted"
+                    remaining = str(expiry - now).split(".")[0]  # e.g., "23:45:12"
+                    
+            else:
+                status = "active"
+                remaining = None
+            statuses.append({
+                "index": i,
+                "key_preview": key[:8] + "..." + key[-4:] if len(key) > 12 else key[:8] + "...",
+                "status": status,
+                "cooldown_remaining": remaining,
+                "disabled": is_disabled
+            })
+        return statuses
+
+    @staticmethod
+    def is_quota_error(error: Exception) -> bool:
+        """Detect if an error is a 429 / quota exhaustion error."""
+        err_str = str(error).lower()
+        return "429" in err_str or "quota" in err_str or "resource_exhausted" in err_str or "rate limit" in err_str
+
+
+def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator, model_name: str | None = None) -> str:
     """
     Run Gemini Vision OCR on a single PIL Image with key rotation on failure.
 
     Args:
         image: PIL Image to OCR.
         rotator: GeminiRotator instance containing the list of API keys.
+        model_name: Optional model name to override the default.
 
     Returns:
         Extracted text as a string.
@@ -123,18 +291,21 @@ def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator) -> s
     if not rotator.has_keys():
         raise ValueError("No Gemini API Keys configured. Please set them in your .env or sidebar.")
 
-    # Try each key multiple times (up to len(keys) * 2 total attempts)
-    max_retries = max(2, len(rotator.api_keys) * 2)
+    # Try each key multiple times (up to len(keys) * 3 total attempts)
+    max_retries = max(3, len(rotator.api_keys) * 3)
     last_error = None
 
     for attempt in range(max_retries):
         key = rotator.get_key()
+        if key is None:
+            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown or manually disabled. Please wait or add new keys.")
         try:
             # Configure the client
             genai.configure(api_key=key)
 
-            # Use gemini-3.5-flash as it is fast, highly accurate, and very cost-effective
-            model = genai.GenerativeModel('gemini-3.5-flash')
+            # Use the configured model name
+            model_to_use = model_name or config.GEMINI_MODEL
+            model = genai.GenerativeModel(model_to_use)
 
             prompt = (
                 "You are an expert OCR engine specializing in handwritten answer sheets. "
@@ -154,6 +325,10 @@ def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator) -> s
                 "Gemini API call failed on attempt %d/%d using key %s. Error: %s",
                 attempt + 1, max_retries, key_preview, str(e)
             )
+
+            # If it's a quota error, mark key as exhausted for 24 hours
+            if GeminiRotator.is_quota_error(e):
+                rotator.mark_exhausted(key)
 
             # Switch to the next key
             rotator.rotate()
@@ -224,11 +399,13 @@ def ocr_pdf_gemini_files_api(
     if not rotator.has_keys():
         raise ValueError("No Gemini API Keys configured. Please set them in your .env file.")
 
-    max_retries = max(2, len(rotator.api_keys) * 2)
+    max_retries = max(3, len(rotator.api_keys) * 3)
     last_error = None
 
     for attempt in range(max_retries):
         key = rotator.get_key()
+        if key is None:
+            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown or manually disabled. Please wait or add new keys.")
         key_preview = key[:8] + "..." if key else "None"
         log(f"🔄 Attempt {attempt + 1}/{max_retries}: Uploading '{Path(pdf_path).name}' using Gemini API Key index {rotator.current_index} ({key_preview})...")
         
@@ -276,7 +453,7 @@ def ocr_pdf_gemini_files_api(
             
             # 4. Generate content
             response = client.models.generate_content(
-                model="gemini-3.5-flash",
+                model=config.GEMINI_MODEL,
                 contents=[uploaded_file, prompt],
                 config=types.GenerateContentConfig(
                     system_instruction=system_instruction,
@@ -293,6 +470,11 @@ def ocr_pdf_gemini_files_api(
         except Exception as e:
             last_error = e
             log(f"⚠️ Error with API Key index {rotator.current_index}: {str(e)}")
+            
+            # If it's a quota error, mark key as exhausted for 24 hours
+            if GeminiRotator.is_quota_error(e):
+                rotator.mark_exhausted(key)
+                log(f"🔒 API Key index {rotator.current_index} marked as exhausted for 24 hours.")
             
             # Switch to next key
             rotator.rotate()
@@ -506,12 +688,12 @@ class SyllabusMappingResult(BaseModel):
     processed_documents: List[MappedQA]
     page_transcripts: List[PageTranscript]
 
-
 def map_questions_to_syllabus(
     full_text: str,
     subject: str,
     rotator: GeminiRotator,
     log_callback: Callable[[str], None] | None = None,
+    model_name: str | None = None,
 ) -> list[dict]:
     """
     Sends the full OCR text of the PDF along with the syllabus details to Gemini,
@@ -606,26 +788,65 @@ def map_questions_to_syllabus(
     {full_text}
     """
 
-    max_retries = max(2, len(rotator.api_keys) * 2)
+    max_retries = max(3, len(rotator.api_keys) * 3)
     last_error = None
 
     for attempt in range(max_retries):
         key = rotator.get_key()
+        if key is None:
+            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown or manually disabled. Please wait or add new keys.")
         key_preview = key[:8] + "..." if key else "None"
         log(f"🔄 Attempting syllabus mapping using API Key index {rotator.current_index} ({key_preview})...")
         
         try:
             client = genai.Client(api_key=key)
-            
+            # Define safety settings to block nothing for UPSC copy analysis
+            safety_settings = [
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_HARASSMENT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_HATE_SPEECH,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_CIVIC_INTEGRITY,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+            ]
+
             response = client.models.generate_content(
-                model="gemini-3.5-flash",
+                model=model_name or config.GEMINI_MODEL,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     response_schema=SyllabusMappingResult,
-                    temperature=0.0
+                    temperature=0.0,
+                    safety_settings=safety_settings
                 )
             )
+            
+            if response.text is None:
+                block_reason = "Gemini returned an empty or blocked response (response.text is None)"
+                if response.candidates:
+                    first_cand = response.candidates[0]
+                    if first_cand.finish_reason:
+                        block_reason = f"Gemini content generation blocked. Finish reason: {first_cand.finish_reason}"
+                        if hasattr(first_cand, "safety_ratings") and first_cand.safety_ratings:
+                            ratings_str = ", ".join([f"{r.category}: {r.probability}" for r in first_cand.safety_ratings])
+                            block_reason += f" (Safety ratings: {ratings_str})"
+                elif response.prompt_feedback:
+                    block_reason = f"Gemini prompt analysis blocked. Feedback: {response.prompt_feedback}"
+                raise ValueError(block_reason)
             
             # Response will be valid JSON matching SyllabusMappingResult
             result_dict = json.loads(response.text)
@@ -635,6 +856,15 @@ def map_questions_to_syllabus(
         except Exception as e:
             last_error = e
             log(f"⚠️ Syllabus mapping error with API Key index {rotator.current_index}: {str(e)}")
+            
+            err_str = str(e).lower()
+            if "safety" in err_str or "blocked" in err_str or "finish reason" in err_str:
+                log("🛑 Content/Prompt safety block detected. Aborting key rotation as this is content-specific.")
+                break
+
+            if GeminiRotator.is_quota_error(e):
+                rotator.mark_exhausted(key)
+                log(f"🔒 API Key index {rotator.current_index} marked as exhausted for 24 hours.")
             rotator.rotate()
             time.sleep(1.0)
             
@@ -706,6 +936,7 @@ def ocr_and_map_pdf_gemini(
     subject: str,
     rotator: GeminiRotator,
     log_callback: Callable[[str], None] | None = None,
+    model_name: str | None = None,
 ) -> tuple[list[dict], list[tuple[int, str]]]:
     """
     Uploads a PDF file using Google GenAI Files API, prompts Gemini to perform
@@ -740,6 +971,7 @@ def ocr_and_map_pdf_gemini(
        
     2. Question Extraction and Syllabus Mapping:
        - Extract all mains questions written by the candidate (or printed on the paper) and their corresponding handwritten answers.
+       - IMPORTANT: Some answer copies may NOT contain explicit questions at all — the candidate only wrote answers directly (e.g. starting with 'Ans 1:' or just writing the answer text under headings). In such cases, you MUST carefully read each answer and INFER or GENERATE a suitable UPSC Mains-style question that the answer is addressing. Use the syllabus context and the answer content to craft a realistic, exam-appropriate question (e.g., 'Discuss the role of...', 'Critically examine...', 'What are the challenges...'). The 'question' field must NEVER be left empty or blank.
        - Map each question-answer pair to the most relevant syllabus section and specific syllabus point from the official UPSC syllabus provided below.
        
     3. Multi-page Answer Splitting:
@@ -757,6 +989,7 @@ def ocr_and_map_pdf_gemini(
     {syllabus_str}
 
     Instructions for mapping:
+    - CRITICAL: If the answer copy does NOT contain any explicit questions (only answers are written), you MUST infer a relevant UPSC Mains-style question from the answer content. Analyze the topic, arguments, and structure of each answer to generate a realistic question. The 'question' field must NEVER be empty — always provide a meaningful, complete question string.
     - CRITICAL: If a question is present in the copy but does not have a corresponding handwritten answer (e.g., the candidate skipped it, left it blank, or did not write any response), you MUST skip it entirely. Do NOT extract it or include it in the output.
     - Choose the 'syllabus_section' and 'syllabus_point' strictly from the syllabus provided above. Do not invent sections or points.
     - Group QAs that belong to the same page, section, and point together under one 'processed_document' entry.
@@ -801,11 +1034,13 @@ def ocr_and_map_pdf_gemini(
       }}
     """
 
-    max_retries = max(2, len(rotator.api_keys) * 2)
+    max_retries = max(3, len(rotator.api_keys) * 3)
     last_error = None
 
     for attempt in range(max_retries):
         key = rotator.get_key()
+        if key is None:
+            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown. Please wait or add new keys.")
         key_preview = key[:8] + "..." if key else "None"
         log(f"🔄 Attempt {attempt + 1}/{max_retries}: Uploading and processing '{Path(pdf_path).name}' using Gemini API Key index {rotator.current_index} ({key_preview})...")
         
@@ -828,17 +1063,53 @@ def ocr_and_map_pdf_gemini(
             if uploaded_file.state.name == "FAILED":
                 raise ValueError(f"Gemini file processing failed: {uploaded_file.error.message}")
                 
-            log("🤖 Gemini is active. Generating combined transcription and syllabus mapping...")
-            
+            # Define safety settings to block nothing for UPSC copy analysis
+            safety_settings = [
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_HARASSMENT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_HATE_SPEECH,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_CIVIC_INTEGRITY,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+            ]
+
             response = client.models.generate_content(
-                model="gemini-3.5-flash",
+                model=model_name or config.GEMINI_MODEL,
                 contents=[uploaded_file, prompt],
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     response_schema=SyllabusMappingResult,
-                    temperature=0.0
+                    temperature=0.0,
+                    safety_settings=safety_settings
                 )
             )
+            
+            if response.text is None:
+                block_reason = "Gemini returned an empty or blocked response (response.text is None)"
+                if response.candidates:
+                    first_cand = response.candidates[0]
+                    if first_cand.finish_reason:
+                        block_reason = f"Gemini content generation blocked. Finish reason: {first_cand.finish_reason}"
+                        if hasattr(first_cand, "safety_ratings") and first_cand.safety_ratings:
+                            ratings_str = ", ".join([f"{r.category}: {r.probability}" for r in first_cand.safety_ratings])
+                            block_reason += f" (Safety ratings: {ratings_str})"
+                elif response.prompt_feedback:
+                    block_reason = f"Gemini prompt analysis blocked. Feedback: {response.prompt_feedback}"
+                raise ValueError(block_reason)
             
             result_dict = json.loads(response.text)
             
@@ -856,6 +1127,15 @@ def ocr_and_map_pdf_gemini(
         except Exception as e:
             last_error = e
             log(f"⚠️ Error with API Key index {rotator.current_index}: {str(e)}")
+            
+            err_str = str(e).lower()
+            if "safety" in err_str or "blocked" in err_str or "finish reason" in err_str:
+                log("🛑 Content/Prompt safety block detected. Aborting key rotation as this is content-specific.")
+                break
+
+            if GeminiRotator.is_quota_error(e):
+                rotator.mark_exhausted(key)
+                log(f"🔒 API Key index {rotator.current_index} marked as exhausted for 24 hours.")
             rotator.rotate()
             time.sleep(1.0)
             

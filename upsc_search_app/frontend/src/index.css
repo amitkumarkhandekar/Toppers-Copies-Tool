@@ -184,6 +184,7 @@ body {
 }
 
 .text-input, .select-input {
+  box-sizing: border-box;
   background: rgba(0, 0, 0, 0.4);
   border: 1px solid var(--glass-border);
   border-radius: 10px;
@@ -192,6 +193,11 @@ body {
   font-family: var(--sans);
   font-size: 0.95rem;
   transition: all 0.2s;
+}
+
+.select-input option {
+  background-color: #11121b;
+  color: #ffffff;
 }
 
 .text-input:focus, .select-input:focus {

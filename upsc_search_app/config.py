@@ -52,6 +52,9 @@ GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
 _keys_raw = os.getenv("GEMINI_API_KEYS", "")
 GEMINI_API_KEYS: list[str] = [k.strip() for k in _keys_raw.split(",") if k.strip()]
 
+# Gemini model selection (defaults to gemini-2.5-flash for stability and high availability)
+GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+
 # ---------------------------------------------------------------------------
 # Auto-configure pytesseract on import
 # ---------------------------------------------------------------------------

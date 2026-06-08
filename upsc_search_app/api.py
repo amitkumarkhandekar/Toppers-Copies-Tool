@@ -44,7 +44,7 @@ class ProcessRequest(BaseModel):
 
 
 @app.get("/api/process-stream")
-def process_stream(file_path: str, subject: str, candidate_name: str, candidate_rank: str, candidate_year: str):
+def process_stream(file_path: str, subject: str, candidate_name: str, candidate_rank: str, candidate_year: str, model_name: str = None):
     """
     Asynchronously runs the OCR extraction and syllabus mapping pipeline for a single file.
     Streams execution logs back to the client in real-time via Server-Sent Events (SSE).
@@ -71,6 +71,8 @@ def process_stream(file_path: str, subject: str, candidate_name: str, candidate_
                 log_cb(f"👤 Candidate Name: {candidate_name}")
                 log_cb(f"🏅 Candidate Rank: {candidate_rank}")
                 log_cb(f"📅 Topper Year: {candidate_year}")
+                if model_name:
+                    log_cb(f"🤖 Model Override: {model_name}")
 
                 # 1. Setup API rotator
                 rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
@@ -83,7 +85,8 @@ def process_stream(file_path: str, subject: str, candidate_name: str, candidate_
                     pdf_path=clean_path,
                     subject=subject,
                     rotator=rotator,
-                    log_callback=log_cb
+                    log_callback=log_cb,
+                    model_name=model_name
                 )
 
                 if not raw_pages:
@@ -91,7 +94,7 @@ def process_stream(file_path: str, subject: str, candidate_name: str, candidate_
 
                 # 3. Save JSON Schema file
                 log_cb("💾 Serializing syllabus-mapped JSON file...")
-                today_str = datetime.date.today().isoformat()
+                today_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
                 json_path = ocr_engine.save_processed_json(
                     candidate_name=candidate_name,
                     candidate_rank=candidate_rank,
@@ -158,7 +161,7 @@ def get_documents():
     try:
         docs = conn.execute(
             """
-            SELECT id, file_name, full_path, total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
+            SELECT id, file_name, full_path, total_pages, pdf_total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
             FROM documents
             ORDER BY indexed_at DESC
             """
@@ -208,6 +211,219 @@ def delete_document(doc_id: int):
         raise HTTPException(status_code=500, detail=str(e))
 
 
+class BatchDeleteRequest(BaseModel):
+    doc_ids: list[int]
+
+
+@app.post("/api/documents/batch-delete")
+def batch_delete_documents(req: BatchDeleteRequest):
+    """
+    Deletes multiple documents from the SQLite database and their associated JSON files.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        if not req.doc_ids:
+            return {"status": "success", "message": "No documents selected."}
+            
+        placeholders = ",".join("?" for _ in req.doc_ids)
+        rows = conn.execute(
+            f"SELECT full_path FROM documents WHERE id IN ({placeholders})",
+            req.doc_ids
+        ).fetchall()
+        conn.close()
+        
+        for row in rows:
+            indexer.delete_document_index(row[0])
+            
+        return {"status": "success", "message": f"Successfully deleted {len(rows)} documents."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+class EnableKeyRequest(BaseModel):
+    index: int
+
+
+@app.post("/api/key-status/enable")
+def enable_key(req: EnableKeyRequest):
+    """
+    Manually clears the cooldown and disabled status for a specific Gemini API key.
+    """
+    rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
+    if 0 <= req.index < len(rotator.api_keys):
+        key = rotator.api_keys[req.index]
+        kid = rotator._key_id(key)
+        
+        cooldown_cleared = False
+        if kid in rotator._cooldowns:
+            del rotator._cooldowns[kid]
+            rotator._save_cooldowns()
+            cooldown_cleared = True
+            
+        disabled_cleared = False
+        if kid in rotator._disabled:
+            rotator._disabled.remove(kid)
+            rotator._save_disabled()
+            disabled_cleared = True
+            
+        if cooldown_cleared or disabled_cleared:
+            return {"status": "success", "message": f"Successfully re-enabled Key #{req.index + 1}."}
+        return {"status": "success", "message": f"Key #{req.index + 1} is already active."}
+    raise HTTPException(status_code=400, detail="Invalid key index.")
+
+
+class ToggleDisableKeyRequest(BaseModel):
+    index: int
+
+
+@app.post("/api/key-status/toggle-disable")
+def toggle_disable_key(req: ToggleDisableKeyRequest):
+    """
+    Manually toggles the disabled state of a specific Gemini API key.
+    """
+    rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
+    if 0 <= req.index < len(rotator.api_keys):
+        try:
+            new_state = rotator.toggle_disable(req.index)
+            state_str = "disabled" if new_state else "enabled"
+            return {"status": "success", "message": f"Successfully {state_str} Key #{req.index + 1}."}
+        except Exception as e:
+            raise HTTPException(status_code=500, detail=str(e))
+    raise HTTPException(status_code=400, detail="Invalid key index.")
+
+
+@app.get("/api/toppers")
+def get_toppers():
+    """
+    Returns a list of all unique candidates/toppers.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        return []
+    
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute(
+            """
+            SELECT DISTINCT candidate_name, candidate_rank, candidate_year
+            FROM documents
+            WHERE candidate_name IS NOT NULL AND candidate_name != ''
+            ORDER BY candidate_name
+            """
+        ).fetchall()
+        return [dict(r) for r in rows]
+    finally:
+        conn.close()
+
+
+@app.get("/api/topper-details")
+def get_topper_details(name: str):
+    """
+    Returns all indexed papers and Q&A mappings for a specific candidate name.
+    Unique questions are merged across pages with combined page lists.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        return []
+    
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        docs = conn.execute(
+            """
+            SELECT id, file_name, full_path, total_pages, pdf_total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
+            FROM documents
+            WHERE candidate_name LIKE ?
+            ORDER BY subject, indexed_at DESC
+            """,
+            (f"%{name}%",)
+        ).fetchall()
+        
+        result = []
+        for d in docs:
+            doc_id = d["id"]
+            mappings = conn.execute(
+                """
+                SELECT page_number, syllabus_section, syllabus_point, question, answer, data_definitions, case_studies, mnemonics
+                FROM qa_mappings
+                WHERE document_id = ?
+                ORDER BY page_number
+                """,
+                (doc_id,)
+            ).fetchall()
+            
+            # Group mappings by normalized question
+            q_groups = {}
+            for m in mappings:
+                q_raw = m["question"]
+                q_lookup = make_question_lookup_key(q_raw)
+                if q_lookup not in q_groups:
+                    q_display = normalize_question(q_raw)
+                    q_groups[q_lookup] = {
+                        "question": q_display,
+                        "syllabus_section": m["syllabus_section"],
+                        "syllabus_point": m["syllabus_point"],
+                        "pages": []
+                    }
+                q_groups[q_lookup]["pages"].append(dict(m))
+            
+            merged_mappings = []
+            for q_norm, qg in q_groups.items():
+                pages_list = qg["pages"]
+                pages_list.sort(key=lambda x: x["page_number"])
+                
+                merged_answers = []
+                page_numbers = []
+                data_defs = []
+                cases = []
+                mnems = []
+                
+                for p in pages_list:
+                    page_numbers.append(str(p["page_number"]))
+                    if len(pages_list) > 1:
+                        merged_answers.append(f"### Page {p['page_number']}\n{p['answer']}")
+                    else:
+                        merged_answers.append(p["answer"])
+                        
+                    if p.get("data_definitions"):
+                        data_defs.append(p["data_definitions"])
+                    if p.get("case_studies"):
+                        cases.append(p["case_studies"])
+                    if p.get("mnemonics"):
+                        mnems.append(p["mnemonics"])
+                
+                combined_answer = "\n\n".join(merged_answers)
+                combined_pages = ", ".join(page_numbers)
+                combined_data_defs = "; ".join(data_defs) if data_defs else ""
+                combined_cases = "; ".join(cases) if cases else ""
+                combined_mnems = "; ".join(mnems) if mnems else ""
+                
+                merged_mappings.append({
+                    "question": qg["question"],
+                    "syllabus_section": qg["syllabus_section"],
+                    "syllabus_point": qg["syllabus_point"],
+                    "answer": combined_answer,
+                    "page_number": combined_pages,
+                    "first_page_number": pages_list[0]["page_number"],
+                    "data_definitions": combined_data_defs,
+                    "case_studies": combined_cases,
+                    "mnemonics": combined_mnems
+                })
+            
+            doc_dict = dict(d)
+            doc_dict["qa_mappings"] = merged_mappings
+            result.append(doc_dict)
+            
+        return result
+    finally:
+        conn.close()
+
+
 @app.get("/api/syllabus-subjects")
 def get_syllabus_subjects():
     """
@@ -221,10 +437,25 @@ def normalize_question(q: str) -> str:
     import re
     if not q:
         return ""
-    # Remove trailing "(Contd.)", "(Contd)", "(contd.)", "(contd)", "(Continued)", "(continued)", "(Cont)", "(cont)"
+    # Strip (Contd.) suffixes at the end
     cleaned = re.sub(r'\s*\(\s*[Cc]ont(?:d|inued)?\.?\s*\)\s*$', '', q)
-    # Also strip trailing dots or spaces
-    cleaned = cleaned.strip().rstrip('.').strip()
+    # Strip marks/words specs at the end case-insensitively
+    cleaned = re.sub(r'\s*\(\s*\d+(?:\.\d+)?\s*(?:marks?|words?|m|w|min)[^)]*\)\s*$', '', cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r'\s*\[\s*\d+(?:\.\d+)?\s*(?:marks?|words?|m|w|min)[^]]*\]\s*$', '', cleaned, flags=re.IGNORECASE)
+    # Strip trailing punctuation and spaces
+    cleaned = cleaned.strip().rstrip('.,?!;:').strip()
+    return cleaned
+
+
+def make_question_lookup_key(q: str) -> str:
+    import re
+    if not q:
+        return ""
+    cleaned = normalize_question(q)
+    # Strip leading Q numbers/markers like Q1., Q.1), 1., Q), etc.
+    cleaned = re.sub(r'^(?:[Qq]\s*\.?\s*\d*[\s\.)-]*|\d+[\s\.)-]*)\s*', '', cleaned)
+    # Keep only alphanumeric characters and convert to lowercase
+    cleaned = re.sub(r'[^a-zA-Z0-9]', '', cleaned).lower()
     return cleaned
 
 
@@ -306,10 +537,12 @@ def get_pyq_dashboard(subject: str = "GS 1"):
                 # Group by question text (fuzzy: normalize question)
                 question_groups = {}
                 for qa in qa_rows:
-                    q_key = normalize_question(qa["question"])
-                    if q_key not in question_groups:
-                        question_groups[q_key] = {
-                            "question": q_key, # Use normalized question text for the header
+                    q_raw = qa["question"]
+                    q_lookup = make_question_lookup_key(q_raw)
+                    if q_lookup not in question_groups:
+                        q_display = normalize_question(q_raw)
+                        question_groups[q_lookup] = {
+                            "question": q_display,
                             "page_number": str(qa["page_number"]),
                             "data_definitions": qa.get("data_definitions", ""),
                             "case_studies": qa.get("case_studies", ""),
@@ -318,9 +551,9 @@ def get_pyq_dashboard(subject: str = "GS 1"):
                         }
                     
                     doc_id = qa["document_id"]
-                    if doc_id not in question_groups[q_key]["topper_answers_raw"]:
-                        question_groups[q_key]["topper_answers_raw"][doc_id] = []
-                    question_groups[q_key]["topper_answers_raw"][doc_id].append(qa)
+                    if doc_id not in question_groups[q_lookup]["topper_answers_raw"]:
+                        question_groups[q_lookup]["topper_answers_raw"][doc_id] = []
+                    question_groups[q_lookup]["topper_answers_raw"][doc_id].append(qa)
 
                 # Process the raw answers to build merged topper answers
                 for q_key, qg in question_groups.items():
@@ -490,7 +723,7 @@ def get_document_details(doc_id: int):
     try:
         doc = conn.execute(
             """
-            SELECT id, file_name, full_path, total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
+            SELECT id, file_name, full_path, total_pages, pdf_total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
             FROM documents
             WHERE id = ?
             """,
@@ -524,6 +757,286 @@ def get_page_qa(doc_id: int, page_number: int):
             (doc_id, page_number)
         ).fetchall()
         return [dict(r) for r in rows]
+    finally:
+        conn.close()
+
+
+@app.get("/api/batch-scan")
+def batch_scan(root_path: str):
+    """
+    Scans the folder structure Root > Subject > Year > PDFs and returns metadata for discovered files.
+    """
+    import batch_processor
+    from dataclasses import asdict
+    clean_path = root_path.strip().strip('"').strip("'")
+    if not os.path.exists(clean_path):
+        raise HTTPException(status_code=404, detail=f"Root path '{clean_path}' does not exist.")
+    
+    try:
+        copies = batch_processor.scan_folder(clean_path)
+        return [asdict(c) for c in copies]
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@app.get("/api/batch-process-stream")
+def batch_process_stream(root_path: str, model_name: str = None):
+    """
+    Streams execution logs and progress updates for batch processing via SSE.
+    """
+    import batch_processor
+    clean_path = root_path.strip().strip('"').strip("'")
+    if not os.path.exists(clean_path):
+        def err_gen():
+            yield f"data: ❌ Error: Folder not found at path '{clean_path}'\n\n"
+            yield "data: [DONE]\n\n"
+        return StreamingResponse(err_gen(), media_type="text/event-stream")
+
+    def log_generator():
+        log_queue = queue.Queue()
+
+        def log_cb(msg: str):
+            log_queue.put(msg)
+
+        def run_pipeline():
+            try:
+                batch_processor.reset_cancel()
+                if model_name:
+                    log_cb(f"🤖 Model Override for Batch: {model_name}")
+                batch_processor.run_batch_processing(clean_path, log_callback=log_cb, model_name=model_name)
+            except Exception as e:
+                log_cb(f"❌ Error during batch processing: {str(e)}")
+            finally:
+                log_queue.put(None)
+
+        # Start thread
+        thread = threading.Thread(target=run_pipeline)
+        thread.start()
+
+        while True:
+            item = log_queue.get()
+            if item is None:
+                yield "data: [DONE]\n\n"
+                break
+            yield f"data: {item}\n\n"
+
+    return StreamingResponse(log_generator(), media_type="text/event-stream")
+
+
+@app.post("/api/batch-process/cancel")
+def cancel_batch_process():
+    """
+    Triggers batch processing cancellation.
+    """
+    import batch_processor
+    batch_processor.request_cancel()
+    return {"status": "success", "message": "Batch cancellation requested."}
+
+
+@app.get("/api/key-status")
+def key_status():
+    """
+    Returns the cooldown status and remaining time for all configured Gemini API keys.
+    """
+    rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
+    statuses = rotator.get_key_statuses()
+    return {
+        "keys": statuses,
+        "total_keys": len(rotator.api_keys),
+        "available_keys": rotator.get_available_count()
+    }
+
+
+@app.get("/api/gemini-models")
+def get_gemini_models():
+    """
+    Returns the list of available Gemini models that support generateContent.
+    Iterates through all configured keys to find an active key.
+    """
+    from google import genai
+    import config
+    
+    keys = config.GEMINI_API_KEYS
+    if not keys and config.GEMINI_API_KEY:
+        keys = [config.GEMINI_API_KEY]
+        
+    if not keys:
+        # Fallback list if no API keys are configured at all
+        return [
+            {"name": "gemini-2.5-flash", "display_name": "Gemini 2.5 Flash"},
+            {"name": "gemini-2.5-pro", "display_name": "Gemini 2.5 Pro"},
+            {"name": "gemini-2.0-flash", "display_name": "Gemini 2.0 Flash"},
+            {"name": "gemini-3.5-flash", "display_name": "Gemini 3.5 Flash (Preview)"},
+            {"name": "gemini-1.5-flash", "display_name": "Gemini 1.5 Flash"},
+            {"name": "gemini-1.5-pro", "display_name": "Gemini 1.5 Pro"}
+        ]
+        
+    last_err = None
+    for key in keys:
+        if not key or not key.strip():
+            continue
+        try:
+            client = genai.Client(api_key=key.strip())
+            models = client.models.list()
+            
+            result = []
+            for m in models:
+                actions = getattr(m, 'supported_actions', []) or []
+                if 'generateContent' in actions:
+                    name = m.name or ""
+                    # Strip models/ prefix if present
+                    if name.startswith("models/"):
+                        name = name[len("models/"):]
+                    
+                    # Exclude embedding and tuned models to keep the list clean
+                    if "embed" in name or "tuned" in name:
+                        continue
+                        
+                    result.append({
+                        "name": name,
+                        "display_name": m.display_name or name
+                    })
+                    
+            # Sort alphabetically by display_name
+            result.sort(key=lambda x: x["display_name"].lower())
+            return result
+        except Exception as e:
+            logger.warning("Failed to list Gemini models using key %s...: %s", key[:8] if key else "None", e)
+            last_err = e
+            
+    logger.error("Failed to list Gemini models across all keys. Last error: %s", last_err)
+    # Fallback list if all API calls fail
+    return [
+        {"name": "gemini-2.5-flash", "display_name": "Gemini 2.5 Flash"},
+        {"name": "gemini-2.5-pro", "display_name": "Gemini 2.5 Pro"},
+        {"name": "gemini-2.0-flash", "display_name": "Gemini 2.0 Flash"},
+        {"name": "gemini-3.5-flash", "display_name": "Gemini 3.5 Flash (Preview)"},
+        {"name": "gemini-1.5-flash", "display_name": "Gemini 1.5 Flash"},
+        {"name": "gemini-1.5-pro", "display_name": "Gemini 1.5 Pro"}
+    ]
+
+
+class EvaluateStructureRequest(BaseModel):
+    document_id: int
+    question: str
+
+
+@app.post("/api/evaluate-structure")
+def evaluate_structure(req: EvaluateStructureRequest):
+    """
+    Combines all page answers for a given question in a document,
+    gathers fodder material, and prompts Gemini to restructure the answer
+    according to the 10-marker, 15-marker, and evaluator framework.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        raise HTTPException(status_code=404, detail="Database not found.")
+        
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        # Fetch all qa_mappings for this document
+        rows = conn.execute(
+            """
+            SELECT page_number, question, answer, data_definitions, case_studies, mnemonics
+            FROM qa_mappings
+            WHERE document_id = ?
+            ORDER BY page_number
+            """,
+            (req.document_id,)
+        ).fetchall()
+        
+        target_q_lookup = make_question_lookup_key(req.question)
+        matching_rows = []
+        for r in rows:
+            if make_question_lookup_key(r["question"]) == target_q_lookup:
+                matching_rows.append(r)
+                
+        if not matching_rows:
+            raise HTTPException(status_code=404, detail="Question not found in this document.")
+            
+        # Combine pages, answers, and fodder
+        merged_answers = []
+        data_defs = []
+        cases = []
+        mnems = []
+        
+        for p in matching_rows:
+            if len(matching_rows) > 1:
+                merged_answers.append(f"### Page {p['page_number']}\n{p['answer']}")
+            else:
+                merged_answers.append(p["answer"])
+                
+            if p["data_definitions"]:
+                data_defs.append(p["data_definitions"])
+            if p["case_studies"]:
+                cases.append(p["case_studies"])
+            if p["mnemonics"]:
+                mnems.append(p["mnemonics"])
+                
+        combined_answer = "\n\n".join(merged_answers)
+        combined_data_defs = "; ".join(data_defs) if data_defs else "None"
+        combined_cases = "; ".join(cases) if cases else "None"
+        combined_mnems = "; ".join(mnems) if mnems else "None"
+        
+        combined_fodder = f"Data/Definitions: {combined_data_defs}\nCase Studies/Examples: {combined_cases}\nMemory Mnemonics: {combined_mnems}"
+        
+        # Prepare Prompt
+        prompt = f"""You are an expert UPSC Civil Services Mains evaluator and mentor. I will provide you with a Question. 
+
+Your task is to analyze the question, break it down into logical parts, and provide a clear structural strategy and key answer points under UPSC standards.
+
+Under the "Answer Blueprint" section, for the "Content" sub-sections, write the **ACTUAL key points, arguments, facts, figures, acts, and concepts** of the answer.
+
+Format your response strictly using the following structure:
+
+# QUESTION BREAKDOWN & STRUCTURAL STRATEGY
+- **Demand Analysis**: Delineate the question's core demand and list the exact parts it must be broken into for answering.
+- **Answer Blueprint**: For each section (Introduction, Body parts, and Conclusion), outline the structural strategy and write the **ACTUAL detailed key points/content** of the answer.
+
+You MUST use the following custom color tags along with standard markdown bolding (`**term**`) to highlight key terms, acts, figures, dates, and names:
+- Use `<accent>...</accent>` for: Important terms, key acts, names of institutions, and dates (e.g., `<accent>Sati Regulation XVII of 1829</accent>`, `<accent>Dayanand Anglo-Vedic (DAV) schools</accent>`).
+- Use `<warning>...</warning>` for: Key personalities, organizations, or concepts (e.g., `<warning>Raja Ram Mohan Roy</warning>`, `<warning>Arya Samaj</warning>`).
+- Use `<success>...</success>` for: Core impacts, outcomes, or case studies (e.g., `<success>abolition of Sati</success>`, `<success>Vedic-centric reformist approach</success>`).
+- Use `<primary>...</primary>` for: Critical quotes, constitutional provisions, or preamble links (e.g., `<primary>Dignity of the Individual</primary>`).
+
+Here is the data to analyze:
+
+### QUESTION:
+{req.question}
+"""
+        
+        # Call Gemini with rotator
+        import google.generativeai as genai
+        rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
+        if not rotator.has_keys():
+            raise HTTPException(status_code=400, detail="No Gemini API Keys configured. Please set them in your `.env` file.")
+            
+        max_retries = max(3, len(rotator.api_keys) * 3)
+        last_error = None
+        
+        for attempt in range(max_retries):
+            key = rotator.get_key()
+            if key is None:
+                raise HTTPException(status_code=503, detail="🔒 All Gemini API Keys are currently on cooldown or disabled. Please wait or add new keys.")
+            try:
+                genai.configure(api_key=key)
+                model_to_use = config.GEMINI_MODEL or "gemini-2.5-flash"
+                model = genai.GenerativeModel(model_to_use)
+                response = model.generate_content(prompt)
+                if response and response.text:
+                    return {"result": response.text.strip()}
+                raise ValueError("Received empty response from Gemini API.")
+            except Exception as e:
+                last_error = e
+                # Check for quota error
+                if ocr_engine.GeminiRotator.is_quota_error(e):
+                    rotator.mark_exhausted(key)
+                else:
+                    rotator.rotate()
+                    
+        raise HTTPException(status_code=500, detail=f"Gemini API call failed: {str(last_error)}")
     finally:
         conn.close()
 

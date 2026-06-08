@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import logging
 import os
+import re
 import sqlite3
 from pathlib import Path
 from typing import Callable
@@ -39,11 +40,13 @@ CREATE TABLE IF NOT EXISTS documents (
     file_name       TEXT    NOT NULL,        -- PDF filename
     full_path       TEXT    NOT NULL UNIQUE, -- absolute path (for opening the file)
     total_pages     INTEGER,
+    pdf_total_pages INTEGER,
     ocr_engine      TEXT    DEFAULT 'gemini', -- 'tesseract' or 'gemini'
     candidate_name  TEXT,
     candidate_rank  TEXT,
     candidate_year  TEXT,            -- candidate's rank year
     subject         TEXT,
+    copy_uid        TEXT,             -- unique identifier derived from filename
     extracted_date  TEXT,
     indexed_at      TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
@@ -179,11 +182,121 @@ def init_db(db_path: str | None = None) -> None:
         if "candidate_year" not in columns:
             conn.execute("ALTER TABLE documents ADD COLUMN candidate_year TEXT")
             logger.info("Database migration: Added 'candidate_year' column to 'documents' table.")
+        if "copy_uid" not in columns:
+            conn.execute("ALTER TABLE documents ADD COLUMN copy_uid TEXT")
+            logger.info("Database migration: Added 'copy_uid' column to 'documents' table.")
+            
+        if "pdf_total_pages" not in columns:
+            conn.execute("ALTER TABLE documents ADD COLUMN pdf_total_pages INTEGER")
+            logger.info("Database migration: Added 'pdf_total_pages' column to 'documents' table.")
+            
+        # Backfill pdf_total_pages for any existing records where it is NULL
+        import os
+        rows_to_migrate = conn.execute("SELECT id, full_path, total_pages FROM documents WHERE pdf_total_pages IS NULL").fetchall()
+        if rows_to_migrate:
+            logger.info("Database migration: Backfilling 'pdf_total_pages' for %d existing documents...", len(rows_to_migrate))
+            import pdf2image
+            for r in rows_to_migrate:
+                doc_id = r["id"]
+                full_path = r["full_path"]
+                db_pages = r["total_pages"] or 0
+                actual_pages = db_pages
+                if full_path and os.path.exists(full_path):
+                    try:
+                        info = pdf2image.pdfinfo_from_path(full_path, poppler_path=config.POPPLER_PATH)
+                        actual_pages = int(info["Pages"])
+                    except Exception as e:
+                        logger.error("Failed to read actual pages for doc %d: %s", doc_id, e)
+                conn.execute("UPDATE documents SET pdf_total_pages = ? WHERE id = ?", (actual_pages, doc_id))
+            conn.commit()
+            logger.info("Database migration: Completed backfilling 'pdf_total_pages'.")
             
         conn.commit()
         logger.info("Database schema ready.")
     finally:
         conn.close()
+
+
+# ---------------------------------------------------------------------------
+# Copy UID Generation & Lookup
+# ---------------------------------------------------------------------------
+
+def generate_copy_uid(filename_stem: str) -> str:
+    """
+    Generate a unique identifier from a PDF filename stem by stripping
+    all non-alphanumeric characters.
+    
+    Example: 'Vishakha_Yadav_Rank_9 _GS1_21892' -> 'VishakhaYadavRank9GS121892'
+    """
+    return re.sub(r'[^a-zA-Z0-9]', '', filename_stem)
+
+
+def is_copy_indexed(copy_uid: str, db_path: str | None = None) -> bool:
+    """
+    Check if a document with this copy_uid already exists in the database.
+    """
+    db_path = db_path or config.DB_PATH
+    if not Path(db_path).exists():
+        return False
+    conn = _get_connection(db_path)
+    try:
+        row = conn.execute("SELECT 1 FROM documents WHERE copy_uid = ?", (copy_uid,)).fetchone()
+        return row is not None
+    finally:
+        conn.close()
+
+
+def check_and_verify_copy_indexed(copy_uid: str, pdf_path: str, db_path: str | None = None) -> bool:
+    """
+    Checks if a document with this copy_uid exists in the database, and verifies
+    if its recorded total_pages matches the actual PDF page count.
+    
+    If it is incomplete (partially processed), deletes the database record
+    so that it can be re-indexed.
+    """
+    db_path = db_path or config.DB_PATH
+    if not Path(db_path).exists():
+        return False
+    
+    # 1. Get database page count
+    conn = _get_connection(db_path)
+    db_pages = None
+    full_path = None
+    try:
+        row = conn.execute(
+            "SELECT id, total_pages, full_path FROM documents WHERE copy_uid = ?", 
+            (copy_uid,)
+        ).fetchone()
+        if row:
+            db_pages = row["total_pages"]
+            full_path = row["full_path"]
+    finally:
+        conn.close()
+        
+    if db_pages is None:
+        return False
+        
+    # 2. Get actual PDF page count
+    try:
+        import pdf2image
+        info = pdf2image.pdfinfo_from_path(pdf_path, poppler_path=config.POPPLER_PATH)
+        actual_pages = int(info["Pages"])
+    except Exception as e:
+        logger.error("Failed to read actual page count for PDF '%s': %s", pdf_path, e)
+        # If we cannot read the PDF, default to database status to avoid infinite processing loops
+        return True
+        
+    # 3. Compare counts
+    if db_pages != actual_pages:
+        logger.warning(
+            "⚠️ Mismatch detected for copy UID '%s': DB has %s pages, PDF has %s pages. Partially processed copy! Deleting old index to trigger re-indexing...",
+            copy_uid, db_pages, actual_pages
+        )
+        # Delete the incomplete database index so it gets fully re-indexed
+        delete_document_index(full_path or pdf_path, db_path=db_path)
+        return False
+        
+    return True
 
 
 # ---------------------------------------------------------------------------
@@ -500,6 +613,7 @@ def index_syllabus_mapped_document(
     extracted_date: str,
     processed_documents: list[dict],
     raw_pages: list[tuple[int, str]],
+    copy_uid: str = "",
     db_path: str | None = None,
 ) -> bool:
     """
@@ -511,18 +625,31 @@ def index_syllabus_mapped_document(
     file_name = pdf_abs.name
     full_path = str(pdf_abs)
     
+    # Generate copy_uid if not provided
+    if not copy_uid:
+        copy_uid = generate_copy_uid(pdf_abs.stem)
+    
     conn = _get_connection(db_path)
     try:
-        # Delete existing entries for this path (force overwrite)
-        conn.execute("DELETE FROM documents WHERE full_path = ?", (full_path,))
+        # Delete existing entries for this path or UID (force overwrite)
+        conn.execute("DELETE FROM documents WHERE full_path = ? OR copy_uid = ?", (full_path, copy_uid))
         
+        # Calculate actual PDF page count
+        pdf_total_pages = len(raw_pages)
+        try:
+            import pdf2image
+            info = pdf2image.pdfinfo_from_path(full_path, poppler_path=config.POPPLER_PATH)
+            pdf_total_pages = int(info["Pages"])
+        except Exception as e:
+            logger.error("Failed to read actual page count for PDF '%s': %s", full_path, e)
+
         # 1. Insert into documents table
         cursor = conn.execute(
             """
-            INSERT INTO documents (folder_path, file_name, full_path, total_pages, ocr_engine, candidate_name, candidate_rank, candidate_year, subject, extracted_date)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            INSERT INTO documents (folder_path, file_name, full_path, total_pages, pdf_total_pages, ocr_engine, candidate_name, candidate_rank, candidate_year, subject, copy_uid, extracted_date)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
-            ("", file_name, full_path, len(raw_pages), "gemini", candidate_name, candidate_rank, candidate_year, subject, extracted_date),
+            ("", file_name, full_path, len(raw_pages), pdf_total_pages, "gemini", candidate_name, candidate_rank, candidate_year, subject, copy_uid, extracted_date),
         )
         doc_id = cursor.lastrowid
         
