@@ -2088,13 +2088,7 @@ function DatabasePortal() {
         >
           📚 Indexed Topper Copies ({documents.length})
         </button>
-        <button 
-          className={`viewer-tab-btn ${dbTab === 'progress' ? 'active' : ''}`}
-          onClick={() => setDbTab('progress')}
-          style={{ fontSize: '0.96rem', paddingBottom: '0.5rem', cursor: 'pointer' }}
-        >
-          📈 Study Progress Records ({progressRecords.length})
-        </button>
+
         <button 
           className={`viewer-tab-btn ${dbTab === 'questions' ? 'active' : ''}`}
           onClick={() => setDbTab('questions')}
@@ -2215,85 +2209,6 @@ function DatabasePortal() {
                           </tr>
                         )}
                       </React.Fragment>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-          </>
-        )
-      ) : dbTab === 'progress' ? (
-        /* User Progress Tab Content */
-        isProgressLoading ? (
-          <div style={{ display: 'flex', justifyContent: 'center', padding: '4rem' }}>
-            <Loader size={36} className="animate-spin" color="var(--primary)" />
-          </div>
-        ) : (
-          <>
-            {/* Progress Filters Bar */}
-            <div className="filter-bar" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap', background: 'rgba(255, 255, 255, 0.02)', padding: '1rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
-              <div className="input-group" style={{ flex: '1 1 200px', marginBottom: 0 }}>
-                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Username</label>
-                <input type="text" className="text-input" placeholder="Filter by username..." value={filterProgressUser} onChange={(e) => setFilterProgressUser(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }} />
-              </div>
-              <div className="input-group" style={{ flex: '1 1 180px', marginBottom: 0 }}>
-                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Subject</label>
-                <select className="select-input" value={filterProgressSubject} onChange={(e) => setFilterProgressSubject(e.target.value)} style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem', background: 'rgba(0, 0, 0, 0.4)' }}>
-                  <option value="All">All Subjects</option>
-                  <option value="GS 1">GS 1</option>
-                  <option value="GS 2">GS 2</option>
-                  <option value="GS 3">GS 3</option>
-                  <option value="GS 4">GS 4</option>
-                  <option value="Essay">Essay</option>
-                  <option value="Anthropology Paper 1">Anthropology Paper 1</option>
-                  <option value="Anthropology Paper 2">Anthropology Paper 2</option>
-                </select>
-              </div>
-              {(filterProgressUser || filterProgressSubject !== 'All') && (
-                <div style={{ display: 'flex', alignItems: 'flex-end' }}>
-                  <button className="viewer-btn" onClick={() => { setFilterProgressUser(''); setFilterProgressSubject('All'); }} style={{ padding: '0.55rem 1rem', fontSize: '0.85rem', height: '36px', borderRadius: '10px' }}>Reset</button>
-                </div>
-              )}
-            </div>
-
-            {progressRecords.length === 0 ? (
-              <div className="empty-view" style={{ padding: '3rem 1rem' }}>
-                <div className="empty-icon">📈</div>
-                <div className="empty-title">No Progress Logs Found</div>
-                <p>No study progress logs match your filters. Mark questions as read or log progress manually.</p>
-              </div>
-            ) : (
-              <div className="db-table-wrapper">
-                <table className="db-table">
-                  <thead>
-                    <tr>
-                      <th>ID</th>
-                      <th>User</th>
-                      <th>Subject</th>
-                      <th>Question Mapped</th>
-                      <th>Source Topper</th>
-                      <th>Date Completed</th>
-                      <th>Timestamp</th>
-                      <th style={{ textAlign: 'right' }}>Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {progressRecords.map((rec) => (
-                      <tr key={rec.id}>
-                        <td><code>#{rec.id}</code></td>
-                        <td><b>👤 {rec.username}</b></td>
-                        <td><span className="subject-badge" style={{ border: '1px solid var(--glass-border)' }}>{rec.subject}</span></td>
-                        <td style={{ maxWidth: '320px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={rec.question_text}>
-                          {rec.question_text}
-                        </td>
-                        <td>{rec.candidate_name ? `👤 ${rec.candidate_name}` : <span style={{ color: 'var(--text-muted)', fontStyle: 'italic' }}>Manual Entry</span>}</td>
-                        <td>📅 {rec.read_date}</td>
-                        <td style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{rec.read_timestamp}</td>
-                        <td style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', borderBottom: 'none', padding: '0.75rem 1.25rem' }}>
-                          <button className="nav-btn" style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem' }} onClick={() => startEdit(rec)}>Edit</button>
-                          <button className="btn-icon-danger" onClick={() => handleProgressDelete(rec.id)} title="Delete record"><Trash2 size={14} /></button>
-                        </td>
-                      </tr>
                     ))}
                   </tbody>
                 </table>
@@ -2555,26 +2470,31 @@ function parseBold(text) {
 function FormatAnswer({ text }) {
   if (!text) return null;
   
-  const lines = text.split('\n');
+  // Pre-process raw text to split combined lists and sections onto separate lines
+  let processed = text
+    // Normalize -> to →
+    .replace(/->/g, '→')
+    // Remove trailing # characters from the end of any line (e.g., ### Heading # -> ### Heading)
+    .replace(/\s+#+\s*$/gm, '')
+    // Split inline block elements (headings, numbered lists, examples) onto new lines.
+    // Captures leading bullets so they stay with the block.
+    .replace(/([a-zA-Z0-9\.\?!:;'"\]\)>])\s+((?:[-*•→]\s*)?(?:###?\s+|\[[A-Z]\]\s+|\([ivx]+\)\s*|[1-9]\d*\)\s*|[1-9]\d*\.\s+|Ex:\s*|Eg:\s*|e\.g\.\s*|Example:\s*))/gi, '$1\n$2')
+    // Split standard bullet points onto new lines, but only after sentence-ending punctuation to avoid splitting inline hyphens.
+    .replace(/([\.\?!])\s+([-*•→]\s+)/g, '$1\n$2')
+    // Highlight any ALL CAPS lines that act as headings (at least 10 chars, no lowercase)
+    .replace(/(^|\n)([A-Z0-9\s\.\-]{10,80})(\n|$)/g, '$1<warning>$2</warning>$3')
+    // Clean up multiple spaces
+    .replace(/ {2,}/g, ' ');
+    
+  const lines = processed.split('\n');
   const processedLines = [];
 
-  // Pre-process raw text to split combined lists (e.g. "1) ... 2) ...") on separate lines
   for (let line of lines) {
     if (!line.trim()) {
       processedLines.push('');
       continue;
     }
-    
-    // Normalize -> to →
-    let normalized = line.replace(/->/g, '→');
-    
-    // Replace "1)" with newline + "1)" to split them
-    let processed = normalized
-      .replace(/([^\s-*•→])\s*([1-9]\)\s+)/g, '$1\n$2')
-      .replace(/([^\s-*•→])\s*(Relevance today:\s*|Contemporary relevance:\s*)/g, '$1\n$2')
-      .replace(/([^\s-*•→])\s*(Ex:\s*|Example:\s*)/g, '$1\n$2');
-      
-    const subLines = processed.split('\n');
+    const subLines = line.split('\n');
     processedLines.push(...subLines);
   }
   
@@ -2587,39 +2507,66 @@ function FormatAnswer({ text }) {
         // Strip leading arrow or bullet if it's followed by a number (e.g. "→ 2)" -> "2)", "- 3." -> "3.")
         trimmed = trimmed.replace(/^[-*•→\s]*([1-9]\d*[\.\)])/, '$1');
         
-        // 1. Heading 3: "### Heading" or "## Heading" or "#### Heading"
-        if (trimmed.startsWith('###') || trimmed.startsWith('##') || trimmed.startsWith('####')) {
+        // 1. Heading 3: "### Heading" or "## Heading"
+        if (trimmed.startsWith('###') || trimmed.startsWith('##')) {
           const cleanText = trimmed.replace(/^#+\s*/, '');
           return (
             <h5 
               key={idx} 
               style={{ 
-                margin: '0.75rem 0 0.25rem 0', 
+                margin: '1.25rem 0 0.5rem 0', 
                 fontWeight: '700', 
                 color: 'var(--warning)', 
-                fontSize: '0.96rem',
+                fontSize: '1.05rem',
                 borderBottom: '1px solid rgba(245, 158, 11, 0.15)',
-                paddingBottom: '0.2rem'
+                paddingBottom: '0.4rem',
+                textTransform: 'uppercase',
+                letterSpacing: '0.5px'
               }}
             >
               {parseBold(cleanText)}
             </h5>
           );
         }
+
+        // 1.5 Alphabet Headers: [A], [B]
+        const alphaMatch = trimmed.match(/^(\[[A-Z]\])\s*(.*)/);
+        if (alphaMatch) {
+            return (
+                <h6 
+                  key={idx} 
+                  style={{ 
+                    margin: '1rem 0 0.4rem 0', 
+                    fontWeight: '700', 
+                    color: 'var(--accent)', 
+                    fontSize: '1rem',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '0.5rem'
+                  }}
+                >
+                  <span style={{background: 'rgba(157, 78, 221, 0.2)', padding: '0.1rem 0.4rem', borderRadius: '4px'}}>{alphaMatch[1]}</span> {parseBold(alphaMatch[2])}
+                </h6>
+            );
+        }
         
-        // 2. Example: starts with "Ex:" or "Example:" or "└─" or matches formatting with bullets/stars
-        const exMatch = trimmed.match(/^(?:[-*•→\s]|└─)*(\*?)Ex:(\*?)\s*(.*)/i);
-        if (exMatch || trimmed.startsWith('Example:') || trimmed.startsWith('└─')) {
-          const cleanText = exMatch ? exMatch[3] : trimmed.replace(/^(?:Example:|└─\s*)/, '').trim();
+        // 2. Example: starts with "Ex:", "Eg:", or "└─"
+        const exMatch = trimmed.match(/^(?:[-*•→\s]|└─)*(\*?)<warning>(?:Ex|Eg|e\.g\.)<\/warning>:(\*?)\s*(.*)/i) || trimmed.match(/^(?:[-*•→\s]|└─)*(\*?)(?:Ex|Eg|e\.g\.)\s*:(\*?)\s*(.*)/i);
+        if (exMatch || trimmed.startsWith('Example:') || trimmed.startsWith('<warning>Example</warning>:') || trimmed.startsWith('└─')) {
+          const cleanText = exMatch ? exMatch[3] : trimmed.replace(/^(?:<warning>Example<\/warning>:|Example:|└─\s*)/, '').trim();
           return (
             <p 
               key={idx} 
               style={{ 
-                margin: '0.1rem 0 0.1rem 0.5rem', 
+                margin: '0.2rem 0 0.2rem 0.5rem', 
                 paddingLeft: '1.25rem', 
                 color: 'var(--accent)', 
                 opacity: 0.95, 
-                fontSize: '0.88rem' 
+                fontSize: '0.88rem',
+                background: 'rgba(157, 78, 221, 0.05)',
+                borderLeft: '2px solid rgba(157, 78, 221, 0.3)',
+                padding: '0.3rem 0.5rem 0.3rem 0.75rem',
+                borderRadius: '0 4px 4px 0'
               }}
             >
               └─ <b>Ex:</b> {parseBold(cleanText)}
@@ -2627,21 +2574,24 @@ function FormatAnswer({ text }) {
           );
         }
         
-        // 3. Numbered points: starts with "1.", "1)", "2.", "2)", etc.
-        const numMatch = trimmed.match(/^([1-9]\d*[\.\)])\s*(.*)/);
+        // 3. Numbered points: starts with "1.", "1)", "2.", "2)", etc. or (i), (ii)
+        const numMatch = trimmed.match(/^([1-9]\d*[\.\)]|\([ivx]+\))\s*(.*)/i);
         if (numMatch) {
           return (
-            <p 
+            <div 
               key={idx} 
               style={{ 
-                margin: '0.25rem 0', 
-                paddingLeft: '0.75rem',
-                borderLeft: '2px solid rgba(76, 201, 240, 0.35)',
-                color: 'var(--text)'
+                margin: '0.35rem 0', 
+                paddingLeft: '1rem',
+                borderLeft: '2px solid rgba(76, 201, 240, 0.4)',
+                color: 'var(--text)',
+                display: 'flex',
+                gap: '0.5rem'
               }}
             >
-              <b>{numMatch[1]}</b> {parseBold(numMatch[2])}
-            </p>
+              <b style={{ color: 'var(--primary)', flexShrink: 0, minWidth: '1.8rem', paddingTop: '0.1rem' }}>{numMatch[1]}</b> 
+              <span style={{ flex: 1, lineHeight: '1.65' }}>{parseBold(numMatch[2])}</span>
+            </div>
           );
         }
 
@@ -2649,17 +2599,20 @@ function FormatAnswer({ text }) {
         if (trimmed.startsWith('-') || trimmed.startsWith('*') || trimmed.startsWith('•') || trimmed.startsWith('→')) {
           const cleanText = trimmed.replace(/^[-*•→]\s*/, '').trim();
           return (
-            <p 
+            <div 
               key={idx} 
               style={{ 
-                margin: '0.25rem 0', 
-                paddingLeft: '0.75rem',
-                borderLeft: '2px solid rgba(157, 78, 221, 0.35)',
-                color: 'var(--text)'
+                margin: '0.3rem 0', 
+                paddingLeft: '1rem',
+                color: 'var(--text)',
+                display: 'flex',
+                alignItems: 'flex-start',
+                gap: '0.5rem'
               }}
             >
-              • {parseBold(cleanText)}
-            </p>
+              <span style={{ color: 'var(--accent)', flexShrink: 0, paddingTop: '0.1rem' }}>•</span>
+              <span style={{ flex: 1, lineHeight: '1.65' }}>{parseBold(cleanText)}</span>
+            </div>
           );
         }
         
@@ -2669,17 +2622,17 @@ function FormatAnswer({ text }) {
             <h6 
               key={idx} 
               style={{ 
-                margin: '0.6rem 0 0.2rem 0', 
+                margin: '0.8rem 0 0.3rem 0', 
                 fontWeight: '700', 
                 color: 'var(--warning)', 
-                fontSize: '0.92rem' 
+                fontSize: '0.94rem' 
               }}
             >
               {parseBold(trimmed)}
             </h6>
           );
         }
-        
+
         // 5.5 Math Block: starts with "$$" and ends with "$$"
         if (trimmed.startsWith('$$') && trimmed.endsWith('$$')) {
           return (
