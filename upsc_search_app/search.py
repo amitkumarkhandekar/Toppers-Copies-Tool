@@ -246,6 +246,7 @@ def search_qa_mappings(
         rows = conn.execute(
             """
             SELECT
+                q.id AS qa_id,
                 d.id AS document_id,
                 d.candidate_name,
                 d.candidate_rank,
@@ -276,6 +277,7 @@ def search_qa_mappings(
         results = []
         for row in rows:
             results.append({
+                "qa_id": row["qa_id"],
                 "document_id": row["document_id"],
                 "candidate_name": row["candidate_name"] or "Unknown",
                 "candidate_rank": row["candidate_rank"] or "",
@@ -301,4 +303,76 @@ def search_qa_mappings(
         return []
     finally:
         conn.close()
+
+
+def get_recent_qa_mappings(
+    db_path: str | None = None,
+    limit: int = 50,
+) -> list[dict]:
+    """
+    Fetch the most recently indexed QA mappings without searching keywords.
+    """
+    db_path = db_path or config.DB_PATH
+
+    if not Path(db_path).exists():
+        return []
+
+    conn = _get_connection(db_path)
+    try:
+        rows = conn.execute(
+            """
+            SELECT
+                q.id AS qa_id,
+                d.id AS document_id,
+                d.candidate_name,
+                d.candidate_rank,
+                d.subject,
+                d.file_name,
+                d.full_path,
+                q.page_number,
+                q.syllabus_section,
+                q.syllabus_point,
+                q.question,
+                q.answer,
+                q.data_definitions,
+                q.case_studies,
+                q.mnemonics
+            FROM qa_mappings q
+            JOIN documents d ON d.id = q.document_id
+            ORDER BY q.id DESC
+            LIMIT ?
+            """,
+            (limit,),
+        ).fetchall()
+
+        results = []
+        for row in rows:
+            results.append({
+                "qa_id": row["qa_id"],
+                "document_id": row["document_id"],
+                "candidate_name": row["candidate_name"] or "Unknown",
+                "candidate_rank": row["candidate_rank"] or "",
+                "subject": row["subject"] or "GS",
+                "file_name": row["file_name"],
+                "full_path": row["full_path"],
+                "page_number": row["page_number"],
+                "syllabus_section": row["syllabus_section"],
+                "syllabus_point": row["syllabus_point"],
+                "question": row["question"],
+                "answer": row["answer"],
+                "data_definitions": row["data_definitions"] or "",
+                "case_studies": row["case_studies"] or "",
+                "mnemonics": row["mnemonics"] or "",
+                "question_snippet": row["question"], # Fallback for snippet
+                "answer_snippet": row["answer"][:150] + "..." if len(row["answer"]) > 150 else row["answer"],
+                "rank": 0
+            })
+        return results
+    except Exception as e:
+        import logging
+        logging.getLogger(__name__).error("Recent QA error: %s", e)
+        return []
+    finally:
+        conn.close()
+
 

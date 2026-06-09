@@ -29,6 +29,16 @@ logger = logging.getLogger(__name__)
 # Low-level helpers
 # ---------------------------------------------------------------------------
 
+import random
+import time
+
+def smart_delay(attempt: int, base_delay: int = 4, max_delay: int = 60) -> None:
+    """Exponential Backoff with Full Jitter to prevent thundering herd problem."""
+    delay = min(base_delay * (2 ** attempt), max_delay)
+    jitter = random.uniform(0, delay)  # Full jitter
+    time.sleep(delay + jitter)
+
+
 def pdf_to_images(pdf_path: str, dpi: int | None = None) -> list[Image.Image]:
     """
     Convert a PDF file into a list of PIL Images (one per page).
@@ -176,14 +186,15 @@ class GeminiRotator:
                 return True
         raise ValueError("Invalid key index")
 
-    def mark_exhausted(self, key: str) -> None:
-        """Mark a key as exhausted for 24 hours."""
+    def mark_exhausted(self, key: str, duration_seconds: int | None = None) -> None:
+        """Mark a key as exhausted. Defaults to 24 hours if duration_seconds is None."""
         import datetime
-        expiry = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=self._COOLDOWN_HOURS)
+        duration = datetime.timedelta(seconds=duration_seconds) if duration_seconds is not None else datetime.timedelta(hours=self._COOLDOWN_HOURS)
+        expiry = datetime.datetime.now(datetime.timezone.utc) + duration
         kid = self._key_id(key)
         self._cooldowns[kid] = expiry.isoformat()
         self._save_cooldowns()
-        logger.warning("🔒 API Key %s... marked as EXHAUSTED until %s", kid[:8], expiry.strftime("%Y-%m-%d %H:%M UTC"))
+        logger.warning("🔒 API Key %s... marked as EXHAUSTED until %s", kid[:8], expiry.strftime("%Y-%m-%d %H:%M:%S UTC"))
 
     def is_exhausted(self, key: str) -> bool:
         """Check if a key is currently on cooldown."""
@@ -291,20 +302,25 @@ def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator, mode
     if not rotator.has_keys():
         raise ValueError("No Gemini API Keys configured. Please set them in your .env or sidebar.")
 
-    # Try each key multiple times (up to len(keys) * 3 total attempts)
-    max_retries = max(3, len(rotator.api_keys) * 3)
+    max_attempts = 30
     last_error = None
+    models_to_try = [model_name or config.GEMINI_MODEL, "gemini-3.1-flash-lite", "gemini-2.5-flash"]
 
-    for attempt in range(max_retries):
+    for attempt in range(max_attempts):
+        # Round-robin model cycling
+        model_to_use = models_to_try[attempt % len(models_to_try)]
+        
+        # Rotate key on every attempt
+        rotator.rotate()
         key = rotator.get_key()
-        if key is None:
-            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown or manually disabled. Please wait or add new keys.")
+        while key is None:
+            logger.info("🔒 All Gemini API Keys are currently on cooldown. Waiting 60s...")
+            time.sleep(60)
+            key = rotator.get_key()
+            
         try:
             # Configure the client
             genai.configure(api_key=key)
-
-            # Use the configured model name
-            model_to_use = model_name or config.GEMINI_MODEL
             model = genai.GenerativeModel(model_to_use)
 
             prompt = (
@@ -322,22 +338,25 @@ def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator, mode
             last_error = e
             key_preview = key[:8] + "..." if key else "None"
             logger.warning(
-                "Gemini API call failed on attempt %d/%d using key %s. Error: %s",
-                attempt + 1, max_retries, key_preview, str(e)
+                "Gemini API call failed on attempt %d/%d using model=%s key=%s. Error: %s",
+                attempt + 1, max_attempts, model_to_use, key_preview, str(e)
             )
 
-            # If it's a quota error, mark key as exhausted for 24 hours
-            if GeminiRotator.is_quota_error(e):
-                rotator.mark_exhausted(key)
+            err_str = str(e).lower()
+            if "503" in err_str:
+                logger.warning(f"🔒 Server overloaded (503) on '{model_to_use}'. Trying next model+key in 10s...")
+                time.sleep(10)
+                continue
+            elif GeminiRotator.is_quota_error(e):
+                if "1500" in err_str:
+                    rotator.mark_exhausted(key, duration_seconds=24*3600)
+                else:
+                    rotator.mark_exhausted(key, duration_seconds=65)
 
-            # Switch to the next key
-            rotator.rotate()
-
-            # Short pause before retry
-            time.sleep(1.0)
+            smart_delay(min(attempt, 4))
 
     # If all attempts fail, raise exception
-    raise RuntimeError(f"All Gemini API Keys failed or exhausted after {max_retries} attempts. Last error: {last_error}")
+    raise RuntimeError(f"All Gemini API Keys failed or exhausted after {max_attempts} attempts. Last error: {last_error}")
 
 
 # ---------------------------------------------------------------------------
@@ -399,15 +418,30 @@ def ocr_pdf_gemini_files_api(
     if not rotator.has_keys():
         raise ValueError("No Gemini API Keys configured. Please set them in your .env file.")
 
-    max_retries = max(3, len(rotator.api_keys) * 3)
+    max_attempts = 30
     last_error = None
+    models_to_try = [config.GEMINI_MODEL, "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+    recitation_models: set[str] = set()
 
-    for attempt in range(max_retries):
+    for attempt in range(max_attempts):
+        # Round-robin: cycle model on every attempt
+        active_model = models_to_try[attempt % len(models_to_try)]
+        
+        if active_model in recitation_models:
+            if len(recitation_models) >= len(models_to_try):
+                raise RuntimeError("All models returned RECITATION for this content.")
+            continue
+        
+        # Rotate API key on every attempt
+        rotator.rotate()
         key = rotator.get_key()
-        if key is None:
-            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown or manually disabled. Please wait or add new keys.")
+        while key is None:
+            log("🔒 All Gemini API Keys are currently on cooldown. Waiting 60s...")
+            time.sleep(60)
+            key = rotator.get_key()
+            
         key_preview = key[:8] + "..." if key else "None"
-        log(f"🔄 Attempt {attempt + 1}/{max_retries}: Uploading '{Path(pdf_path).name}' using Gemini API Key index {rotator.current_index} ({key_preview})...")
+        log(f"🔄 Attempt {attempt + 1}/{max_attempts}: Model={active_model} | Key index {rotator.current_index} ({key_preview}) | File='{Path(pdf_path).name}'")
         
         uploaded_file = None
         try:
@@ -418,21 +452,20 @@ def ocr_pdf_gemini_files_api(
             uploaded_file = client.files.upload(file=pdf_path)
             log(f"✅ Uploaded successfully. Backend Name: {uploaded_file.name}")
             
-            # 3. Wait for the file to process (some PDFs take a moment to be processed by Google backend)
+            # 3. Wait for the file to process
             log("⏳ Waiting for file processing on Google backend...")
             start_wait = time.time()
             uploaded_file = client.files.get(name=uploaded_file.name)
             while uploaded_file.state.name == "PROCESSING":
                 time.sleep(2.0)
                 uploaded_file = client.files.get(name=uploaded_file.name)
-                # Fail-safe timeout (e.g. 5 minutes)
                 if time.time() - start_wait > 300:
                     raise TimeoutError("Timeout waiting for PDF file processing on Google backend.")
                 
             if uploaded_file.state.name == "FAILED":
                 raise ValueError(f"Gemini file processing failed: {uploaded_file.error.message}")
                 
-            log("🤖 Gemini is active. Prompting gemini-3.5-flash to extract text page-by-page...")
+            log(f"🤖 Gemini is active. Prompting {active_model} to extract text page-by-page...")
             
             system_instruction = (
                 "You are an expert OCR and text extraction system. Your sole task is to "
@@ -453,7 +486,7 @@ def ocr_pdf_gemini_files_api(
             
             # 4. Generate content
             response = client.models.generate_content(
-                model=config.GEMINI_MODEL,
+                model=active_model,
                 contents=[uploaded_file, prompt],
                 config=types.GenerateContentConfig(
                     system_instruction=system_instruction,
@@ -464,23 +497,37 @@ def ocr_pdf_gemini_files_api(
             extracted_text = response.text or ""
             pages_data = parse_gemini_ocr_output(extracted_text)
             
-            log(f"🎉 Successfully extracted {len(pages_data)} pages from '{Path(pdf_path).name}' using Files API!")
+            log(f"🎉 Successfully extracted {len(pages_data)} pages from '{Path(pdf_path).name}' using {active_model}!")
             return pages_data
             
         except Exception as e:
             last_error = e
-            log(f"⚠️ Error with API Key index {rotator.current_index}: {str(e)}")
+            err_str = str(e).lower()
+            log(f"⚠️ Error with model={active_model}, key index {rotator.current_index}: {str(e)}")
             
-            # If it's a quota error, mark key as exhausted for 24 hours
-            if GeminiRotator.is_quota_error(e):
-                rotator.mark_exhausted(key)
-                log(f"🔒 API Key index {rotator.current_index} marked as exhausted for 24 hours.")
+            if "recitation" in err_str:
+                recitation_models.add(active_model)
+                log(f"⚠️ RECITATION on model '{active_model}'. Will try other models.")
+                time.sleep(5)
+                continue
+
+            if ("safety" in err_str or "blocked" in err_str) and "recitation" not in err_str:
+                log("🛑 Content safety block detected (non-RECITATION). Aborting.")
+                break
+
+            if "503" in err_str:
+                log(f"🔒 Server overloaded (503) on '{active_model}'. Will try next model+key combo in 10s...")
+                time.sleep(10)
+                continue
+            elif GeminiRotator.is_quota_error(e):
+                if "1500" in err_str:
+                    rotator.mark_exhausted(key, duration_seconds=24*3600)
+                    log(f"🔒 Daily Quota Exceeded (RPD). Key index {rotator.current_index} exhausted for 24 hours.")
+                else:
+                    rotator.mark_exhausted(key, duration_seconds=65)
+                    log(f"🔒 Rate Limit Exceeded (RPM/TPM). Key index {rotator.current_index} cooling down for 65s.")
             
-            # Switch to next key
-            rotator.rotate()
-            
-            # Pause slightly
-            time.sleep(1.0)
+            smart_delay(min(attempt, 4))
             
         finally:
             # Clean up the file from Google servers immediately
@@ -492,7 +539,7 @@ def ocr_pdf_gemini_files_api(
                 except Exception as cleanup_err:
                     log(f"⚠️ Cleanup failed: {str(cleanup_err)}")
 
-    raise RuntimeError(f"All Gemini API Keys failed or exhausted after {max_retries} attempts. Last error: {last_error}")
+    raise RuntimeError(f"OCR extraction failed after {max_attempts} attempts. Last error: {last_error}")
 
 
 def _setup_rotator(api_keys: list[str] | str | None) -> GeminiRotator:
@@ -788,15 +835,32 @@ def map_questions_to_syllabus(
     {full_text}
     """
 
-    max_retries = max(3, len(rotator.api_keys) * 3)
+    max_attempts = 30
     last_error = None
+    models_to_try = [model_name or config.GEMINI_MODEL, "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+    recitation_models: set[str] = set()
 
-    for attempt in range(max_retries):
+    for attempt in range(max_attempts):
+        # Round-robin: cycle model on every attempt
+        active_model = models_to_try[attempt % len(models_to_try)]
+        
+        # Skip models that hit RECITATION for this content
+        if active_model in recitation_models:
+            if len(recitation_models) >= len(models_to_try):
+                log("🛑 All models returned RECITATION. Skipping.")
+                raise RuntimeError("All models returned RECITATION for this content.")
+            continue
+        
+        # Rotate API key on every attempt
+        rotator.rotate()
         key = rotator.get_key()
-        if key is None:
-            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown or manually disabled. Please wait or add new keys.")
+        while key is None:
+            log("🔒 All Gemini API Keys are currently on cooldown. Waiting 60s...")
+            time.sleep(60)
+            key = rotator.get_key()
+            
         key_preview = key[:8] + "..." if key else "None"
-        log(f"🔄 Attempting syllabus mapping using API Key index {rotator.current_index} ({key_preview})...")
+        log(f"🔄 Attempting syllabus mapping: Model={active_model} | Key index {rotator.current_index} ({key_preview})...")
         
         try:
             client = genai.Client(api_key=key)
@@ -825,7 +889,7 @@ def map_questions_to_syllabus(
             ]
 
             response = client.models.generate_content(
-                model=model_name or config.GEMINI_MODEL,
+                model=active_model,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
@@ -855,20 +919,34 @@ def map_questions_to_syllabus(
             
         except Exception as e:
             last_error = e
-            log(f"⚠️ Syllabus mapping error with API Key index {rotator.current_index}: {str(e)}")
-            
             err_str = str(e).lower()
-            if "safety" in err_str or "blocked" in err_str or "finish reason" in err_str:
-                log("🛑 Content/Prompt safety block detected. Aborting key rotation as this is content-specific.")
+            log(f"⚠️ Syllabus mapping error: model={active_model}, key index {rotator.current_index}: {str(e)}")
+            
+            if "recitation" in err_str:
+                recitation_models.add(active_model)
+                log(f"⚠️ RECITATION on model '{active_model}'. Will try other models.")
+                time.sleep(5)
+                continue
+
+            if ("safety" in err_str or "blocked" in err_str) and "recitation" not in err_str:
+                log("🛑 Content safety block detected (non-RECITATION). Aborting.")
                 break
 
-            if GeminiRotator.is_quota_error(e):
-                rotator.mark_exhausted(key)
-                log(f"🔒 API Key index {rotator.current_index} marked as exhausted for 24 hours.")
-            rotator.rotate()
-            time.sleep(1.0)
+            if "503" in err_str:
+                log(f"🔒 Server overloaded (503) on '{active_model}'. Will try next model+key combo in 10s...")
+                time.sleep(10)
+                continue
+            elif GeminiRotator.is_quota_error(e):
+                if "1500" in err_str:
+                    rotator.mark_exhausted(key, duration_seconds=24*3600)
+                    log(f"🔒 Daily Quota Exceeded (RPD). Key index {rotator.current_index} exhausted for 24 hours.")
+                else:
+                    rotator.mark_exhausted(key, duration_seconds=65)
+                    log(f"🔒 Rate Limit Exceeded (RPM/TPM). Key index {rotator.current_index} cooling down for 65s.")
             
-    raise RuntimeError(f"All Gemini API Keys failed or exhausted during syllabus mapping. Last error: {last_error}")
+            smart_delay(min(attempt, 4))
+            
+    raise RuntimeError(f"Syllabus mapping failed after {max_attempts} attempts. Last error: {last_error}")
 
 
 def save_processed_json(
@@ -1034,15 +1112,36 @@ def ocr_and_map_pdf_gemini(
       }}
     """
 
-    max_retries = max(3, len(rotator.api_keys) * 3)
+    max_attempts = 30  # Max attempts per copy before giving up
     last_error = None
+    # Model priority: gemini-3.1-flash-lite has highest free-tier limits (15 RPM, 500 RPD)
+    # Round-robin cycle through models on every retry attempt
+    models_to_try = [model_name or config.GEMINI_MODEL, "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+    # Track which models hit RECITATION for this specific content
+    recitation_models: set[str] = set()
 
-    for attempt in range(max_retries):
+    for attempt in range(max_attempts):
+        # Round-robin: cycle model on every attempt
+        active_model = models_to_try[attempt % len(models_to_try)]
+        
+        # Skip models that hit RECITATION for this specific PDF
+        if active_model in recitation_models:
+            if len(recitation_models) >= len(models_to_try):
+                # ALL models hit RECITATION — this is truly content-specific
+                log("🛑 All models returned RECITATION for this PDF. Skipping this copy.")
+                raise RuntimeError(f"All models returned RECITATION for '{Path(pdf_path).name}'. Content cannot be processed.")
+            continue
+        
+        # Rotate API key on every attempt to spread load across backend shards
+        rotator.rotate()
         key = rotator.get_key()
-        if key is None:
-            raise RuntimeError("🔒 All Gemini API Keys are currently on cooldown. Please wait or add new keys.")
+        while key is None:
+            log("🔒 All Gemini API Keys are currently on cooldown. Waiting 60s...")
+            time.sleep(60)
+            key = rotator.get_key()
+            
         key_preview = key[:8] + "..." if key else "None"
-        log(f"🔄 Attempt {attempt + 1}/{max_retries}: Uploading and processing '{Path(pdf_path).name}' using Gemini API Key index {rotator.current_index} ({key_preview})...")
+        log(f"🔄 Attempt {attempt + 1}/{max_attempts}: Model={active_model} | Key index {rotator.current_index} ({key_preview}) | File='{Path(pdf_path).name}'")
         
         uploaded_file = None
         try:
@@ -1088,7 +1187,7 @@ def ocr_and_map_pdf_gemini(
             ]
 
             response = client.models.generate_content(
-                model=model_name or config.GEMINI_MODEL,
+                model=active_model,
                 contents=[uploaded_file, prompt],
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
@@ -1100,9 +1199,11 @@ def ocr_and_map_pdf_gemini(
             
             if response.text is None:
                 block_reason = "Gemini returned an empty or blocked response (response.text is None)"
+                finish_reason_str = ""
                 if response.candidates:
                     first_cand = response.candidates[0]
                     if first_cand.finish_reason:
+                        finish_reason_str = str(first_cand.finish_reason)
                         block_reason = f"Gemini content generation blocked. Finish reason: {first_cand.finish_reason}"
                         if hasattr(first_cand, "safety_ratings") and first_cand.safety_ratings:
                             ratings_str = ", ".join([f"{r.category}: {r.probability}" for r in first_cand.safety_ratings])
@@ -1121,23 +1222,41 @@ def ocr_and_map_pdf_gemini(
             
             processed_documents = result_dict.get("processed_documents", [])
             
-            log(f"🎉 Successfully transcribed and mapped {len(raw_pages)} pages in a single request!")
+            log(f"🎉 Successfully transcribed and mapped {len(raw_pages)} pages using {active_model}!")
             return processed_documents, raw_pages
             
         except Exception as e:
             last_error = e
-            log(f"⚠️ Error with API Key index {rotator.current_index}: {str(e)}")
-            
             err_str = str(e).lower()
-            if "safety" in err_str or "blocked" in err_str or "finish reason" in err_str:
-                log("🛑 Content/Prompt safety block detected. Aborting key rotation as this is content-specific.")
-                break
+            log(f"⚠️ Error with model={active_model}, key index {rotator.current_index}: {str(e)}")
+            
+            # RECITATION: model-specific, not content-specific — try other models
+            if "recitation" in err_str:
+                recitation_models.add(active_model)
+                log(f"⚠️ RECITATION on model '{active_model}'. Will try other models. ({len(recitation_models)}/{len(models_to_try)} models blocked)")
+                time.sleep(5)
+                continue
 
-            if GeminiRotator.is_quota_error(e):
-                rotator.mark_exhausted(key)
-                log(f"🔒 API Key index {rotator.current_index} marked as exhausted for 24 hours.")
-            rotator.rotate()
-            time.sleep(1.0)
+            # True safety blocks (hate speech, harassment etc.) — content-specific, abort
+            if ("safety" in err_str or "blocked" in err_str) and "recitation" not in err_str:
+                if "finish reason" in err_str and "recitation" not in err_str:
+                    log("🛑 Content safety block detected (non-RECITATION). Aborting.")
+                    break
+
+            if "503" in err_str:
+                log(f"🔒 Server overloaded (503) on model '{active_model}'. Will try next model+key combo in 10s...")
+                time.sleep(10)
+                continue
+            elif GeminiRotator.is_quota_error(e):
+                if "1500" in err_str:
+                    rotator.mark_exhausted(key, duration_seconds=24*3600)
+                    log(f"🔒 Daily Quota Exceeded (RPD). API Key index {rotator.current_index} marked as exhausted for 24 hours.")
+                else:
+                    rotator.mark_exhausted(key, duration_seconds=65)
+                    log(f"🔒 Rate Limit Exceeded (RPM/TPM). API Key index {rotator.current_index} cooling down for 65s.")
+            
+            # For other errors, brief backoff
+            smart_delay(min(attempt, 4))
             
         finally:
             if uploaded_file is not None:
@@ -1148,5 +1267,6 @@ def ocr_and_map_pdf_gemini(
                 except Exception as cleanup_err:
                     log(f"⚠️ Cleanup failed: {str(cleanup_err)}")
 
-    raise RuntimeError(f"All Gemini API Keys failed or exhausted during combined processing. Last error: {last_error}")
+    raise RuntimeError(f"Failed to process '{Path(pdf_path).name}' after {max_attempts} attempts. Last error: {last_error}")
+
 

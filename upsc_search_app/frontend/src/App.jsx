@@ -16,6 +16,7 @@ import {
   Sparkles,
   Info,
   ChevronRight,
+  ChevronLeft,
   Eye,
   Award,
   BarChart3,
@@ -32,15 +33,50 @@ import {
   RefreshCw,
   CheckCircle,
   AlertCircle,
-  LogOut
+  LogOut,
+  PenTool,
+  Globe,
+  Scale,
+  TrendingUp,
+  Heart,
+  Users
 } from 'lucide-react';
 
 const API_BASE = "http://127.0.0.1:8000";
+
+// Global utility to recursively strip Hindi (Devanagari) characters from all text
+function removeHindi(text) {
+  if (!text || typeof text !== 'string') return text;
+  // Replaces any Devanagari character and all subsequent non-English characters with a single space.
+  return text.replace(/[\u0900-\u097F][^a-zA-Z]*/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function cleanObject(obj) {
+  if (obj === null || obj === undefined) return obj;
+  if (typeof obj === 'string') return removeHindi(obj);
+  if (Array.isArray(obj)) return obj.map(cleanObject);
+  if (typeof obj === 'object') {
+    const next = {};
+    for (const key in obj) {
+      next[key] = cleanObject(obj[key]);
+    }
+    return next;
+  }
+  return obj;
+}
+
+// Intercept all JSON responses to automatically strip Hindi text from the entire app
+const originalJson = Response.prototype.json;
+Response.prototype.json = async function() {
+  const data = await originalJson.call(this);
+  return cleanObject(data);
+};
 
 function AppInner() {
   const location = useLocation();
   const navigate = useNavigate();
   const [stats, setStats] = useState({ documents: 0, pages: 0 });
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
 
   // User session and progress tracking states
   const [currentUser, setCurrentUser] = useState(() => localStorage.getItem("upsc_current_user") || "");
@@ -174,14 +210,33 @@ function AppInner() {
     );
   }
 
+  // Helper to get specific icons for subjects
+  const getSubjectIcon = (subject) => {
+    if (subject.includes('Essay')) return <PenTool size={18} />;
+    if (subject.includes('GS 1')) return <Globe size={18} />;
+    if (subject.includes('GS 2')) return <Scale size={18} />;
+    if (subject.includes('GS 3')) return <TrendingUp size={18} />;
+    if (subject.includes('GS 4')) return <Heart size={18} />;
+    if (subject.includes('Anthropology')) return <Users size={18} />;
+    return <BookOpen size={18} />;
+  };
+
   return (
     <div className="app-layout">
       {/* Left Sidebar Panel */}
-      <aside className="sidebar">
+      <aside className={`sidebar ${sidebarCollapsed ? 'collapsed' : ''}`}>
+        <button 
+          className="sidebar-toggle" 
+          onClick={() => setSidebarCollapsed(!sidebarCollapsed)}
+          title={sidebarCollapsed ? "Expand Sidebar" : "Collapse Sidebar"}
+        >
+          {sidebarCollapsed ? <ChevronRight size={14} /> : <ChevronLeft size={14} />}
+        </button>
+
         {/* Logo and Brand */}
         <div className="logo-section">
-          <img src="/favicon.svg" alt="UPSC Mains Prep Logo" style={{ width: '28px', height: '28px', filter: 'drop-shadow(0 0 8px rgba(199, 125, 255, 0.5))' }} />
-          <div>
+          <img src="/favicon.svg" alt="UPSC Mains Prep Logo" style={{ width: '28px', height: '28px', filter: 'drop-shadow(0 0 8px rgba(199, 125, 255, 0.5))', flexShrink: 0 }} />
+          <div className="logo-text">
             <h1>UPSC Mains Prep</h1>
             <p>Smart Preparation. Better Results.</p>
           </div>
@@ -201,30 +256,31 @@ function AppInner() {
                     navigate('/');
                   }
                 }}
+                title={sub}
               >
-                <BookOpen size={18} />
-                <span>{sub}</span>
+                {getSubjectIcon(sub)}
+                <span className="sidebar-text">{sub}</span>
               </button>
             ))}
           </div>
 
           <div className="menu-group">
             <div className="menu-label">TOOLS</div>
-            <Link to="/search" className={`menu-item ${currentPath === '/search' ? 'active' : ''}`}>
+            <Link to="/search" className={`menu-item ${currentPath === '/search' ? 'active' : ''}`} title="Global Search">
               <Search size={18} />
-              <span>Global Search</span>
+              <span className="sidebar-text">Global Search</span>
             </Link>
-            <Link to="/progress" className={`menu-item ${currentPath === '/progress' ? 'active' : ''}`}>
+            <Link to="/progress" className={`menu-item ${currentPath === '/progress' ? 'active' : ''}`} title="Progress Dashboard">
               <BarChart3 size={18} />
-              <span>Progress Dashboard</span>
+              <span className="sidebar-text">Progress Dashboard</span>
             </Link>
-            <Link to="/dataprocessing" className={`menu-item ${currentPath === '/dataprocessing' || currentPath === '/processing' ? 'active' : ''}`}>
+            <Link to="/dataprocessing" className={`menu-item ${currentPath === '/dataprocessing' || currentPath === '/processing' ? 'active' : ''}`} title="Indexing Portal">
               <Play size={18} />
-              <span>Indexing Portal</span>
+              <span className="sidebar-text">Indexing Portal</span>
             </Link>
-            <Link to="/database" className={`menu-item ${currentPath === '/database' ? 'active' : ''}`}>
+            <Link to="/database" className={`menu-item ${currentPath === '/database' ? 'active' : ''}`} title="Database Manager">
               <Database size={18} />
-              <span>Database Manager</span>
+              <span className="sidebar-text">Database Manager</span>
             </Link>
           </div>
 
@@ -639,21 +695,20 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                                                       </div>
                                                     </div>
                                                     
-                                                    <div className="viewer-header-meta" style={{ fontSize: '0.8rem' }}>
-                                                      Page {topper.page_number}
+                                                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                                                      <div className="viewer-header-meta" style={{ fontSize: '0.8rem' }}>
+                                                        Page {topper.page_number}
+                                                      </div>
+                                                      <a 
+                                                        href={`/viewer?docId=${topper.document_id}&page=${topper.first_page_number || topper.page_number}&topper=${encodeURIComponent(topper.candidate_name)}&rank=${encodeURIComponent(topper.candidate_rank)}&year=${encodeURIComponent(topper.candidate_year || '')}&question=${encodeURIComponent(q.question)}`}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="viewer-btn"
+                                                        style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.2rem 0.5rem', fontSize: '0.75rem' }}
+                                                      >
+                                                        <Eye size={12} /> View Answer
+                                                      </a>
                                                     </div>
-                                                  </div>
-
-                                                  <div className="compare-answer-actions" style={{ marginTop: '0.75rem' }}>
-                                                    <a 
-                                                      href={`/viewer?docId=${topper.document_id}&page=${topper.first_page_number || topper.page_number}&topper=${encodeURIComponent(topper.candidate_name)}&rank=${encodeURIComponent(topper.candidate_rank)}&year=${encodeURIComponent(topper.candidate_year || '')}&question=${encodeURIComponent(q.question)}`}
-                                                      target="_blank"
-                                                      rel="noopener noreferrer"
-                                                      className="viewer-btn"
-                                                      style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.4rem', width: '100%', justifyContent: 'center', padding: '0.45rem', fontSize: '0.85rem' }}
-                                                    >
-                                                      <Eye size={13} /> View Answer
-                                                    </a>
                                                   </div>
                                                 </div>
                                               ))}
@@ -1640,6 +1695,62 @@ function DatabasePortal() {
   const [editQuestion, setEditQuestion] = useState('');
   const [editDate, setEditDate] = useState('');
 
+  // Questions State
+  const [questionsList, setQuestionsList] = useState([]);
+  const [isQuestionsLoading, setIsQuestionsLoading] = useState(false);
+  const [questionSearchQuery, setQuestionSearchQuery] = useState('');
+
+  const groupedQuestionsList = useMemo(() => {
+    const map = new Map();
+    questionsList.forEach(qa => {
+      const key = qa.question + "|" + qa.document_id;
+      if (!map.has(key)) {
+        map.set(key, { ...qa, all_qa_ids: [qa.qa_id], pages: [qa.page_number] });
+      } else {
+        const existing = map.get(key);
+        existing.all_qa_ids.push(qa.qa_id);
+        if (!existing.pages.includes(qa.page_number)) {
+          existing.pages.push(qa.page_number);
+        }
+      }
+    });
+    return Array.from(map.values());
+  }, [questionsList]);
+
+  const fetchQuestions = async () => {
+    setIsQuestionsLoading(true);
+    try {
+      const url = questionSearchQuery.trim()
+        ? `${API_BASE}/api/search?q=${encodeURIComponent(questionSearchQuery)}`
+        : `${API_BASE}/api/search?q=`;
+      const res = await fetch(url);
+      const data = await res.json();
+      setQuestionsList(data || []);
+    } catch (err) {
+      console.error("Failed to fetch questions:", err);
+    } finally {
+      setIsQuestionsLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    if (dbTab === 'questions') {
+      fetchQuestions();
+    }
+  }, [dbTab, questionSearchQuery]);
+
+  const handleDeleteQuestion = async (qa_ids) => {
+    if (!confirm("Are you sure you want to delete this question mapping? It will be deleted across all mapped pages.")) return;
+    try {
+      for (const qa_id of qa_ids) {
+        await fetch(`${API_BASE}/api/qa-mapping/${qa_id}`, { method: 'DELETE' });
+      }
+      fetchQuestions();
+    } catch (err) {
+      console.error("Delete question failed:", err);
+    }
+  };
+
   // Fetch copies
   const fetchDocuments = async () => {
     setIsLoading(true);
@@ -1984,6 +2095,13 @@ function DatabasePortal() {
         >
           📈 Study Progress Records ({progressRecords.length})
         </button>
+        <button 
+          className={`viewer-tab-btn ${dbTab === 'questions' ? 'active' : ''}`}
+          onClick={() => setDbTab('questions')}
+          style={{ fontSize: '0.96rem', paddingBottom: '0.5rem', cursor: 'pointer' }}
+        >
+          📝 Questions/Answers
+        </button>
       </div>
 
       {dbTab === 'copies' ? (
@@ -2104,7 +2222,7 @@ function DatabasePortal() {
             )}
           </>
         )
-      ) : (
+      ) : dbTab === 'progress' ? (
         /* User Progress Tab Content */
         isProgressLoading ? (
           <div style={{ display: 'flex', justifyContent: 'center', padding: '4rem' }}>
@@ -2176,6 +2294,79 @@ function DatabasePortal() {
                           <button className="btn-icon-danger" onClick={() => handleProgressDelete(rec.id)} title="Delete record"><Trash2 size={14} /></button>
                         </td>
                       </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </>
+        )
+      ) : (
+        /* Questions Tab Content */
+        isQuestionsLoading ? (
+          <div style={{ display: 'flex', justifyContent: 'center', padding: '4rem' }}>
+            <Loader size={36} className="animate-spin" color="var(--primary)" />
+          </div>
+        ) : (
+          <>
+            <div className="filter-bar" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap', background: 'rgba(255, 255, 255, 0.02)', padding: '1rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
+              <div className="input-group" style={{ flex: '1 1 100%', marginBottom: 0 }}>
+                <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Search Keywords</label>
+                <input 
+                  type="text" 
+                  className="text-input" 
+                  placeholder="Enter keywords to search questions..." 
+                  value={questionSearchQuery} 
+                  onChange={(e) => setQuestionSearchQuery(e.target.value)} 
+                  style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }} 
+                />
+              </div>
+            </div>
+
+            {questionsList.length === 0 ? (
+              <div className="empty-view" style={{ padding: '3rem 1rem' }}>
+                <div className="empty-icon">📝</div>
+                <div className="empty-title">No Questions Found</div>
+                <p>No questions match your keyword search.</p>
+              </div>
+            ) : (
+              <div className="db-table-wrapper">
+                <table className="db-table">
+                  <thead>
+                    <tr>
+                      <th style={{ width: '60%' }}>Question</th>
+                      <th>Subject</th>
+                      <th>Topper Name</th>
+                      <th style={{ textAlign: 'right' }}>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {groupedQuestionsList.map((qa) => (
+                      <React.Fragment key={qa.all_qa_ids[0]}>
+                        <tr>
+                          <td style={{ fontSize: '0.85rem', padding: '1rem 0.5rem 1rem 1.25rem' }}>
+                            <div style={{ fontWeight: 600, color: '#fff', marginBottom: '0.25rem', lineHeight: '1.4' }}>{qa.question_snippet ? parseBold(qa.question_snippet) : parseBold(qa.question)}</div>
+                            <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+                              📍 {qa.syllabus_section} — {qa.syllabus_point} 
+                              {qa.pages.length > 1 && ` (Pages: ${qa.pages.join(', ')})`}
+                            </div>
+                          </td>
+                          <td><span className="subject-badge">{qa.subject}</span></td>
+                          <td><b>👤 {qa.candidate_name}</b> {qa.candidate_rank && `(Rank ${qa.candidate_rank})`}</td>
+                          <td style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', borderBottom: 'none', padding: '0.75rem 1.25rem' }}>
+                            <a 
+                              href={`/viewer?docId=${qa.document_id}&page=${qa.pages[0]}&topper=${encodeURIComponent(qa.candidate_name)}&rank=${encodeURIComponent(qa.candidate_rank || '')}&question=${encodeURIComponent(qa.question)}`}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="viewer-btn"
+                              style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.4rem 0.8rem', fontSize: '0.8rem' }}
+                            >
+                              <Eye size={12} /> View Answer
+                            </a>
+                            <button className="btn-icon-danger" onClick={() => handleDeleteQuestion(qa.all_qa_ids)} title="Delete Question"><Trash2 size={14} /></button>
+                          </td>
+                        </tr>
+                      </React.Fragment>
                     ))}
                   </tbody>
                 </table>
@@ -3192,7 +3383,7 @@ function TopperAnswersCompare() {
         <div className="compare-answers-grid">
           {topperAnswers.map((topper, idx) => (
             <div key={idx} className="compare-answer-card">
-              <div className="compare-topper-header" style={{ marginBottom: '0.75rem' }}>
+              <div className="compare-topper-header" style={{ marginBottom: '0', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                 <div className="compare-topper-profile">
                   <div className="topper-avatar" style={{ margin: 0 }}>
                     {getInitials(topper.candidate_name)}
@@ -3206,21 +3397,20 @@ function TopperAnswersCompare() {
                   </div>
                 </div>
                 
-                <div className="viewer-header-meta">
-                  Page {topper.page_number}
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                  <div className="viewer-header-meta">
+                    Page {topper.page_number}
+                  </div>
+                  <a 
+                    href={`/viewer?docId=${topper.document_id}&page=${topper.first_page_number || topper.page_number}&topper=${encodeURIComponent(topper.candidate_name)}&rank=${encodeURIComponent(topper.candidate_rank)}&year=${encodeURIComponent(topper.candidate_year || '')}&question=${encodeURIComponent(questionText)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="viewer-btn"
+                    style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.2rem 0.5rem', fontSize: '0.75rem' }}
+                  >
+                    <Eye size={12} /> View Answer
+                  </a>
                 </div>
-              </div>
-
-              <div className="compare-answer-actions" style={{ marginTop: '0.75rem' }}>
-                <a 
-                  href={`/viewer?docId=${topper.document_id}&page=${topper.first_page_number || topper.page_number}&topper=${encodeURIComponent(topper.candidate_name)}&rank=${encodeURIComponent(topper.candidate_rank)}&year=${encodeURIComponent(topper.candidate_year || '')}&question=${encodeURIComponent(questionText)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="viewer-btn"
-                  style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.4rem', width: '100%', justifyContent: 'center', padding: '0.55rem' }}
-                >
-                  <Eye size={14} /> View Answer
-                </a>
               </div>
             </div>
           ))}
@@ -3393,6 +3583,8 @@ function CopyViewer() {
   const normalizeQuestionText = (q) => {
     if (!q) return "";
     let s = q.trim();
+    // Strip Hindi characters
+    s = s.replace(/[\u0900-\u097F][^a-zA-Z]*/g, ' ');
     s = s.replace(/^(Q\s*\.?\s*\d+\s*[\.\)]*|\d+\s*[\.\)]+)\s*/i, '');
     s = s.replace(/\(?\s*Contd\.?\s*\)?/gi, '');
     s = s.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
@@ -3565,22 +3757,7 @@ function CopyViewer() {
         </div>
 
         {urlQuestion && (
-          <div style={{ 
-            fontSize: '0.85rem', 
-            color: 'var(--text-muted)', 
-            maxWidth: '45%', 
-            overflow: 'hidden', 
-            textOverflow: 'ellipsis', 
-            whiteSpace: 'nowrap',
-            borderLeft: '1px solid var(--border)',
-            paddingLeft: '1rem',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.75rem'
-          }} title={urlQuestion}>
-            <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
-              <b>Target Q:</b> {urlQuestion}
-            </span>
+          <div style={{ display: 'flex', alignItems: 'center' }}>
             <button
               onClick={toggleQuestionRead}
               style={{

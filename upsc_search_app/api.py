@@ -438,13 +438,17 @@ def normalize_question(q: str) -> str:
     import re
     if not q:
         return ""
+    # Strip Hindi / Devanagari characters and subsequent non-English characters
+    cleaned = re.sub(r'[\u0900-\u097F][^a-zA-Z]*', ' ', q)
     # Strip (Contd.) suffixes at the end
-    cleaned = re.sub(r'\s*\(\s*[Cc]ont(?:d|inued)?\.?\s*\)\s*$', '', q)
+    cleaned = re.sub(r'\s*\(\s*[Cc]ont(?:d|inued)?\.?\s*\)\s*$', '', cleaned)
     # Strip marks/words specs at the end case-insensitively
     cleaned = re.sub(r'\s*\(\s*\d+(?:\.\d+)?\s*(?:marks?|words?|m|w|min)[^)]*\)\s*$', '', cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r'\s*\[\s*\d+(?:\.\d+)?\s*(?:marks?|words?|m|w|min)[^]]*\]\s*$', '', cleaned, flags=re.IGNORECASE)
     # Strip trailing punctuation and spaces
     cleaned = cleaned.strip().rstrip('.,?!;:').strip()
+    # Collapse multiple spaces
+    cleaned = re.sub(r'\s+', ' ', cleaned)
     return cleaned
 
 
@@ -655,13 +659,35 @@ def get_pyq_dashboard(subject: str = "GS 1"):
 
 
 @app.get("/api/search")
-def search_qa(q: str):
+def search_qa(q: str = ""):
     """
     Searches mapped questions/answers and returns relevant snippet matches.
     """
     if not q or not q.strip():
-        return []
+        return search.get_recent_qa_mappings()
     return search.search_qa_mappings(q.strip())
+
+
+@app.delete("/api/qa-mapping/{qa_id}")
+def delete_qa_mapping(qa_id: int):
+    """
+    Deletes a specific mapped question from the database.
+    """
+    import sqlite3
+    db_path = config.DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        row = conn.execute("SELECT id FROM qa_mappings WHERE id = ?", (qa_id,)).fetchone()
+        if not row:
+            raise HTTPException(status_code=404, detail="Question not found")
+        
+        conn.execute("DELETE FROM qa_mappings WHERE id = ?", (qa_id,))
+        conn.commit()
+        return {"status": "success", "message": "Question successfully deleted."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
 
 
 @app.get("/api/document/{doc_id}/page/{page_number}/image")

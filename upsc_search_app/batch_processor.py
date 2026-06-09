@@ -15,6 +15,7 @@ import logging
 import os
 import re
 import datetime
+import time
 from pathlib import Path
 from dataclasses import dataclass, asdict
 from typing import Callable
@@ -214,17 +215,90 @@ def scan_folder(root_path: str) -> list[CopyInfo]:
 # Batch Processing Pipeline
 # ---------------------------------------------------------------------------
 
+def _process_single_copy(
+    copy: CopyInfo,
+    rotator: ocr_engine.GeminiRotator,
+    log_callback: Callable[[str], None] | None,
+    model_name: str | None,
+    log: Callable[[str], None],
+) -> bool:
+    """
+    Process a single copy through the OCR + Syllabus Mapping pipeline.
+    Returns True on success, False on failure.
+    """
+    try:
+        # Run the combined OCR + Syllabus Mapping pipeline
+        mappings, raw_pages = ocr_engine.ocr_and_map_pdf_gemini(
+            pdf_path=copy.pdf_path,
+            subject=copy.subject,
+            rotator=rotator,
+            log_callback=log_callback,
+            model_name=model_name
+        )
+        
+        if not raw_pages:
+            log(f"⚠️ OCR returned no text for {copy.filename}. Skipping indexing.")
+            return False
+        
+        # Save JSON file
+        today_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        json_path = ocr_engine.save_processed_json(
+            candidate_name=copy.candidate_name,
+            candidate_rank=copy.candidate_rank,
+            candidate_year=copy.year,
+            subject=copy.subject,
+            local_file_path=copy.pdf_path,
+            extracted_date=today_str,
+            processed_documents=mappings
+        )
+        log(f"💾 JSON saved: {json_path}")
+        
+        # Index into SQLite
+        success = indexer.index_syllabus_mapped_document(
+            candidate_name=copy.candidate_name,
+            candidate_rank=copy.candidate_rank,
+            candidate_year=copy.year,
+            subject=copy.subject,
+            local_file_path=copy.pdf_path,
+            extracted_date=today_str,
+            processed_documents=mappings,
+            raw_pages=raw_pages,
+            copy_uid=copy.copy_uid
+        )
+        
+        if success:
+            log(f"✅ Successfully processed and indexed: {copy.filename}")
+            return True
+        else:
+            log(f"❌ Failed to index: {copy.filename}")
+            return False
+            
+    except RuntimeError as e:
+        err_str = str(e).lower()
+        if "recitation" in err_str:
+            log(f"⚠️ RECITATION error for {copy.filename} — all models refused. Skipping permanently.")
+        elif "cooldown" in err_str or "exhausted" in err_str:
+            log(f"🔒 All API keys exhausted processing {copy.filename}.")
+        else:
+            log(f"❌ Error processing {copy.filename}: {str(e)}")
+        return False
+    except Exception as e:
+        log(f"❌ Unexpected error processing {copy.filename}: {str(e)}")
+        return False
+
+
 def run_batch_processing(
     root_path: str,
     log_callback: Callable[[str], None] | None = None,
     model_name: str | None = None,
 ) -> dict:
     """
-    Runs the full batch processing pipeline:
-    1. Scans the folder hierarchy for PDFs.
-    2. Skips already-indexed copies.
-    3. Processes each un-indexed PDF through the Gemini OCR + Syllabus Mapping pipeline.
-    4. Indexes results into the SQLite database.
+    Runs the full batch processing pipeline with skip-and-retry architecture:
+    
+    Pass 1: Process all un-indexed PDFs. If a copy fails, skip it and continue.
+    Pass 2: Retry all failed copies from Pass 1 (server conditions may have changed).
+    
+    This maximizes throughput by never blocking the pipeline on a single stubborn file.
     
     Returns a summary dict with counts.
     """
@@ -237,9 +311,6 @@ def run_batch_processing(
     copies = scan_folder(root_path)
     
     total = len(copies)
-    skipped = 0
-    processed = 0
-    failed = 0
     
     if total == 0:
         log("⚠️ No PDF files found in the folder structure. Ensure the folder follows Subject > Year > PDF layout.")
@@ -261,85 +332,119 @@ def run_batch_processing(
         log("❌ No Gemini API Keys configured. Please check your .env file.")
         return {"total": total, "processed": 0, "skipped": already_indexed, "failed": len(unindexed)}
     
+    processed = 0
+    failed_copies: list[CopyInfo] = []  # Copies that failed in Pass 1
+    permanently_failed: list[str] = []  # Copies that failed in both passes
+    
+    # =====================================================================
+    # PASS 1: Process all copies, skip failures
+    # =====================================================================
+    log(f"\n{'='*60}")
+    log(f"🚀 PASS 1: Processing {len(unindexed)} copies (skip failures for retry later)")
+    log(f"{'='*60}")
+    
     for idx, copy in enumerate(unindexed, start=1):
+        start_time = time.time()
+        
         if _cancel_requested:
             log("🛑 Cancellation requested by user. Aborting batch processing.")
-            failed += len(unindexed) - idx + 1
+            # Count remaining as failed
+            failed_copies.extend(unindexed[idx-1:])
             break
             
         log(f"\n{'='*60}")
-        log(f"📄 [{idx}/{len(unindexed)}] Processing: {copy.filename}")
+        log(f"📄 Pass 1 [{idx}/{len(unindexed)}] Processing: {copy.filename}")
         log(f"   Subject: {copy.subject} | Year: {copy.year} | Name: {copy.candidate_name} | Rank: {copy.candidate_rank or 'N/A'}")
         log(f"   Copy UID: {copy.copy_uid}")
         
-        # Check if all keys are exhausted before starting
+        # Check available keys
         available = rotator.get_available_count()
-        if available == 0:
-            log(f"🔒 All API keys are on cooldown. Stopping batch processing at file {idx}/{len(unindexed)}.")
-            failed += len(unindexed) - idx + 1
+        while available == 0:
+            log(f"🔒 All API keys are on cooldown. Waiting 60 seconds...")
+            time.sleep(60)
+            if _cancel_requested:
+                break
+            available = rotator.get_available_count()
+                
+        if _cancel_requested:
+            log("🛑 Cancellation requested during cooldown wait.")
+            failed_copies.extend(unindexed[idx-1:])
             break
         
         log(f"   🔑 {available}/{len(rotator.api_keys)} API keys available")
         
-        try:
-            # Run the combined OCR + Syllabus Mapping pipeline
-            mappings, raw_pages = ocr_engine.ocr_and_map_pdf_gemini(
-                pdf_path=copy.pdf_path,
-                subject=copy.subject,
-                rotator=rotator,
-                log_callback=log_callback,
-                model_name=model_name
-            )
+        success = _process_single_copy(copy, rotator, log_callback, model_name, log)
+        
+        if success:
+            processed += 1
+        else:
+            failed_copies.append(copy)
+            log(f"⏭️ Skipping '{copy.filename}' for now. Will retry in Pass 2.")
             
-            if not raw_pages:
-                log(f"⚠️ OCR returned no text for {copy.filename}. Skipping indexing.")
-                failed += 1
-                continue
+        # Intentional Pacing: minimum 60 seconds per file to avoid overwhelming APIs
+        elapsed_time = time.time() - start_time
+        if elapsed_time < 60:
+            sleep_needed = 60 - elapsed_time
+            log(f"⏳ Pacing: Sleeping for {sleep_needed:.1f}s to guarantee smooth pipeline execution...")
+            time.sleep(sleep_needed)
+    
+    # =====================================================================
+    # PASS 2: Retry failed copies (server conditions may have changed)
+    # =====================================================================
+    if failed_copies and not _cancel_requested:
+        log(f"\n{'='*60}")
+        log(f"🔄 PASS 2: Retrying {len(failed_copies)} failed copies (server conditions may have improved)")
+        log(f"{'='*60}")
+        
+        # Wait 90 seconds before starting retries to let servers recover
+        log("⏳ Waiting 90 seconds before starting retry pass...")
+        time.sleep(90)
+        
+        for idx, copy in enumerate(failed_copies, start=1):
+            start_time = time.time()
             
-            # Save JSON file
-            today_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-            json_path = ocr_engine.save_processed_json(
-                candidate_name=copy.candidate_name,
-                candidate_rank=copy.candidate_rank,
-                candidate_year=copy.year,
-                subject=copy.subject,
-                local_file_path=copy.pdf_path,
-                extracted_date=today_str,
-                processed_documents=mappings
-            )
-            log(f"💾 JSON saved: {json_path}")
+            if _cancel_requested:
+                log("🛑 Cancellation requested. Aborting retry pass.")
+                permanently_failed.extend(c.filename for c in failed_copies[idx-1:])
+                break
             
-            # Index into SQLite
-            success = indexer.index_syllabus_mapped_document(
-                candidate_name=copy.candidate_name,
-                candidate_rank=copy.candidate_rank,
-                candidate_year=copy.year,
-                subject=copy.subject,
-                local_file_path=copy.pdf_path,
-                extracted_date=today_str,
-                processed_documents=mappings,
-                raw_pages=raw_pages,
-                copy_uid=copy.copy_uid
-            )
+            log(f"\n{'='*60}")
+            log(f"🔄 Pass 2 [{idx}/{len(failed_copies)}] Retrying: {copy.filename}")
+            
+            # Wait for available keys
+            available = rotator.get_available_count()
+            while available == 0:
+                log(f"🔒 All API keys on cooldown. Waiting 60s...")
+                time.sleep(60)
+                if _cancel_requested:
+                    break
+                available = rotator.get_available_count()
+            
+            if _cancel_requested:
+                permanently_failed.extend(c.filename for c in failed_copies[idx-1:])
+                break
+                
+            success = _process_single_copy(copy, rotator, log_callback, model_name, log)
             
             if success:
                 processed += 1
-                log(f"✅ Successfully processed and indexed: {copy.filename}")
             else:
-                failed += 1
-                log(f"❌ Failed to index: {copy.filename}")
-                
-        except RuntimeError as e:
-            if "cooldown" in str(e).lower():
-                log(f"🔒 All API keys exhausted. Stopping batch processing.")
-                failed += len(unindexed) - idx + 1
-                break
-            log(f"❌ Error processing {copy.filename}: {str(e)}")
-            failed += 1
-        except Exception as e:
-            log(f"❌ Unexpected error processing {copy.filename}: {str(e)}")
-            failed += 1
+                permanently_failed.append(copy.filename)
+                log(f"❌ '{copy.filename}' failed again in Pass 2. Marking as permanently failed.")
+            
+            # Longer pacing for retry pass (90 seconds)
+            elapsed_time = time.time() - start_time
+            if elapsed_time < 90:
+                sleep_needed = 90 - elapsed_time
+                log(f"⏳ Pacing (retry): Sleeping for {sleep_needed:.1f}s...")
+                time.sleep(sleep_needed)
+    elif failed_copies and _cancel_requested:
+        permanently_failed = [c.filename for c in failed_copies]
     
+    # =====================================================================
+    # Summary
+    # =====================================================================
+    failed = len(permanently_failed)
     summary = {
         "total": total,
         "processed": processed,
@@ -348,6 +453,11 @@ def run_batch_processing(
     }
     log(f"\n{'='*60}")
     log(f"🏁 Batch processing complete!")
-    log(f"   Total: {total} | Processed: {processed} | Skipped: {already_indexed} | Failed: {failed}")
+    log(f"   Total: {total} | Processed: {processed} | Already Indexed: {already_indexed} | Failed: {failed}")
+    if permanently_failed:
+        log(f"   ❌ Permanently failed files:")
+        for fname in permanently_failed:
+            log(f"      - {fname}")
     
     return summary
+
