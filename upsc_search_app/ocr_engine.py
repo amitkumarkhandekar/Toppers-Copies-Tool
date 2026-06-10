@@ -359,6 +359,186 @@ def ocr_image_gemini_with_retry(image: Image.Image, rotator: GeminiRotator, mode
     raise RuntimeError(f"All Gemini API Keys failed or exhausted after {max_attempts} attempts. Last error: {last_error}")
 
 
+def ocr_and_map_image_gemini_with_retry(
+    image: Image.Image,
+    page_num: int,
+    subject: str,
+    rotator: GeminiRotator,
+    model_name: str | None = None,
+    log_callback: Callable[[str], None] | None = None,
+) -> tuple[str, list[dict]]:
+    """
+    Combines OCR Extraction and Syllabus Mapping into a SINGLE Gemini call per page.
+    Returns:
+        tuple containing (extracted_text: str, mappings: list[dict])
+    """
+    from google import genai
+    from google.genai import types
+    import json
+    import time
+    from syllabus import SYLLABUS
+
+    if not rotator.has_keys():
+        raise ValueError("No Gemini API Keys configured. Please set them in your .env or sidebar.")
+
+    if "Anthropology" in subject:
+        subject_syllabus = SYLLABUS.get("Anthropology Paper 1", []) + SYLLABUS.get("Anthropology Paper 2", [])
+        subject_name_in_prompt = "Anthropology Paper 1 & 2"
+    else:
+        subject_syllabus = SYLLABUS.get(subject, [])
+        subject_name_in_prompt = subject
+
+    syllabus_str = json.dumps(subject_syllabus, indent=2)
+
+    prompt = f"""
+    You are an expert OCR engine, UPSC mentor, and evaluator.
+    I have provided an image of a single page from a candidate's handwritten answer sheet. 
+    This is PAGE NUMBER {page_num}.
+
+    Your task is two-fold:
+    
+    1. TRANSCRIBE & FORMAT (VERBATIM):
+       - Transcribe all the readable text on this page.
+       - Correct minor spelling and grammatical errors to ensure the text is clean and readable, but do NOT rewrite or summarize. Keep the exact original meaning and structure.
+       - STRICT FORMATTING RULES:
+         * Highlight important keywords, facts, and titles by using **bold** text.
+         * Headings MUST be formatted exactly as `### **HEADING**`.
+         * Subheadings MUST be formatted exactly as `#### *Subheading*`.
+         * Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).
+         * Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.
+         * Examples MUST be formatted exactly as `**Example:** ...`.
+         * Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\\n\\n).
+       - Output this exact verbatim transcription perfectly formatted in the `page_transcripts` array (with `page_number`: {page_num}).
+
+    2. SYLLABUS MAPPING:
+       - Read the transcribed text and extract the question and the corresponding handwritten answer.
+       - CRITICAL: If the page contains ONLY general test instructions, cover pages, evaluator feedback, or topper metadata (e.g., "GENERAL INSTRUCTIONS", "Student's Queries for the Evaluator"), you MUST ignore it completely. Return an empty array `[]` for `processed_documents` if the page has no actual syllabus question and answer content.
+       - IMPORTANT: If the page contains a continuation of an answer from a previous page (i.e. there is no explicit new question), DO NOT infer a new question. You MUST set the question text EXACTLY to '[CONTINUATION]'. We will link it to the previous page's question automatically.
+       - If there is no explicit question AND it is NOT a continuation, INFER a realistic UPSC Mains-style question based on the answer content.
+       - Map the question-answer pair to the most relevant syllabus section and point from the Official Syllabus provided below.
+       - Extract fodder materials: 'data_definitions', 'case_studies', and 'mnemonics'.
+       - Output this in the `processed_documents` array (with `page_number`: {page_num}).
+       - CRITICAL: The 'answer' field inside the QA pair MUST contain the EXACT VERBATIM text from the image, perfectly formatted according to the STRICT FORMATTING RULES above. Do not output it as a single unformatted string.
+
+    Official Syllabus for {subject_name_in_prompt}:
+    {syllabus_str}
+    """
+
+    max_attempts = 30
+    last_error = None
+    models_to_try = [model_name or config.GEMINI_MODEL, "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+    recitation_models: set[str] = set()
+
+    for attempt in range(max_attempts):
+        active_model = models_to_try[attempt % len(models_to_try)]
+        
+        if active_model in recitation_models:
+            if len(recitation_models) >= len(models_to_try):
+                raise RuntimeError("All models returned RECITATION for this content.")
+            continue
+        
+        rotator.rotate()
+        key = rotator.get_key()
+        while key is None:
+            time.sleep(60)
+            key = rotator.get_key()
+            
+        try:
+            client = genai.Client(api_key=key)
+            safety_settings = [
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_HARASSMENT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_HATE_SPEECH,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+                types.SafetySetting(
+                    category=types.HarmCategory.HARM_CATEGORY_CIVIC_INTEGRITY,
+                    threshold=types.HarmBlockThreshold.BLOCK_NONE,
+                ),
+            ]
+
+            response = client.models.generate_content(
+                model=active_model,
+                contents=[prompt, image],
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=SyllabusMappingResult,
+                    temperature=0.0,
+                    safety_settings=safety_settings
+                )
+            )
+            
+            if response.text is None:
+                raise ValueError("Gemini returned an empty or blocked response.")
+            
+            result_dict = json.loads(response.text)
+            
+            # Extract transcript
+            transcripts = result_dict.get("page_transcripts", [])
+            page_text = transcripts[0]["text_content"] if transcripts else ""
+            
+            # Extract mappings
+            mappings = result_dict.get("processed_documents", [])
+            
+            # Post-process CONTINUATION
+            active_question = None
+            active_section = None
+            active_point = None
+            for mapping in mappings:
+                for qa in mapping.get("qa_pairs", []):
+                    q_text = qa.get("question", "").strip()
+                    if q_text == "[CONTINUATION]":
+                        if active_question:
+                            qa["question"] = active_question
+                            mapping["syllabus_section"] = active_section
+                            mapping["syllabus_point"] = active_point
+                        else:
+                            qa["question"] = "Inferred Question"
+                    else:
+                        active_question = q_text
+                        active_section = mapping.get("syllabus_section", "")
+                        active_point = mapping.get("syllabus_point", "")
+            
+            return page_text, mappings
+
+        except Exception as e:
+            last_error = e
+            err_str = str(e).lower()
+            
+            if "recitation" in err_str:
+                recitation_models.add(active_model)
+                time.sleep(5)
+                continue
+
+            if ("safety" in err_str or "blocked" in err_str) and "recitation" not in err_str:
+                break
+
+            if "503" in err_str:
+                time.sleep(10)
+                continue
+            elif GeminiRotator.is_quota_error(e):
+                if "1500" in err_str:
+                    rotator.mark_exhausted(key, duration_seconds=24*3600)
+                else:
+                    rotator.mark_exhausted(key, duration_seconds=65)
+
+            smart_delay(min(attempt, 4))
+
+    raise RuntimeError(f"OCR and Syllabus mapping failed after {max_attempts} attempts. Last error: {last_error}")
+
+
+
 # ---------------------------------------------------------------------------
 # High-level pipeline
 # ---------------------------------------------------------------------------
@@ -470,8 +650,16 @@ def ocr_pdf_gemini_files_api(
             system_instruction = (
                 "You are an expert OCR and text extraction system. Your sole task is to "
                 "transcribe and extract all readable text content from the provided document "
-                "page by page. Clean up and format the extracted text using clear Markdown, "
-                "preserving bullet points, numbered lists, and headings as they appear in the original handwriting. "
+                "page by page. Correct minor spelling and grammatical errors minimally without rewriting.\n"
+                "Clean up and format the extracted text perfectly using strict Markdown.\n"
+                "STRICT FORMATTING RULES:\n"
+                "- Highlight important keywords, facts, and titles by using **bold** text.\n"
+                "- Headings MUST be formatted exactly as `### **HEADING**`.\n"
+                "- Subheadings MUST be formatted exactly as `#### *Subheading*`.\n"
+                "- Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).\n"
+                "- Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.\n"
+                "- Examples MUST be formatted exactly as `**Example:** ...`.\n"
+                "- Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\\n\\n).\n"
                 "Do not summarize, explain, comment, or format it as a conversation. "
                 "For each page, you MUST print a clear marker '=== PAGE X ===' (where X is the page number "
                 "starting from 1) on a new line, followed by the transcribed text of that page. "
@@ -480,7 +668,7 @@ def ocr_pdf_gemini_files_api(
             
             prompt = (
                 "Please extract and output all the text content from this document page-by-page. "
-                "Clean up and format it using clear Markdown (e.g. bullets, numbered lists, subheadings). "
+                "Clean up and format it perfectly according to the STRICT FORMATTING RULES. "
                 "Mark the beginning of each page with a '=== PAGE X ===' marker (where X is the 1-indexed page number, e.g. === PAGE 1 ===)."
             )
             
@@ -760,7 +948,13 @@ def map_questions_to_syllabus(
             log_callback(msg)
 
     # Get syllabus details for the subject
-    subject_syllabus = SYLLABUS.get(subject, [])
+    if "Anthropology" in subject:
+        subject_syllabus = SYLLABUS.get("Anthropology Paper 1", []) + SYLLABUS.get("Anthropology Paper 2", [])
+        subject_name_in_prompt = "Anthropology Paper 1 & 2"
+    else:
+        subject_syllabus = SYLLABUS.get(subject, [])
+        subject_name_in_prompt = subject
+
     syllabus_str = json.dumps(subject_syllabus, indent=2)
 
     prompt = f"""
@@ -769,14 +963,20 @@ def map_questions_to_syllabus(
     1. Read through the text and extract all the questions written by the candidate (or printed on the paper) and their corresponding handwritten answers.
        - IMPORTANT: Some answer copies may NOT contain explicit questions at all — the candidate only wrote answers directly. In such cases, you MUST carefully read each answer and INFER or GENERATE a suitable UPSC Mains-style question that the answer is addressing. Use the syllabus context and the answer content to craft a realistic, exam-appropriate question. The generated question should be concise, specific, and match the style of actual UPSC Mains questions (e.g., 'Discuss the role of...', 'Critically examine...', 'What are the challenges...'). Never leave the 'question' field empty or blank.
     2. For each question-answer pair, identify the page number it resides on based on the page markers.
-       - CRITICAL: If an answer spans multiple pages, you MUST split the answer page-by-page. Create a separate mapped entry for each page, containing the question (suffixed with '(Contd.)' on subsequent pages) and ONLY the portion of the answer that is written on that specific page.
-       - EVERY single page in the input text (except pages that are completely blank or have no answers) MUST have at least one entry in the 'processed_documents' output list. If a page contains a continuation of an answer from a previous page, you MUST create a MappedQA entry for this page, with the page_number set to this page's number, the question suffixed with '(Contd.)', and the answer field containing ONLY the text written on this specific page.
+       - CRITICAL: If an answer spans multiple pages, you MUST split the answer page-by-page. Create a separate mapped entry for each page.
+       - EVERY single page in the input text (except pages that are completely blank or have no answers) MUST have at least one entry in the 'processed_documents' output list. If a page contains a continuation of an answer from a previous page, you MUST create a MappedQA entry for this page, with the page_number set to this page's number, and set the question EXACTLY to '[CONTINUATION]'. Do not append '(Contd.)' or infer a new question. We will link it to the previous page automatically.
        - The 'answer' field for that page's QA pair MUST ONLY contain text that actually appears on that page in the input. Do not combine or merge text from multiple pages into a single page's answer. Keep them strictly separated by their page markers.
     3. Map each question-answer pair to the most relevant syllabus section and specific syllabus point from the official UPSC syllabus provided below.
-    4. Clean and format the answer text of each page:
-       - Transcribe the text clearly, correcting any minor spelling errors or illegible handwriting.
-       - Structure the text using clear Markdown formatting: use bullet points (-), numbered lists (1., 2.), and subheadings (###) to match the layout of the candidate's original handwritten sheet.
-       - CRITICAL: The 'answer' field in the JSON MUST be formatted as a multi-line Markdown string. You MUST preserve the line breaks (\\n) and include bullet points (-), numbered lists (1., 2.), and headings (###) inside the string value. Do NOT output the answer as a single line or paragraph.
+    4. Clean and format the answer text of each page perfectly using STRICT FORMATTING RULES:
+       - Transcribe the text clearly. Correct minor spelling and grammatical errors to ensure the text is clean and readable, but do NOT rewrite or summarize. Keep the exact original meaning.
+       - Highlight important keywords, facts, and titles by using **bold** text.
+       - Headings MUST be formatted exactly as `### **HEADING**`.
+       - Subheadings MUST be formatted exactly as `#### *Subheading*`.
+       - Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).
+       - Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.
+       - Examples MUST be formatted exactly as `**Example:** ...`.
+       - Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\n\n).
+       - CRITICAL: The 'answer' field in the JSON MUST be formatted as a multi-line Markdown string. You MUST preserve the line breaks (\n\n) and include numbered lists (1., 2.), and headings (###) inside the string value. Do NOT output the answer as a single line or paragraph.
     5. For each question-answer, identify or generate relevant "fodder materials" containing:
        - 'data_definitions': key facts, data, stats, or structural definitions that can enhance this mains answer.
        - 'case_studies': real-world examples, cases, commissions, or incidents mentioned in the copy or highly relevant to the question.
@@ -786,6 +986,7 @@ def map_questions_to_syllabus(
     {syllabus_str}
 
     Instructions for mapping:
+    - CRITICAL: If a page contains ONLY general test instructions, cover pages, evaluator feedback, or topper metadata (e.g., "GENERAL INSTRUCTIONS", "Student's Queries for the Evaluator"), you MUST skip it. Do NOT extract QA pairs for such administrative content.
     - CRITICAL: If a question is present in the copy but does not have a corresponding handwritten answer (e.g., the candidate skipped it, left it blank, or did not write any response), you MUST skip it entirely. Do NOT extract it or include it in the output.
     - CRITICAL: If the answer copy does NOT contain any explicit questions (only answers are written), you MUST infer a relevant UPSC Mains-style question from the answer content. Analyze the topic, arguments, and structure of each answer to generate a realistic question. The 'question' field must NEVER be empty — always provide a meaningful question string.
     - Choose the 'syllabus_section' and 'syllabus_point' strictly from the syllabus provided above. Do not invent sections or points.
@@ -914,8 +1115,29 @@ def map_questions_to_syllabus(
             
             # Response will be valid JSON matching SyllabusMappingResult
             result_dict = json.loads(response.text)
+            mappings = result_dict.get("processed_documents", [])
+            
+            # Post-process CONTINUATION
+            active_question = None
+            active_section = None
+            active_point = None
+            for mapping in mappings:
+                for qa in mapping.get("qa_pairs", []):
+                    q_text = qa.get("question", "").strip()
+                    if q_text == "[CONTINUATION]":
+                        if active_question:
+                            qa["question"] = active_question
+                            mapping["syllabus_section"] = active_section
+                            mapping["syllabus_point"] = active_point
+                        else:
+                            qa["question"] = "Inferred Question"
+                    else:
+                        active_question = q_text
+                        active_section = mapping.get("syllabus_section", "")
+                        active_point = mapping.get("syllabus_point", "")
+                        
             log("✅ Syllabus mapping completed successfully!")
-            return result_dict.get("processed_documents", [])
+            return mappings
             
         except Exception as e:
             last_error = e
@@ -1033,7 +1255,13 @@ def ocr_and_map_pdf_gemini(
             log_callback(msg)
 
     # Get syllabus details for the subject
-    subject_syllabus = SYLLABUS.get(subject, [])
+    if "Anthropology" in subject:
+        subject_syllabus = SYLLABUS.get("Anthropology Paper 1", []) + SYLLABUS.get("Anthropology Paper 2", [])
+        subject_name_in_prompt = "Anthropology Paper 1 & 2"
+    else:
+        subject_syllabus = SYLLABUS.get(subject, [])
+        subject_name_in_prompt = subject
+
     syllabus_str = json.dumps(subject_syllabus, indent=2)
 
     prompt = f"""
@@ -1042,33 +1270,44 @@ def ocr_and_map_pdf_gemini(
     
     CRITICAL INSTRUCTIONS:
     1. Page-by-Page Transcription:
-       - Transcribe the handwritten text on each page exactly, preserving layout and using clean Markdown formatting (bullets, numbered lists, subheadings).
+       - Transcribe the handwritten text on each page exactly, preserving layout and using perfectly clean Markdown formatting.
+       - Correct minor spelling and grammatical errors to ensure the text is clean and readable, but do NOT rewrite or summarize. Keep the exact original meaning.
+       - STRICT FORMATTING RULES:
+         * Highlight important keywords, facts, and titles by using **bold** text.
+         * Headings MUST be formatted exactly as `### **HEADING**`.
+         * Subheadings MUST be formatted exactly as `#### *Subheading*`.
+         * Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).
+         * Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.
+         * Examples MUST be formatted exactly as `**Example:** ...`.
+         * Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\\n\\n).
        - Skip diagrams, drawings, sketches, or flowcharts entirely. Do not try to transcribe them as text/diagram markers.
        - Convert any tables in the document into text format (e.g. structured lists, indented descriptions) to ensure they show up clearly on the UI.
        - Return these transcripts in the `page_transcripts` list, matching page numbers exactly (1-indexed).
        
     2. Question Extraction and Syllabus Mapping:
        - Extract all mains questions written by the candidate (or printed on the paper) and their corresponding handwritten answers.
-       - IMPORTANT: Some answer copies may NOT contain explicit questions at all — the candidate only wrote answers directly (e.g. starting with 'Ans 1:' or just writing the answer text under headings). In such cases, you MUST carefully read each answer and INFER or GENERATE a suitable UPSC Mains-style question that the answer is addressing. Use the syllabus context and the answer content to craft a realistic, exam-appropriate question (e.g., 'Discuss the role of...', 'Critically examine...', 'What are the challenges...'). The 'question' field must NEVER be left empty or blank.
+       - CRITICAL: If a page contains ONLY general test instructions, cover pages, evaluator feedback, or topper metadata (e.g., "GENERAL INSTRUCTIONS", "Student's Queries for the Evaluator"), you MUST ignore it completely. Do NOT extract QA pairs for non-academic/administrative pages.
+       - IMPORTANT: Some answer copies may NOT contain explicit questions at all — the candidate only wrote answers directly. In such cases, you MUST carefully read each answer and INFER or GENERATE a suitable UPSC Mains-style question that the answer is addressing.
        - Map each question-answer pair to the most relevant syllabus section and specific syllabus point from the official UPSC syllabus provided below.
        
     3. Multi-page Answer Splitting:
        - If an answer spans multiple pages, you MUST split the answer page-by-page in the output list.
-       - EVERY single page containing text (except blank pages) MUST have a corresponding MappedQA entry.
-       - For subsequent pages of a continuing answer, create a new MappedQA entry with the page_number set to that page, suffix the question with '(Contd.)', and populate the answer field with ONLY the content written on that specific page.
-       - The 'answer' field inside the JSON MUST be a multi-line Markdown string. Preserve newlines (\\n), bullet points (-), lists, and headings (###). Do NOT output the answer as a single line or paragraph.
+       - EVERY single page containing actual answer text MUST have a corresponding MappedQA entry.
+       - For subsequent pages of a continuing answer, create a new MappedQA entry with the page_number set to that page, set the question EXACTLY to '[CONTINUATION]', and populate the answer field with ONLY the content written on that specific page. Do not append '(Contd.)' or infer a new question.
+       - The 'answer' field inside the JSON MUST be a multi-line Markdown string. Preserve newlines (\\n) and format exactly according to the STRICT FORMATTING RULES above.
        
     4. Fodder Materials Generation:
        - 'data_definitions': key facts, data, stats, or structural definitions that can enhance this mains answer.
        - 'case_studies': real-world examples, cases, commissions, or incidents mentioned in the copy or highly relevant to the question.
        - 'mnemonics': mnemonics, acronyms, or keywords used to easily memorize the core points/arguments of the answer. If no mnemonic exists, create an intuitive one.
 
-    Official Syllabus for {subject}:
+    Official Syllabus for {subject_name_in_prompt}:
     {syllabus_str}
 
     Instructions for mapping:
-    - CRITICAL: If the answer copy does NOT contain any explicit questions (only answers are written), you MUST infer a relevant UPSC Mains-style question from the answer content. Analyze the topic, arguments, and structure of each answer to generate a realistic question. The 'question' field must NEVER be empty — always provide a meaningful, complete question string.
-    - CRITICAL: If a question is present in the copy but does not have a corresponding handwritten answer (e.g., the candidate skipped it, left it blank, or did not write any response), you MUST skip it entirely. Do NOT extract it or include it in the output.
+    - CRITICAL: Do NOT extract QA pairs for administrative pages, test instructions, or evaluator feedback.
+    - CRITICAL: If the answer copy does NOT contain any explicit questions (only answers are written), you MUST infer a relevant UPSC Mains-style question from the answer content. The 'question' field must NEVER be empty.
+    - CRITICAL: If a question is present in the copy but does not have a corresponding handwritten answer, you MUST skip it entirely.
     - Choose the 'syllabus_section' and 'syllabus_point' strictly from the syllabus provided above. Do not invent sections or points.
     - Group QAs that belong to the same page, section, and point together under one 'processed_document' entry.
 
@@ -1221,6 +1460,25 @@ def ocr_and_map_pdf_gemini(
             raw_pages.sort(key=lambda x: x[0])
             
             processed_documents = result_dict.get("processed_documents", [])
+            
+            # Post-process CONTINUATION
+            active_question = None
+            active_section = None
+            active_point = None
+            for mapping in processed_documents:
+                for qa in mapping.get("qa_pairs", []):
+                    q_text = qa.get("question", "").strip()
+                    if q_text == "[CONTINUATION]":
+                        if active_question:
+                            qa["question"] = active_question
+                            mapping["syllabus_section"] = active_section
+                            mapping["syllabus_point"] = active_point
+                        else:
+                            qa["question"] = "Inferred Question"
+                    else:
+                        active_question = q_text
+                        active_section = mapping.get("syllabus_section", "")
+                        active_point = mapping.get("syllabus_point", "")
             
             log(f"🎉 Successfully transcribed and mapped {len(raw_pages)} pages using {active_model}!")
             return processed_documents, raw_pages

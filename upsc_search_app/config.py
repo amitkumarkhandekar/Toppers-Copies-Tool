@@ -63,6 +63,9 @@ GEMINI_API_KEYS: list[str] = [k.strip() for k in _keys_raw.split(",") if k.strip
 # Gemini model selection (defaults to gemini-2.5-flash for stability and high availability)
 GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
+# Google Cloud Storage bucket
+GCS_BUCKET_NAME: str = os.getenv("GCS_BUCKET_NAME", "")
+
 # Simple Login user credentials dictionary
 _creds_raw = os.getenv("USER_CREDENTIALS", "admin:admin123")
 USER_CREDENTIALS: dict[str, str] = {}

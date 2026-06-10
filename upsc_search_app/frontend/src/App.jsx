@@ -28,6 +28,7 @@ import {
   Shield,
   GraduationCap,
   Folder,
+  Cloud,
   Layers,
   Key,
   RefreshCw,
@@ -968,7 +969,9 @@ function ProcessingPortal({ onProcessComplete }) {
       failed: 0
     });
 
-    const url = `${API_BASE}/api/batch-process-stream?root_path=${encodeURIComponent(batchRootPath)}&model_name=${encodeURIComponent(selectedModel)}`;
+    const url = activePortalTab === 'gemini-page'
+      ? `${API_BASE}/api/gemini-page-batch-process-stream?root_path=${encodeURIComponent(batchRootPath)}&model_name=${encodeURIComponent(selectedModel)}`
+      : `${API_BASE}/api/batch-process-stream?root_path=${encodeURIComponent(batchRootPath)}&model_name=${encodeURIComponent(selectedModel)}`;
     const eventSource = new EventSource(url);
     eventSourceRef.current = eventSource;
 
@@ -1253,6 +1256,14 @@ function ProcessingPortal({ onProcessComplete }) {
           <Folder size={18} />
           Batch Folder Processor
         </button>
+        <button 
+          className={`viewer-tab-btn ${activePortalTab === 'gemini-page' ? 'active' : ''}`}
+          onClick={() => setActivePortalTab('gemini-page')}
+          style={{ fontSize: '1rem', paddingBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
+        >
+          <Sparkles size={18} />
+          Gemini Page-by-Page Processor
+        </button>
       </div>
 
       {activePortalTab === 'single' ? (
@@ -1498,8 +1509,8 @@ function ProcessingPortal({ onProcessComplete }) {
                           onClick={handleStartBatchProcessing}
                           style={{ marginTop: 0, padding: '0.5rem 1.25rem', fontSize: '0.9rem' }}
                         >
-                          <Play size={16} />
-                          ⚡ Start Batch Indexing
+                          {activePortalTab === 'gemini-page' ? <Sparkles size={16} /> : <Play size={16} />}
+                          ⚡ Start {activePortalTab === 'gemini-page' ? 'Page-by-Page' : ''} Batch Indexing
                         </button>
                       )}
                     </div>
@@ -2502,7 +2513,7 @@ function FormatAnswer({ text }) {
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', lineHeight: '1.65', fontSize: '0.94rem' }}>
       {processedLines.map((line, idx) => {
         let trimmed = line.trim();
-        if (!trimmed) return <div key={idx} style={{ height: '0.25rem' }} />;
+        if (!trimmed) return <div key={idx} style={{ height: '1rem' }} />;
         
         // Strip leading arrow or bullet if it's followed by a number (e.g. "→ 2)" -> "2)", "- 3." -> "3.")
         trimmed = trimmed.replace(/^[-*•→\s]*([1-9]\d*[\.\)])/, '$1');

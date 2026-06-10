@@ -850,6 +850,51 @@ def batch_process_stream(root_path: str, model_name: str = None):
     return StreamingResponse(log_generator(), media_type="text/event-stream")
 
 
+@app.get("/api/gemini-page-batch-process-stream")
+def gemini_page_batch_process_stream(root_path: str, model_name: str = None):
+    """
+    Streams execution logs and progress updates for Gemini Page-by-Page batch processing via SSE.
+    """
+    import batch_processor
+    import gemini_page_batch_processor
+    clean_path = root_path.strip().strip('"').strip("'")
+    if not os.path.exists(clean_path):
+        def err_gen():
+            yield f"data: ❌ Error: Folder not found at path '{clean_path}'\n\n"
+            yield "data: [DONE]\n\n"
+        return StreamingResponse(err_gen(), media_type="text/event-stream")
+
+    def log_generator():
+        log_queue = queue.Queue()
+
+        def log_cb(msg: str):
+            log_queue.put(msg)
+
+        def run_pipeline():
+            try:
+                batch_processor.reset_cancel()
+                if model_name:
+                    log_cb(f"🤖 Model Override for Gemini Page-by-Page Batch: {model_name}")
+                gemini_page_batch_processor.run_batch_processing_page_by_page(clean_path, log_callback=log_cb, model_name=model_name)
+            except Exception as e:
+                log_cb(f"❌ Error during Gemini Page-by-Page batch processing: {str(e)}")
+            finally:
+                log_queue.put(None)
+
+        # Start thread
+        thread = threading.Thread(target=run_pipeline)
+        thread.start()
+
+        while True:
+            item = log_queue.get()
+            if item is None:
+                yield "data: [DONE]\n\n"
+                break
+            yield f"data: {item}\n\n"
+
+    return StreamingResponse(log_generator(), media_type="text/event-stream")
+
+
 @app.post("/api/batch-process/cancel")
 def cancel_batch_process():
     """
