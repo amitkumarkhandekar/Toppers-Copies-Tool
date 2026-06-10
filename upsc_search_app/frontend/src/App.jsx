@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import { BrowserRouter as Router, Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 import { 
   Play, 
@@ -48,8 +50,10 @@ const API_BASE = "http://127.0.0.1:8000";
 // Global utility to recursively strip Hindi (Devanagari) characters from all text
 function removeHindi(text) {
   if (!text || typeof text !== 'string') return text;
-  // Replaces any Devanagari character and all subsequent non-English characters with a single space.
-  return text.replace(/[\u0900-\u097F][^a-zA-Z]*/g, ' ').replace(/\s+/g, ' ').trim();
+  // Replace literal '\n', '\t', '\r' sequences with actual control characters
+  let cleanText = text.replace(/\\n/g, '\n').replace(/\\t/g, '\t').replace(/\\r/g, '\r');
+  // Replaces any Devanagari character and all subsequent non-English characters (excluding newlines) with a single space.
+  return cleanText.replace(/[\u0900-\u097F][^a-zA-Z\r\n]*/g, ' ').replace(/[^\S\r\n]+/g, ' ').trim();
 }
 
 function cleanObject(obj) {
@@ -2478,203 +2482,263 @@ function parseBold(text) {
   });
 }
 
+function parseCustomTags(text) {
+  if (typeof text !== 'string') return text;
+  
+  // Normalize LaTeX arrow variations: $\rightarrow$, \rightarrow, $ightarrow$, $ightarrow, ightarrow, etc.
+  let cleaned = text
+    .replace(/\$\\rightarrow\$/g, '→')
+    .replace(/\\rightarrow/g, '→')
+    .replace(/\$ightarrow\$/g, '→')
+    .replace(/\$ightarrow/g, '→')
+    .replace(/ightarrow/g, '→');
+
+  const regex = /(<primary>|<\/primary>|<accent>|<\/accent>|<warning>|<\/warning>|<success>|<\/success>)/g;
+  const parts = cleaned.split(regex);
+  
+  let currentColor = null;
+  
+  return parts.map((part, index) => {
+    if (part === '<primary>') {
+      currentColor = 'var(--primary)';
+      return null;
+    } else if (part === '</primary>') {
+      currentColor = null;
+      return null;
+    } else if (part === '<accent>') {
+      currentColor = 'var(--accent)';
+      return null;
+    } else if (part === '</accent>') {
+      currentColor = null;
+      return null;
+    } else if (part === '<warning>') {
+      currentColor = 'var(--warning)';
+      return null;
+    } else if (part === '</warning>') {
+      currentColor = null;
+      return null;
+    } else if (part === '<success>') {
+      currentColor = 'var(--success)';
+      return null;
+    } else if (part === '</success>') {
+      currentColor = null;
+      return null;
+    }
+    
+    if (!part) return null;
+    
+    if (currentColor) {
+      return (
+        <span key={index} style={{ color: currentColor, fontWeight: '700' }}>
+          {part}
+        </span>
+      );
+    }
+    
+    return part;
+  }).filter(p => p !== null);
+}
+
+function processChildren(children) {
+  return React.Children.map(children, (child) => {
+    if (typeof child === 'string') {
+      return parseCustomTags(child);
+    }
+    if (React.isValidElement(child) && child.props && child.props.children) {
+      return React.cloneElement(child, {
+        children: processChildren(child.props.children)
+      });
+    }
+    return child;
+  });
+}
+
+function splitInlineListItems(text) {
+  if (!text) return "";
+  
+  // Normalize -> to →
+  let processed = text.replace(/->/g, '→');
+  
+  // Match list items / headings inside text and prepend with a newline (using horizontal space only)
+  const pattern = /([a-zA-Z0-9\.\?!:;'"\]\)>])[^\S\r\n]+((?:[-*•→][^\S\r\n]+)?(?:###?[^\S\r\n]+|\[[A-Z]\][^\S\r\n]+|\([a-zA-Z0-9]\)\s*|\([ivxIVX]{1,4}\)\s*|\b\d{1,2}[\.\)]\s+|\b[ivxIVX]{1,4}[\.\)]\s+|(?:Ex|Eg|Example)\s*:\s*))/gi;
+  
+  processed = processed.replace(pattern, (match, before, marker) => {
+    const cleanMarker = marker.trim().toLowerCase();
+    if (cleanMarker === 'e.g.' || cleanMarker === 'i.e.' || cleanMarker === 'viz.') {
+      return match;
+    }
+    return before + '\n' + marker;
+  });
+  
+  return processed;
+}
+
 function FormatAnswer({ text }) {
   if (!text) return null;
-  
-  // Pre-process raw text to split combined lists and sections onto separate lines
-  let processed = text
-    // Normalize -> to →
-    .replace(/->/g, '→')
-    // Remove trailing # characters from the end of any line (e.g., ### Heading # -> ### Heading)
-    .replace(/\s+#+\s*$/gm, '')
-    // Split inline block elements (headings, numbered lists, examples) onto new lines.
-    // Captures leading bullets so they stay with the block.
-    .replace(/([a-zA-Z0-9\.\?!:;'"\]\)>])\s+((?:[-*•→]\s*)?(?:###?\s+|\[[A-Z]\]\s+|\([ivx]+\)\s*|[1-9]\d*\)\s*|[1-9]\d*\.\s+|Ex:\s*|Eg:\s*|e\.g\.\s*|Example:\s*))/gi, '$1\n$2')
-    // Split standard bullet points onto new lines, but only after sentence-ending punctuation to avoid splitting inline hyphens.
-    .replace(/([\.\?!])\s+([-*•→]\s+)/g, '$1\n$2')
-    // Highlight any ALL CAPS lines that act as headings (at least 10 chars, no lowercase)
-    .replace(/(^|\n)([A-Z0-9\s\.\-]{10,80})(\n|$)/g, '$1<warning>$2</warning>$3')
-    // Clean up multiple spaces
-    .replace(/ {2,}/g, ' ');
-    
-  const lines = processed.split('\n');
-  const processedLines = [];
 
-  for (let line of lines) {
-    if (!line.trim()) {
-      processedLines.push('');
-      continue;
-    }
-    const subLines = line.split('\n');
-    processedLines.push(...subLines);
-  }
-  
-  return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', lineHeight: '1.65', fontSize: '0.94rem' }}>
-      {processedLines.map((line, idx) => {
-        let trimmed = line.trim();
-        if (!trimmed) return <div key={idx} style={{ height: '1rem' }} />;
-        
-        // Strip leading arrow or bullet if it's followed by a number (e.g. "→ 2)" -> "2)", "- 3." -> "3.")
-        trimmed = trimmed.replace(/^[-*•→\s]*([1-9]\d*[\.\)])/, '$1');
-        
-        // 1. Heading 3: "### Heading" or "## Heading"
-        if (trimmed.startsWith('###') || trimmed.startsWith('##')) {
-          const cleanText = trimmed.replace(/^#+\s*/, '');
-          return (
-            <h5 
-              key={idx} 
-              style={{ 
-                margin: '1.25rem 0 0.5rem 0', 
-                fontWeight: '700', 
-                color: 'var(--warning)', 
-                fontSize: '1.05rem',
-                borderBottom: '1px solid rgba(245, 158, 11, 0.15)',
-                paddingBottom: '0.4rem',
-                textTransform: 'uppercase',
-                letterSpacing: '0.5px'
-              }}
-            >
-              {parseBold(cleanText)}
-            </h5>
-          );
-        }
+  let cleanText = typeof text === 'string' ? text : String(text);
+  // Replace literal '\n', '\t', '\r' sequences with actual control characters
+  cleanText = cleanText.replace(/\\n/g, '\n').replace(/\\t/g, '\t').replace(/\\r/g, '\r');
 
-        // 1.5 Alphabet Headers: [A], [B]
-        const alphaMatch = trimmed.match(/^(\[[A-Z]\])\s*(.*)/);
-        if (alphaMatch) {
-            return (
-                <h6 
-                  key={idx} 
-                  style={{ 
-                    margin: '1rem 0 0.4rem 0', 
-                    fontWeight: '700', 
-                    color: 'var(--accent)', 
-                    fontSize: '1rem',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '0.5rem'
-                  }}
-                >
-                  <span style={{background: 'rgba(157, 78, 221, 0.2)', padding: '0.1rem 0.4rem', borderRadius: '4px'}}>{alphaMatch[1]}</span> {parseBold(alphaMatch[2])}
-                </h6>
-            );
+  const preprocessed = splitInlineListItems(cleanText);
+
+  const customComponents = {
+    p: ({ children }) => {
+      // Convert children tree to string to test regex matching
+      const rawText = React.Children.toArray(children).map(c => typeof c === 'string' ? c : '').join('').trim();
+      
+      // Numbered list matcher: starts with (1), 1., 1), (i), i., etc.
+      const numMatch = rawText.match(/^(\([a-zA-Z0-9]{1,2}\)|[1-9]\d{0,1}[\.\)]|\([ivxIVX]{1,4}\)|[ivxIVX]{1,4}[\.\)]|[a-zA-Z][\.\)])\s*(.*)/);
+      if (numMatch) {
+        const marker = numMatch[1];
+        let remainingChildren = children;
+        if (Array.isArray(children)) {
+          remainingChildren = children.map((c, idx) => {
+            if (idx === 0 && typeof c === 'string') {
+              return c.replace(/^(\([a-zA-Z0-9]{1,2}\)|[1-9]\d{0,1}[\.\)]|\([ivxIVX]{1,4}\)|[ivxIVX]{1,4}[\.\)]|[a-zA-Z][\.\)])\s*/, '');
+            }
+            return c;
+          });
+        } else if (typeof children === 'string') {
+          remainingChildren = children.replace(/^(\([a-zA-Z0-9]{1,2}\)|[1-9]\d{0,1}[\.\)]|\([ivxIVX]{1,4}\)|[ivxIVX]{1,4}[\.\)]|[a-zA-Z][\.\)])\s*/, '');
         }
         
-        // 2. Example: starts with "Ex:", "Eg:", or "└─"
-        const exMatch = trimmed.match(/^(?:[-*•→\s]|└─)*(\*?)<warning>(?:Ex|Eg|e\.g\.)<\/warning>:(\*?)\s*(.*)/i) || trimmed.match(/^(?:[-*•→\s]|└─)*(\*?)(?:Ex|Eg|e\.g\.)\s*:(\*?)\s*(.*)/i);
-        if (exMatch || trimmed.startsWith('Example:') || trimmed.startsWith('<warning>Example</warning>:') || trimmed.startsWith('└─')) {
-          const cleanText = exMatch ? exMatch[3] : trimmed.replace(/^(?:<warning>Example<\/warning>:|Example:|└─\s*)/, '').trim();
-          return (
-            <p 
-              key={idx} 
-              style={{ 
-                margin: '0.2rem 0 0.2rem 0.5rem', 
-                paddingLeft: '1.25rem', 
-                color: 'var(--accent)', 
-                opacity: 0.95, 
-                fontSize: '0.88rem',
-                background: 'rgba(157, 78, 221, 0.05)',
-                borderLeft: '2px solid rgba(157, 78, 221, 0.3)',
-                padding: '0.3rem 0.5rem 0.3rem 0.75rem',
-                borderRadius: '0 4px 4px 0'
-              }}
-            >
-              └─ <b>Ex:</b> {parseBold(cleanText)}
-            </p>
-          );
-        }
-        
-        // 3. Numbered points: starts with "1.", "1)", "2.", "2)", etc. or (i), (ii)
-        const numMatch = trimmed.match(/^([1-9]\d*[\.\)]|\([ivx]+\))\s*(.*)/i);
-        if (numMatch) {
-          return (
-            <div 
-              key={idx} 
-              style={{ 
-                margin: '0.35rem 0', 
-                paddingLeft: '1rem',
-                borderLeft: '2px solid rgba(76, 201, 240, 0.4)',
-                color: 'var(--text)',
-                display: 'flex',
-                gap: '0.5rem'
-              }}
-            >
-              <b style={{ color: 'var(--primary)', flexShrink: 0, minWidth: '1.8rem', paddingTop: '0.1rem' }}>{numMatch[1]}</b> 
-              <span style={{ flex: 1, lineHeight: '1.65' }}>{parseBold(numMatch[2])}</span>
-            </div>
-          );
-        }
-
-        // 4. Bullet points: starts with "-", "*", "•", "→"
-        if (trimmed.startsWith('-') || trimmed.startsWith('*') || trimmed.startsWith('•') || trimmed.startsWith('→')) {
-          const cleanText = trimmed.replace(/^[-*•→]\s*/, '').trim();
-          return (
-            <div 
-              key={idx} 
-              style={{ 
-                margin: '0.3rem 0', 
-                paddingLeft: '1rem',
-                color: 'var(--text)',
-                display: 'flex',
-                alignItems: 'flex-start',
-                gap: '0.5rem'
-              }}
-            >
-              <span style={{ color: 'var(--accent)', flexShrink: 0, paddingTop: '0.1rem' }}>•</span>
-              <span style={{ flex: 1, lineHeight: '1.65' }}>{parseBold(cleanText)}</span>
-            </div>
-          );
-        }
-        
-        // 5. Bold headings: ends with ":" (like "Contemporary relevance:")
-        if (trimmed.endsWith(':') && trimmed.length < 50) {
-          return (
-            <h6 
-              key={idx} 
-              style={{ 
-                margin: '0.8rem 0 0.3rem 0', 
-                fontWeight: '700', 
-                color: 'var(--warning)', 
-                fontSize: '0.94rem' 
-              }}
-            >
-              {parseBold(trimmed)}
-            </h6>
-          );
-        }
-
-        // 5.5 Math Block: starts with "$$" and ends with "$$"
-        if (trimmed.startsWith('$$') && trimmed.endsWith('$$')) {
-          return (
-            <div 
-              key={idx} 
-              style={{ 
-                margin: '0.6rem 0', 
-                padding: '0.75rem', 
-                background: 'rgba(76, 201, 240, 0.04)', 
-                border: '1px solid rgba(76, 201, 240, 0.15)', 
-                borderRadius: '6px', 
-                fontFamily: 'var(--mono)', 
-                fontSize: '0.85rem', 
-                textAlign: 'center', 
-                color: 'var(--accent)',
-                overflowX: 'auto',
-                whiteSpace: 'nowrap'
-              }}
-            >
-              {trimmed}
-            </div>
-          );
-        }
-
-        // 6. General text
         return (
-          <p key={idx} style={{ margin: 0, color: 'var(--text)' }}>
-            {parseBold(line)}
+          <div style={{ 
+            margin: '0.35rem 0', 
+            paddingLeft: '1rem', 
+            borderLeft: '2px solid rgba(76, 201, 240, 0.4)', 
+            color: 'var(--text)', 
+            display: 'flex', 
+            gap: '0.5rem' 
+          }}>
+            <b style={{ color: 'var(--primary)', flexShrink: 0, minWidth: '1.8rem', paddingTop: '0.1rem' }}>{marker}</b> 
+            <span style={{ flex: 1, lineHeight: '1.65' }}>{processChildren(remainingChildren)}</span>
+          </div>
+        );
+      }
+      
+      // Example match: Ex: or Eg: or Example: or starts with └─
+      const exMatch = rawText.match(/^(?:[-*•→\s]|└─)*(?:Ex|Eg|Example)\s*:\s*(.*)/i);
+      if (exMatch || rawText.startsWith('Example:') || rawText.startsWith('└─')) {
+        let remainingChildren = children;
+        if (Array.isArray(children)) {
+          remainingChildren = children.map((c, idx) => {
+            if (idx === 0 && typeof c === 'string') {
+              return c.replace(/^(?:[-*•→\s]|└─)*(?:Ex|Eg|Example)\s*:\s*/i, '').replace(/^(?:Example:|└─\s*)/i, '');
+            }
+            return c;
+          });
+        } else if (typeof children === 'string') {
+          remainingChildren = children.replace(/^(?:[-*•→\s]|└─)*(?:Ex|Eg|Example)\s*:\s*/i, '').replace(/^(?:Example:|└─\s*)/i, '');
+        }
+        return (
+          <p style={{ 
+            margin: '0.2rem 0 0.2rem 0.5rem', 
+            color: 'var(--accent)', 
+            opacity: 0.95, 
+            fontSize: '0.88rem', 
+            background: 'rgba(157, 78, 221, 0.05)', 
+            borderLeft: '2px solid rgba(157, 78, 221, 0.3)', 
+            padding: '0.3rem 0.5rem 0.3rem 0.75rem', 
+            borderRadius: '0 4px 4px 0',
+            lineHeight: '1.6'
+          }}>
+            └─ <b>Ex:</b> {processChildren(remainingChildren)}
           </p>
         );
-      })}
+      }
+      
+      // Bullet matches (e.g. starts with - or * or • or →)
+      if (rawText.startsWith('-') || rawText.startsWith('*') || rawText.startsWith('•') || rawText.startsWith('→')) {
+        let remainingChildren = children;
+        if (Array.isArray(children)) {
+          remainingChildren = children.map((c, idx) => {
+            if (idx === 0 && typeof c === 'string') {
+              return c.replace(/^[-*•→]\s*/, '');
+            }
+            return c;
+          });
+        } else if (typeof children === 'string') {
+          remainingChildren = children.replace(/^[-*•→]\s*/, '');
+        }
+        return (
+          <div style={{ 
+            margin: '0.3rem 0', 
+            paddingLeft: '1rem', 
+            color: 'var(--text)', 
+            display: 'flex', 
+            alignItems: 'flex-start', 
+            gap: '0.5rem' 
+          }}>
+            <span style={{ color: 'var(--accent)', flexShrink: 0, paddingTop: '0.1rem' }}>•</span>
+            <span style={{ flex: 1, lineHeight: '1.65' }}>{processChildren(remainingChildren)}</span>
+          </div>
+        );
+      }
+      
+      // Bold headings ending in :
+      if (rawText.endsWith(':') && rawText.length < 60) {
+        return (
+          <h6 style={{ margin: '0.8rem 0 0.3rem 0', fontWeight: '700', color: 'var(--warning)', fontSize: '0.94rem' }}>
+            {processChildren(children)}
+          </h6>
+        );
+      }
+      
+      return (
+        <p style={{ margin: 0, color: 'var(--text)', lineHeight: '1.65' }}>
+          {processChildren(children)}
+        </p>
+      );
+    },
+    h3: ({ children }) => (
+      <h5 style={{ margin: '1.4rem 0 0.6rem 0', fontWeight: '700', color: 'var(--warning)', fontSize: '1.05rem', borderBottom: '1px solid rgba(245, 158, 11, 0.15)', paddingBottom: '0.4rem', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+        {processChildren(children)}
+      </h5>
+    ),
+    h4: ({ children }) => (
+      <h6 style={{ margin: '1.2rem 0 0.5rem 0', fontWeight: '700', color: 'var(--accent)', fontSize: '0.98rem', letterSpacing: '0.5px' }}>
+        {processChildren(children)}
+      </h6>
+    ),
+    h5: ({ children }) => (
+      <h6 style={{ margin: '1rem 0 0.4rem 0', fontWeight: '700', color: 'var(--text-muted)', fontSize: '0.94rem' }}>
+        {processChildren(children)}
+      </h6>
+    ),
+    h6: ({ children }) => (
+      <h6 style={{ margin: '1rem 0 0.4rem 0', fontWeight: '700', color: 'var(--text-muted)', fontSize: '0.9rem' }}>
+        {processChildren(children)}
+      </h6>
+    ),
+    ul: ({ children }) => (
+      <ul style={{ margin: '0.4rem 0', paddingLeft: '1.5rem', listStyleType: 'disc', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+        {processChildren(children)}
+      </ul>
+    ),
+    ol: ({ children }) => (
+      <ol style={{ margin: '0.4rem 0', paddingLeft: '1.5rem', listStyleType: 'decimal', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+        {processChildren(children)}
+      </ol>
+    ),
+    li: ({ children }) => (
+      <li style={{ color: 'var(--text)', lineHeight: '1.65', paddingLeft: '0.2rem', marginBottom: '0.25rem' }}>
+        {processChildren(children)}
+      </li>
+    ),
+    strong: ({ children }) => (
+      <strong style={{ fontWeight: '700', color: '#fff' }}>
+        {processChildren(children)}
+      </strong>
+    )
+  };
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', lineHeight: '1.65', fontSize: '0.94rem' }}>
+      <ReactMarkdown remarkPlugins={[remarkGfm]} components={customComponents}>
+        {preprocessed}
+      </ReactMarkdown>
     </div>
   );
 }

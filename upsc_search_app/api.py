@@ -1077,6 +1077,12 @@ Here is the data to analyze:
 
 ### QUESTION:
 {req.question}
+
+### CANDIDATE'S ORIGINAL ANSWER (OCR TRANSCRIPT):
+{combined_answer}
+
+### CANDIDATE'S FODDER MATERIALS:
+{combined_fodder}
 """
         
         # Call Gemini with rotator

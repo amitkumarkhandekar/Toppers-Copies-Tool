@@ -675,7 +675,7 @@
       "qa_pairs": [
         {
           "question": "Q16. What is ocean salinity, and how is it defined and measured? What are the major factors that influence ocean salinity, and how do they vary across different regions of the world?",
-          "answer": "Ocean salinity refers to the measure or concentration of salts in ocean water that is influenced by forces of climatology and oceanography.\n\nIt is defined and measured in parts per thousand (ppt):\n$$\\text{Concentration} = \\frac{\\text{weight of salt}}{\\text{volume of water}}$$\n\nThe measure above 35 ppt can be considered as brackish and further as saline water.\n\n### Major factors influencing the ocean salinity:\na) **Temperature**: High temperature -> more evaporation -> concentration of salt increases -> more salinity.",
+          "answer": "Ocean salinity refers to the measure or concentration of salts in ocean water that is influenced by forces of climatology and oceanography.\n\nIt is defined and measured in parts per thousand (ppt):\n$$\text{Concentration} = \\frac{\text{weight of salt}}{\text{volume of water}}$$\n\nThe measure above 35 ppt can be considered as brackish and further as saline water.\n\n### Major factors influencing the ocean salinity:\na) **Temperature**: High temperature -> more evaporation -> concentration of salt increases -> more salinity.",
           "fodder_material": {
             "data_definitions": "Salinity: The total amount of dissolved solids (primarily sodium chloride) in ocean water, typically expressed in parts per thousand (‰ or ppt). Average ocean salinity is 35‰.",
             "case_studies": "The Dead Sea having extremely high salinity (~340‰) due to high evaporation and limited freshwater inflow.",

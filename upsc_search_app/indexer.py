@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Callable
 
 import config
-from ocr_engine import process_pdf_with_progress
+from ocr_engine import process_pdf_with_progress, unescape_string_fields
 
 logger = logging.getLogger(__name__)
 
@@ -693,23 +693,23 @@ def index_syllabus_mapped_document(
                 INSERT INTO pages (document_id, page_number, text_content)
                 VALUES (?, ?, ?)
                 """,
-                (doc_id, page_num, text),
+                (doc_id, page_num, unescape_string_fields(text)),
             )
             
         # 3. Insert question-answer syllabus mappings
         for doc in processed_documents:
             page_number = doc.get("page_number", 1)
-            syllabus_section = doc.get("syllabus_section", "")
-            syllabus_point = doc.get("syllabus_point", "")
+            syllabus_section = unescape_string_fields(doc.get("syllabus_section", ""))
+            syllabus_point = unescape_string_fields(doc.get("syllabus_point", ""))
             for qa in doc.get("qa_pairs", []):
-                question = qa.get("question", "")
-                answer = qa.get("answer", "")
+                question = unescape_string_fields(qa.get("question", ""))
+                answer = unescape_string_fields(qa.get("answer", ""))
                 
                 # Extract fodder material
                 fodder = qa.get("fodder_material", {})
-                data_defs = fodder.get("data_definitions", "")
-                cases = fodder.get("case_studies", "")
-                mnems = fodder.get("mnemonics", "")
+                data_defs = unescape_string_fields(fodder.get("data_definitions", ""))
+                cases = unescape_string_fields(fodder.get("case_studies", ""))
+                mnems = unescape_string_fields(fodder.get("mnemonics", ""))
                 
                 conn.execute(
                     """

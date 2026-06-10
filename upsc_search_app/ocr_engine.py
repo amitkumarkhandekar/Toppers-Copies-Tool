@@ -32,6 +32,17 @@ logger = logging.getLogger(__name__)
 import random
 import time
 
+def unescape_string_fields(obj):
+    """Recursively replace literal backslash-escaped characters with actual control characters."""
+    if isinstance(obj, str):
+        return obj.replace("\\n", "\n").replace("\\t", "\t").replace("\\r", "\r")
+    elif isinstance(obj, list):
+        return [unescape_string_fields(item) for item in obj]
+    elif isinstance(obj, dict):
+        return {key: unescape_string_fields(val) for key, val in obj.items()}
+    return obj
+
+
 def smart_delay(attempt: int, base_delay: int = 4, max_delay: int = 60) -> None:
     """Exponential Backoff with Full Jitter to prevent thundering herd problem."""
     delay = min(base_delay * (2 ** attempt), max_delay)
@@ -399,15 +410,14 @@ def ocr_and_map_image_gemini_with_retry(
     
     1. TRANSCRIBE & FORMAT (VERBATIM):
        - Transcribe all the readable text on this page.
-       - Correct minor spelling and grammatical errors to ensure the text is clean and readable, but do NOT rewrite or summarize. Keep the exact original meaning and structure.
+       - Correct minor spelling and grammatical errors to ensure the text is clean and readable, but do NOT rewrite or summarize. Keep the exact original meaning.
        - STRICT FORMATTING RULES:
-         * Highlight important keywords, facts, and titles by using **bold** text.
-         * Headings MUST be formatted exactly as `### **HEADING**`.
-         * Subheadings MUST be formatted exactly as `#### *Subheading*`.
-         * Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).
-         * Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.
-         * Examples MUST be formatted exactly as `**Example:** ...`.
-         * Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\\n\\n).
+          * Highlight important keywords, facts, and titles by using **bold** text.
+          * Headings MUST be formatted exactly as `### **HEADING**`.
+          * Subheadings MUST be formatted exactly as `#### *Subheading*`.
+          * Preserve the candidate's exact point-wise and paragraph-wise structure verbatim. If the candidate used bullet points (like `-`, `*`, or arrows), keep them as bullet points. If they used numbers (like `1.`, `(1)`, `1)`), keep them in that exact numbering format. If they wrote paragraphs without any list markers, keep them as normal paragraphs.
+          * Examples MUST be formatted exactly as `**Example:** ...`.
+          * Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\n\n).
        - Output this exact verbatim transcription perfectly formatted in the `page_transcripts` array (with `page_number`: {page_num}).
 
     2. SYLLABUS MAPPING:
@@ -482,7 +492,7 @@ def ocr_and_map_image_gemini_with_retry(
             if response.text is None:
                 raise ValueError("Gemini returned an empty or blocked response.")
             
-            result_dict = json.loads(response.text)
+            result_dict = unescape_string_fields(json.loads(response.text))
             
             # Extract transcript
             transcripts = result_dict.get("page_transcripts", [])
@@ -656,8 +666,7 @@ def ocr_pdf_gemini_files_api(
                 "- Highlight important keywords, facts, and titles by using **bold** text.\n"
                 "- Headings MUST be formatted exactly as `### **HEADING**`.\n"
                 "- Subheadings MUST be formatted exactly as `#### *Subheading*`.\n"
-                "- Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).\n"
-                "- Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.\n"
+                "- Preserve the candidate's exact point-wise and paragraph-wise structure verbatim. If the candidate used bullet points (like `-`, `*`, or arrows), keep them as bullet points. If they used numbers (like `1.`, `(1)`, `1)`), keep them in that exact numbering format. If they wrote paragraphs without any list markers, keep them as normal paragraphs. Do NOT force all list items/bullets to a single strict numbered format.\n"
                 "- Examples MUST be formatted exactly as `**Example:** ...`.\n"
                 "- Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\\n\\n).\n"
                 "Do not summarize, explain, comment, or format it as a conversation. "
@@ -972,8 +981,7 @@ def map_questions_to_syllabus(
        - Highlight important keywords, facts, and titles by using **bold** text.
        - Headings MUST be formatted exactly as `### **HEADING**`.
        - Subheadings MUST be formatted exactly as `#### *Subheading*`.
-       - Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).
-       - Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.
+       - Preserve the candidate's exact point-wise and paragraph-wise structure verbatim. If the candidate used bullet points (like `-`, `*`, or arrows), keep them as bullet points. If they used numbers (like `1.`, `(1)`, `1)`), keep them in that exact numbering format. If they wrote paragraphs without any list markers, keep them as normal paragraphs. Do NOT force all list items/bullets to a single strict numbered format.
        - Examples MUST be formatted exactly as `**Example:** ...`.
        - Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\n\n).
        - CRITICAL: The 'answer' field in the JSON MUST be formatted as a multi-line Markdown string. You MUST preserve the line breaks (\n\n) and include numbered lists (1., 2.), and headings (###) inside the string value. Do NOT output the answer as a single line or paragraph.
@@ -1114,7 +1122,7 @@ def map_questions_to_syllabus(
                 raise ValueError(block_reason)
             
             # Response will be valid JSON matching SyllabusMappingResult
-            result_dict = json.loads(response.text)
+            result_dict = unescape_string_fields(json.loads(response.text))
             mappings = result_dict.get("processed_documents", [])
             
             # Post-process CONTINUATION
@@ -1276,8 +1284,7 @@ def ocr_and_map_pdf_gemini(
          * Highlight important keywords, facts, and titles by using **bold** text.
          * Headings MUST be formatted exactly as `### **HEADING**`.
          * Subheadings MUST be formatted exactly as `#### *Subheading*`.
-         * Convert ALL bullet points, dashes, and lists into strictly numbered format (e.g., `1. `, `2. `). Do NOT use standard bullet points (`- `, `*`).
-         * Points under headings and subheadings MUST be numbered, even if they are not numbered in the original copy.
+         * Preserve the candidate's exact point-wise and paragraph-wise structure verbatim. If the candidate used bullet points (like `-`, `*`, or arrows), keep them as bullet points. If they used numbers (like `1.`, `(1)`, `1)`), keep them in that exact numbering format. If they wrote paragraphs without any list markers, keep them as normal paragraphs. Do NOT force all list items/bullets to a single strict numbered format.
          * Examples MUST be formatted exactly as `**Example:** ...`.
          * Preserve original paragraph breaks EXACTLY as shown in the handwriting. Separate distinct paragraphs with double newlines (\\n\\n).
        - Skip diagrams, drawings, sketches, or flowcharts entirely. Do not try to transcribe them as text/diagram markers.
@@ -1451,7 +1458,7 @@ def ocr_and_map_pdf_gemini(
                     block_reason = f"Gemini prompt analysis blocked. Feedback: {response.prompt_feedback}"
                 raise ValueError(block_reason)
             
-            result_dict = json.loads(response.text)
+            result_dict = unescape_string_fields(json.loads(response.text))
             
             # Parse page transcripts into list of (page_num, text)
             page_transcripts = result_dict.get("page_transcripts", [])
