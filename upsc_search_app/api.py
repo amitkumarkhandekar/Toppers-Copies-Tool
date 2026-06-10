@@ -440,8 +440,8 @@ def normalize_question(q: str) -> str:
         return ""
     # Strip Hindi / Devanagari characters and subsequent non-English characters
     cleaned = re.sub(r'[\u0900-\u097F][^a-zA-Z]*', ' ', q)
-    # Strip (Contd.) suffixes at the end
-    cleaned = re.sub(r'\s*\(\s*[Cc]ont(?:d|inued)?\.?\s*\)\s*$', '', cleaned)
+    # Strip (Contd.) suffixes and variations (like Contd 1, Contd. 2) at the end
+    cleaned = re.sub(r'\s*\(\s*[Cc]ont(?:d|inued)?(?:\.|\b)[^)]*\)\s*$', '', cleaned)
     # Strip marks/words specs at the end case-insensitively
     cleaned = re.sub(r'\s*\(\s*\d+(?:\.\d+)?\s*(?:marks?|words?|m|w|min)[^)]*\)\s*$', '', cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r'\s*\[\s*\d+(?:\.\d+)?\s*(?:marks?|words?|m|w|min)[^]]*\]\s*$', '', cleaned, flags=re.IGNORECASE)

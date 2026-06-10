@@ -97,7 +97,7 @@ def process_pdf_page_by_page_gemini(
                             mapping["syllabus_section"] = active_section
                             mapping["syllabus_point"] = active_point
                         else:
-                            qa["question"] = "Inferred Question"
+                            qa["question"] = f"Inferred Question (Page {mapping.get('page_number', page_num)})"
                     else:
                         active_question = q_text
                         active_section = mapping.get("syllabus_section", "")

@@ -505,6 +505,7 @@ def ocr_and_map_image_gemini_with_retry(
             active_question = None
             active_section = None
             active_point = None
+            mappings.sort(key=lambda x: x.get("page_number", 1))
             for mapping in mappings:
                 for qa in mapping.get("qa_pairs", []):
                     q_text = qa.get("question", "").strip()
@@ -514,7 +515,7 @@ def ocr_and_map_image_gemini_with_retry(
                             mapping["syllabus_section"] = active_section
                             mapping["syllabus_point"] = active_point
                         else:
-                            qa["question"] = "Inferred Question"
+                            qa["question"] = f"Inferred Question (Page {mapping.get('page_number', 1)})"
                     else:
                         active_question = q_text
                         active_section = mapping.get("syllabus_section", "")
@@ -1129,6 +1130,7 @@ def map_questions_to_syllabus(
             active_question = None
             active_section = None
             active_point = None
+            mappings.sort(key=lambda x: x.get("page_number", 1))
             for mapping in mappings:
                 for qa in mapping.get("qa_pairs", []):
                     q_text = qa.get("question", "").strip()
@@ -1138,7 +1140,7 @@ def map_questions_to_syllabus(
                             mapping["syllabus_section"] = active_section
                             mapping["syllabus_point"] = active_point
                         else:
-                            qa["question"] = "Inferred Question"
+                            qa["question"] = f"Inferred Question (Page {mapping.get('page_number', 1)})"
                     else:
                         active_question = q_text
                         active_section = mapping.get("syllabus_section", "")
@@ -1472,6 +1474,7 @@ def ocr_and_map_pdf_gemini(
             active_question = None
             active_section = None
             active_point = None
+            processed_documents.sort(key=lambda x: x.get("page_number", 1))
             for mapping in processed_documents:
                 for qa in mapping.get("qa_pairs", []):
                     q_text = qa.get("question", "").strip()
@@ -1481,7 +1484,7 @@ def ocr_and_map_pdf_gemini(
                             mapping["syllabus_section"] = active_section
                             mapping["syllabus_point"] = active_point
                         else:
-                            qa["question"] = "Inferred Question"
+                            qa["question"] = f"Inferred Question (Page {mapping.get('page_number', 1)})"
                     else:
                         active_question = q_text
                         active_section = mapping.get("syllabus_section", "")

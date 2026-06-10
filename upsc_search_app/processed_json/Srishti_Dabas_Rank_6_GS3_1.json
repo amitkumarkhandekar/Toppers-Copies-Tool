@@ -14,7 +14,7 @@
       },
       "qa_pairs": [
         {
-          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions.",
+          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions",
           "answer": "As per WHO, food security refers to the availability & affordability of nutritious food, to all people, at all times, to ensure standard of living & healthy lifestyle.\n\n### Dimensions of Food Security:\n- Availability: enough production in farms\n- Accessibility: through PDS & ration shops\n- Affordability: keep check of price of food\n- Utilization: effective absorption by body\n\n### India's status in food security:\nThere is dichotomy -> largest cereal producer yet, hunger ridden.",
           "fodder_material": {
             "data_definitions": "WHO definition of food security: Availability, Accessibility, Affordability, Utilization.",
@@ -34,7 +34,7 @@
       },
       "qa_pairs": [
         {
-          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions. (Contd.)",
+          "question": "What are the different dimensions of food security? Examine India's status in terms of ensuring food security with regard to these dimensions",
           "answer": "### Negative status:\n1. High level of hidden hunger -> lack of micronutrients like Fe, Zn.\n2. Health outcomes: Stunting (35%), Wasting (32%), Underweight (~30%).\n3. Due to huge poverty -> around 230 mn multidimensionally poor.\n4. High anemia in girls due to iron deficiency (~57%).\n\n### Positive steps taken:\n1. Biofortification of rice (e.g., Vitamin A).\n2. PDS & MSP systems to ensure food availability.\n3. India successfully in bringing out 415 mn out of poverty in 15 years.\n\nHence, we are in the right direction to ensure Swasth Bharat (Healthy India).",
           "fodder_material": {
             "data_definitions": "Hidden hunger: lack of micronutrients. Multidimensional poverty: 230 million. Anemia in girls: 57%.",
@@ -54,7 +54,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India.",
+          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India",
           "answer": "We are living in the INTERNET AGE where technologies are spreading like fire with applicability across sectors.\n\n### Potential of blockchain in Agriculture:\n1. Supply chain management from farm to fork:\n   - Production at farm\n   - Distribution to fair price shops by FCI/State government\n   - Consumption by consumers or food processing industries\n2. Efficient management of Public Distribution System -> check leakages and exclusion errors.",
           "fodder_material": {
             "data_definitions": "Blockchain: Distributed ledger technology for transparency in supply chains.",
@@ -74,7 +74,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India. (Contd.)",
+          "question": "Modern technologies such as blockchain and ChatGPT are powerful tools with immense potential to transform agriculture into a more efficient and sustainable sector. Discuss in the context of India",
           "answer": "3. Storage in godowns & transportation can also be streamlined -> reduce corruption (currently 49% in PDS - CAG) -> reduce wastage (currently Rs 92,000 cr - Niti Aayog).\n\n### Potential of ChatGPT in Agriculture:\n1. Provide advisory services to farmers regarding inputs to be used and climatic suitability to different crops.\n2. Help increase awareness of farmers as well as consumers about nutritional benefits of crops (e.g., Millets as Nutri cereals).\n3. Resolve queries, provide extension services, devise plans for farmers for crop management.\n\nHence, technologies like IoT, Quantum, AI, etc. also will lead to SMART FARMS & SMART FARMERS making our ANNADATAS as AGRIPRENEURS.",
           "fodder_material": {
             "data_definitions": "CAG report: 49% corruption in PDS. Niti Aayog: Rs 92,000 cr wastage.",
@@ -94,7 +94,7 @@
       },
       "qa_pairs": [
         {
-          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon?",
+          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon",
           "answer": "De-Dollarization refers to the phenomenon of dollar losing its significance as a global currency and other currencies gaining prominence (e.g., Recent move towards Yuan Internationalization).\n\n### Factors leading to De-Dollarization:\n- Geopolitical: Rise of China & Decline of USA, the shift from Pax Americana to Pax Sinica.\n- Geostrategic: USA exit from UNESCO, JCPOA, declining role in WTO, Paris agreement.\n- Geoeconomic: Due to US sanctions on Iran & Russia, moving towards use of local currencies for trading.",
           "fodder_material": {
             "data_definitions": "De-dollarization: Reducing reliance on USD as a global reserve currency.",
@@ -114,7 +114,7 @@
       },
       "qa_pairs": [
         {
-          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon? (Contd.)",
+          "question": "What factors have led to the recent acceleration in the trend towards de-dollarization of the global economy? Do you think the dollar will lose its dominance anytime soon",
           "answer": "### Dollar losing dominance soon:\n\n**Yes:**\n- Rupee internationalization in talks.\n- Rupee-Rubble mechanism established for trade with Russia.\n- Hegemony of China's Yuan rising.\n- The Vostro accounts opened can deal in local currencies, bypassing US dollar.\n\n**No:**\n- Full capital account convertibility of other currencies less likely (due to volatility).\n- Hegemony of US dollar immense (e.g., SWIFT controlled).\n- More than 90% trade occurs in $.\n\nHence, there are both possibilities as economy of the globe is in flux (Russia Ukraine war & supply chain disruptions by covid). Only time will tell whether $ prevails or demises.",
           "fodder_material": {
             "data_definitions": "Vostro accounts: Accounts held by a bank on behalf of another bank. SWIFT: Global financial messaging system.",
@@ -134,7 +134,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss.",
+          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss",
           "answer": "India's food security regime, including MSP, PDS through fair price shops and NFSA (National Food Security Act 2013) is under pressure by:\n1. WTO: challenged by developing nations as trade distorting -> question whether to consider them under blue box or amber box.\n2. Peace Clause: India takes benefit of peace clause as developing nation which is often criticised.\n3. USA: time & again challenges India's food subsidies (e.g., power subsidy, fertilizer & food subsidy).",
           "fodder_material": {
             "data_definitions": "Blue Box/Amber Box: WTO subsidy classifications. Peace Clause: Protection against legal challenges for exceeding subsidy limits.",
@@ -154,7 +154,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss. (Contd.)",
+          "question": "Despite significant pressure from the developed countries to alter its food subsidy regime, there is merit in India trying to retain its policy support for the poor in the country. Discuss",
           "answer": "### India's stand to retain food subsidies:\n1. Developing nation, with largest population (1.4 billion) & huge poverty (230 million) necessitates government help.\n2. Welfare state model of India's governance (e.g., art. 38, 39 to reduce inequalities).\n3. The subsidies meant are not trade distorting, and within permissible rules.\n\nYet, we must agree that there are challenges -> huge fiscal burden (~17 lk cr on MSP & 2 lk cr food subsidy), exclusion & inclusion errors, leakages & corruption (49% in PDS as per CAG).\n\nHence, need to overcome these challenges by digitizing supply chains, use of technology (e.g., blockchain) & effective targeting of ANTYODAYA for SARVODAYA.",
           "fodder_material": {
             "data_definitions": "Antyodaya: Upliftment of the last person. Sarvodaya: Progress of all.",
@@ -174,7 +174,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss.",
+          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss",
           "answer": "\"Water- Water everywhere, not a drop to drink.\" - Rime of the ancient mariner.\n\nIndia is facing water crisis as evident from per capita water availability (5100 m3 in 1950s to 1600 m3 in 2023).\n\n### Steps taken by government to address water needs:\n- Dedicated Jal Shakti Ministry\n- Har Ghar Jal to ensure tap water connections by 2024.\n- Atal Bhujal Yojana for groundwater recharge.\n- Jal Shakti Abhiyan: Catch the rain when it falls, where it falls.\n- Jal Jeevan Mission.",
           "fodder_material": {
             "data_definitions": "Per capita water availability decline: 5100 m3 to 1600 m3.",
@@ -194,7 +194,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss. (Contd.)",
+          "question": "Several initiatives have been taken by the government towards addressing India's water needs, but the issues of water availability and water quality still warrant prioritised intervention. Discuss",
           "answer": "### Issues prevail:\n**Water availability:**\n- 30% population does not have access to safe drinking water.\n- Water scarcity situation when per capita water availability <1700 m3 & water stress when <1300 m3.\n- Urban floods & global warming further cause water shortage (e.g., in Shimla 2019).\n- Due to skewed usage of groundwater (83% Agriculture, 15% Industry, 2% Domestic).\n\n**Water Quality:**\n- Heavy metal contamination of groundwater (e.g., Uranium).\n- Waste water management is poor.\n- Storm water mixes with domestic supplies.\n- Industrial effluent discharge.\n\nHence, prioritised intervention needed -> Traditional water saving (Tankas), Rainwater harvesting, Water Quality Audits, sustainable agriculture to ensure SDG - Safe water for all.",
           "fodder_material": {
             "data_definitions": "Water scarcity: <1700 m3. Water stress: <1300 m3.",
@@ -214,7 +214,7 @@
       },
       "qa_pairs": [
         {
-          "question": "What are the major drivers of glacial retreat in the Arctic? Describe the potential impact of the retreat of Arctic glaciers on the ecosystem.",
+          "question": "What are the major drivers of glacial retreat in the Arctic? Describe the potential impact of the retreat of Arctic glaciers on the ecosystem",
           "answer": "Climate change: Today shifting from Global warming to Global Boiling - Antonio Guterres.\n\nThe effects visible across Arctic through glacial retreats, major drivers of which are:\n1. Natural factor: Melting of glaciers & ice caps due to global warming, altering ocean currents.\n2. Anthropogenic factors:\n   - Increase in pollution of air, water, soil.\n   - Waste discharge in oceans.\n   - Deforestation & unsustainable urbanization.\n   - Change in land use patterns, more concretization leading to Urban Heat Island effects.",
           "fodder_material": {
             "data_definitions": "Global Boiling: Term used by UN Secretary-General for extreme climate change.",
@@ -234,7 +234,7 @@
       },
       "qa_pairs": [
         {
-          "question": "What are the major drivers of glacial retreat in the Arctic? Describe the potential impact of the retreat of Arctic glaciers on the ecosystem. (Contd.)",
+          "question": "What are the major drivers of glacial retreat in the Arctic? Describe the potential impact of the retreat of Arctic glaciers on the ecosystem",
           "answer": "### Impacts of glaciers retreat:\n1. Ecological Impacts:\n   - Release methane from permafrost.\n   - Release the zombie virus and invasive alien species.\n   - Threat to small island developing nations (e.g., Vanuatu).\n   - Increase in frequency & intensity of climate disasters (e.g., floods, cyclones).\n   - Loss of biodiversity (e.g., coral bleaching).\n2. Social Impacts:\n   - Loss of livelihood to fishermen.\n   - Damage due to floods.\n   - Distress migration: Climate Refugees.\n   - Social cost of carbon.\n3. Economic Impacts:\n   - Loss to GDP & economic growth.\n   - Cost of rehabilitation.\n\nHence, need for climate smart agriculture, behavioural change, sustainable tourism to keep MOTHER EARTH protected through BIOCENTRISM.",
           "fodder_material": {
             "data_definitions": "Biocentrism: Ethical perspective that all living things have intrinsic value.",
@@ -254,7 +254,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Space tourism, which was viewed as something straight out of a science fiction movie, is now becoming a reality albeit not without hindrances. What are the challenges associated with space tourism? What measures can be taken to address these challenges?",
+          "question": "Space tourism, which was viewed as something straight out of a science fiction movie, is now becoming a reality albeit not without hindrances. What are the challenges associated with space tourism? What measures can be taken to address these challenges",
           "answer": "Space Tourism is becoming a reality with the launches by SpaceX as well as endeavours of new startups in India (e.g., Mission Prarambh - Vikram S).\n\n### Challenges associated:\n1. Financial: huge cost of operations & maintenance -> trade off with social expenditure.\n2. Ethical: the space being used as new arena of warfare -> lead to militarization of the global common.\n3. Infrastructural: lack of trained manpower, lack of technologies.",
           "fodder_material": {
             "data_definitions": "Space Tourism: Commercial space travel for recreational purposes.",
@@ -274,7 +274,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Space tourism, which was viewed as something straight out of a science fiction movie, is now becoming a reality albeit not without hindrances. What are the challenges associated with space tourism? What measures can be taken to address these challenges? (Contd.)",
+          "question": "Space tourism, which was viewed as something straight out of a science fiction movie, is now becoming a reality albeit not without hindrances. What are the challenges associated with space tourism? What measures can be taken to address these challenges",
           "answer": "4. Geostrategic: competition with China -> increase in space junk.\n5. Inequalities: increase as only rich can afford.\n\n### Measures to be taken to address this:\n1. Astro Carta: need of global legislation for all nations.\n2. Sustainable use of Global Common: as Elinor Ostrom (noble prize winner) described in book 'Managing the Global commons'.\n3. Financing through private sector.\n4. PPPP: public private philanthropic partnerships.\n5. Keep check on space debris to prevent Kessler syndrome.\n6. Innovations & R&D.\n\nHence, all nations must aim at preserving space for benefit of humankind.",
           "fodder_material": {
             "data_definitions": "Kessler Syndrome: Cascade of space debris collisions. Elinor Ostrom: Expert on managing common pool resources.",
@@ -294,7 +294,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Global health experts widely believe that the development of CAR-T cell therapy can be a game changer in the treatment of cancer. How can CAR-T cell therapy overcome the limitations of CRISPR-Cas9 technology?",
+          "question": "Global health experts widely believe that the development of CAR-T cell therapy can be a game changer in the treatment of cancer. How can CAR-T cell therapy overcome the limitations of CRISPR-Cas9 technology",
           "answer": "In this age of technological advancements, Biotechnology is one such arena which has gained huge prominence post covid.\n\n### CAR-T cell therapy: Game Changer in Treatment of cancer\nProcess:\n1. The healthy cells/tissues are taken which are made to replicate in synthetic material -> placed into cancer patient.",
           "fodder_material": {
             "data_definitions": "CAR-T: Chimeric Antigen Receptor T-cell therapy.",
@@ -314,7 +314,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Global health experts widely believe that the development of CAR-T cell therapy can be a game changer in the treatment of cancer. How can CAR-T cell therapy overcome the limitations of CRISPR-Cas9 technology? (Contd.)",
+          "question": "Global health experts widely believe that the development of CAR-T cell therapy can be a game changer in the treatment of cancer. How can CAR-T cell therapy overcome the limitations of CRISPR-Cas9 technology",
           "answer": "2. Easy process to implement.\n3. Cost effective -> other treatments for cancer are unaffordable by poor.\n4. Easy to administer -> unlike the chemotherapy which pains.\n\n### CAR-T therapy overcomes limitations of CRISPR-Cas9 technology:\n1. CRISPR-Cas9 alters genes hence seen as a) risky, b) unethical. CAR-T therapy does not tamper with human genes directly.\n2. CRISPR-Cas9 still under research -> not yet deciphered completely due to challenges of mutations.\n3. CAR-T therapy much more economical & safer than CRISPR.\n\nYet, more research & improvement is needed in CAR-T cell therapy also -> to ensure Safety & Beneficence (prevent Maleficence) of Biotechnology.",
           "fodder_material": {
             "data_definitions": "CRISPR-Cas9: Gene editing tool. Beneficence/Maleficence: Bioethical principles.",
@@ -334,7 +334,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Discuss why the rising deployment of new and emerging technologies by violent extremist organizations demand concerted global efforts.",
+          "question": "Discuss why the rising deployment of new and emerging technologies by violent extremist organizations demand concerted global efforts",
           "answer": "Rise of extremism & terrorism is spreading like 'termites' in the society, hampering peace & stability.\n\n### New & emerging technologies used:\n1. Cryptocurrency -> to route illegal money (Money Laundering) for financing organized crimes.\n2. Deep web & Dark web -> to evade scrutiny of intelligence agencies.\n3. Advanced ammunitions -> more destructive & harmful (beyond AK 47).\n4. Drones -> for surveillance, transportation of weapons.\n5. AI & IoT -> for better planning & coordination.",
           "fodder_material": {
             "data_definitions": "Dark Web: Encrypted online content not indexed by search engines.",
@@ -354,7 +354,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Discuss why the rising deployment of new and emerging technologies by violent extremist organizations demand concerted global efforts. (Contd.)",
+          "question": "Discuss why the rising deployment of new and emerging technologies by violent extremist organizations demand concerted global efforts",
           "answer": "6. Virtual & Augmented Reality -> to stimulate future attacks beforehand.\n\n### Need for concerted global efforts:\n1. Crimes are transnational in nature.\n2. Variety of interlinkages between organized crimes -> e.g., drug & money arms trafficking.\n3. Evades intelligence scrutiny -> anonymity.\n\nHence, need for:\n- Global consensus on terrorism definition (on lines of CCIT).\n- Designating of terrorists by UNSC, without China veto.\n- Global coordinations through information sharing (e.g., Interpol).\n\n### Steps already taken in this regard:\n1. Delhi Declaration by India.\n2. Coordinated efforts by FATF, Interpol.\n3. GPAI - Global Partnership on AI.\nAll these are steps in right direction.",
           "fodder_material": {
             "data_definitions": "CCIT: Comprehensive Convention on International Terrorism. FATF: Financial Action Task Force.",
@@ -374,7 +374,7 @@
       },
       "qa_pairs": [
         {
-          "question": "With the Line of Actual Control (LAC) remaining tense after the Galwan and Yangste incidents and both India and China ramping up infrastructure in the border areas, discuss the role that ITBP plays in the region.",
+          "question": "With the Line of Actual Control (LAC) remaining tense after the Galwan and Yangste incidents and both India and China ramping up infrastructure in the border areas, discuss the role that ITBP plays in the region",
           "answer": "The border skirmishes between India & China have had long history:\nIndo China war 1962 -> Dokhlam crisis 2018 -> Galwan crisis 2020 -> Tawang crisis 2022.\n\n### Reasons for tension at border:\n1. Violation of ceasefires by Chinese army.\n2. Infrastructural build up by Chinese army.\n3. Security Dilemma & lack of trust between 2 neighbours.\n4. India sees China as revanchist power & predatory hegemon.\n5. Failure of border talks.",
           "fodder_material": {
             "data_definitions": "LAC: Line of Actual Control. Revanchist: Policy of seeking to regain lost territory.",
@@ -394,7 +394,7 @@
       },
       "qa_pairs": [
         {
-          "question": "With the Line of Actual Control (LAC) remaining tense after the Galwan and Yangste incidents and both India and China ramping up infrastructure in the border areas, discuss the role that ITBP plays in the region. (Contd.)",
+          "question": "With the Line of Actual Control (LAC) remaining tense after the Galwan and Yangste incidents and both India and China ramping up infrastructure in the border areas, discuss the role that ITBP plays in the region",
           "answer": "### Role of ITBP in handling situation:\n1. Keep surveillance & reconnaissance on the region.\n2. Coordinate with Border Roads Organization (BRO) to ensure infrastructure stability on Indian side.\n3. Constant communication (use Quantum technology).\n4. Use of technologies like AI, IoT, drones for better monitoring of ground realities.\n5. Be prepared for war like situation - 'hard power'.\n6. Yet, ensure SMART POWER as per situations.\n\nThis will ensure sovereignty & territorial integrity of India.",
           "fodder_material": {
             "data_definitions": "ITBP: Indo-Tibetan Border Police. Hard Power: Military/coercive. Smart Power: Combination of hard and soft power.",
@@ -414,7 +414,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Do you think there is a need for a shift from land productivity to irrigation water productivity in India? Justify your answer. What are the challenges in making this shift? Explain.",
+          "question": "Do you think there is a need for a shift from land productivity to irrigation water productivity in India? Justify your answer. What are the challenges in making this shift? Explain",
           "answer": "Both land and water determine the outputs of agriculture or industry, being factors of production, along with capital & entrepreneurship.\n\nRecently, there has been need for shift from land productivity because:\n1. Declining yield of land -> the food grains productivity reduced.\n2. Soil degradation because overexploitation of groundwater due to:\n   - Water guzzling crops (e.g., Rice 1kg needs 1600 l water).\n   - Free electricity leads to overuse & mindless use of waste.\n   - MSP regime (MSP to rice, sugarcane & less focus on millets).",
           "fodder_material": {
             "data_definitions": "Land productivity: Output per unit of land. Water productivity: Output per unit of water.",
@@ -434,7 +434,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Do you think there is a need for a shift from land productivity to irrigation water productivity in India? Justify your answer. What are the challenges in making this shift? Explain. (Contd.)",
+          "question": "Do you think there is a need for a shift from land productivity to irrigation water productivity in India? Justify your answer. What are the challenges in making this shift? Explain",
           "answer": "3. Rising population pressure -> India becomes largest population of world (1.4 bn) -> hence increase food requirements.\n4. Urbanization & Industrialization on limited land space available.\n5. Instability of land (e.g., landslides/earthquakes).\n\n### Hence, shift towards Irrigation water Productivity:\n1. Use of micro irrigation -> drip irrigation, sprinkler irrigation (efficiency of water usage by crops up by 50-70%, efficient fertigation, better crop harvest -> yield).\n2. Collaboration with Israel for such technologies + efforts of ICAR with more R&D.\n3. Precision agriculture -> using right amount of inputs at right time, plus use of ICT (e.g., using nano technology, nano urea, biotechnology, GM crops).",
           "fodder_material": {
             "data_definitions": "Micro-irrigation: Drip/sprinkler systems. Precision agriculture: Data-driven farming.",
@@ -454,7 +454,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Do you think there is a need for a shift from land productivity to irrigation water productivity in India? Justify your answer. What are the challenges in making this shift? Explain. (Contd.)",
+          "question": "Do you think there is a need for a shift from land productivity to irrigation water productivity in India? Justify your answer. What are the challenges in making this shift? Explain",
           "answer": "### Challenges faced:\n1. Huge cost of such water efficient technologies.\n2. Lack of R&D -> use of conservative traditional methods.\n3. Lack of trained manpower -> poor extension services.\n4. Impeding water crisis -> due to simultaneous droughts & floods.\n5. Low awareness among farmers about drip irrigation etc.\n\n### Hence, need for:\n1. More R&D & innovations.\n2. Capital infusion by government.\n3. Financing through Green Bonds, Blue Bonds.\n4. Skilled manpower -> new courses in agricultural universities.\n\nThis is needed to double farmers' income (Dalwai panel), yet keep it sustainable.",
           "fodder_material": {
             "data_definitions": "Green/Blue Bonds: Financing for environmental/water projects. Dalwai Panel: Committee on doubling farmers' income.",
@@ -474,7 +474,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals?",
+          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals",
           "answer": "\"Hydrogen will soon be the new oil.\"\n\nThe rising population & increasing energy needs of India, necessitate for alternative sources of energy which are sustainable -> Hydrogen being the prime of them.\n\n### Types of Hydrogen:\n- Blue Hydrogen (Ocean)\n- Green Hydrogen (Renewable energy)\n- Yellow H2 (solar power)\n- Pink Hydrogen (nuclear power)\n- Black & Grey Hydrogen (coal, natural gas)\n\n### Green Hydrogen: Unlock energy security of India:\n1. Clean -> sustainable source of energy using renewable sources (only water as byproduct).",
           "fodder_material": {
             "data_definitions": "Green Hydrogen: Produced via electrolysis using renewable energy.",
@@ -494,7 +494,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals? (Contd.)",
+          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals",
           "answer": "2. Raise production of energy -> reduce imports -> save forex reserves -> improve Balance of Payment.\n3. Boost to industrial sector -> wide applicability in all spheres (e.g., iron & steel industry).\n4. Sustainable Mobility -> reduce pollution, release of harmful gases. Hence, health benefits also.\n5. Aatmanirbharta -> self reliance of India to achieve aim of being energy independent by 2047.",
           "fodder_material": {
             "data_definitions": "Aatmanirbharta: Self-reliance. Balance of Payment: Record of all economic transactions.",
@@ -514,7 +514,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals? (Contd.)",
+          "question": "Examine the role that green hydrogen can play in unlocking the energy security of India. How can the National Green Hydrogen Mission help India in achieving its energy goals",
           "answer": "### National Green Hydrogen Mission:\nThe aim of GOI to enhance production of Green H2 to 5 mn tonnes through:\n1. More investments in hydrogen infrastructure.\n2. More research & innovations in this sunrise sectors.\n3. Enhancing global collaborations (e.g., Germany, Denmark).\n4. Give boost to Green Grids Initiative & help achieve INDCs of India.\n\nYet, challenges remain -> difficulty in handling highly inflammable H2, storage problem, difficult to streamline lack of usage & awareness among people.\n\nHence, push to National Green H2 mission necessary to achieve PANCHAMRIT.",
           "fodder_material": {
             "data_definitions": "Panchamrit: India's 5-point climate pledge. INDCs: Intended Nationally Determined Contributions.",
@@ -534,7 +534,7 @@
       },
       "qa_pairs": [
         {
-          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India?",
+          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India",
           "answer": "India being a welfare state aims at ensuring social security & EASE OF LIVING to all people - from rich to poor.\n\nThe debate on transition from Minimum wage to living wage holds both sides of arguments.\n\n### I. In favour of moving to living wage i.e. BENEFITS of adoption of living wage:\n1. DPSPs - article 38 & 39 to reduce inequalities. Article 42 directly mentions 'Living wage'.\n2. Failure of states to ensure minimum wages -> lack of uniformity across states.",
           "fodder_material": {
             "data_definitions": "Minimum Wage: Legal floor. Living Wage: Wage sufficient to afford a decent standard of living.",
@@ -554,7 +554,7 @@
       },
       "qa_pairs": [
         {
-          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India? (Contd.)",
+          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India",
           "answer": "3. Discrimination based on gender -> women not get equal wages -> goes against article 41.\n4. Huge informalization of workforce -> over 90% lacks social security & minimum wages.\n5. Denial of minimum wages -> leads to poverty, inequalities (Oxfam Time to care report: 1% owns 40% wealth).\n\nLiving wages will tackle these issues & ensure sustainable livelihood, quality of life of dignity.\nMore importantly, necessary for vulnerable (PWD, Transgenders).\n\n### II. Against shifting to living wage i.e. CONSTRAINTS in adoption of living wage:\n1. Minimum wage is statutorily mandated through Minimum wages Act.",
           "fodder_material": {
             "data_definitions": "Informalization: Growth of the informal sector. Oxfam Report: Wealth inequality data.",
@@ -574,7 +574,7 @@
       },
       "qa_pairs": [
         {
-          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India? (Contd.)",
+          "question": "The government has been weighing a transition from minimum wage to living wage in recent times. What are the benefits and constraints in the adoption of living wage in India",
           "answer": "2. Lack of clarity over definition of living wage -> might increase inequality.\n3. Easy to enforce minimum wage than living wage: Judicial intervention necessary.\n4. Living wage is subjective & will differ from person to person -> rich will need more as per high standard of living.\n\nBut, minimum wage is the bare minimum, a 'floor wage' to ensure survival for all.\n\nHence, there is need for:\n1. Enforcement of minimum wages.\n2. Streamline & bring uniformity in minimum wages across states.\n3. Proactive bureaucracy to keep check.\n\nThis will fulfil SDG 1 = No poverty & SDG 10 = reduce inequalities.",
           "fodder_material": {
             "data_definitions": "Floor wage: Minimum wage level. SDG 1: No Poverty. SDG 10: Reduced Inequalities.",
@@ -594,7 +594,7 @@
       },
       "qa_pairs": [
         {
-          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer.",
+          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer",
           "answer": "The Budget is the document highlighting the expenditure & revenue of the government, the estimates of current year as well as actual figures of preceding one.\n\n### Covers & affects almost every sector of economy:\n- Agriculture: allocation for MSP, PDS, farmer welfare policies, farm loan waivers, exports of agril products.\n- Industry: new schemes like Make in India, Assemble in India, revenue through taxation, toll collection, infrastructure development (funding).\n- Services: allocation to fintech, revenues from Telecom, expansion of UPI.",
           "fodder_material": {
             "data_definitions": "Union Budget: Annual financial statement of estimated receipts and expenditure.",
@@ -614,7 +614,7 @@
       },
       "qa_pairs": [
         {
-          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer. (Contd.)",
+          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer",
           "answer": "### Budgetary process & budgetary policies not in substantial public scrutiny:\n- The internal discussions & debates not live streamed.\n- Meetings of parliamentary committees & DRSCs not disclosed.\n- Only key dimensions known (e.g., total allocation in public but sub-components as per ministry).\n\nThis leads to challenges like:\n1. Misfeasance & malfeasance of funds -> mismanagement, corruption (e.g., MPLADS).\n2. Underutilization of funds (e.g., Nirbhaya funds <50% utilized).\n3. Skewed expenditures (e.g., Beti Bachao Beti Padhao 70%-80% allocation to ads).\n4. Emphasis on output based framing instead of outcome based (e.g., number of schools & hospitals counted, not quality of education & health outcomes).",
           "fodder_material": {
             "data_definitions": "MPLADS: Member of Parliament Local Area Development Scheme. Nirbhaya Fund: For women's safety.",
@@ -634,7 +634,7 @@
       },
       "qa_pairs": [
         {
-          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer. (Contd.)",
+          "question": "The Union Budget affects almost every sector of the Indian economy, yet neither the budgetary processes nor the budget policies come under substantial public scrutiny. Do you agree? Justify your answer",
           "answer": "But, budgetary process & policies are under public scrutiny:\n- The accountability of executive is checked by Parliament.\n- Entire budgetary document available online.\n- In a way people's scrutiny as they vote & select MPs/MLAs.\n- Sub-targets are also mentioned.\n- The opposition keeps check through question hour, adjournment motion, etc.\n\nHence, further there is need to ensure:\n1. More transparency.\n2. Replies - timely & effective to RTI queries.\n3. Live streaming of budget preparation meetings.\n\nThis will ensure people trust in government.",
           "fodder_material": {
             "data_definitions": "RTI: Right to Information. Question Hour: Parliamentary mechanism for accountability.",
@@ -654,7 +654,7 @@
       },
       "qa_pairs": [
         {
-          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss.",
+          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss",
           "answer": "India is the largest milk producing country -> 190 mn tonnes constituting 24% of global production.\n\nThe transformation from Milk Deficit -> White Revolution (Dr. Verghese Kurien efforts) -> Milk surplus.\n\n### White revolution led to:\n1. Increase production of milk.\n2. Increase cattle rearing & livestock farming.\n3. Enhanced breeds of cows.\n4. Export of milk & milk products globally.\n5. Cooperative farming & rise of FPOs.\n6. Better use of technology.",
           "fodder_material": {
             "data_definitions": "White Revolution: Operation Flood. FPO: Farmer Producer Organization.",
@@ -674,7 +674,7 @@
       },
       "qa_pairs": [
         {
-          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss. (Contd.)",
+          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss",
           "answer": "Yet, productivity of dairy animals remains a concern because:\n1. Less & poor fodder is fed to the cows & buffaloes, reducing the milk production.\n2. Veterinary usage of drugs, medicines to increase milk production (e.g., injections of colostrum) affect dairy animals in long run (despite short term gains) -> reduce quality of milk & productivity.\n3. Farmers focus on subsistence farming -> focussing on self needs of family, and not aim at increasing production for export sake.\n4. Less focus on genetic engineering -> to produce hybrid cattle with enhanced milk production.",
           "fodder_material": {
             "data_definitions": "Subsistence farming: Farming for self-consumption.",
@@ -694,7 +694,7 @@
       },
       "qa_pairs": [
         {
-          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss. (Contd.)",
+          "question": "India has been able to transform itself from a milk deficit country to the world's biggest milk producer, but the productivity of dairy animals in the country remains a concern. Discuss",
           "answer": "Reasons for low genetic focus:\n- Conservative mindset of farmers.\n- Risks of genetic manipulation on biodiversity.\n- Associated costs.\n\n5. Failure of FPOs & cooperatives due to:\n- Lack of coordination.\n- Poor marketing & branding.\n- Financing challenges.\n\n### Hence, there is need to:\n1. Enhance incentives for farmers to increase export of milk.\n2. Focus on food processing industry to enhance value addition to milk to form cheese, butter, ice cream (currently <10% milk processed) -> need cold storage infrastructure.\n3. Use of biotechnology for better breeds of dairy animals to rejuvenate the WHITE REVOLUTION to make India the DAIRY HUB of world.",
           "fodder_material": {
             "data_definitions": "Value addition: Processing raw milk into higher-value products.",
@@ -714,7 +714,7 @@
       },
       "qa_pairs": [
         {
-          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India?",
+          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India",
           "answer": "Climate change is prevalent, as seen from the rising figures of CO2 (150% increase, 419 ppm now), Methane (260% rise), NOx (123% increase) owing partly to agriculture.\n\n### Climate Change due to Agriculture:\n1. Groundwater pollution -> water guzzling crops grown (e.g., Rice, Sugarcane) & free electricity leads to overextraction.\n2. Air pollution -> Stubble burning by farmers of Punjab, Haryana.\n3. Methane pollution -> livestocks release methane through rumination + dung.",
           "fodder_material": {
             "data_definitions": "Rumination: Process of digestion in livestock releasing methane.",
@@ -734,7 +734,7 @@
       },
       "qa_pairs": [
         {
-          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India? (Contd.)",
+          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India",
           "answer": "4. Soil pollution -> monocropping extinguished soil nutrients, irrational application of fertilizers.\n\nAll this disturbs natural cycle of gases like CO2, SO2, NO2, CH4 leading to climate change & extreme weather events (heatwaves).\n\n### In turn climate change responsible for crop failure:\n1. Productivity of crops reduces.\n2. Pests & diseases impact crops.\n3. Heatwaves kill the crops due to heat stress.\n4. Fertility of soil reduces.",
           "fodder_material": {
             "data_definitions": "Monocropping: Growing a single crop repeatedly.",
@@ -754,7 +754,7 @@
       },
       "qa_pairs": [
         {
-          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India? (Contd.)",
+          "question": "While climate change is responsible for crop failures, the agricultural sector itself is partly responsible for extreme weather events. Discuss. What strategy has been adopted under National Agriculture Disaster Management Plan to strengthen the resilience of the farming community in India",
           "answer": "### National Agricultural Disaster Management Plan:\nMeasures to strengthen resilience of farming community:\n1. Climate smart agriculture (e.g., Millets farming).\n2. Crop rotation, contour farming, terrace farming, mixed cropping -> enhance soil fertility & stability.\n3. Conservation agriculture (e.g., zero tillage, ZBNF).\n4. Organic farming -> using Jeevamrit, Beejamrit, Naphasa, mulching (e.g., Sikkim).\n5. Precision agriculture -> use micro irrigation, fertigation.\n6. Genetic engineering -> to produce pest & drought resistant crops.\n\nYet, strategy has challenges of finance, farmer awareness, R&D, extension services which need to be tackled to ensure CLIMATE FRIENDLY AGRICULTURE.",
           "fodder_material": {
             "data_definitions": "ZBNF: Zero Budget Natural Farming. Jeevamrit/Beejamrit: Organic inputs.",
@@ -774,7 +774,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist?",
+          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist",
           "answer": "Earthquakes refer to the release of seismic energy from earth's crust due to movement of lithospheric plates. It leads to huge destruction of life & property.\n\n### Vulnerability to earthquakes originating in Himalayas:\n1. High population density in North India -> more loss & damage.\n2. Zones & hotbeds of seismic instability.",
           "fodder_material": {
             "data_definitions": "Seismic zones: Areas classified by earthquake risk (Zone IV, V).",
@@ -794,7 +794,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist? (Contd.)",
+          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist",
           "answer": "3. Huge infrastructural outlays -> rails, roads -> vulnerable!\n4. Huge rainfall during monsoon destabilize soil -> landslides trigger earthquakes.\n5. Illegal sand mining in Himalayas destabilize land.\n6. Climate change induced avalanches.\n7. Unsustainable tourism.\n8. Overloading of superincumbent pressure (e.g., buildings, restaurants).\n\n### Institutional measures taken to mitigate earthquake:\n**Structural:**\n- Earthquake resilient buildings.\n- Retention walls to prevent earthquakes.\n- Shelter houses for rehabilitation.\n**Non Structural:**\n- Hazard mapping.\n- Early warning system.\n- Mock drills.\n- Capacity building of masses.",
           "fodder_material": {
             "data_definitions": "Superincumbent pressure: Weight of buildings on land.",
@@ -814,7 +814,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist? (Contd.)",
+          "question": "Some regions in India, including Delhi, are highly vulnerable to the impact of earthquakes originating in the Himalayas. Discuss. What institutional measures have been taken to mitigate earthquake losses in India? Do you think there are significant gaps that still exist",
           "answer": "### Significant gaps still exist:\n1. Lack of proactive response of NDRF.\n2. Lack of coordination between NDRF & SDRF.\n3. Unsustainable tourism -> waste disposal, high footfall of tourists.\n4. Nexus between bureaucrats, corporates & land mining mafia.\n5. More focus on rehabilitation, reconstruction & relief (RRR) rather than prevention, preparedness & mitigation.\n\nHence, the need of the hour is to:\n1. Collaboration between Central government, State government, civil society.\n2. Better early warning systems (e.g., use NISAR) to Build Back better.",
           "fodder_material": {
             "data_definitions": "NDRF: National Disaster Response Force. SDRF: State Disaster Response Force. NISAR: NASA-ISRO SAR mission.",
@@ -834,7 +834,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale?",
+          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale",
           "answer": "Nuclear energy is derived from the powerful forces of the nucleus -> harnessing the energy at atomic & sub atomic levels.\n\nThe recently announced net energy gain in nuclear fusion points towards:\n- The reaction of nuclear fusion is v. challenging & requires huge energy to bring 2 H2 atoms together: H2 + H2 -> He + energy.\n- The release of energy has been increased over & above that required to initiate the process -> guide to create Artificial Sun (e.g., Tokamak).\n- Huge scientific breakthrough.",
           "fodder_material": {
             "data_definitions": "Nuclear Fusion: Combining light nuclei to release energy. Tokamak: Device for magnetic confinement of plasma.",
@@ -854,7 +854,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale? (Contd.)",
+          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale",
           "answer": "### Advantages of nuclear fusion based power production:\n1. Cleaner & greener energy -> huge amount of energy, sustainable process, less pollution.\n2. Less nuclear waste as compared to nuclear fission.\n3. Equivalent to energy produced within the sun: The ultimate source of energy.\n4. Technological advancements harnessed across varied spheres:\n   - Transportation: powers mobility for long distance.\n   - Medical: use for diagnosis & treatment of diseases (e.g., chemotherapy).\n   - Defence: nuclear triad (e.g., INS Arihant).\n   - Space exploration: light weight, more durable fuel -> increase mission life.\n   - Scientific research: e.g., gravitational waves study.",
           "fodder_material": {
             "data_definitions": "Nuclear Fission: Splitting of heavy nuclei. Nuclear Triad: Land, air, sea nuclear capability.",
@@ -874,7 +874,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale? (Contd.)",
+          "question": "Recently, scientists announced net energy gain in nuclear fusion reaction, which is considered as a major scientific breakthrough for the future of clean energy. What are the advantages of nuclear fusion based power generation? What are the limitations in using it to generate electricity at a commercial scale",
           "answer": "### Limitations of using nuclear fusion at commercial scale:\n1. Difficult to harness energy -> requires huge outside source of energy which is mostly non-sustainable.\n2. Lack of skilled & trained manpower to handle such complex process.\n3. Requires huge capital investment -> trade off with social expenditure.\n4. Opposition by people -> e.g., against Jaitapur power plant.\n5. Issue of land acquisition.\n6. Nuclear waste + disasters (e.g., Fukushima, Chernobyl).\n\nHence, need for better oversight, R&D, financing to explore the SUNRISE SECTOR of FUTURE ENERGY.",
           "fodder_material": {
             "data_definitions": "Sunrise Sector: Emerging industry with high growth potential.",
@@ -894,7 +894,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India.",
+          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India",
           "answer": "Money laundering refers to illegally routing money from illegal activities. It involves:\n- Placement\n- Layering (e.g., shell cos)\n- Integration (e.g., making black money white)\n(e.g., Hawala Transactions)\n\n### Recent Amendment to PMLA 2002:\n- Enhances powers to Enforcement Directorate.\n- Burden of proof on accused.\n- FIR equivalent of Enforcement Information Report need not be disclosed.\n- Stringent penalties.",
           "fodder_material": {
             "data_definitions": "Money Laundering: Process of making illegally gained proceeds appear legal.",
@@ -914,7 +914,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India. (Contd.)",
+          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India",
           "answer": "The amendment is efficient in tackling money laundering as:\n1. Proceeds of crime to be taken by ED immediately.\n2. Money laundering considered a standalone crime -> as a grave threat to national security.\n3. Powers to ED enhanced to ensure stringent crackdown on the money launderers.\n4. Supreme Court also favoured that double burden of proof lies to take up the matter by judiciary -> to streamline the investigation & justice delivery.\n\nBut, amendment is challenged on following grounds:\n1. Burden of proof on accused -> against natural law of justice -> goes against innocent until proven guilty.",
           "fodder_material": {
             "data_definitions": "Standalone crime: Independent of the predicate offense.",
@@ -934,7 +934,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India. (Contd.)",
+          "question": "Keeping in view the recent amendment, examine the efficacy of the Prevention of Money Laundering Act, 2002, in tackling the menace of money laundering in India",
           "answer": "2. Makes the investigative process itself punishment.\n3. ED given police powers -> out of jurisdiction.\n4. Gives ED tyrannical powers -> establishing Orwellian state -> where innocent can be accused too.\n5. Arrested person need not be informed of reason of arrest -> goes against art 22.\n6. Passed as money bill to bypass RS. Currently, this matter under consideration of larger SC bench.\n\n### Way Forward:\n1. Balance needed between rights of innocents & crackdown on the guilty.\n2. Principle of necessity & proportionality to be applied to ED.\n3. Global collaboration with FATF, Interpol -> SDG 17 to curb menace of Money Laundering.",
           "fodder_material": {
             "data_definitions": "Orwellian state: Authoritarian state. Art 22: Protection against arrest/detention.",
@@ -954,7 +954,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats.",
+          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats",
           "answer": "\"The Indian Ocean Region is the new hotbet of security threats.\" - Fareed Zakaria\n\nThe centre of gravity of emerging security threats has shifted to IOR impacting India's security.\n\n### Security Threats:\n1. Piracy: Illegal entry of men through routes of ocean -> involved in unorganized crimes (e.g., drug trafficking) -> makes Indian coastal states vulnerable to menace of drugs, arms, human trafficking.\n2. Maritime border disputes: e.g., with Sri Lanka on Katchatheevu island -> leads to clashes & disagreements -> difficult to arrive at consensus.",
           "fodder_material": {
             "data_definitions": "IOR: Indian Ocean Region. Maritime border: Sea boundary.",
@@ -974,7 +974,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats. (Contd.)",
+          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats",
           "answer": "3. Terrorism through the route of water (e.g., attackers on Mumbai (Taj) came through ocean) -> lack of proactive response & coordination among Indian forces + rise in fundamentalism & extremism.\n4. Climate change: the biggest threat of 21st century -> submergence of coastal nations (e.g., Mumbai) -> affect fishermen livelihood.\n5. Illegal, unregulated fishing -> ballast water released -> depletes fisheries resources, harm coastal states economy.\n6. Surveillance of China (e.g., recently Yuan Wang 5 docked at Hambantota) -> threat not just to India's maritime borders but entire territory.\n\nAll these PROBLEMS WITHOUT BORDERS have created threat to Indian sovereignty, territorial integrity, economy & coastal security.",
           "fodder_material": {
             "data_definitions": "Ballast water: Water used for ship stability, can carry invasive species.",
@@ -994,7 +994,7 @@
       },
       "qa_pairs": [
         {
-          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats. (Contd.)",
+          "question": "Discuss the security threats present in the Indian Ocean Region (IOR), which have a direct bearing on India's maritime border interests. Suggest a robust strategy to deal with these threats",
           "answer": "### Robust strategy to deal with threats:\n1. Global collaboration (SDG 17) -> e.g., with UN to enforce UNCLOS -> China aggression, Regulate High Seas.\n2. Bilateral cooperation with Sri Lanka -> the nearest maritime neighbour.\n3. Enhance military -> i.e. Naval power across coasts (e.g., Naval Security Guards).\n4. Sensitization of people -> behavioural change to reduce global warming.\n5. Secure livelihood of fisher-men & coastal communities.\n6. Coordination with Interpol to curb terrorism.\n\nA multipronged strategy needed to secure maritime borders for Peace & Tranquility.",
           "fodder_material": {
             "data_definitions": "UNCLOS: United Nations Convention on the Law of the Sea.",
