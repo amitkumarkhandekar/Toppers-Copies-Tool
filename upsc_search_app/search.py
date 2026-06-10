@@ -276,6 +276,25 @@ def search_qa_mappings(
 
         results = []
         for row in rows:
+            q_text = row["question"]
+            s_sec = row["syllabus_section"]
+            s_pt = row["syllabus_point"]
+            if q_text and q_text.strip().startswith("Inferred Question"):
+                preceding = conn.execute(
+                    """
+                    SELECT question, syllabus_section, syllabus_point
+                    FROM qa_mappings
+                    WHERE document_id = ? AND page_number < ? AND question NOT LIKE 'Inferred Question%'
+                    ORDER BY page_number DESC
+                    LIMIT 1
+                    """,
+                    (row["document_id"], row["page_number"])
+                ).fetchone()
+                if preceding:
+                    q_text = preceding["question"]
+                    s_sec = preceding["syllabus_section"]
+                    s_pt = preceding["syllabus_point"]
+            
             results.append({
                 "qa_id": row["qa_id"],
                 "document_id": row["document_id"],
@@ -285,14 +304,14 @@ def search_qa_mappings(
                 "file_name": row["file_name"],
                 "full_path": row["full_path"],
                 "page_number": row["page_number"],
-                "syllabus_section": row["syllabus_section"],
-                "syllabus_point": row["syllabus_point"],
-                "question": row["question"],
+                "syllabus_section": s_sec,
+                "syllabus_point": s_pt,
+                "question": q_text,
                 "answer": row["answer"],
                 "data_definitions": row["data_definitions"] or "",
                 "case_studies": row["case_studies"] or "",
                 "mnemonics": row["mnemonics"] or "",
-                "question_snippet": row["question_snippet"] or "",
+                "question_snippet": q_text,
                 "answer_snippet": row["answer_snippet"] or "",
                 "rank": row["rank"]
             })
@@ -347,6 +366,25 @@ def get_recent_qa_mappings(
 
         results = []
         for row in rows:
+            q_text = row["question"]
+            s_sec = row["syllabus_section"]
+            s_pt = row["syllabus_point"]
+            if q_text and q_text.strip().startswith("Inferred Question"):
+                preceding = conn.execute(
+                    """
+                    SELECT question, syllabus_section, syllabus_point
+                    FROM qa_mappings
+                    WHERE document_id = ? AND page_number < ? AND question NOT LIKE 'Inferred Question%'
+                    ORDER BY page_number DESC
+                    LIMIT 1
+                    """,
+                    (row["document_id"], row["page_number"])
+                ).fetchone()
+                if preceding:
+                    q_text = preceding["question"]
+                    s_sec = preceding["syllabus_section"]
+                    s_pt = preceding["syllabus_point"]
+            
             results.append({
                 "qa_id": row["qa_id"],
                 "document_id": row["document_id"],
@@ -356,14 +394,14 @@ def get_recent_qa_mappings(
                 "file_name": row["file_name"],
                 "full_path": row["full_path"],
                 "page_number": row["page_number"],
-                "syllabus_section": row["syllabus_section"],
-                "syllabus_point": row["syllabus_point"],
-                "question": row["question"],
+                "syllabus_section": s_sec,
+                "syllabus_point": s_pt,
+                "question": q_text,
                 "answer": row["answer"],
                 "data_definitions": row["data_definitions"] or "",
                 "case_studies": row["case_studies"] or "",
                 "mnemonics": row["mnemonics"] or "",
-                "question_snippet": row["question"], # Fallback for snippet
+                "question_snippet": q_text,
                 "answer_snippet": row["answer"][:150] + "..." if len(row["answer"]) > 150 else row["answer"],
                 "rank": 0
             })

@@ -182,7 +182,23 @@ def get_documents():
             ).fetchall()
             
             doc_dict = dict(d)
-            doc_dict["qa_mappings"] = [dict(m) for m in mappings]
+            resolved_mappings = []
+            active_question = None
+            active_section = None
+            active_point = None
+            for m in mappings:
+                m_dict = dict(m)
+                q_text = m_dict["question"]
+                if q_text and q_text.strip().startswith("Inferred Question") and active_question:
+                    m_dict["question"] = active_question
+                    m_dict["syllabus_section"] = active_section
+                    m_dict["syllabus_point"] = active_point
+                elif q_text:
+                    active_question = q_text
+                    active_section = m_dict["syllabus_section"]
+                    active_point = m_dict["syllabus_point"]
+                resolved_mappings.append(m_dict)
+            doc_dict["qa_mappings"] = resolved_mappings
             result.append(doc_dict)
             
         return result
@@ -360,18 +376,32 @@ def get_topper_details(name: str):
             
             # Group mappings by normalized question
             q_groups = {}
+            active_question = None
+            active_section = None
+            active_point = None
             for m in mappings:
-                q_raw = m["question"]
+                m_dict = dict(m)
+                q_raw = m_dict["question"]
+                if q_raw and q_raw.strip().startswith("Inferred Question") and active_question:
+                    q_raw = active_question
+                    m_dict["question"] = active_question
+                    m_dict["syllabus_section"] = active_section
+                    m_dict["syllabus_point"] = active_point
+                elif q_raw:
+                    active_question = q_raw
+                    active_section = m_dict["syllabus_section"]
+                    active_point = m_dict["syllabus_point"]
+                
                 q_lookup = make_question_lookup_key(q_raw)
                 if q_lookup not in q_groups:
                     q_display = normalize_question(q_raw)
                     q_groups[q_lookup] = {
                         "question": q_display,
-                        "syllabus_section": m["syllabus_section"],
-                        "syllabus_point": m["syllabus_point"],
+                        "syllabus_section": m_dict["syllabus_section"],
+                        "syllabus_point": m_dict["syllabus_point"],
                         "pages": []
                     }
-                q_groups[q_lookup]["pages"].append(dict(m))
+                q_groups[q_lookup]["pages"].append(m_dict)
             
             merged_mappings = []
             for q_norm, qg in q_groups.items():
@@ -524,13 +554,41 @@ def get_pyq_dashboard(subject: str = "GS 1"):
             (subject,)
         ).fetchall()
 
+        # Group rows by document_id to resolve inferred questions
+        doc_rows = {}
+        for row in rows:
+            r_dict = dict(row)
+            doc_id = r_dict["document_id"]
+            if doc_id not in doc_rows:
+                doc_rows[doc_id] = []
+            doc_rows[doc_id].append(r_dict)
+            
+        # For each document, sort by page number and resolve inferred questions
+        resolved_rows = []
+        for doc_id, p_rows in doc_rows.items():
+            p_rows.sort(key=lambda x: x["page_number"])
+            active_question = None
+            active_section = None
+            active_point = None
+            for r in p_rows:
+                q_text = r["question"]
+                if q_text and q_text.strip().startswith("Inferred Question") and active_question:
+                    r["question"] = active_question
+                    r["syllabus_section"] = active_section
+                    r["syllabus_point"] = active_point
+                elif q_text:
+                    active_question = q_text
+                    active_section = r["syllabus_section"]
+                    active_point = r["syllabus_point"]
+                resolved_rows.append(r)
+
         # Build a lookup: (section, point) → list of qa rows
         qa_lookup = {}
-        for row in rows:
+        for row in resolved_rows:
             key = (row["syllabus_section"], row["syllabus_point"])
             if key not in qa_lookup:
                 qa_lookup[key] = []
-            qa_lookup[key].append(dict(row))
+            qa_lookup[key].append(row)
 
         sections = []
         for s in subject_syllabus:
@@ -621,6 +679,19 @@ def get_pyq_dashboard(subject: str = "GS 1"):
                     qg["topper_answers"] = topper_answers
                     # Clean up temporary field
                     del qg["topper_answers_raw"]
+                    
+                    # Update question card's page_number to combine all page numbers across all topper answers
+                    all_pages = []
+                    for ta in topper_answers:
+                        parts = [p.strip() for p in ta["page_number"].split(",")]
+                        for p in parts:
+                            if p not in all_pages:
+                                all_pages.append(p)
+                    try:
+                        all_pages.sort(key=int)
+                    except ValueError:
+                        all_pages.sort()
+                    qg["page_number"] = ", ".join(all_pages)
 
                 # Group by candidate_year or fallback to extracted_date year
                 questions_by_year = {}
@@ -783,7 +854,28 @@ def get_page_qa(doc_id: int, page_number: int):
             """,
             (doc_id, page_number)
         ).fetchall()
-        return [dict(r) for r in rows]
+        
+        result = []
+        for r in rows:
+            r_dict = dict(r)
+            q_text = r_dict["question"]
+            if q_text and q_text.strip().startswith("Inferred Question"):
+                preceding = conn.execute(
+                    """
+                    SELECT question, syllabus_section, syllabus_point
+                    FROM qa_mappings
+                    WHERE document_id = ? AND page_number < ? AND question NOT LIKE 'Inferred Question%'
+                    ORDER BY page_number DESC
+                    LIMIT 1
+                    """,
+                    (doc_id, page_number)
+                ).fetchone()
+                if preceding:
+                    r_dict["question"] = preceding["question"]
+                    r_dict["syllabus_section"] = preceding["syllabus_section"]
+                    r_dict["syllabus_point"] = preceding["syllabus_point"]
+            result.append(r_dict)
+        return result
     finally:
         conn.close()
 
