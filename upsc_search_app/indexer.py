@@ -131,6 +131,20 @@ CREATE TRIGGER IF NOT EXISTS qa_mappings_au AFTER UPDATE ON qa_mappings BEGIN
     VALUES (new.id, new.question, new.answer, new.syllabus_section, new.syllabus_point, new.data_definitions, new.case_studies, new.mnemonics);
 END;
 
+-- Stores user notes taken from topper copies
+CREATE TABLE IF NOT EXISTS user_notes (
+    id               INTEGER PRIMARY KEY AUTOINCREMENT,
+    subject          TEXT NOT NULL,
+    syllabus_section TEXT NOT NULL,
+    syllabus_point   TEXT NOT NULL,
+    note_text        TEXT NOT NULL,
+    candidate_name   TEXT,
+    candidate_rank   TEXT,
+    candidate_year   TEXT,
+    document_id      INTEGER,
+    page_number      TEXT,
+    created_at       TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
 """
 
 

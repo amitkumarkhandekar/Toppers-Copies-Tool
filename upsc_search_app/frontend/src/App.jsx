@@ -279,6 +279,10 @@ function AppInner() {
               <BarChart3 size={18} />
               <span className="sidebar-text">Progress Dashboard</span>
             </Link>
+            <Link to="/notes" className={`menu-item ${currentPath === '/notes' ? 'active' : ''}`} title="My Notes">
+              <PenTool size={18} />
+              <span className="sidebar-text">My Notes</span>
+            </Link>
             <Link to="/dataprocessing" className={`menu-item ${currentPath === '/dataprocessing' || currentPath === '/processing' ? 'active' : ''}`} title="Indexing Portal">
               <Play size={18} />
               <span className="sidebar-text">Indexing Portal</span>
@@ -450,6 +454,7 @@ function AppInner() {
             <Route path="/dataprocessing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
             <Route path="/processing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
             <Route path="/database" element={<DatabasePortal />} />
+            <Route path="/notes" element={<NotesDashboard subjects={subjects} />} />
           </Routes>
         </div>
 
@@ -3473,6 +3478,95 @@ function CopyViewer() {
   const [activeTab, setActiveTab] = useState('gemini'); // 'gemini' | 'raw'
   const [evaluations, setEvaluations] = useState({});
   const [isQuestionRead, setIsQuestionRead] = useState(false);
+
+  // States for Note taking selection
+  const [selectedText, setSelectedText] = useState('');
+  const [floatingCoords, setFloatingCoords] = useState(null);
+  const [notePopoverOpen, setNotePopoverOpen] = useState(false);
+  const [detectedSection, setDetectedSection] = useState('');
+  const [detectedPoint, setDetectedPoint] = useState('');
+
+  const handleTextSelection = (e) => {
+    if (e.target.closest('.note-popover-container') || e.target.closest('.floating-note-btn')) {
+      return;
+    }
+    const selection = window.getSelection();
+    const text = selection.toString().trim();
+    
+    if (text) {
+      const range = selection.getRangeAt(0);
+      const rect = range.getBoundingClientRect();
+      let sectionVal = '';
+      let pointVal = '';
+      let node = range.commonAncestorContainer;
+      if (node.nodeType === 3) node = node.parentNode;
+      
+      const qaCard = node.closest('.panel');
+      if (qaCard) {
+        const questionEl = qaCard.querySelector('h4');
+        if (questionEl) {
+          const qText = questionEl.innerText.replace(/^Q\.\s*/i, '').trim();
+          const match = qaData.find(qa => normalizeQuestionText(qa.question) === normalizeQuestionText(qText));
+          if (match) {
+            sectionVal = match.syllabus_section;
+            pointVal = match.syllabus_point;
+          }
+        }
+      }
+      if (!sectionVal && qaData.length > 0) {
+        sectionVal = qaData[0].syllabus_section;
+        pointVal = qaData[0].syllabus_point;
+      }
+      setDetectedSection(sectionVal || 'General');
+      setDetectedPoint(pointVal || 'General Points');
+      setSelectedText(text);
+      setFloatingCoords({
+        top: rect.top + window.scrollY - 38,
+        left: rect.left + window.scrollX + rect.width / 2
+      });
+      setNotePopoverOpen(false);
+    } else {
+      if (!notePopoverOpen) {
+        setSelectedText('');
+        setFloatingCoords(null);
+      }
+    }
+  };
+
+  const handleSaveNote = async () => {
+    if (!selectedText.trim()) return;
+    const payload = {
+      subject: docInfo?.subject || 'GS 1',
+      syllabus_section: detectedSection || 'General',
+      syllabus_point: detectedPoint || 'General Points',
+      note_text: selectedText.trim(),
+      candidate_name: topperName,
+      candidate_rank: topperRank,
+      candidate_year: topperYear,
+      document_id: docId ? parseInt(docId, 10) : null,
+      page_number: String(currentPage)
+    };
+    try {
+      const res = await fetch(`${API_BASE}/api/notes`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        alert("Note saved successfully!");
+        setFloatingCoords(null);
+        setNotePopoverOpen(false);
+        setSelectedText('');
+        window.getSelection().removeAllRanges();
+      } else {
+        alert("Failed to save note: " + await res.text());
+      }
+    } catch (err) {
+      console.error("Failed to save note:", err);
+      alert("Error saving note: " + err.message);
+    }
+  };
+
   const checkReadStatus = async () => {
     if (!urlQuestion) return;
     try {
@@ -3608,7 +3702,7 @@ function CopyViewer() {
     };
   }, [isLoadingContent]);
 
-  const normalizeQuestionText = (q) => {
+  function normalizeQuestionText(q) {
     if (!q) return "";
     let s = q.trim();
     // Strip Hindi characters
@@ -3872,7 +3966,7 @@ function CopyViewer() {
         </div>
 
         {/* Right pane: Gemini Processed QA or Raw OCR text */}
-        <div className="viewer-pane right">
+        <div className="viewer-pane right" onMouseUp={handleTextSelection}>
           <div className="viewer-pane-header" style={{ padding: '0 0.5rem 0 1.25rem' }}>
             {/* Tab switchers */}
             <div style={{ display: 'flex', gap: '0.25rem' }}>
@@ -4081,6 +4175,115 @@ function CopyViewer() {
           </div>
         </div>
       </div>
+
+      {/* Floating Notes button */}
+      {floatingCoords && !notePopoverOpen && (
+        <button
+          className="floating-note-btn"
+          onClick={() => setNotePopoverOpen(true)}
+          style={{
+            position: 'absolute',
+            top: `${floatingCoords.top}px`,
+            left: `${floatingCoords.left}px`,
+            transform: 'translateX(-50%)',
+            zIndex: 1000,
+            background: 'linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%)',
+            color: '#fff',
+            border: 'none',
+            borderRadius: '20px',
+            padding: '6px 12px',
+            fontSize: '0.8rem',
+            fontWeight: 700,
+            cursor: 'pointer',
+            boxShadow: '0 4px 15px rgba(157, 78, 221, 0.4)',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '4px'
+          }}
+        >
+          <PenTool size={12} /> Add to {docInfo?.subject || 'Notes'}
+        </button>
+      )}
+
+      {/* Floating Notes Confirmation Popover */}
+      {floatingCoords && notePopoverOpen && (
+        <div
+          className="note-popover-container"
+          style={{
+            position: 'absolute',
+            top: `${floatingCoords.top + 35}px`,
+            left: `${floatingCoords.left}px`,
+            transform: 'translateX(-50%)',
+            zIndex: 1000,
+            background: 'rgba(20, 21, 33, 0.98)',
+            border: '1px solid var(--glass-border)',
+            borderRadius: '10px',
+            padding: '1rem',
+            width: '320px',
+            boxShadow: '0 10px 30px rgba(0, 0, 0, 0.5)',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '0.75rem'
+          }}
+        >
+          <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--accent)', display: 'flex', alignItems: 'center', gap: '4px' }}>
+            <PenTool size={14} /> Add New Note
+          </div>
+          
+          <div>
+            <label style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>Note Text</label>
+            <textarea
+              className="text-input"
+              value={selectedText}
+              onChange={(e) => setSelectedText(e.target.value)}
+              style={{ width: '100%', minHeight: '60px', fontSize: '0.82rem', padding: '6px', background: 'rgba(0,0,0,0.3)', resize: 'vertical', border: '1px solid var(--glass-border)', borderRadius: '4px', color: '#fff' }}
+            />
+          </div>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+            <div>
+              <label style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>Syllabus Section</label>
+              <input 
+                type="text"
+                className="text-input"
+                value={detectedSection}
+                onChange={(e) => setDetectedSection(e.target.value)}
+                style={{ width: '100%', fontSize: '0.8rem', padding: '4px 6px', background: 'rgba(0,0,0,0.2)', border: '1px solid var(--glass-border)', borderRadius: '4px', color: '#fff' }}
+              />
+            </div>
+            <div>
+              <label style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>Syllabus Point</label>
+              <textarea 
+                className="text-input"
+                value={detectedPoint}
+                onChange={(e) => setDetectedPoint(e.target.value)}
+                style={{ width: '100%', minHeight: '40px', fontSize: '0.78rem', padding: '4px 6px', background: 'rgba(0,0,0,0.2)', resize: 'vertical', border: '1px solid var(--glass-border)', borderRadius: '4px', color: '#fff' }}
+              />
+            </div>
+          </div>
+
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '0.5rem', marginTop: '4px' }}>
+            <button
+              className="viewer-btn"
+              onClick={() => {
+                setFloatingCoords(null);
+                setNotePopoverOpen(false);
+                setSelectedText('');
+              }}
+              style={{ padding: '4px 10px', fontSize: '0.75rem' }}
+            >
+              Cancel
+            </button>
+            <button
+              className="viewer-btn"
+              onClick={handleSaveNote}
+              style={{ padding: '4px 12px', fontSize: '0.75rem', background: 'var(--primary)', color: '#fff' }}
+            >
+              Save Note
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -4694,6 +4897,497 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
           </table>
         </div>
       </div>
+    </div>
+  );
+}
+
+
+/* ===========================================================================
+   NOTES DASHBOARD COMPONENT
+   =========================================================================== */
+function NotesDashboard({ subjects }) {
+  const [selectedSub, setSelectedSub] = useState(subjects[0] || 'GS 1');
+  const [notes, setNotes] = useState([]);
+  const [syllabus, setSyllabus] = useState([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  // Editing state
+  const [editingNoteId, setEditingNoteId] = useState(null);
+  const [editingText, setEditingText] = useState('');
+
+  const loadData = async () => {
+    setIsLoading(true);
+    try {
+      // Fetch notes
+      const notesRes = await fetch(`${API_BASE}/api/notes?subject=${encodeURIComponent(selectedSub)}`);
+      const notesData = await notesRes.json();
+      setNotes(notesData);
+
+      // Fetch syllabus
+      const syllabusRes = await fetch(`${API_BASE}/api/syllabus?subject=${encodeURIComponent(selectedSub)}`);
+      const syllabusData = await syllabusRes.json();
+      setSyllabus(syllabusData);
+    } catch (err) {
+      console.error("Failed to load notes dashboard data:", err);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadData();
+  }, [selectedSub]);
+
+  const handleEditClick = (note) => {
+    setEditingNoteId(note.id);
+    setEditingText(note.note_text);
+  };
+
+  const handleSaveEdit = async (noteId) => {
+    try {
+      const res = await fetch(`${API_BASE}/api/notes/${noteId}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ note_text: editingText })
+      });
+      if (res.ok) {
+        setNotes(prev => prev.map(n => n.id === noteId ? { ...n, note_text: editingText } : n));
+        setEditingNoteId(null);
+      } else {
+        alert("Failed to save edited note.");
+      }
+    } catch (err) {
+      console.error("Failed to edit note:", err);
+    }
+  };
+
+  const handleDeleteNote = async (noteId) => {
+    if (!window.confirm("Are you sure you want to delete this note?")) return;
+    try {
+      const res = await fetch(`${API_BASE}/api/notes/${noteId}`, {
+        method: 'DELETE'
+      });
+      if (res.ok) {
+        setNotes(prev => prev.filter(n => n.id !== noteId));
+      } else {
+        alert("Failed to delete note.");
+      }
+    } catch (err) {
+      console.error("Failed to delete note:", err);
+    }
+  };
+
+  const handleDownloadPDF = () => {
+    // Create print container
+    const printEl = document.createElement('div');
+    printEl.style.padding = '20mm';
+    printEl.style.color = '#111';
+    printEl.style.fontFamily = 'Georgia, serif';
+    printEl.style.backgroundColor = '#fff';
+    printEl.style.lineHeight = '1.6';
+
+    // Header Title
+    const headerTitle = document.createElement('h1');
+    headerTitle.innerText = `${selectedSub} Notes - UPSC Toppers Copies`;
+    headerTitle.style.borderBottom = '2px solid #2980b9';
+    headerTitle.style.paddingBottom = '10px';
+    headerTitle.style.color = '#2c3e50';
+    headerTitle.style.fontSize = '24px';
+    headerTitle.style.fontFamily = 'Helvetica, Arial, sans-serif';
+    printEl.appendChild(headerTitle);
+
+    let hasAnyNotes = false;
+
+    // Loop through syllabus mapping
+    syllabus.forEach(sec => {
+      let hasSecNotes = false;
+      const secContainer = document.createElement('div');
+      secContainer.style.marginTop = '25px';
+
+      const secHeader = document.createElement('h2');
+      secHeader.innerText = `Section: ${sec.section}`;
+      secHeader.style.color = '#2980b9';
+      secHeader.style.fontSize = '18px';
+      secHeader.style.borderBottom = '1px solid #ddd';
+      secHeader.style.paddingBottom = '5px';
+      secHeader.style.fontFamily = 'Helvetica, Arial, sans-serif';
+      secContainer.appendChild(secHeader);
+
+      sec.points.forEach(pt => {
+        const ptNotes = notes.filter(n => n.syllabus_section === sec.section && n.syllabus_point === pt);
+        if (ptNotes.length > 0) {
+          hasSecNotes = true;
+          hasAnyNotes = true;
+
+          const ptHeader = document.createElement('h3');
+          ptHeader.innerText = pt;
+          ptHeader.style.color = '#2c3e50';
+          ptHeader.style.fontSize = '13px';
+          ptHeader.style.marginTop = '15px';
+          ptHeader.style.fontWeight = 'bold';
+          ptHeader.style.fontStyle = 'italic';
+          secContainer.appendChild(ptHeader);
+
+          const ul = document.createElement('ul');
+          ul.style.paddingLeft = '20px';
+          ul.style.marginTop = '5px';
+
+          ptNotes.forEach(note => {
+            const li = document.createElement('li');
+            li.style.marginBottom = '12px';
+            li.style.fontSize = '12px';
+
+            const textNode = document.createTextNode(note.note_text + " ");
+            li.appendChild(textNode);
+
+            const refSpan = document.createElement('strong');
+            const refText = `[${note.candidate_name || 'Topper'}${note.candidate_rank ? `, Rank ${note.candidate_rank}` : ''}${note.candidate_year ? `, ${note.candidate_year}` : ''}]`;
+            refSpan.innerText = refText;
+            refSpan.style.color = '#7f8c8d';
+            refSpan.style.fontFamily = 'Helvetica, Arial, sans-serif';
+            li.appendChild(refSpan);
+
+            ul.appendChild(li);
+          });
+          secContainer.appendChild(ul);
+        }
+      });
+
+      if (hasSecNotes) {
+        printEl.appendChild(secContainer);
+      }
+    });
+
+    // Check General Notes
+    const mappedNoteIds = new Set();
+    syllabus.forEach(sec => {
+      sec.points.forEach(pt => {
+        notes.filter(n => n.syllabus_section === sec.section && n.syllabus_point === pt).forEach(n => mappedNoteIds.add(n.id));
+      });
+    });
+
+    const generalNotes = notes.filter(n => !mappedNoteIds.has(n.id));
+    if (generalNotes.length > 0) {
+      hasAnyNotes = true;
+      const secContainer = document.createElement('div');
+      secContainer.style.marginTop = '25px';
+
+      const secHeader = document.createElement('h2');
+      secHeader.innerText = `General & Miscellaneous Notes`;
+      secHeader.style.color = '#2980b9';
+      secHeader.style.fontSize = '18px';
+      secHeader.style.borderBottom = '1px solid #ddd';
+      secHeader.style.paddingBottom = '5px';
+      secHeader.style.fontFamily = 'Helvetica, Arial, sans-serif';
+      secContainer.appendChild(secHeader);
+
+      const ul = document.createElement('ul');
+      ul.style.paddingLeft = '20px';
+      ul.style.marginTop = '10px';
+
+      generalNotes.forEach(note => {
+        const li = document.createElement('li');
+        li.style.marginBottom = '12px';
+        li.style.fontSize = '12px';
+
+        const textNode = document.createTextNode(note.note_text + " ");
+        li.appendChild(textNode);
+
+        const refSpan = document.createElement('strong');
+        const refText = `[${note.candidate_name || 'Topper'}${note.candidate_rank ? `, Rank ${note.candidate_rank}` : ''}${note.candidate_year ? `, ${note.candidate_year}` : ''}]`;
+        refSpan.innerText = refText;
+        refSpan.style.color = '#7f8c8d';
+        refSpan.style.fontFamily = 'Helvetica, Arial, sans-serif';
+        li.appendChild(refSpan);
+
+        ul.appendChild(li);
+      });
+      secContainer.appendChild(ul);
+      printEl.appendChild(secContainer);
+    }
+
+    if (!hasAnyNotes) {
+      alert("No notes available to download for this subject.");
+      return;
+    }
+
+    const opt = {
+      margin:       [15, 15, 15, 15],
+      filename:     `${selectedSub.replace(/\s+/g, '_')}_Notes.pdf`,
+      image:        { type: 'jpeg', quality: 0.98 },
+      html2canvas:  { scale: 2, useCORS: true, letterRendering: true },
+      jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+    };
+
+    window.html2pdf().set(opt).from(printEl).save();
+  };
+
+  // Check if a point has notes
+  const getPointNotes = (secName, ptName) => {
+    return notes.filter(n => n.syllabus_section === secName && n.syllabus_point === ptName);
+  };
+
+  // Check if a section has any notes in any of its points
+  const sectionHasNotes = (sec) => {
+    return sec.points.some(pt => getPointNotes(sec.section, pt).length > 0);
+  };
+
+  // Find general/unmapped notes
+  const getGeneralNotes = () => {
+    const mappedNoteIds = new Set();
+    syllabus.forEach(sec => {
+      sec.points.forEach(pt => {
+        notes.filter(n => n.syllabus_section === sec.section && n.syllabus_point === pt).forEach(n => mappedNoteIds.add(n.id));
+      });
+    });
+    return notes.filter(n => !mappedNoteIds.has(n.id));
+  };
+
+  const generalNotesList = getGeneralNotes();
+
+  return (
+    <div className="dashboard-container" style={{ padding: '1.5rem' }}>
+      {/* Page Header */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem' }}>
+        <div>
+          <h2 style={{ margin: 0, color: '#fff', fontSize: '1.5rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <PenTool size={24} color="var(--primary)" />
+            Syllabus Notes Repository
+          </h2>
+          <p style={{ color: 'var(--text-muted)', fontSize: '0.88rem', margin: '0.25rem 0 0 0' }}>
+            Manage study notes captured directly from topper copies organized by syllabus.
+          </p>
+        </div>
+        
+        <button
+          className="viewer-btn"
+          onClick={handleDownloadPDF}
+          style={{
+            background: 'linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%)',
+            color: '#fff',
+            border: 'none',
+            padding: '0.6rem 1.25rem',
+            borderRadius: '8px',
+            fontWeight: 600,
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.5rem',
+            cursor: 'pointer',
+            boxShadow: 'var(--glow)'
+          }}
+        >
+          <Sparkles size={16} /> Download Notes PDF
+        </button>
+      </div>
+
+      {/* Subject Tabs */}
+      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem', flexWrap: 'wrap', borderBottom: '1px solid var(--glass-border)', paddingBottom: '0.75rem' }}>
+        {subjects.map(sub => (
+          <button
+            key={sub}
+            onClick={() => setSelectedSub(sub)}
+            className={`viewer-btn ${selectedSub === sub ? 'active' : ''}`}
+            style={{
+              padding: '0.5rem 1rem',
+              fontSize: '0.85rem',
+              background: selectedSub === sub ? 'var(--primary)' : 'rgba(255, 255, 255, 0.02)',
+              color: '#fff',
+              border: '1px solid ' + (selectedSub === sub ? 'var(--primary)' : 'var(--glass-border)'),
+              borderRadius: '6px'
+            }}
+          >
+            {sub}
+          </button>
+        ))}
+      </div>
+
+      {isLoading ? (
+        <div style={{ display: 'flex', justifyContent: 'center', padding: '6rem' }}>
+          <Loader size={36} className="animate-spin" color="var(--primary)" />
+        </div>
+      ) : notes.length === 0 ? (
+        <div className="pyq-empty-state">
+          <div className="pyq-empty-icon">📝</div>
+          <div className="pyq-empty-title">No Notes Taken Yet</div>
+          <div className="pyq-empty-subtitle">
+            Open a topper copy in the split-screen Viewer, select any key sentence, and click "Add to Notes" to start building your study notes.
+          </div>
+        </div>
+      ) : (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+          
+          {/* Syllabus Organized Sections */}
+          {syllabus.map((sec, secIdx) => {
+            const hasNotes = sectionHasNotes(sec);
+            if (!hasNotes) return null; // Only show sections with notes
+
+            return (
+              <div key={secIdx} className="section-group" style={{ background: 'rgba(17, 18, 27, 0.2)', padding: '1.5rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
+                <h3 style={{ margin: '0 0 1.25rem 0', color: 'var(--warning)', fontSize: '1.15rem', fontWeight: '700', borderBottom: '2px solid rgba(245, 158, 11, 0.2)', paddingBottom: '0.5rem' }}>
+                  📂 {sec.section}
+                </h3>
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+                  {sec.points.map((pt, ptIdx) => {
+                    const ptNotes = getPointNotes(sec.section, pt);
+                    if (ptNotes.length === 0) return null; // Only show points with notes
+
+                    return (
+                      <div key={ptIdx} style={{ background: 'rgba(7, 8, 12, 0.3)', padding: '1rem', borderRadius: '8px', border: '1px solid var(--border)' }}>
+                        <div style={{ fontSize: '0.85rem', fontWeight: 'bold', color: 'var(--accent)', marginBottom: '0.75rem', lineHeight: '1.4' }}>
+                          📌 {pt}
+                        </div>
+
+                        <ul style={{ paddingLeft: '1.25rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                          {ptNotes.map(note => (
+                            <li key={note.id} style={{ color: 'var(--text)', fontSize: '0.92rem', lineHeight: '1.5', listStyleType: 'disc' }}>
+                              
+                              {/* Inline Edit form */}
+                              {editingNoteId === note.id ? (
+                                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>
+                                  <textarea
+                                    className="text-input"
+                                    value={editingText}
+                                    onChange={(e) => setEditingText(e.target.value)}
+                                    style={{ width: '100%', minHeight: '80px', color: '#fff', background: 'rgba(0,0,0,0.5)', padding: '8px', border: '1px solid var(--glass-border)', borderRadius: '6px' }}
+                                  />
+                                  <div style={{ display: 'flex', gap: '0.5rem', alignSelf: 'flex-end' }}>
+                                    <button className="viewer-btn" onClick={() => setEditingNoteId(null)} style={{ padding: '0.3rem 0.75rem', fontSize: '0.75rem' }}>Cancel</button>
+                                    <button className="viewer-btn" onClick={() => handleSaveEdit(note.id)} style={{ padding: '0.3rem 1rem', fontSize: '0.75rem', background: 'var(--primary)', color: '#fff' }}>Save</button>
+                                  </div>
+                                </div>
+                              ) : (
+                                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+                                  <div style={{ flex: 1 }}>
+                                    <span>{note.note_text}</span>
+                                    {" "}
+                                    <a
+                                      href={`/viewer?docId=${note.document_id}&page=${note.page_number}&topper=${encodeURIComponent(note.candidate_name)}&rank=${encodeURIComponent(note.candidate_rank)}&year=${encodeURIComponent(note.candidate_year)}`}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      style={{
+                                        color: 'var(--primary)',
+                                        fontWeight: 700,
+                                        marginLeft: '0.5rem',
+                                        textDecoration: 'none',
+                                        display: 'inline-flex',
+                                        alignItems: 'center',
+                                        gap: '0.2rem'
+                                      }}
+                                      title="Open Topper Copy Reference"
+                                    >
+                                      [{note.candidate_name || 'Topper'}{note.candidate_rank ? `, Rank ${note.candidate_rank}` : ''}{note.candidate_year ? `, ${note.candidate_year}` : ''}]
+                                    </a>
+                                  </div>
+
+                                  {/* Edit/Delete Actions */}
+                                  <div style={{ display: 'inline-flex', gap: '0.5rem', marginLeft: '0.75rem', flexShrink: 0 }}>
+                                    <button
+                                      onClick={() => handleEditClick(note)}
+                                      style={{ background: 'transparent', border: 'none', color: 'var(--text-muted)', cursor: 'pointer', padding: 0 }}
+                                      title="Edit Note"
+                                    >
+                                      ✏️
+                                    </button>
+                                    <button
+                                      onClick={() => handleDeleteNote(note.id)}
+                                      style={{ background: 'transparent', border: 'none', color: 'var(--danger)', cursor: 'pointer', padding: 0 }}
+                                      title="Delete Note"
+                                    >
+                                      🗑️
+                                    </button>
+                                  </div>
+                                </div>
+                              )}
+                              
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+
+          {/* General / Unmapped Notes */}
+          {generalNotesList.length > 0 && (
+            <div className="section-group" style={{ background: 'rgba(17, 18, 27, 0.2)', padding: '1.5rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
+              <h3 style={{ margin: '0 0 1.25rem 0', color: 'var(--warning)', fontSize: '1.15rem', fontWeight: '700', borderBottom: '2px solid rgba(245, 158, 11, 0.2)', paddingBottom: '0.5rem' }}>
+                📂 General & Miscellaneous Notes
+              </h3>
+
+              <div style={{ background: 'rgba(7, 8, 12, 0.3)', padding: '1rem', borderRadius: '8px', border: '1px solid var(--border)' }}>
+                <ul style={{ paddingLeft: '1.25rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                  {generalNotesList.map(note => (
+                    <li key={note.id} style={{ color: 'var(--text)', fontSize: '0.92rem', lineHeight: '1.5', listStyleType: 'disc' }}>
+                      
+                      {editingNoteId === note.id ? (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>
+                          <textarea
+                            className="text-input"
+                            value={editingText}
+                            onChange={(e) => setEditingText(e.target.value)}
+                            style={{ width: '100%', minHeight: '80px', color: '#fff', background: 'rgba(0,0,0,0.5)', padding: '8px', border: '1px solid var(--glass-border)', borderRadius: '6px' }}
+                          />
+                          <div style={{ display: 'flex', gap: '0.5rem', alignSelf: 'flex-end' }}>
+                            <button className="viewer-btn" onClick={() => setEditingNoteId(null)} style={{ padding: '0.3rem 0.75rem', fontSize: '0.75rem' }}>Cancel</button>
+                            <button className="viewer-btn" onClick={() => handleSaveEdit(note.id)} style={{ padding: '0.3rem 1rem', fontSize: '0.75rem', background: 'var(--primary)', color: '#fff' }}>Save</button>
+                          </div>
+                        </div>
+                      ) : (
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+                          <div style={{ flex: 1 }}>
+                            <span>{note.note_text}</span>
+                            {" "}
+                            <a
+                              href={`/viewer?docId=${note.document_id}&page=${note.page_number}&topper=${encodeURIComponent(note.candidate_name)}&rank=${encodeURIComponent(note.candidate_rank)}&year=${encodeURIComponent(note.candidate_year)}`}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{
+                                color: 'var(--primary)',
+                                fontWeight: 700,
+                                marginLeft: '0.5rem',
+                                textDecoration: 'none',
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                gap: '0.2rem'
+                              }}
+                              title="Open Topper Copy Reference"
+                            >
+                              [{note.candidate_name || 'Topper'}{note.candidate_rank ? `, Rank ${note.candidate_rank}` : ''}{note.candidate_year ? `, ${note.candidate_year}` : ''}]
+                            </a>
+                          </div>
+
+                          <div style={{ display: 'inline-flex', gap: '0.5rem', marginLeft: '0.75rem', flexShrink: 0 }}>
+                            <button
+                              onClick={() => handleEditClick(note)}
+                              style={{ background: 'transparent', border: 'none', color: 'var(--text-muted)', cursor: 'pointer', padding: 0 }}
+                              title="Edit Note"
+                            >
+                              ✏️
+                            </button>
+                            <button
+                              onClick={() => handleDeleteNote(note.id)}
+                              style={{ background: 'transparent', border: 'none', color: 'var(--danger)', cursor: 'pointer', padding: 0 }}
+                              title="Delete Note"
+                            >
+                              🗑️
+                            </button>
+                          </div>
+                        </div>
+                      )}
+                      
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          )}
+          
+        </div>
+      )}
     </div>
   );
 }

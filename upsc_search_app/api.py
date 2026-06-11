@@ -1687,6 +1687,116 @@ def delete_progress_record(record_id: int):
         conn.close()
 
 
+# ---------------------------------------------------------------------------
+# Syllabus & Notes Endpoints
+# ---------------------------------------------------------------------------
+
+@app.get("/api/syllabus")
+def get_syllabus(subject: str):
+    from syllabus import SYLLABUS
+    if subject not in SYLLABUS:
+        # Try finding subject with different space/format (e.g. "GS1" vs "GS 1")
+        normalized_subject = subject.replace(" ", "")
+        for k in SYLLABUS.keys():
+            if k.replace(" ", "") == normalized_subject:
+                return SYLLABUS[k]
+        raise HTTPException(status_code=404, detail="Subject not found")
+    return SYLLABUS[subject]
+
+
+class NoteCreate(BaseModel):
+    subject: str
+    syllabus_section: str
+    syllabus_point: str
+    note_text: str
+    candidate_name: str | None = None
+    candidate_rank: str | None = None
+    candidate_year: str | None = None
+    document_id: int | None = None
+    page_number: str | None = None
+
+
+class NoteUpdate(BaseModel):
+    note_text: str
+
+
+@app.post("/api/notes")
+def create_note(req: NoteCreate):
+    import sqlite3
+    db_path = config.DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute(
+            """
+            INSERT INTO user_notes (subject, syllabus_section, syllabus_point, note_text, candidate_name, candidate_rank, candidate_year, document_id, page_number)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (req.subject.strip(), req.syllabus_section.strip(), req.syllabus_point.strip(), req.note_text.strip(), req.candidate_name, req.candidate_rank, req.candidate_year, req.document_id, req.page_number)
+        )
+        conn.commit()
+        return {"status": "success", "message": "Note successfully added."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+@app.get("/api/notes")
+def get_notes(subject: str = None):
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        return []
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        query = "SELECT id, subject, syllabus_section, syllabus_point, note_text, candidate_name, candidate_rank, candidate_year, document_id, page_number, created_at FROM user_notes WHERE 1=1"
+        params = []
+        if subject:
+            query += " AND subject = ?"
+            params.append(subject)
+        query += " ORDER BY created_at DESC"
+        rows = conn.execute(query, params).fetchall()
+        return [dict(r) for r in rows]
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+@app.put("/api/notes/{note_id}")
+def update_note(note_id: int, req: NoteUpdate):
+    import sqlite3
+    db_path = config.DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute(
+            "UPDATE user_notes SET note_text = ? WHERE id = ?",
+            (req.note_text.strip(), note_id)
+        )
+        conn.commit()
+        return {"status": "success", "message": "Note successfully updated."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
+@app.delete("/api/notes/{note_id}")
+def delete_note(note_id: int):
+    import sqlite3
+    db_path = config.DB_PATH
+    conn = sqlite3.connect(db_path)
+    try:
+        conn.execute("DELETE FROM user_notes WHERE id = ?", (note_id,))
+        conn.commit()
+        return {"status": "success", "message": "Note successfully deleted."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    finally:
+        conn.close()
+
+
 if __name__ == "__main__":
     import uvicorn
     # Run uvicorn on port 8000
