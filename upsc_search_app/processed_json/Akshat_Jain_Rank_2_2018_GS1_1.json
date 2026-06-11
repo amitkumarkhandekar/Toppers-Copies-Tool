@@ -1,0 +1,1086 @@
+{
+  "candidate_name": "Akshat Jain",
+  "candidate_rank": "2",
+  "candidate_year": "2018",
+  "extracted_date": "2026-06-11 10:11:58",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "The location of iron and steel industry depends on a multitude of factors. Discuss with examples. Also account for the gradual shift of the industry towards coastal regions over time.",
+          "answer": "The iron and steel industry is dependent on the following factors for its location:\n\n1. **Availability of raw material** - The integrated steel plants are located either near coal reserves, or iron reserves.\n**Example:** Rourkela, Bokaro, TISCO\n\n2. **Transport facilities** - Roadways, rail networks and port proximity.\n**Example:** Vizag steel plant is a port based plant\n\n3. **Presence of cheap, abundant labour** - In the Singbhum belt, cheap labour from Jharkhand and Bihar is plenty.\n\n4. **Market closeness** - The mini-steel plants are located to urban centres.\n**Example:** Ratlam plant in M.P.",
+          "fodder_material": {
+            "data_definitions": "Integrated steel plants require proximity to raw materials (iron ore/coal), while mini-steel plants are market-oriented.",
+            "case_studies": "TISCO (Jamshedpur), Bokaro, Vizag Steel Plant.",
+            "mnemonics": "R-T-L-M (Raw material, Transport, Labour, Market)."
+          },
+          "question_id": "AkshatJainRank22018GS111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "The location of iron and steel industry depends on a multitude of factors. Discuss with examples. Also account for the gradual shift of the industry towards coastal regions over time.",
+          "answer": "5. **Technology advancement** - Once technology was available to produce steel from scrap iron, the mini-steel plants were born.\n\n6. **Policy support** - **Example:** Bokaro was set up to aid development of the backward region of Jharkhand.\n\nThe gradual shift towards coastal regions is to access the port facilities, for both import and export purposes. As metallurgical coking coal is mostly imported, proximity to ports is important. Also, the per-capita consumption of steel in India is low, and hence industries prefer to export their produce.",
+          "fodder_material": {
+            "data_definitions": "Coastal shift is driven by the need to import coking coal and export finished steel products.",
+            "case_studies": "Vizag Steel Plant, Essar Steel (Hazira).",
+            "mnemonics": "P-I-E (Ports, Import-dependency, Export-orientation)."
+          },
+          "question_id": "AkshatJainRank22018GS111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Identify the regions being impacted by desertification in India. Bringing out the major reasons for it, analyse the effectiveness of steps taken to combat it.",
+          "answer": "As per the '**State of our Environment**' Report 2017, eight states of India find large areas of their land suffering from desertification. These include Haryana, Punjab, Rajasthan, Madhya Pradesh, among others.\n\nThe reasons, as stated by the ISRO's Atlas on desertification, are:\n\n1. **Water erosion**\n- Major reason\n- Soil erosion due to rainfall and surface flow\n- Exacerbated by our inefficient water management system\n\n2. **Wind Erosion**\n- Heavy winds blow off top soil\n- Increasing due to reducing tree cover",
+          "fodder_material": {
+            "data_definitions": "Desertification is the degradation of land in arid, semi-arid and dry sub-humid areas.",
+            "case_studies": "ISRO Desertification Atlas, State of Environment Report 2017.",
+            "mnemonics": "W-W-V-H-S-C (Water, Wind, Vegetation loss, Human settlements, Salinity, Climate change)."
+          },
+          "question_id": "AkshatJainRank22018GS112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Identify the regions being impacted by desertification in India. Bringing out the major reasons for it, analyse the effectiveness of steps taken to combat it.",
+          "answer": "3. **Loss of vegetation cover** due to deforestation\n\n4. **Human-made settlements** for developmental purposes\n\n5. **Increasing salinity** due to over-irrigation and use of pesticides\n\n6. **Climate change** induced temperature and heat rise\n\nIndia has launched the **National Action Plan to Combat Desertification**. It focuses on integrated land and water management.\n\nHowever the effectiveness is still debated as the need is for more community participation. The **Kubugi Model** is needed, which combines the efforts of industries, farmers and animal rearers, and government to tackle desertification.",
+          "fodder_material": {
+            "data_definitions": "Kubugi Model: A participatory approach involving stakeholders in land restoration.",
+            "case_studies": "National Action Plan to Combat Desertification.",
+            "mnemonics": "K-I-F-A (Kubugi, Integrated approach, Farmers, Authorities)."
+          },
+          "question_id": "AkshatJainRank22018GS112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the changes in distribution pattern of the 'golden fibre' industry in India over the past half century. Also, giving reasons for its decline, enumerate the measures that the government has come up with in order to revive it.",
+          "answer": "The jute industry in India is largely concentrated in West Bengal, due to the high growth of jute there. However since jute is light weight and not weight losing, the industry is moving out to other areas connected to ports or proper rail networks. The proximity to market is becoming more important than raw material availability.\n\n### **Reasons for decline**\n- Post partition, most of the jute mills went to East Pakistan.\n- Failure to invest in production technology, leading it difficult for our countries to compete globally.",
+          "fodder_material": {
+            "data_definitions": "Jute is a 'weight-losing' industry only if processed near raw material; otherwise, it is footloose.",
+            "case_studies": "National Jute Policy.",
+            "mnemonics": "P-T-S-L (Partition, Technology, Synthetic competition, Lack of policy)."
+          },
+          "question_id": "AkshatJainRank22018GS113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the changes in distribution pattern of the 'golden fibre' industry in India over the past half century. Also, giving reasons for its decline, enumerate the measures that the government has come up with in order to revive it.",
+          "answer": "- The competition from synthetic packaged material\n- Lack of policy support to project jute as an environment friendly fibre in the global market\n\nThe **National Jute Policy of India** aims to incentivize growth of jute exports, along with upscaling the domestic demand. For this, jute bags are being promoted in place of plastic bags in retail centres. The government is also providing skill training, technology support to farmers, and improved market linkages by eliminating problems in the whole supply chain.",
+          "fodder_material": {
+            "data_definitions": "Jute is biodegradable and sustainable compared to plastic.",
+            "case_studies": "National Jute Policy.",
+            "mnemonics": "S-T-I-M (Synthetic competition, Technology, Incentives, Market linkages)."
+          },
+          "question_id": "AkshatJainRank22018GS113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "With appropriate examples of footloose industry, discuss its significance for India.",
+          "answer": "Footloose industries are those that do not depend upon availability of raw material for their location. Examples include computer chip producing companies.\n\nTheir significance lies in the following -\n\na) Most of them manufacture digital components, and thus are vital for our vision of **Digital India** and digital economy.\n\nb) Provide new sources of employment, especially for our high number of educated, yet unemployed youth.\n\nc) They bring in massive **FDI**, most of it being greenfield.",
+          "fodder_material": {
+            "data_definitions": "Footloose industry: An industry that can be placed and located at any location without effect from factors such as resources or transport costs.",
+            "case_studies": "Semiconductor manufacturing, Software development.",
+            "mnemonics": "D-E-F-T (Digital, Employment, FDI, Technology)."
+          },
+          "question_id": "AkshatJainRank22018GS114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "With appropriate examples of footloose industry, discuss its significance for India.",
+          "answer": "d) They are essentially basic industries to our tertiary sector, thus contributing to higher GDP growth in the sector.\n\ne) Bring in cutting-edge technology transfer of which can be used for other applications as well.\n\nThus footloose industries are the future wheels of the economy, and hence must be promoted.",
+          "fodder_material": {
+            "data_definitions": "Greenfield investment: A type of FDI where a parent company creates a subsidiary in a different country, building its operations from the ground up.",
+            "case_studies": "IT hubs in Bangalore/Hyderabad.",
+            "mnemonics": "T-G-T (Tertiary, GDP, Technology)."
+          },
+          "question_id": "AkshatJainRank22018GS114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "India has a long way to go in identifying shale gas rich basins and acquiring the necessary technology to extract shale gas. Discuss.",
+          "answer": "The recent discovery of shale gas in North America, has led many other countries to explore it in their own basins.\n\nIn this context, the challenges facing India are as follows-\n\ni) **Exploration issues** - Currently, India lacks a clear cut policy towards shale gas exploration. Since shale gas is generally found in deep basins, it further disincentivizes our industry.\n\nii) **Inefficient technology** - Drilling technology is not only expensive, but under-developed in India.\n\niii) **Additional capital costs** - In order to extract shale gas, an efficient underground pipe",
+          "fodder_material": {
+            "data_definitions": "Shale gas: Natural gas trapped within shale formations.",
+            "case_studies": "North American Shale Revolution.",
+            "mnemonics": "E-T-C (Exploration, Technology, Capital)."
+          },
+          "question_id": "AkshatJainRank22018GS115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "India has a long way to go in identifying shale gas rich basins and acquiring the necessary technology to extract shale gas. Discuss.",
+          "answer": "network is needed. This is highly expensive.\n\niv) **Unwillingness of developed countries to share technology** - due to obvious strategic and economic reasons, India is unable to procure required technology from outside.\n\nv) **Poor Research and Development (R&D)** - The academia and industry are not collaborative enough to facilitate R&D in this sector.\n\nIt is hopeful the recent **HELP policy** and thrust towards technology development can aid our exploration and production of shale gas.",
+          "fodder_material": {
+            "data_definitions": "HELP (Hydrocarbon Exploration and Licensing Policy).",
+            "case_studies": "Krishna-Godavari Basin potential.",
+            "mnemonics": "U-R-H (Unwillingness, R&D, HELP policy)."
+          },
+          "question_id": "AkshatJainRank22018GS115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Plastic waste is a major environmental and public health problem in India, particularly in the urban areas. Elucidate. Can the Plastic Waste Management Rules, 2016 help in addressing the problems related to plastic waste?",
+          "answer": "The hazards associated with plastic waste include the following -\n1. Since it is non-biodegradable, it persists and can't be decomposed by microorganisms.\n2. It chokes the drainage and sewerage systems.\n3. Its incineration releases huge amounts of carbon gases, causing immense pollution and global warming.\n4. It prevents seepage of surface water into the ground.\n5. It is often digested by beggars' kids and animals, causing diseases and even death.\n\nThe **Plastic Waste Management Rules, 2016** contain the following key provisions.",
+          "fodder_material": {
+            "data_definitions": "Non-biodegradable: Substances that cannot be broken down by natural organisms.",
+            "case_studies": "Plastic Waste Management Rules, 2016.",
+            "mnemonics": "C-I-P-S (Choking, Incineration, Persistence, Seepage)."
+          },
+          "question_id": "AkshatJainRank22018GS116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Plastic waste is a major environmental and public health problem in India, particularly in the urban areas. Elucidate. Can the Plastic Waste Management Rules, 2016 help in addressing the problems related to plastic waste?",
+          "answer": "| Features |\n| :--- |\n| Segregation at source into the label of 'dry waste' |\n| Brand owners using plastic bags must either use jute bags, or ensure re-collection of the plastic bags |\n| Integration of the rag pickers and kabbarwalas into formal sector for better recycling and reuse |\n| Promotion of waste-to-energy incinerators |\n\nIf properly implemented, the rules can help address the problem. \nFurther, behavioural change drives are needed at every stakeholder level - customers, shopkeepers, companies, authorities - if a truly lasting change is to be attained.",
+          "fodder_material": {
+            "data_definitions": "Extended Producer Responsibility (EPR) is a key feature of the 2016 rules.",
+            "case_studies": "Swachh Bharat Mission integration.",
+            "mnemonics": "S-B-I-P (Segregation, Brand owners, Integration, Promotion)."
+          },
+          "question_id": "AkshatJainRank22018GS116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Energy efficiency in buildings need to be at the core of India's urbanization strategy. Comment. In this context elaborate the significance of Energy Conservation Building Code (ECBC) 2017.",
+          "answer": "The **National Mission on Enhanced Energy Efficiency** calls for greater energy efficiency in our residential and commercial buildings.\n\n### **Advantages**\n- Will lead to huge generation as well as prevention of wastage of energy.\n- Enable to harness the potential of the masses to achieve energy security.\n- Generate employment.\n- Provide alternate source of income for house owners, who can sell extra electricity to the National Grid.\n- The saved energy can be diverted to remote and far poor areas.",
+          "fodder_material": {
+            "data_definitions": "Energy efficiency: Using less energy to perform the same task.",
+            "case_studies": "National Mission on Enhanced Energy Efficiency.",
+            "mnemonics": "G-H-E-I-S (Generation, Harnessing, Employment, Income, Saving)."
+          },
+          "question_id": "AkshatJainRank22018GS117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Energy efficiency in buildings need to be at the core of India's urbanization strategy. Comment. In this context elaborate the significance of Energy Conservation Building Code (ECBC) 2017.",
+          "answer": "The **Energy Conservation Building Code (ECBC) 2017** provides for building standards for real estate and other sectors. It offers various designs incorporating technology like rooftop solar and solar heaters. In addition, it also recommends certain small-level changes in our lifestyle that can help save energy.",
+          "fodder_material": {
+            "data_definitions": "ECBC 2017: Sets minimum energy standards for commercial buildings.",
+            "case_studies": "Green building initiatives.",
+            "mnemonics": "S-S-L (Standards, Solar, Lifestyle)."
+          },
+          "question_id": "AkshatJainRank22018GS117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the PAT scheme make efficiency in energy consumption attractive in energy-intensive industries? Examining its performance so far, suggest measures for improvement.",
+          "answer": "The **Perform, Achieve and Trade (PAT)** scheme is implemented by **BEE**.\n\nThe energy-intensive industries have to meet certain targets for reducing their electricity consumption. PAT scheme provides them a flexible mechanism to do so. It allows for the trading of **Energy Saving Certificates** between different industries.\n**Example:** If an industry has a target of reducing its consumption by 10 units, but can do so by 9 units only, then it can buy a Energy saving certificate from another industry who has over-achieved its target. This allows it to make up for the extra unit consumed.",
+          "fodder_material": {
+            "data_definitions": "PAT: A market-based mechanism to enhance cost-effectiveness in energy-intensive industries.",
+            "case_studies": "Bureau of Energy Efficiency (BEE) initiatives.",
+            "mnemonics": "P-A-T (Perform, Achieve, Trade)."
+          },
+          "question_id": "AkshatJainRank22018GS118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the PAT scheme make efficiency in energy consumption attractive in energy-intensive industries? Examining its performance so far, suggest measures for improvement.",
+          "answer": "The innovative system has led to companies providing technology to enhance efficiency, to each other. Further it has been well received by the industry due to the flexibility it provides.\n\nTo improve the scheme, the government must revise the targets of each sector, and introduce further financial incentives like tax-free trading.",
+          "fodder_material": {
+            "data_definitions": "Energy Saving Certificates (ESCerts) are the tradable units in the PAT scheme.",
+            "case_studies": "PAT Cycle I, II.",
+            "mnemonics": "T-I-F (Targets, Incentives, Flexibility)."
+          },
+          "question_id": "AkshatJainRank22018GS118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "population and associated issues, poverty and developmental issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Air quality in Indian households, especially in rural areas, is lethal due to a number of factors. In this context, highlighting the challenges faced in improving indoor air quality, enumerate the measures that can be taken to address them.",
+          "answer": "It is estimated that indoor air is roughly ten times more polluted than outside air. \nThis is more so in rural areas which rely on kerosene or cow-dung for domestic purposes like cooking and staying warm. These sources release high amounts of carbon gases, resulting in huge fatalities, especially for children and elderly.\n\n### **Challenges in improving it**\n- Providing affordable and accessible alternatives like PNG and LPG, especially in rural areas.\n- Inducing behavioural change in people to shift from",
+          "fodder_material": {
+            "data_definitions": "Indoor air pollution: Caused by incomplete combustion of biomass fuels.",
+            "case_studies": "Pradhan Mantri Ujjwala Yojana.",
+            "mnemonics": "K-C-P (Kerosene, Cow-dung, Pollution)."
+          },
+          "question_id": "AkshatJainRank22018GS119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "population and associated issues, poverty and developmental issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Air quality in Indian households, especially in rural areas, is lethal due to a number of factors. In this context, highlighting the challenges faced in improving indoor air quality, enumerate the measures that can be taken to address them.",
+          "answer": "older methods.\n- Promoting people to open windows or doors regularly to maintain air circulation. This is especially difficult in urban areas, which use ACs and fans more and more.\n\nThus the need is to ensure that proper transmission lines are installed to supply LPG/PNG to households. Their pricing needs to be such that it incentivizes people to use it. Further, behavioural economics to nudge people for adopting better indoor lifestyle, must be explored.",
+          "fodder_material": {
+            "data_definitions": "Behavioural economics: Using 'nudges' to encourage healthier choices.",
+            "case_studies": "Ujjwala Yojana impact.",
+            "mnemonics": "P-B-I (Pricing, Behavioural change, Infrastructure)."
+          },
+          "question_id": "AkshatJainRank22018GS119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "What is Joint Forest Management (JFM)? Highlight its potential in improving the livelihood of the forest dwellers and fringe forest communities.",
+          "answer": "The **Forest Rights Act, 2006** calls for JFM, which is an integrated approach that brings together the local community (the forest dwellers), the authorities and other stakeholders (e.g. NGOs), in jointly managing and conserving the forests and its resources.\n\nIts significance can be seen as below-\n- It can integrate indigenous knowledge in contemporary conservation strategies.\n- Generate huge employment for the locals, who can offer their knowledge and skill-set.\n- It will improve the ecosystem.",
+          "fodder_material": {
+            "data_definitions": "JFM: A partnership between forest departments and local communities for forest management.",
+            "case_studies": "Forest Rights Act, 2006.",
+            "mnemonics": "I-E-C (Indigenous knowledge, Employment, Conservation)."
+          },
+          "question_id": "AkshatJainRank22018GS1110",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "What is Joint Forest Management (JFM)? Highlight its potential in improving the livelihood of the forest dwellers and fringe forest communities.",
+          "answer": "goods and services such as availability of timber, medicinal plants etc., thus enhancing livelihoods of locals.\n- Also prevents deforestation, and thus prevents cultural impoverishment of the locals, whose life resolves around the forests.\n\nThus JFM can be the key towards development that is both sustainable and economically rewarding.",
+          "fodder_material": {
+            "data_definitions": "Sustainable development: Meeting needs without compromising future generations.",
+            "case_studies": "Community-based forest management.",
+            "mnemonics": "L-E-S (Livelihood, Ecosystem, Sustainability)."
+          },
+          "question_id": "AkshatJainRank22018GS1110",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "The metallic minerals found in India are mainly confined to the Peninsular plateau region. What are the reasons for their uneven distribution? Also, discuss the impact it has on the location of industries in India.",
+          "answer": "During the movement of the Indian plate towards north, there was intense faulting, resulting in lava outpours. The lava outpours was trapped in the block mountains, thus solidifying and forming the Peninsular plateau of India. This is the major reason why metallic minerals, which were formed as the lava solidified, are found mostly here.\n\nThe impact on location of industries can be seen as below-\n1) **Iron and steel industry** - Most of the integrated steel plants",
+          "fodder_material": {
+            "data_definitions": "Peninsular Plateau: Ancient shield area rich in minerals.",
+            "case_studies": "Chhotanagpur Plateau mineral belt.",
+            "mnemonics": "L-F-S (Lava, Faulting, Solidification)."
+          },
+          "question_id": "AkshatJainRank22018GS1111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "The metallic minerals found in India are mainly confined to the Peninsular plateau region. What are the reasons for their uneven distribution? Also, discuss the impact it has on the location of industries in India.",
+          "answer": "are in Chhotanagpur plateau, due to rich iron-ore and coal reserves there.\n\nii) **Cement Industry** - It is located in Vindhyan ranges due to the high limestone reserves.\n\niii) **Aluminium refineries** - As bauxite is found mainly in Odisha, initial processing plants are located there.\n\niv) **Copper industry** - Copper reserves in M.P. and A.P. attract the industries.\n\nv) **Uranium based nuclear reactors** - Uranium is found in A.P., Jharkhand and Meghalaya. Nuclear plants tend to be near such sites.",
+          "fodder_material": {
+            "data_definitions": "Resource-based industries are located near the source of raw materials.",
+            "case_studies": "Bauxite in Odisha, Limestone in Vindhyas.",
+            "mnemonics": "I-C-A-C-U (Iron, Cement, Aluminium, Copper, Uranium)."
+          },
+          "question_id": "AkshatJainRank22018GS1111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "The metallic minerals found in India are mainly confined to the Peninsular plateau region. What are the reasons for their uneven distribution? Also, discuss the impact it has on the location of industries in India.",
+          "answer": "vi) **Heavy industries** - since heavy engineering industries rely on iron-steel industry, they are also located mainly in Chhotanagpur plateau.\n\nThus geological factors have huge effect on location of industries.",
+          "fodder_material": {
+            "data_definitions": "Agglomeration economies: Benefits from clustering of industries.",
+            "case_studies": "Heavy Engineering Corporation (HEC), Ranchi.",
+            "mnemonics": "G-L-I (Geological, Location, Industries)."
+          },
+          "question_id": "AkshatJainRank22018GS1111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "The mining of sand and gravel has reached a level that is threatening the environment and ecosystem. Comment. What can be done to ensure that such mining is carried out in a sustainable manner? Discuss in context of the guidelines issued by the Ministry of Environment, Forest and Climate Change.",
+          "answer": "Of the several anthropogenic factors responsible for environmental damage, sand and gravel mining is one of the most dangerous.\n\n### **Ecosystems harmed by it**\n- Coastal ecosystem\n- Mangroves\n- Continental shelves\n- Estuaries and lagoons\n- High-lands\n\nAll these ecosystems contain rich reserves of sand and gravel associated minerals, which are used in construction industry, real estate, glass industry and other infrastructure sectors.\n\nThe factors responsible for unsustainable mining are -",
+          "fodder_material": {
+            "data_definitions": "Sustainable mining: Extraction that minimizes environmental impact.",
+            "case_studies": "MoEFCC Guidelines on Sand Mining.",
+            "mnemonics": "C-M-C-E-H (Coastal, Mangroves, Continental, Estuaries, Highlands)."
+          },
+          "question_id": "AkshatJainRank22018GS1112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "The mining of sand and gravel has reached a level that is threatening the environment and ecosystem. Comment. What can be done to ensure that such mining is carried out in a sustainable manner? Discuss in context of the guidelines issued by the Ministry of Environment, Forest and Climate Change.",
+          "answer": "i) Ineffective regulation\nii) Corruption\niii) Outdated mining techniques\niv) Prevalence of open cast mining, that causes more pollution\nThis is threatening the biodiversity; leading to coastal erosion; and disrupting the ecosystem goods and services, thus affecting livelihoods like fishing.\n\nThe Environment Ministry has recommended the following guidelines to curb unsustainable mining -\ni) Mandatory **Environment Impact Assessment (EIA)** before the project\nii) Continuous and comprehensive monitoring of the project to ensure compliance\niii) Geo-tagging of mines, along with uploading details of",
+          "fodder_material": {
+            "data_definitions": "EIA: Process of evaluating the likely environmental impacts of a proposed project.",
+            "case_studies": "TAMRA Portal.",
+            "mnemonics": "E-M-G (EIA, Monitoring, Geo-tagging)."
+          },
+          "question_id": "AkshatJainRank22018GS1112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "The mining of sand and gravel has reached a level that is threatening the environment and ecosystem. Comment. What can be done to ensure that such mining is carried out in a sustainable manner? Discuss in context of the guidelines issued by the Ministry of Environment, Forest and Climate Change.",
+          "answer": "project online\niv) **District Mineral Foundation** to collect a fixed percentage of royalty and work for development of local community\nv) Ban on use of outdated equipment and technology\n\nBesides the above, the government has also launched the **TAMRA portal** and Mining surveillance system to prevent illegal mining.\n\nThus, what is needed now is proper implementation of the guidelines.",
+          "fodder_material": {
+            "data_definitions": "District Mineral Foundation (DMF): Non-profit body to work for the interest and benefit of persons affected by mining-related operations.",
+            "case_studies": "Mining Surveillance System (MSS).",
+            "mnemonics": "D-B-T (DMF, Ban, TAMRA)."
+          },
+          "question_id": "AkshatJainRank22018GS1112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Wetlands are being lost rapidly due to encroachment and rapid urbanization. In this context, critically analyse the provisions of the new Wetland (Conservation and Management) Rules 2017 notified by the Government in dealing with the situation.",
+          "answer": "As per a recent UNEP report, wetlands represent the ecosystem being lost most rapidly by encroachment and urbanization.\n\nFactors responsible:\n- For industrialization and construction purposes\n- Untreated waste disposal\n- Unsustainable plantations and agriculture e.g. Willow plantations have shrunk Wular Lake\n- Sand and gravel mining\n\nIn this context, the government has released the **Wetland (Conservation and Management) Rules 2017**, thus superceding the 2010 ones.\n\n### **Important Provisions**\n1. **Decentralization** - Call for formation of a state Wetlands Authority (SWA)",
+          "fodder_material": {
+            "data_definitions": "Wetlands: Areas of marsh, fen, peatland or water, whether natural or artificial, permanent or temporary.",
+            "case_studies": "Wular Lake, Ramsar Convention.",
+            "mnemonics": "U-W-S (Urbanization, Waste, Sand mining)."
+          },
+          "question_id": "AkshatJainRank22018GS1113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Wetlands are being lost rapidly due to encroachment and rapid urbanization. In this context, critically analyse the provisions of the new Wetland (Conservation and Management) Rules 2017 notified by the Government in dealing with the situation.",
+          "answer": "in each state/UT, to notify wetlands and define 'wise use' principle, governing their management.\n\n2. **New central body** - The National Wetlands Committee will replace the Central Wetlands Regulatory Authority. It will look after implementation of new rules.\n\n3. **Ban on certain activities** - In the notified wetlands, waste disposal, setting up of industries, and encroachment is banned.\n\n4. **Solid waste dumping** and discharge of industrial effluent is banned in all wetlands.\n\n5. **Applicability** - Applicable for notified and Ramsar list wetlands.",
+          "fodder_material": {
+            "data_definitions": "Wise use: Maintenance of ecological character.",
+            "case_studies": "National Wetlands Committee.",
+            "mnemonics": "D-N-B-S-A (Decentralization, National body, Ban, Solid waste, Applicability)."
+          },
+          "question_id": "AkshatJainRank22018GS1113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Wetlands are being lost rapidly due to encroachment and rapid urbanization. In this context, critically analyse the provisions of the new Wetland (Conservation and Management) Rules 2017 notified by the Government in dealing with the situation.",
+          "answer": "### **Criticisms of new rules**\n\n1. Compared to 2010 rules, these exclude certain key types of wetlands such as salt pans.\n2. Unlike 2010 rules, there are no criteria (e.g. genetic diversity) to measure impact of these rules.\n3. The Centre can allow conduct of the banned activities if recommended by the SWAs.\n4. The 'wide use' principle is vaguely defined and prone to misuse.\n5. It gives too much responsibility to states, which have a very poor record in wetlands conservation.\n\n### **Way ahead**\nThe new rules are a step in the right direction, but their deficiencies need to be removed. Also, community participation is necessary, and should be promoted.",
+          "fodder_material": {
+            "data_definitions": "Salt pans: Areas where salt is produced, often excluded from wetland protection.",
+            "case_studies": "Wetland Rules 2017 vs 2010.",
+            "mnemonics": "E-C-C-V-S (Exclusion, Criteria, Centre power, Vague, State record)."
+          },
+          "question_id": "AkshatJainRank22018GS1113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Processing and safe disposal of garbage must replace the current model of landfills in order to transform our cities to being 'smart'. Elucidate. In this context, analyse the reasons for failure of waste management policies in India.",
+          "answer": "The **Smart Cities Mission** envisages Indian cities free of heaps of garbage due to effective waste disposal and processing techniques.\n\n### **Current lacunae**\n1. Dumping of 'mixed' waste into heaps in open areas and landfills.\n2. 95% of local funds are utilized on collection and transportation of waste, thus leaving little for treatment.\n3. Lack of investment in technology like waste-to-energy incinerator.\n\nThus the following is needed -\n1. Segregation of waste at source, as mandated by the **Solid Waste Management Rules (SWM Rules), 2016**.",
+          "fodder_material": {
+            "data_definitions": "Smart City: A city that uses technology to improve operational efficiency.",
+            "case_studies": "Solid Waste Management Rules, 2016.",
+            "mnemonics": "M-C-T (Mixed waste, Collection costs, Technology lack)."
+          },
+          "question_id": "AkshatJainRank22018GS1114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Processing and safe disposal of garbage must replace the current model of landfills in order to transform our cities to being 'smart'. Elucidate. In this context, analyse the reasons for failure of waste management policies in India.",
+          "answer": "2. **Windrowing technique** - Garbage to be dumped in long, low lying parallel ridges. This exposes it to air, and prevents release of leachate, methane and other gases.\n3. As per **NITI Aayog** -\na) for big municipalities, waste-to-energy incinerators are needed to dispose waste and produce electricity.\nb) for smaller towns, composting and bioremediation is required.\n4. Use of nanotechnology for solid waste management and e-waste management.\n\nThe reasons for failure of existing waste management policies are-\ni) Ineffective implementation by local authorities.",
+          "fodder_material": {
+            "data_definitions": "Windrowing: A composting method where organic waste is piled in long rows.",
+            "case_studies": "NITI Aayog waste management guidelines.",
+            "mnemonics": "W-N-T (Windrowing, NITI Aayog, Technology)."
+          },
+          "question_id": "AkshatJainRank22018GS1114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Processing and safe disposal of garbage must replace the current model of landfills in order to transform our cities to being 'smart'. Elucidate. In this context, analyse the reasons for failure of waste management policies in India.",
+          "answer": "ii) Tendency to adopt a centralized approach than decentralized one.\niii) Failure to give mechanisms of fund generation to invest in technologies.\niv) Failure to integrate the informal sector into waste management.\nv) Do not consider behavioural change models (except Swachh Bharat Mission).\nvi) Failure to hold authorities and officials responsible for lax implementation.\n\nIt is essential to address these lacunae in our policies, if we are to truly achieve the vision of 'smart cities, smart India'.",
+          "fodder_material": {
+            "data_definitions": "Informal sector: Rag pickers and kabadiwalas who are crucial for recycling.",
+            "case_studies": "Swachh Bharat Mission.",
+            "mnemonics": "I-C-F-I-B-H (Implementation, Centralized, Funds, Informal, Behavioural, Holding accountable)."
+          },
+          "question_id": "AkshatJainRank22018GS1114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "The perennial problem of smog across large parts of North India has worsened despite government and judicial interventions. Examine. What feasible steps can be taken to effectively address this problem?",
+          "answer": "As per WHO, North Indian cities like Delhi, Ghaziabad, Lucknow etc. have 8-9 times more concentration of PM 2.5 and PM 10 than is considered normal.\n\n### **Reasons for Heavy Smog**\n1. The high pressure conditions created in winters and by dust storms.\n2. Burning of crop residue in Haryana, Punjab and UP.\n3. High release of vehicular exhaust due to heavy numbers of privately owned vehicles.\n4. Industrial effluents and incineration of garbage in open areas.\n5. Uncovered pavements and construction sites.",
+          "fodder_material": {
+            "data_definitions": "Smog: Smoke + Fog; PM 2.5 and PM 10 are particulate matter.",
+            "case_studies": "WHO Air Quality Data.",
+            "mnemonics": "P-B-V-I-U (Pressure, Burning, Vehicles, Industrial, Uncovered)."
+          },
+          "question_id": "AkshatJainRank22018GS1115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "The perennial problem of smog across large parts of North India has worsened despite government and judicial interventions. Examine. What feasible steps can be taken to effectively address this problem?",
+          "answer": "Thus, the government and judicial interventions like **Graded Response Action Plan**, **Odd-even car scheme** and others, have largely failed due to untimely and poor implementation. In addition, they do not address the root of the problem - the mindset of people.\n\n### **What needs to be done**\n1. **Cooperative federalism** - All the states of North India have to formulate a comprehensive and holistic plan together, rather than independent steps.\n2. **Address the burning of crop residue** - States must tap into funds like **Green Climate Fund**, to enable farmers to purchase machines that directly convert crop residue into manure.\n3. **Transit Oriented Development** -",
+          "fodder_material": {
+            "data_definitions": "GRAP: A set of emergency measures to combat air pollution.",
+            "case_studies": "Odd-Even Scheme, Green Climate Fund.",
+            "mnemonics": "C-A-T (Cooperative federalism, Addressing burning, Transit)."
+          },
+          "question_id": "AkshatJainRank22018GS1115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "The perennial problem of smog across large parts of North India has worsened despite government and judicial interventions. Examine. What feasible steps can be taken to effectively address this problem?",
+          "answer": "Improving public transport services and passenger walking paths.\n4. Waste processing and treatment.\n5. Covering open spaces with tree belts.\n6. Behavioural economics to nudge people to adopt a less carbon-intensive lifestyle.\n\nThus, all the stakeholders must cooperate if India is to lose its tag of country with most air-pollution linked deaths in the world.",
+          "fodder_material": {
+            "data_definitions": "Transit Oriented Development (TOD): Urban planning that maximizes residential/commercial space near public transport.",
+            "case_studies": "Delhi Metro expansion.",
+            "mnemonics": "T-W-T-B (Transit, Waste, Tree belts, Behavioural)."
+          },
+          "question_id": "AkshatJainRank22018GS1115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is the distribution of major fishing areas skewed towards the higher latitudes as compared to the tropics? What are the challenges that the fishery industry is facing globally? Enumerate the measures taken by the various international bodies in order to make the activity more sustainable.",
+          "answer": "The factors that make higher latitudes more favourable for fishing than tropics are -\n1. Wider continental shelves and shallower seas.\n2. Cooler climate is more conducive and storage for growth and breeding of fishes.\n3. Tropical fishes contain more oil, which makes them less desirable for human consumption.\n4. Countries are more technologically advanced and thus use high-end technology for fish capture, storage and processing.\n5. Demand for fish is more as fish is part of the staple diet and an important source of protein.",
+          "fodder_material": {
+            "data_definitions": "Continental shelf: The area of seabed around a large landmass where the sea is relatively shallow.",
+            "case_studies": "North Atlantic fishing grounds.",
+            "mnemonics": "S-C-O-T-D (Shelves, Climate, Oil content, Technology, Demand)."
+          },
+          "question_id": "AkshatJainRank22018GS1116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is the distribution of major fishing areas skewed towards the higher latitudes as compared to the tropics? What are the challenges that the fishery industry is facing globally? Enumerate the measures taken by the various international bodies in order to make the activity more sustainable.",
+          "answer": "### **Challenges to the fishing Industry**\n1. **Climate change** - The rise in sea temperatures and water level is affecting plankton growth, and thus fishing zones.\n2. **Unsustainable techniques** - bottom trawling, dynamite fishing etc. cause huge damage to the marine ecosystem.\n3. **Environmental Activism** - Many environmentalists oppose the industry as it not only affects fishes, but also other animals like turtle, corals etc.\n4. **Policy focus** - In many developing countries, fishing is still treated as a sustenance activity, and not given adequate support.\n5. **Market linkages** - Due to poor storage and processing technology in third world countries, the fisheries sector is not reaching its potential.",
+          "fodder_material": {
+            "data_definitions": "Bottom trawling: Dragging heavy nets across the sea floor.",
+            "case_studies": "Impact of climate change on plankton.",
+            "mnemonics": "C-U-E-P-M (Climate, Unsustainable, Environmentalism, Policy, Market)."
+          },
+          "question_id": "AkshatJainRank22018GS1116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is the distribution of major fishing areas skewed towards the higher latitudes as compared to the tropics? What are the challenges that the fishery industry is facing globally? Enumerate the measures taken by the various international bodies in order to make the activity more sustainable.",
+          "answer": "Thus, to make fishing more sustainable, bodies like the **UNEP**, **WWF**, **IUCN** and **CITES** have recommended the adoption of deep sea fishing over bottom trawling and other techniques. Further, nets with adequately sized holes should be cast, that can allow animals like turtles to escape.\n\nAlso, funding agencies like **WB** and **GEF** are also helping fishermen to adopt better technologies for sustainable fishing.",
+          "fodder_material": {
+            "data_definitions": "CITES: Convention on International Trade in Endangered Species.",
+            "case_studies": "GEF funding for sustainable fisheries.",
+            "mnemonics": "U-W-I-C-W-G (UNEP, WWF, IUCN, CITES, WB, GEF)."
+          },
+          "question_id": "AkshatJainRank22018GS1116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite similarity in natural endowments, certain areas attract industries while others do not. What can be the possible reasons for this? In this context, identify the major industrial regions in India and mention the factors which led to their development as industrial regions.",
+          "answer": "The factors that lead to regions attracting more industries, despite similar natural endowments, are as follows -\n\n1. **Market Proximity** - Regions with high demand for the final product will naturally attract more industries.\n\n2. **Labour Availability** - Cheap and abundant labour is essential for industries like iron-steel, plantations etc.\n\n3. **Transportation facilities** - Closeness to ports, rail networks and proper road connectivity.\n\n4. **Government Policy support** - Favorable policies like SEZs, no-taxation etc. attract industries.\n\n5. **Competition** - If competing industries are already present in big",
+          "fodder_material": {
+            "data_definitions": "Agglomeration: The clustering of industries in a specific area.",
+            "case_studies": "SEZ policy impact.",
+            "mnemonics": "M-L-T-P-C (Market, Labour, Transport, Policy, Competition)."
+          },
+          "question_id": "AkshatJainRank22018GS1117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite similarity in natural endowments, certain areas attract industries while others do not. What can be the possible reasons for this? In this context, identify the major industrial regions in India and mention the factors which led to their development as industrial regions.",
+          "answer": "numbers, then it disincentivizes others to set up in that region.\n\nThe major industrial regions of India are -\n\ni) **Chhotanagpur Plateau** - with abundant mineral reserves, and cheap labour availability this region is home to the iron-steel, coal and other heavy industries.\n\nii) **Maharashtra - Gujarat Belt** - Due to excellent port facilities and capital availability, along with huge urban market, this region houses the textile industry, plantation industries like sugarcane, and others.",
+          "fodder_material": {
+            "data_definitions": "Industrial region: An area with a high concentration of industrial activity.",
+            "case_studies": "Mumbai-Pune industrial belt.",
+            "mnemonics": "C-M (Chhotanagpur, Maharashtra-Gujarat)."
+          },
+          "question_id": "AkshatJainRank22018GS1117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite similarity in natural endowments, certain areas attract industries while others do not. What can be the possible reasons for this? In this context, identify the major industrial regions in India and mention the factors which led to their development as industrial regions.",
+          "answer": "iii) **Bangalore - Hyderabad region** - This is the IT hub of India, due to presence of tech-giants that came due to favourable state government policies.\n\nii) **Delhi-Haryana - UP belt** - The Indo-Gangetic basin has abundant fertile soil and water availability. Thus the plantation industry, textile industry are here as well.\n\nHence it is the amalgamation of several factors that decides the location of industries.",
+          "fodder_material": {
+            "data_definitions": "IT Hub: A region with high concentration of software and technology companies.",
+            "case_studies": "Bangalore IT corridor.",
+            "mnemonics": "B-D (Bangalore, Delhi-Haryana)."
+          },
+          "question_id": "AkshatJainRank22018GS1117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite biofuel utilisation being given emphasis since the last decade, their economic, environmental and social sustainability is a matter of debate. Comment.",
+          "answer": "India's renewable energy policy gives due emphasis on biofuel utilisation for sustainable development. India hopes to generate 10 GW electricity from biomass by 2022. Also, plants like ethanol bio-refineries are being set up.\n\nHowever, their long-term use has come up as a debate, due to the following concerns -\n\n### **Economic Issues**\n\n- Huge investments are needed to set up biorefineries.\n- The capital-to-output ratio remains low, thus inhibiting private sector participation.\n- It is also argued that investing in increasing efficiency of",
+          "fodder_material": {
+            "data_definitions": "Biofuel: Fuel derived from biomass (organic matter).",
+            "case_studies": "National Policy on Biofuels.",
+            "mnemonics": "E-E-S (Economic, Environmental, Social)."
+          },
+          "question_id": "AkshatJainRank22018GS1118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite biofuel utilisation being given emphasis since the last decade, their economic, environmental and social sustainability is a matter of debate. Comment.",
+          "answer": "thermal plants and of vehicles, is a better option than investing huge money here.\n\n### **Environmental Issues**\n- Burning biomass releases a good amount of carbon gases, especially if done without following standards.\n\n### **Social Issues**\n- It may lead to unemployment for many in the coal and petroleum industry.\n- This sector itself is less labour intensive, thus leading to overall unemployment.\n\nDespite the concerns, it must not be forgotten that biofuel has many advantages. It reduces the amount of waste, and puts it to productive use. It is also an alternative source of.",
+          "fodder_material": {
+            "data_definitions": "Biomass: Renewable organic material that comes from plants and animals.",
+            "case_studies": "Ethanol blending program.",
+            "mnemonics": "I-C-U (Investment, Carbon, Unemployment)."
+          },
+          "question_id": "AkshatJainRank22018GS1118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite biofuel utilisation being given emphasis since the last decade, their economic, environmental and social sustainability is a matter of debate. Comment.",
+          "answer": "income for groups like farmers. Moreover, it is relatively a lot cleaner fuel than petrol and diesel.\n\nThus what is needed is adequate research and technology development to make its utilization more sustainable and effective.",
+          "fodder_material": {
+            "data_definitions": "Sustainable biofuel: Biofuel produced with minimal environmental and social harm.",
+            "case_studies": "Farmers' income enhancement.",
+            "mnemonics": "R-T-S (Research, Technology, Sustainability)."
+          },
+          "question_id": "AkshatJainRank22018GS1118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Selective focus on ensuring the sustained supply of strategic minerals is imperative for India. In this context, discuss the challenges for India in terms of their exploration and production. What approach can India adopt to address these challenges?",
+          "answer": "Strategic minerals are the vitamins of any country's industries. Since they are limited, thus their sustained supply is a huge challenge, especially for a developing economy like India.\n\nThe challenges are as follows -\n1. Huge exploration costs, especially for deep-basin exploration.\n2. Lack of technology to facilitate efficient exploration and production both.\n3. Poor participation of private sector.\n4. Presence of different policies for minerals that are found together.\n5. Inefficient mining techniques and prevalence of open-cast mining.",
+          "fodder_material": {
+            "data_definitions": "Strategic minerals: Minerals essential for national security and economic development.",
+            "case_studies": "Rare Earth Elements (REE) scarcity.",
+            "mnemonics": "C-T-P-P-I (Costs, Technology, Private sector, Policies, Inefficient mining)."
+          },
+          "question_id": "AkshatJainRank22018GS1119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Selective focus on ensuring the sustained supply of strategic minerals is imperative for India. In this context, discuss the challenges for India in terms of their exploration and production. What approach can India adopt to address these challenges?",
+          "answer": "6. Broken supply network from source to consumption units, due to poor transmission and storage capacity.\n7. Poor demand of special alloys, and even basic ones like steel.\n\nThe approach needed here is to focus on the '3 Is', as shown below:\n\ni) **Infrastructure** - Energy infrastructure like proper transmission network, pipelines and storage facilities, have to be developed.\n\nii) **Investment** - Adequate policy support is needed to enable higher investment from private sector. Greater de-regulation is needed, along with financial incentives.\n\niii) **Innovation** - Research and development is of utmost importance to achieve not just technology.",
+          "fodder_material": {
+            "data_definitions": "3 Is: Infrastructure, Investment, Innovation.",
+            "case_studies": "National Mineral Policy.",
+            "mnemonics": "I-I-I (Infrastructure, Investment, Innovation)."
+          },
+          "question_id": "AkshatJainRank22018GS1119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Selective focus on ensuring the sustained supply of strategic minerals is imperative for India. In this context, discuss the challenges for India in terms of their exploration and production. What approach can India adopt to address these challenges?",
+          "answer": "deployment, but development. In this context, the recent **HELP Policy** must be lauded, for it is bound to improve the exploration of our minerals. It gives greater say to the businesses, and strives to facilitate ease in doing business in this sector.\nAlso, the state is incentivizing industries - public and private - to invest in more efficient and environment friendly technology, for production purposes.\nLastly, as per **NITI Aayog Draft Energy Policy**, it is also important to corporatize subsidiaries of big PSUs like CIL, so that they may compete against each other. Overseas engagement in mineral reserves is also of prime importance.",
+          "fodder_material": {
+            "data_definitions": "HELP: Hydrocarbon Exploration and Licensing Policy.",
+            "case_studies": "Coal India Limited (CIL) corporatization.",
+            "mnemonics": "H-N-O (HELP, NITI Aayog, Overseas engagement)."
+          },
+          "question_id": "AkshatJainRank22018GS1119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "The location of fertilizer plants is closely related with location of oil refineries and coal producing areas. Elaborate. Also, account for the setting of fertilizer plants nearer to consumer centres such as in Uttar Pradesh.",
+          "answer": "The location of fertilizer plants is attributed to the following key factors -\n\ni) **Availability of methane** - Methane is needed for producing ammonia, by which Nitrogen-based fertilizers like urea are made. As oil refineries, gas stations and coal producing areas, all produce methane directly or as a by-product, fertilizer plants are set up near them.\n\nii) **Availability of neptha** - Neptha is a key ingredient, which is found in petroleum.",
+          "fodder_material": {
+            "data_definitions": "Fertilizer industry: Feedstock-oriented industry.",
+            "case_studies": "Urea production process.",
+            "mnemonics": "M-N (Methane, Neptha)."
+          },
+          "question_id": "AkshatJainRank22018GS1120",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2018\\Akshat_Jain_Rank_2_2018_GS1_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "The location of fertilizer plants is closely related with location of oil refineries and coal producing areas. Elaborate. Also, account for the setting of fertilizer plants nearer to consumer centres such as in Uttar Pradesh.",
+          "answer": "iii) **Market proximity** - The biggest consumers are the farmers and agriculturalists. Hence, in India, fertilizer plants are set up in states like UP, Haryana and Punjab. The farmers here, due to historical reasons, chiefly the **Green Revolution**, are more reliant on fertilizers.\nAlso, the state offers subsidies to the industry, due to the importance of agriculture in our economy.\nThus these factors explain the location of fertilizer plants generally, as well as in India.",
+          "fodder_material": {
+            "data_definitions": "Green Revolution: Increased agricultural productivity through high-yielding varieties and fertilizers.",
+            "case_studies": "Fertilizer plants in UP/Haryana.",
+            "mnemonics": "M-S (Market, Subsidies)."
+          },
+          "question_id": "AkshatJainRank22018GS1120",
+          "similar_questions": []
+        }
+      ]
+    }
+  ]
+}

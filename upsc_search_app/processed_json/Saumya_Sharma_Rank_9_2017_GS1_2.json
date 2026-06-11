@@ -1,0 +1,1328 @@
+{
+  "candidate_name": "Saumya Sharma",
+  "candidate_rank": "9",
+  "candidate_year": "2017",
+  "extracted_date": "2026-06-11 09:54:30",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by seasonal shifting of pressure belts? What impact does it have on the formation of various climatic regions across the globe? Discuss its socio-economic significance.",
+          "answer": "The **Earth** can be divided into various zones of high & low pressure. The wind from high pressure zones rushes into the low pressure zones.\n\n[Diagram of the Globe showing: Polar high at 90°, Sub polar low at 60°, Horse latitudes (High) at 30°, Equatorial low at 0°, 30°, 60°, 90° with arrows indicating wind direction.]\n\nThis gives rise to winds such as\n- **Polar Easterlies**\n- **Easterly trade winds**.\n\nHowever, the position of these pressure belts is not rigid.",
+          "fodder_material": {
+            "data_definitions": "Pressure belts shift by 5°-10° latitude following the apparent movement of the sun.",
+            "case_studies": "Inter Tropical Convergence Zone (ITCZ) movement.",
+            "mnemonics": "SPHE (Sub-polar, Polar, Horse, Equatorial)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS121",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by seasonal shifting of pressure belts? What impact does it have on the formation of various climatic regions across the globe? Discuss its socio-economic significance.",
+          "answer": "The belts shift, apparent to the motion of the midday sun.\n\nThe **Inter Tropical Convergence Zone (ICTZ)** forms as a low pressure trough, and follows the movement of the midday sun.\n\n- This shifting of the sun up (June-July) north in the summer and a little south during north hemisphere winter (November-December) shifts the position of the pressure belts a little by 5°-10° latitude.\n\n### **Impact on various climatic regions:-**\n\n① **Rain in mediterranean climate**\n\n- In summer (June-July), the upward shift of the pressure belts causes the rain bearing westerly winds to shift up, leaving the mediterranean climatic regions dry.",
+          "fodder_material": {
+            "data_definitions": "ITCZ is a low-pressure trough that migrates with the sun.",
+            "case_studies": "Mediterranean climate dry summers.",
+            "mnemonics": "Sun-Shift-Belt-Shift."
+          },
+          "question_id": "SaumyaSharmaRank92017GS121",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by seasonal shifting of pressure belts? What impact does it have on the formation of various climatic regions across the globe? Discuss its socio-economic significance.",
+          "answer": "When the belts shift south during north hemisphere winter, mediterranean region experiences rain in winter.\n\n(2) **Monsoon in India**\n- The shift of the low pressure trough over India attracts south east & south west trade winds from around Australia, causing monsoon.\n\n### **Socio Economic Significance**\n- **Horticulture industry** in mediterranean flourishes because of winter rain\n- **Monsoon and other rains**: Most beneficial for agriculture\n- The pressure induced winds help in sailing through sea lines of commerce\n- Keeps the water supply going in rivers\n- Influences the direction of ocean currents, which play a moderating climate role",
+          "fodder_material": {
+            "data_definitions": "Monsoon is driven by the seasonal shift of the ITCZ.",
+            "case_studies": "Indian Monsoon and Mediterranean Horticulture.",
+            "mnemonics": "P-W-A (Pressure-Wind-Agriculture)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS121",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the reasons for the formation of Sargasso Sea. Also, examine the factors for it being a region with one of the highest ocean salinity.",
+          "answer": "[Diagram showing North Atlantic ocean currents: North Atlantic Drift, Canary Current, Gulf Stream, and North Equatorial Current circulating around the Sargasso Sea]\n\n### **Formation:**\n- The **Sargasso Sea** is the only sea in the world bound by no land.\n- Instead, it occupies the gyre formed by 4 north atlantic ocean currents:\n- **North Atlantic Drift**\n- **Canary Current**\n- **North Eq. Current**\n- **Gulf Stream**",
+          "fodder_material": {
+            "data_definitions": "Gyre: A system of circulating ocean currents.",
+            "case_studies": "North Atlantic Gyre.",
+            "mnemonics": "C-G-N-N (Canary, Gulf, North Atlantic, North Equatorial)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS122",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the reasons for the formation of Sargasso Sea. Also, examine the factors for it being a region with one of the highest ocean salinity.",
+          "answer": "A gyre refers to a system of bound by circulating water currents.\nIt is a system of region utmost calm waters, surrounded on all sides by fast moving ocean currents.\n\n### **Distinct features :-**\nThe 4 currents deposit seaweed, and other material that they bring with them in this sea.\nThe salts that are deposited here, coupled with the lack of any ocean currents, ensures that it is a region of high ocean salinity, as there is no movement of water and intermixing.\nThe sea also receives almost no winds, beign a region of",
+          "fodder_material": {
+            "data_definitions": "Salinity accumulation due to lack of water exchange.",
+            "case_studies": "Sargassum seaweed accumulation.",
+            "mnemonics": "S-S-S (Still, Saline, Seaweed)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS122",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the reasons for the formation of Sargasso Sea. Also, examine the factors for it being a region with one of the highest ocean salinity.",
+          "answer": "utmost stillness.\nThis leads to the water of the **Sargasso sea** being very saline & dense.",
+          "fodder_material": {
+            "data_definitions": "High density due to evaporation and lack of inflow.",
+            "case_studies": "North Atlantic Gyre.",
+            "mnemonics": "S-D-S (Still, Dense, Saline)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS122",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are river deltas important? Discuss the existing threats to river deltas and the measures needed to overcome these threats.",
+          "answer": "### **River Deltas:**\n- When a river empties into the sea of a lake, it usually forms a delta unless the gradient of fall is too steep. \nAs the river matures, its speed reduces. It deposits all its sediment near the mouth.\n- The coarser load is dropped first. The finer sediments are the last to be dropped, and they end up forming new land when dropped.\n- The delta is charectised by braiding of streams. [Diagram showing delta] See delta.\n\n### **Importance-**\n(1) Fertile alluvium for agriculture\n(2) Rich biodiversity, including mangroves\n(3) Mangroves form barriers against",
+          "fodder_material": {
+            "data_definitions": "Delta: Landform created by deposition of sediment at a river mouth.",
+            "case_studies": "Sundarbans, Ganga-Brahmaputra Delta.",
+            "mnemonics": "F-B-B (Fertile, Biodiversity, Barriers)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS123",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are river deltas important? Discuss the existing threats to river deltas and the measures needed to overcome these threats.",
+          "answer": "high waves and coastal erosion.\n(4) Supports civilisations\n(5) Provides multiple ecological services\n(6) Provides rich fishing & aquaculture grounds\n(7) The vegetation surrounding delta is a source of honey, wax.\n\n### **Threats:**\n(1) **Sand Mining**\n-> The sediment load discharged at the deltas is used to mine sand used in construction.\nThis destroys the delta.\n\n(2) **Human habitation**\n-> The delicate balance is affected by the presence of high density of population\n\n(3) Loss of mangroves from delta leading to coastal erosion.\n\n(4) Over fishing\n(MA) Discharge of effluents",
+          "fodder_material": {
+            "data_definitions": "Anthropogenic threats to deltaic ecosystems.",
+            "case_studies": "Sand mining in river deltas.",
+            "mnemonics": "S-H-M-O-E (Sand, Habitation, Mangroves, Overfishing, Effluents)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS123",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are river deltas important? Discuss the existing threats to river deltas and the measures needed to overcome these threats.",
+          "answer": "(5) **Dredging**\n- By fishing boats / miners\n(6) Inorganic farming in rich alluvium\n\n### **Measures to tackle threats:** -\n(1) Creating buffer zones around the delta to cut down human impact\n(2) Awareness generation of the population surrounding delta on the importance of the deltaic lobe and the services it provides\n(3) Banning the mining of sand from the delta\n(4) Prohibiting industries from discharging untreated effluents near delta.\n(5) Protecting the delicate biodiversity by declaring area as national park / wildlife sanctuary\n**Example:** Sunderbans National Park.",
+          "fodder_material": {
+            "data_definitions": "Conservation strategies for deltaic regions.",
+            "case_studies": "Sunderbans National Park.",
+            "mnemonics": "B-A-B-P-P (Buffer, Awareness, Banning, Prohibiting, Protecting)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS123",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the different types of earthquakes based on their zone of occurrence. Identify the earthquake prone regions of the world with special reference to India. Also explain the reasons for the occurrence of earthquakes in geologically inactive regions like Peninsular India.",
+          "answer": "Earthquake refers to a sudden movement in the Earth's crust. It is to be distinguished from the tremors that happen almost everyday.\n\nBased on their zone of occurence we have two types of Earthquakes:-\n\n(A) **Zone of Convergence in Continental Crust**\n- where two plates push into each other, earthquakes are common around the region of their collision.\n**Example:** Indo Australian plate pushing into continental Eurasian plate makes Himalayas earthquake prone\n\n(B) **Ocean- Continental Collision**\n- As the oceanic crust comprising",
+          "fodder_material": {
+            "data_definitions": "Earthquake: Sudden release of energy in the Earth's crust.",
+            "case_studies": "Himalayan earthquake zone.",
+            "mnemonics": "C-O-O (Convergence, Ocean-Continental, Ocean-Ocean)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS124",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the different types of earthquakes based on their zone of occurrence. Identify the earthquake prone regions of the world with special reference to India. Also explain the reasons for the occurrence of earthquakes in geologically inactive regions like Peninsular India.",
+          "answer": "of SIMA is denser, it subducts under the continental crust & an earthquake may result.\n(C) **Ocean - Ocean Crust collision**\n- It may also lead to tsunamis.\nThey may also be characterised as :-\n1) Shallow focus earthquakes\n2) Intermediate focus\n3) Deep focus earthquakes\nDepending on how deep within the Earth's crust they occur.\n\n### **Earthquake prone regions of world:**\n[Diagram showing a map outline]\nAsia\nPacific\nRing of\nFire\nAusthal\nNorth\nAmerica\nSouth\nAmerica\nMid World\nMountain\nBelt",
+          "fodder_material": {
+            "data_definitions": "Focus: Point of origin of earthquake.",
+            "case_studies": "Pacific Ring of Fire.",
+            "mnemonics": "S-I-D (Shallow, Intermediate, Deep)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS124",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the different types of earthquakes based on their zone of occurrence. Identify the earthquake prone regions of the world with special reference to India. Also explain the reasons for the occurrence of earthquakes in geologically inactive regions like Peninsular India.",
+          "answer": "### **Earthquake prone zones of India.**\nhigh risk [//] - Zone IV\nhighest risk [...] - Zone V\n\nRest of India lies in zone III, II which is not very prone.\n\n### **Reasons for earthquakes in Peninsular India:-**\n(1) Reservoir induced\n(2) Rock displacement disrupting the equilibrium may lead to earthquakes\n(3) Induced by mining, drilling\n(4) Induced by other construction work\n(5) Thermal & Nuclear power plant induced",
+          "fodder_material": {
+            "data_definitions": "Intra-plate earthquakes in Peninsular India.",
+            "case_studies": "Koyna earthquake (Reservoir induced).",
+            "mnemonics": "R-R-M-C-T (Reservoir, Rock, Mining, Construction, Thermal)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS124",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the reasons for the following: (a) Erosional forms dominate in the west coast while depositional forms dominate in the east coast of India. (b) Western Ghats in Karnataka receive more monsoon rainfall than Maharashtra and Kerala.",
+          "answer": "a) - The West Coast of India is a submerged coast.\n- This means that the sea rose while land subsided.\n- Due to this, there is an abrupt fall in the coastline from land to sea. There is no smooth gradient.\nThis leads to domination of erosional landforms:-\n(A) Erosion by sea towards coast\n→ The waves lack any gradient to deposit their sediments, so they end up cutting the coast forming landforms of erosion.\n(B) Erosion by river towards sea\n→ Instead of forming deltas, the rivers flow fast into the",
+          "fodder_material": {
+            "data_definitions": "Submerged coast: Coastline formed by sea-level rise or land subsidence.",
+            "case_studies": "West Coast of India (Erosional).",
+            "mnemonics": "S-E-A (Submerged, Erosional, Abrupt)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS125",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the reasons for the following: (a) Erosional forms dominate in the west coast while depositional forms dominate in the east coast of India. (b) Western Ghats in Karnataka receive more monsoon rainfall than Maharashtra and Kerala.",
+          "answer": "sea, thus cutting across the coast with their speed.\nSo in the western coast, caves, stumps, bays are very common.\nThe East Coast, on other hand is a coast of emergence i.e. the land rises against the sea. This leads to a smooth gradient, forming landforms of deposition. Such as:-\n(1) Long beaches. **Example:** Chandipur beach. upto 5km long\n(2) Deltas of rivers -> KG Basin\n(3) Spits, sandbars and lagoons\n(4) Coastal lakes.\n\nb) In Maharashtra and Kerala, the western ghats are high and steep, with very few passes.\n- This leads to the monsoon winds causing orographic rainfall on their sudden collision.",
+          "fodder_material": {
+            "data_definitions": "Emergent coast: Coastline formed by land uplift or sea-level fall.",
+            "case_studies": "East Coast of India (Depositional).",
+            "mnemonics": "E-D-S (Emergent, Depositional, Smooth)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS125",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the reasons for the following: (a) Erosional forms dominate in the west coast while depositional forms dominate in the east coast of India. (b) Western Ghats in Karnataka receive more monsoon rainfall than Maharashtra and Kerala.",
+          "answer": "with the hills.\nSince passes are few **Example:** Palghat pass and Balaghat pass, very few of these monsoon laden winds reach to the other side.\nThis leads to a largely dry leeward side of the western ghats.\n**Example:** Marathwada & Vidarba regions, while Mumbai is flooded.\n- on the other hand, the western ghats are smoother and less high in Karnataka, with more passes. This allows them to cross over and cause rainfall throughout the state.\n\n[Diagram labels: High hills, leeward, low hills, leeward.]\n\nIn addition, Karnataka's few parts also come under influence of winter North East Monsoon.",
+          "fodder_material": {
+            "data_definitions": "Orographic rainfall: Rain caused by air forced to rise over mountains.",
+            "case_studies": "Rain shadow effect in Maharashtra.",
+            "mnemonics": "P-H-R (Passes, Height, Rainfall)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS125",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "With increasing urbanisation in India, the land usage pattern is undergoing major changes. Comment.",
+          "answer": "The recent records released by the government show that the land usage pattern in India is undergoing changes, with net sown area, wasteland area, area under pastures all declining.\n\n(1) Decrease in net sown area\n-> As more land is being acquired for public purpose under the land Acquisition Act, and more expansion in need for living space is in place, the casualty is net sown area.\nWhile the net sown area is declining, the cropping intensity is increasing leading to low yield per hectare.\n\n(2) Decrease in wasteland area\n-> Being taken up for constructing industries, townships, schools.\n\n(3) Area under pastures & forests",
+          "fodder_material": {
+            "data_definitions": "Urbanization: Shift of population from rural to urban areas.",
+            "case_studies": "Land Acquisition Act impact.",
+            "mnemonics": "N-W-P (Net sown, Wasteland, Pastures)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS126",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "With increasing urbanisation in India, the land usage pattern is undergoing major changes. Comment.",
+          "answer": "is also similarly declining due to needs of urbanization.\n\n### **The positives :-**\n→ More productive use of wasteland\n→ Shift in population demographic with people shifting from rural to urban.\n→ Increasing industry presence, in line with objectives of Make In India.\n\n### **The negatives :-**\n→ The urbanisation is happening unplanned, and in a haphazard manner leading to urban sprawl instead of well developed cities\n→ There is no proper sanitation & waste treatment facilities\n→ As the urban population increases the amount of grain required to feed them increases too. Yet, with decreasing net sown area, the land gets exhausted",
+          "fodder_material": {
+            "data_definitions": "Urban sprawl: Unplanned expansion of urban areas.",
+            "case_studies": "Make in India initiative.",
+            "mnemonics": "P-N (Positives, Negatives)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS126",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "With increasing urbanisation in India, the land usage pattern is undergoing major changes. Comment.",
+          "answer": "soon. due to increased crop intensity\n→ Excess pollution; and harm to soil → leading to ultimate desertification\n→ Not reaching the forest cover target of around 30%.\n\n### **Way ahead:**\n→ As urbanization proliferates due to rise in aspirations, it is important to have a far reaching, all-expansive policy in place to determine how much land can be allowed to be used and for what purpose. A cap must be put on the amount of land use pattern that can be changed.\n→ Development and urbanisation must be in line with sustainable Development Goals.",
+          "fodder_material": {
+            "data_definitions": "Sustainable Development Goals (SDGs) for urban planning.",
+            "case_studies": "Desertification due to urban expansion.",
+            "mnemonics": "P-A-C (Policy, Aspirations, Cap)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS126",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "How is the coal bearing strata of India classified in geological terms? Why does coal remain the most important source of energy in India and what are its implications?",
+          "answer": "In India, all four three varieties of coal are found: Anthracite, Bituminous, lignite & Peat.\n\nDepending on their geological occurence, in India we have :-\n\n(A) **Anthracite** is the oldest, found in pre cambrian rocks. It is found only in Jammu & Kashmir. Has high carbon content and low moisture.\n\n(B) **Gondwana Coal**\n- Here, Bituminous coal is found in areas of Jharkhand, Chhattisgarh. It is also old and high grade, but not as goods as anthracite.\n\n(C) **Tertiary Coal**\n- lignite | Peat. It is the youngest coal. Found in North East plateau, Tamil Nadu.",
+          "fodder_material": {
+            "data_definitions": "Coal classification: Anthracite (oldest), Bituminous (Gondwana), Lignite/Peat (Tertiary).",
+            "case_studies": "Jharkhand/Chhattisgarh coal belts.",
+            "mnemonics": "A-G-T (Anthracite, Gondwana, Tertiary)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS127",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "How is the coal bearing strata of India classified in geological terms? Why does coal remain the most important source of energy in India and what are its implications?",
+          "answer": "Despite there being strides in the field of renewable energy, coal remains the most important source. Reasons are :-\n(1) low cost of operations \n- Coal is easy to mine, cost of power is low as the licenses are existing, industry is already set up for many years leading to economy of scale. \n(2) Uses of coal in other fields\n- Coal when used in thermal power plants also gives secondary material which is used in other industries. \n**Example:** Coking coal \n(3) Use of coal in traditional stoves - societal attitudes & poverty is also a leading cause for the widespread use of coal.",
+          "fodder_material": {
+            "data_definitions": "Economy of scale in coal-based power.",
+            "case_studies": "Thermal power plants.",
+            "mnemonics": "C-U-S (Cost, Uses, Societal)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS127",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "How is the coal bearing strata of India classified in geological terms? Why does coal remain the most important source of energy in India and what are its implications?",
+          "answer": "### **Implications -**\n(1) Pollution (Air Pollution)\n- Thermal power plants release PM 2.5, PM 10 and a number of noxious gases in addition to release of heavy, toxic metals.\nThermal\n(2) Water Pollution\n- The hot water released by the power plants causes thermal pollution which kills fish.\n(3) Health issues due to pollution\n(4) Depletion of coal reserves: As happened post industrialisation in Europe\n(5) Mining related deaths of workers.\n(6) Loss of competitive advantage to renewable clean sources of energy due to low cost of coal.\n(7) Effect on fulfillment of SDGs.",
+          "fodder_material": {
+            "data_definitions": "Thermal pollution: Degradation of water quality by heat.",
+            "case_studies": "Impact of coal mining on health.",
+            "mnemonics": "P-W-H-D-M (Pollution, Water, Health, Depletion, Mining)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS127",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Forest fires have become a regular feature during summers in the Western Himalayas. What are the causes behind this phenomenon? Critically examine the efforts made by authorities in countering this problem. Do periodic forest fires have any benefits associated with them?",
+          "answer": "Forest fires are a natural phenomenon caused by intense heating and drying of forest land in summer time, leading to a small blaze which quickly spreads & decimates the forest. On other times, they may be caused anthropologically by camp fires left behind, or by subsistence agriculture.\nThe authorities generally treat forest fires as a scourge. Efforts are made to curb fires.\nThe population living around forests is moved out.\nYet, as as has been argued by experts, the way officials deal with forest fires is a result",
+          "fodder_material": {
+            "data_definitions": "Forest fire: Uncontrolled fire in a forest area.",
+            "case_studies": "Western Himalayas forest fires.",
+            "mnemonics": "N-A (Natural, Anthropogenic)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS128",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Forest fires have become a regular feature during summers in the Western Himalayas. What are the causes behind this phenomenon? Critically examine the efforts made by authorities in countering this problem. Do periodic forest fires have any benefits associated with them?",
+          "answer": "of colonial experience, wherein forests contained important timber resources which had to be safeguarded.\n- It has been argued that forest fires have many benefits:-\n(1) Help in nourishing the soil and increasing its fertility by the ash.\n(2) Kills all diseased plants, helps in preventing spread of deadly virus and bacteria.\n(3) Natural way to maintain soil fertility and ecosystem.\n\n### **Way ahead:**\n- A shift in the policy of forest department is required.\n- Forest fires must be seen as a",
+          "fodder_material": {
+            "data_definitions": "Ecological benefits of controlled forest fires.",
+            "case_studies": "Colonial forest management.",
+            "mnemonics": "N-K-M (Nourishing, Killing diseases, Maintaining)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS128",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Forest fires have become a regular feature during summers in the Western Himalayas. What are the causes behind this phenomenon? Critically examine the efforts made by authorities in countering this problem. Do periodic forest fires have any benefits associated with them?",
+          "answer": "natural, self regulating phenomenon.\nlocal communities must be involved and traditional knowledge can be obtained in knowing how to deal with forest fires.\nwhile adequate prevention & protection efforts for the communities must be carried out, forest fires should not be treated as a negative thing.",
+          "fodder_material": {
+            "data_definitions": "Community-based forest management.",
+            "case_studies": "Traditional knowledge in fire management.",
+            "mnemonics": "C-T (Community, Traditional)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS128",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "What are sunrise industries? Elaborate on the potential of these industries in India with a special focus on the food processing industry.",
+          "answer": "Sunrise industries refer to industries that are new, not very common, and which have a huge potential to grow and boost economy.\n\n### **Potential :**\n\n(1) **Electronics Industry**\n- It is commonly seen as a sunrise sector. Japan's growth due to strides in electronics can be replicated in India. The government's Zero Effect and zero Defect scheme is to this end.\n\n(2) Other Fast Moving Consumer Goods industry. (FMCG)\n- FMCG industries offer a huge growth potential.\n- Food Processing industry is a major component of FCMG.",
+          "fodder_material": {
+            "data_definitions": "Sunrise Industry: Emerging sector with high growth potential.",
+            "case_studies": "Zero Effect Zero Defect (ZED) scheme.",
+            "mnemonics": "E-F (Electronics, FMCG)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS129",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "What are sunrise industries? Elaborate on the potential of these industries in India with a special focus on the food processing industry.",
+          "answer": "Food processing can refer to \n• Preliminary processing - **Example:** Turning wheat to flour, which is already common in India.\n• The other kind of processing needs to be made popular for fast growth. **Example:**\n→ Cut vegetables, packed & sealed\n→ Milk into good quality butter and cheese → Need for more Amul like industries.\n→ Jams, preservatives & Pickles from fruits\n→ Meat & poultry products.\nThese have a huge growth potential, which can be realised by the following steps: -\n(1) Better cold storage facilities to ensure product does not perish\n(2) Need to introduce standards for all products like uniform",
+          "fodder_material": {
+            "data_definitions": "Food processing: Value addition to agricultural produce.",
+            "case_studies": "Amul cooperative model.",
+            "mnemonics": "C-S (Cold storage, Standards)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS129",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "What are sunrise industries? Elaborate on the potential of these industries in India with a special focus on the food processing industry.",
+          "answer": "fat percentage in different varieties of cheese. This will give our products respect & advantage in export market.\n\n(3) Promoting contract farming for direct farm-to-fork models and better farm income.\n\n(4) Better transport & logistics linkages → Boosting inland water transport.\n\n(5) Giving credit and encouraging more cooperatives to diversify beyond the prevalent papad-pickle model & moving to other sectors.",
+          "fodder_material": {
+            "data_definitions": "Contract farming: Agreement between farmers and buyers.",
+            "case_studies": "Farm-to-fork models.",
+            "mnemonics": "C-T-C (Contract, Transport, Cooperatives)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS129",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Scientific and technological advancements have removed the constraints posed by geographical factors which determine the location of industries. Comment. Giving examples, discuss the new factors that have come into play as a result.",
+          "answer": "The location of industries depends on many factors. Such as -\n1) Availability of raw material\n2) Labour\n3) Costs involved\n4) Appropriate weather conditions\n5) Government policies\n6) Availability of water.\n\nEarlier, industries were set up only where raw material was found, especially in case of weight losing industries.\n**Example:** Tata steel plant in Bhilai Gets Iron & Coal from nearby, cheap labour and water from Subarnarekha.",
+          "fodder_material": {
+            "data_definitions": "Weight-losing industry: Industry where raw material is heavier than the finished product.",
+            "case_studies": "Bhilai Steel Plant.",
+            "mnemonics": "R-L-C-W-G-W (Raw material, Labour, Cost, Weather, Government, Water)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1210",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Scientific and technological advancements have removed the constraints posed by geographical factors which determine the location of industries. Comment. Giving examples, discuss the new factors that have come into play as a result.",
+          "answer": "Similarly, sometimes industries could not be set up at all due to lack of raw material.\n**Example:** Sweden has immense iron but no coal, so no industries.\n\nYet, over time science has made significant advancements allowing for removal of constraints posed by geography.\nThis can be best illustrated by example of cotton industry.\n↳ Cotton does not lose weight, so it can be transported easily.\n→ Yet, for the spinning of yarn, humidity is a sine qua non.\n→ So earlier, Manchester, Osaka, Ahmedabad became cotton textile centers due to availability of sufficient moisture.",
+          "fodder_material": {
+            "data_definitions": "Industrial location factors: Traditional vs. Modern.",
+            "case_studies": "Cotton textile industry hubs.",
+            "mnemonics": "S-C-H (Science, Cotton, Humidity)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1210",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Scientific and technological advancements have removed the constraints posed by geographical factors which determine the location of industries. Comment. Giving examples, discuss the new factors that have come into play as a result.",
+          "answer": "which did not allow the threads to break.\nwith science, artificial humidity can be generated which allows for yarn to be spun anywhere.\nSimilarly, mushroom processing & pharmaceutical industries were traditionally based in hills due to cool cold climate.\nBut now, due to ACs, temperature setters, better transport of raw materials, even these industries have proliferated throughout.\n\nTherefore, science has removed many impediments posed by geography, although not all. Science still cannot replicate the advantage posed by mineral & oil rich areas.",
+          "fodder_material": {
+            "data_definitions": "Technological intervention in industrial location.",
+            "case_studies": "Pharmaceutical industry location.",
+            "mnemonics": "A-T-T (Artificial humidity, Temperature control, Transport)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1210",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Give a brief distribution of major grasslands of the world. Discuss the reasons behind the temperate grasslands becoming the grain baskets of the world. Also compare their performance vis-a-vis tropical grasslands in this regard.",
+          "answer": "- Grasslands are large expanses with tall grasses and few, scattered trees. They do not receive a lot of rain fall, and climate is usually dry.\n\n[Diagram showing global map with locations labeled: Prairies, Steppes, Pampas, Savannah, Downs, Veld]\n\n- Out of these, Prairies, Steppes, Veld and Downs are Temperate Grasslands.\n- Their climate allows them to be veived as grain baskets of the world, especially of wheat.",
+          "fodder_material": {
+            "data_definitions": "Grasslands: Temperate vs. Tropical.",
+            "case_studies": "Prairies, Steppes, Pampas.",
+            "mnemonics": "P-S-V-D (Prairies, Steppes, Veld, Downs)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1211",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Give a brief distribution of major grasslands of the world. Discuss the reasons behind the temperate grasslands becoming the grain baskets of the world. Also compare their performance vis-a-vis tropical grasslands in this regard.",
+          "answer": "The reasons are:-\n1) Wheat requires cool, dry climate for for growing, which temperate grasslands have\n2) low rainfall conducive for wheat\n3) large areas of farms due to low population density in these interior regions allows for large scale mechanisation using tractors in 40-50 hectare large farms\n4) Quality of grain is maintained giving the product marketability\n5) Presence of conducive government policies\n6) Top notch storage facilities in the form of silos\nAll these factors have contributed.\n-> The topical grasslands, on the",
+          "fodder_material": {
+            "data_definitions": "Mechanization in temperate grasslands.",
+            "case_studies": "Wheat farming in Prairies.",
+            "mnemonics": "C-L-M-Q-G-S (Climate, Low rainfall, Mechanization, Quality, Government, Silos)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1211",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Give a brief distribution of major grasslands of the world. Discuss the reasons behind the temperate grasslands becoming the grain baskets of the world. Also compare their performance vis-a-vis tropical grasslands in this regard.",
+          "answer": "other hand, have not fared welle due to:-\n(1) Hot temperate - not conducive for wheat\n(2) High population\n(3) Poor investment by governmat & private sector\n(4) High temperature causing outbreak of diseases in plants\n(5) Presence of browers and grazers which can damage the biodiversity\nAll these are responsible for seeming backward condition of tropical grasslands.",
+          "fodder_material": {
+            "data_definitions": "Constraints in tropical grasslands.",
+            "case_studies": "Savannah grasslands.",
+            "mnemonics": "H-P-I-T-B (Hot, Population, Investment, Temperature, Browsers)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1211",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Weather and climate information plays a significant role in increasing agricultural productivity as well as minimising crop losses. Comment. Also examine the ways in which forecasting system can be made more effective and inclusive.",
+          "answer": "Weather & Climate Information is important as:-\n(1) It tells the farmer whether planting high water intensity crops in the upcoming season is a good decision.\n\n(2) Gives prior information on floods, cyclone which can damage livestock & crop.\n\n(3) Gives information of drought indicators.\n\nIt therefore affects:-\n- what kind of crop to plant → **Example:** water stress tolerating millets or whether water intensive rice.\n- whether to depend on rains for irrigation or tubewell.",
+          "fodder_material": {
+            "data_definitions": "Weather forecasting: Predictive tool for agriculture.",
+            "case_studies": "Drought indicators.",
+            "mnemonics": "P-F-D (Planting, Floods, Drought)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1212",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Weather and climate information plays a significant role in increasing agricultural productivity as well as minimising crop losses. Comment. Also examine the ways in which forecasting system can be made more effective and inclusive.",
+          "answer": "- All this ensures the kind of crop and its quantity, along with providing farmers enough time to prepare for any losses.\n\n- The Indian Meteorological Department recently introduced a weather forecasting system that can give information 9 months prior to the happening of weather event. This is made for benefit of farmers.\n\n-> Other initiatives to make it effective & inclusive :-\n(1) Providing radios/phone based updates to even small & poor farmers who do not have access to latest technology\n(2) Providing weather information to fishermen who can then avoid venturing into choppy seas.",
+          "fodder_material": {
+            "data_definitions": "Inclusive forecasting: Reaching the last mile.",
+            "case_studies": "IMD 9-month forecast.",
+            "mnemonics": "R-P-F (Radios, Phones, Fishermen)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1212",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Weather and climate information plays a significant role in increasing agricultural productivity as well as minimising crop losses. Comment. Also examine the ways in which forecasting system can be made more effective and inclusive.",
+          "answer": "(3) Using LIDAR and Remote Sensing Data to map losses caused by drought & changes in soil profile.\n\n(4) Educating the poor farmer on how to read the forecasting and understand it.\n\n(5) Strengthening Krishi Vikas kendra as one stop solutions for all information on use of weather updates in reducing losses.\n\n(6) Providing information on the appropriate soil parameters required for a particular crop.",
+          "fodder_material": {
+            "data_definitions": "Remote sensing in agriculture.",
+            "case_studies": "Krishi Vikas Kendra.",
+            "mnemonics": "L-E-K-S (LIDAR, Education, KVK, Soil)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1212",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "The Paris Climate agreement sets ambitious goals but does not go far enough in mechanisms to achieve the aims. Comment. Also highlight the challenges which a developing country like India faces to achieve the targets it has set for itself.",
+          "answer": "The Paris Climate Agreement is deemed as a game changer in environment conservation. It sets an ambitious target to prevent temperature rise above 1.5°C or in any case 2°C over pre-industrialisation levels.\n### **The positives :-**\n• Consensus based agreement on importance of climate change & global warming.\n• Participation of NGOs and civil society in negotiations.\n### **Yet, it has a few drawbacks:-**\n• It does not have any binding targets, unlike the Kyoto protocol.",
+          "fodder_material": {
+            "data_definitions": "Paris Agreement: Global climate accord.",
+            "case_studies": "Kyoto Protocol vs. Paris Agreement.",
+            "mnemonics": "C-P-N (Consensus, Participation, No-binding)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1213",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "The Paris Climate agreement sets ambitious goals but does not go far enough in mechanisms to achieve the aims. Comment. Also highlight the challenges which a developing country like India faces to achieve the targets it has set for itself.",
+          "answer": "• It has no way to ensure that the country will adhere to its Individually Determined Targets (INDCs).\n\n• It seems to have a top down approach - as was revealed when USA pulled out. It depends on contributions of governments without acting towards ensuring change in practices of citizens.\n\n### **Challenges faced by India -**\n• The developing countries do not even have a faction of historical contribution to the rising temperatures, as the developed ones do. Yet, India too has targets. The challenges:\n① Renewable energy\n- India's ambitious Renewable Energy plan suffers from setbacks, most important of which is cost constraints. Renewable energy",
+          "fodder_material": {
+            "data_definitions": "INDCs: Intended Nationally Determined Contributions.",
+            "case_studies": "USA withdrawal from Paris Agreement.",
+            "mnemonics": "I-T-R (INDCs, Top-down, Renewable)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1213",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "The Paris Climate agreement sets ambitious goals but does not go far enough in mechanisms to achieve the aims. Comment. Also highlight the challenges which a developing country like India faces to achieve the targets it has set for itself.",
+          "answer": "is not as cost effective yet.\n\n(2) Balancing industrialisation with climate change\n- This requires planning & adherence to norms, which becomes more difficult as industries scramble to compete.\n\n(3) Growing population\n- Is bound to increase the carbon footprints, making it difficult to achieve target.\n\n(4) Water sharing issues\n- Inter states & inter community - bound to intensify as global warming accelerates.\n\n(5) Burden on agriculture\n- With decreasing land available, low water & high risk of disease, the pressure on land will intensify.",
+          "fodder_material": {
+            "data_definitions": "Challenges of sustainable development in India.",
+            "case_studies": "Industrialization vs. Climate goals.",
+            "mnemonics": "R-I-P-W-A (Renewable, Industrialization, Population, Water, Agriculture)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1213",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the factors responsible for increase in marine pollution in the past few decades. What impact does marine pollution have on the ocean ecosystem? Discuss the measures taken by the international community to deal with it.",
+          "answer": "Marine Pollution refers to addition of foreign, dangerous elements in a water body such as ocean or sea.\n\n### **Factors responsible:**\n(1) Industrial Discharge\n- Toxic water which is sometimes hot affects marine population, leading to fish kill\n\n(2) Human waste\n- Is directly dumped into the ocean. Plastics float around and are ingested by animals & fish.\n- Plastics in water are extremely slow to degrade due to lack of sunlight.\n\n(3) Dead bodies in the ocean\ncauses pollution.",
+          "fodder_material": {
+            "data_definitions": "Marine pollution: Contamination of oceans.",
+            "case_studies": "Plastic pollution in oceans.",
+            "mnemonics": "I-H-D (Industrial, Human, Dead bodies)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1214",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the factors responsible for increase in marine pollution in the past few decades. What impact does marine pollution have on the ocean ecosystem? Discuss the measures taken by the international community to deal with it.",
+          "answer": "(4) oil spills.\n- Causing slick & chocolate mouse formation which causes widespread damage to population.\n(5) Various other non point sources cause eutrophication and harmful algal blooms.\n\n### **Impact:**\n- Marine population dies / gets sick.\n- Water increases in turbidity.\n- Excess stench in water\n- Heavy metals in fish - transfer to humans through diet. **Example:** Minamata Disease in Japan\n- Aesthetic beauty of seafare is ruined.\n- Difficulty in navigation.\n\n### **Measures taken:**\n- Treaties & agreement to put onus of responsibility in case of oil spills",
+          "fodder_material": {
+            "data_definitions": "Eutrophication: Nutrient enrichment leading to algal blooms.",
+            "case_studies": "Minamata Disease.",
+            "mnemonics": "O-N-M-I (Oil, Non-point, Marine, Impact)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1214",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the factors responsible for increase in marine pollution in the past few decades. What impact does marine pollution have on the ocean ecosystem? Discuss the measures taken by the international community to deal with it.",
+          "answer": "• Sustainable development goals\n• Paris Agreement calling for preserving ocean's capacity as a natural sink.\n• Declaration of pristine water areas as off limits. **Example:** Ross Sea Marine National Park in Antarctica.\n• Efforts on national level in form of legislation providing for treatment of affluent before discharging in ocean.",
+          "fodder_material": {
+            "data_definitions": "Marine conservation areas.",
+            "case_studies": "Ross Sea Marine National Park.",
+            "mnemonics": "S-P-D-E (SDGs, Paris, Declaration, Efforts)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1214",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the environmental impact of electronic waste and the best practices for its handling in the context of the E-waste (Management) Rules, 2016. Also suggest some ways to incentivise consumers to utilise and dispose-off the e-waste properly.",
+          "answer": "Impact of e-waste, that is waste from old computers, mobiles, silicon chips is not felt immediately but is equally harmful.\n### **Impact:-**\n(1) Release of harmful dioxins & furans\n(2) Release of heavy metals in air which are potentially carcinogenic.\n(3) Occupation of large space when not utilised properly, leading to wastage.\n\n### **E-waste management Rules:-**\n- The rules give a wide definition of e-waste, including CFLs.\nEasy procedure for",
+          "fodder_material": {
+            "data_definitions": "E-waste: Discarded electronic devices.",
+            "case_studies": "E-waste (Management) Rules, 2016.",
+            "mnemonics": "D-H-O (Dioxins, Heavy metals, Occupation of space)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1215",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the environmental impact of electronic waste and the best practices for its handling in the context of the E-waste (Management) Rules, 2016. Also suggest some ways to incentivise consumers to utilise and dispose-off the e-waste properly.",
+          "answer": "Collection -> Segregation -> Dismantling -> Recycling.\nResponsibility on consumers & collectors to recycle and dispose the waste appropriately.\nThe simplified rules provide for penalty in case violation as well.\n\nHowever, like all government reforms, its effectiveness depends on the willingness of consumers to adopt them.\n### **ways to incentivise :-**\n(1) Providing consumer with a manual of disposing the gadget at the type of purchase itself\n(2) Spreading awareness of the e-waste collection points.",
+          "fodder_material": {
+            "data_definitions": "E-waste management cycle.",
+            "case_studies": "Consumer responsibility.",
+            "mnemonics": "C-S-D-R (Collection, Segregation, Dismantling, Recycling)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1215",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the environmental impact of electronic waste and the best practices for its handling in the context of the E-waste (Management) Rules, 2016. Also suggest some ways to incentivise consumers to utilise and dispose-off the e-waste properly.",
+          "answer": "(3) Regulating scrap dealers\n(4) Regulating the second hand gadget market\n(5) Spreading campaigns on harmful effects of e-waste\n(6) Punishing violaters with penalty under rules to deter others",
+          "fodder_material": {
+            "data_definitions": "Regulatory measures for e-waste.",
+            "case_studies": "Second-hand market regulation.",
+            "mnemonics": "R-R-C-P (Regulating, Regulating, Campaigns, Punishing)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1215",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "An emissions-reduction approach to fighting global warming is not enough. Alternative solutions involving climate engineering might have to be deployed sooner than we think. Defining climate engineering, critically examine the statement.",
+          "answer": "Emissions Reductions can only go a cetain extent in reducing climate change.\n\nMany studies are unequivocal that capping temperate rise @ 2°C is an almost impossible goal with present methods.\n\nClimate Engineering can be used. It is a process of using artificial means to generate effects caused by natural processes.\n\n### **Positives of Climate Engineering**\n① Inducing rainfall by spraying silver iodide on clouds\n- Practiced by china for long, it",
+          "fodder_material": {
+            "data_definitions": "Climate Engineering: Artificial modification of climate.",
+            "case_studies": "Cloud seeding in China.",
+            "mnemonics": "A-M-C (Artificial, Modification, Climate)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1216",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "An emissions-reduction approach to fighting global warming is not enough. Alternative solutions involving climate engineering might have to be deployed sooner than we think. Defining climate engineering, critically examine the statement.",
+          "answer": "saves agriculture from vagaries of drought\n(2) Spraying aerosol in the air that have a cooling effect, such as ammonia.\n- This seeks to replicate the cooling effect of volcanoes.\n(3) Spraying water from helicopters as rain\n(4) Using large mirrors to reflect sunlight.\n\n### **Negatives / Threats of Climate Engineering**\n(1) No guarantee on efficacy\n(2) No information if the process of cooling once started, can be stopped. If not, we might be responsible for another ice age.\n(3) Ethical concerns of interfering",
+          "fodder_material": {
+            "data_definitions": "Aerosol injection for cooling.",
+            "case_studies": "Volcanic cooling effect.",
+            "mnemonics": "R-A-W-M (Rain, Aerosol, Water, Mirrors)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1216",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "An emissions-reduction approach to fighting global warming is not enough. Alternative solutions involving climate engineering might have to be deployed sooner than we think. Defining climate engineering, critically examine the statement.",
+          "answer": "with native.\n\n(4) High cost of operations making process impractical.\n\n### **Way ahead:**\n- Limited climate engeering can be done to effectively reduce global warning.\n- Yet, it may only be done after enough R&D and only upon being sure of the impacts of the process.\n- Alternate technologies which are safe need to be developed.",
+          "fodder_material": {
+            "data_definitions": "R&D in climate engineering.",
+            "case_studies": "Ethical concerns in geoengineering.",
+            "mnemonics": "E-C-R (Efficacy, Cost, R&D)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1216",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss how drought is more of a man-made disaster than a mere deficiency of rainfall. Elaborate on the consequences of desertification that drought prone regions face. Also, bring out the preventive steps to be taken in light of targets to curb desertification as mentioned under the SDGs.",
+          "answer": "- Drought is not always caused due to poor rainfall/ soil moisture.\n- Many a times, it is the consequence of poor soil management and poor water management.\n(1) Improper water division; allowing rainwater runoff are responsible for why the same region floods during monsoon & is dry in summer.\n(2) Poor cropping practices\n- Sowing water intensive crops due to economic benefits, even when the soil & climate do not support it.\n**Example:** Paddy cultivation in semi arid Punjab.",
+          "fodder_material": {
+            "data_definitions": "Drought: Man-made vs. Natural.",
+            "case_studies": "Paddy cultivation in Punjab.",
+            "mnemonics": "W-C (Water management, Cropping practices)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1217",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss how drought is more of a man-made disaster than a mere deficiency of rainfall. Elaborate on the consequences of desertification that drought prone regions face. Also, bring out the preventive steps to be taken in light of targets to curb desertification as mentioned under the SDGs.",
+          "answer": "Such improper soil & water managenet is the reason behind majority of droughts.\n↓\nThis very often leads to desertification, marked by a gradual degradation of soil when it turns from fertile to semi arid and arid.\n\n### **Consequences of desertification**\n→ out migration\n→ Reduction of once fertile deltas into marshes/swamps\n→ Economic instability\n→ Nutrition deficit due to lack of foodgrain\n→ Excess erosion & dust storms\n→ low rainfall as water drops do not coalesce:\n\nDesertification of the Mesopotamian Tigris - Euphrates valley caused the decline of Babylonian civilisation,",
+          "fodder_material": {
+            "data_definitions": "Desertification: Land degradation in arid/semi-arid areas.",
+            "case_studies": "Babylonian civilization decline.",
+            "mnemonics": "M-E-N-E (Migration, Economic, Nutrition, Erosion)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1217",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss how drought is more of a man-made disaster than a mere deficiency of rainfall. Elaborate on the consequences of desertification that drought prone regions face. Also, bring out the preventive steps to be taken in light of targets to curb desertification as mentioned under the SDGs.",
+          "answer": "This same desertification has extended now to as far wide as India.\n\n### **Preventive steps :**\n(1) Adherance to the Convention against Desertification [the most popularly signed treaty]\n(2) Sensible water use\n(3) Waste water reuse & recycling\n(4) Better agricultural practices, cropping as per soil type and not as per agricultural economic benefits\n(5) Better soil management. **Example:** The recent issue of soil health cards\n(6) Reducing fertiliser subsidy & consequent use which degrades soil & causes alkanization",
+          "fodder_material": {
+            "data_definitions": "UNCCD: Convention to Combat Desertification.",
+            "case_studies": "Soil Health Cards.",
+            "mnemonics": "C-W-W-A-S-F (Convention, Water, Waste-water, Agriculture, Soil, Fertilizer)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1217",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "India's first National Disaster Management Plan may fulfill the legal requirement of having a plan but it may not be very effective in achieving its objective of building resilience. Critically analyse.",
+          "answer": "The Disaster Management Act mandate the release of a Disaster Management Plan.\n- The government released the Plan in May 2016.\n### **The Positives :-**\n- The plan is expansive, and covers all disasters including nuclear & industrial accidents.\n- It is in line with the Sendai Action Framework, revolving around the need for resilience and risk management rather than relief & rehabilitation as the focus.\n- It gives a list of structural",
+          "fodder_material": {
+            "data_definitions": "National Disaster Management Plan (NDMP).",
+            "case_studies": "Sendai Action Framework.",
+            "mnemonics": "S-R-R (Sendai, Resilience, Risk management)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1218",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "India's first National Disaster Management Plan may fulfill the legal requirement of having a plan but it may not be very effective in achieving its objective of building resilience. Critically analyse.",
+          "answer": "reforms required to be made to building and other engineering requirements, along with drills & information generation to build resilience.\n\n### **The Drawbacks :**\n- Despite its tall objectives & comprehensive provisions, it is feared that the plan will remain just on paper.\n- There are no timelines to achieve risk building, further there is no enforcement mechanism.\n- It continues the approach of segmenting & separating disaster management of different disasters with different authorities instead of promoting a holistic approach.",
+          "fodder_material": {
+            "data_definitions": "Drawbacks of NDMP.",
+            "case_studies": "Lack of enforcement mechanism.",
+            "mnemonics": "T-E-S (Timelines, Enforcement, Segmentation)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1218",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 56
+      },
+      "qa_pairs": [
+        {
+          "question": "India's first National Disaster Management Plan may fulfill the legal requirement of having a plan but it may not be very effective in achieving its objective of building resilience. Critically analyse.",
+          "answer": "### **Way forward :-**\n(1) Need to bring in enforcement mechanism.\n(2) Social audit of the progress made can be done.\n(3) Need to improve coordination between different agencies for a holistic approach at disaster resilience building.\n(4) Need for a bottoms up approach involving local community.",
+          "fodder_material": {
+            "data_definitions": "Social audit in disaster management.",
+            "case_studies": "Bottom-up approach.",
+            "mnemonics": "E-S-C-B (Enforcement, Social audit, Coordination, Bottom-up)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1218",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 57
+      },
+      "qa_pairs": [
+        {
+          "question": "A better prepared community is key to effective disaster risk reduction. Citing specific examples, examine the importance of the role of local government and community in dealing with disasters.",
+          "answer": "When a disaster strikes, the first ones to provide support are\n→ The community\n→ local police\n→ local tehsildar/ Patwari\n\nThe National Disaster Response Force, the army and directions from top functionaries only come at a later stage.\n\nTherefore, the most important way to prevent a hazard from turning into a disaster is by building the capacity of the community to respond to the risk.\n\nThe following steps should be taken:\n① Involving the community in",
+          "fodder_material": {
+            "data_definitions": "Community-based Disaster Risk Reduction (CBDRR).",
+            "case_studies": "Role of local police/tehsildar.",
+            "mnemonics": "C-P-T (Community, Police, Tehsildar)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1219",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 58
+      },
+      "qa_pairs": [
+        {
+          "question": "A better prepared community is key to effective disaster risk reduction. Citing specific examples, examine the importance of the role of local government and community in dealing with disasters.",
+          "answer": "preparation of the district plan and local plan.\n(2) Training the policemen of lower levels.\n(3) Training the community through appropiate campaigns\n(4) Having designated local leaders who will guide the community in time of conflict disaster when it strikes and relaying information to the rest of the community.\n### **Examples:**\n- In Maharashtra, many a times certain pockets have zero causalty in floods while the neighboring districts have hundreds dead.\nThis is because of better planning & preparation of the",
+          "fodder_material": {
+            "data_definitions": "Capacity building for disaster response.",
+            "case_studies": "Flood management in Maharashtra.",
+            "mnemonics": "P-T-C-L (Plan, Training, Campaigns, Leaders)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1219",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 59
+      },
+      "qa_pairs": [
+        {
+          "question": "A better prepared community is key to effective disaster risk reduction. Citing specific examples, examine the importance of the role of local government and community in dealing with disasters.",
+          "answer": "local community in dealing with the disaster when it strikes.\n\nThe same's the reason why even though Japan faces multiple earthquakes, hardly anyone dies.\nThis is because of internalisation of building norms & evacuation procedures.\n### **Way ahead:**\nSuch global best practices must be imbibed in the Indian experience to prepare the community better & save lives.",
+          "fodder_material": {
+            "data_definitions": "Building norms and evacuation procedures.",
+            "case_studies": "Japan's earthquake preparedness.",
+            "mnemonics": "B-E (Building norms, Evacuation)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1219",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 60
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the role of NDRF in managing disasters in the country? Highlighting the challenges that NDRF has been facing, discuss why it is still the armed forces which end up being the most visible force at hand during disasters.",
+          "answer": "The National Disaster Response Force is the designated authority under the Disaster Management Act, 2005 in dealing with disasters.\nIts role is:\n• Evacuation, search & rescue operations.\n• Providing specialist response to the disaster\n• Undertaking workshops and awareness generation campaigns\nNDRF has saved many lives in its operations. Yet, it is plagued by many problems\n(1) Delayed directions &",
+          "fodder_material": {
+            "data_definitions": "NDRF: National Disaster Response Force.",
+            "case_studies": "Disaster Management Act, 2005.",
+            "mnemonics": "E-S-W (Evacuation, Specialist response, Workshops)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1220",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 61
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the role of NDRF in managing disasters in the country? Highlighting the challenges that NDRF has been facing, discuss why it is still the armed forces which end up being the most visible force at hand during disasters.",
+          "answer": "deployment of troops in affected areas\n\n2 Poor managerial structure leading to lack of co-ordination\n\n3 lack of motivation to join due to poor pay\n\n4 Substandard training.\n\n5 Lack of airforce which is most vital in search and rescue operations.\n\n6 No localised State Disaster Response Force\nThese, among others are the reasons the army has to invariably step in.\n\n↳ (1) The army is always deployed nearby to towns & villages.\n\n(2) Easier to mobilise and quicker to Act\n\n(3) Presence of army fills in the lacuna caused by the lack of State Disaster",
+          "fodder_material": {
+            "data_definitions": "Challenges of NDRF.",
+            "case_studies": "Army's role in disaster relief.",
+            "mnemonics": "D-P-M-S-A-N (Delayed, Poor structure, Motivation, Substandard, Airforce, No SDRF)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1220",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_2.pdf",
+        "page_number": 62
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the role of NDRF in managing disasters in the country? Highlighting the challenges that NDRF has been facing, discuss why it is still the armed forces which end up being the most visible force at hand during disasters.",
+          "answer": "Response Force\n(4) Presence of helicopters & pilots which are most vital for search operations.\n\n### **Way ahead:**\n- The States must constitute their own disaster response forces to cut down the burden on army.\n- The NDRF & SDRF should be given more powers.\n- Funding must be increased.\n- Air wing must be provided to these forces to ease the burden on the army.",
+          "fodder_material": {
+            "data_definitions": "SDRF: State Disaster Response Force.",
+            "case_studies": "Air wing for disaster response.",
+            "mnemonics": "S-P-F-A (SDRF, Powers, Funding, Air wing)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1220",
+          "similar_questions": []
+        }
+      ]
+    }
+  ]
+}

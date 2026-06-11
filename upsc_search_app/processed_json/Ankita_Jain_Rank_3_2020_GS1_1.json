@@ -1,0 +1,1108 @@
+{
+  "candidate_name": "Ankita Jain",
+  "candidate_rank": "3",
+  "candidate_year": "2020",
+  "extracted_date": "2026-06-11 11:54:39",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "In India, ancient and medieval storage structures such as the step wells, are not only magnificent in their conception, architecture and ornamentation but also hold a lesson for contemporary water concerns. Discuss with examples.",
+          "answer": "Storage systems such as **step wells**, water tanks, tanks connected to canal system, ponds, artificial lakes etc. of the ancient and medieval India can be an answer to contemporary water concerns such as scarcity.\n\n### **Contemporary Issues**\n1. According to **WORLD BANK** report, India is a water \"stressed\" country and vulnerable to \"severe\" scarcity.\n2. Dependence of agriculture on rain\n- more than 50% of Indian agriculture is rain-fed.\n3. low groundwater retention after monsoon shower.\n4. Contamination of water.\n**Example:** Arsenic in areas of West Bengal.",
+          "fodder_material": {
+            "data_definitions": "Water-stressed country (World Bank); 50%+ agriculture is rain-fed.",
+            "case_studies": "Arsenic contamination in West Bengal.",
+            "mnemonics": "W-A-T-E-R (Wells, Aquifers, Tanks, Efficiency, Rainwater harvesting)."
+          },
+          "question_id": "AnkitaJainRank32020GS111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "In India, ancient and medieval storage structures such as the step wells, are not only magnificent in their conception, architecture and ornamentation but also hold a lesson for contemporary water concerns. Discuss with examples.",
+          "answer": "### **LESSONS from past**\n\n1. HUGE storage structures to meet requirements of huge population for days\n**Example:** **Rani ki Vav** in Gujarat\n\n2. Rain water harvesting methods\nsuch as **Ugrasen ki Baoli** in Delhi\n\n3. Step wells, tanks made of stones, mud helps in natural purification of water.\n**Example:** **Tankas** of Deccan Peninsula\n\n4. Watershed catchments can help in ground-water rejuvenation.\n\n5. Rejuvenation of groundwater can address issue of water contamination to some extent.\n\nMoreover, connecting these storage structures with irrigation system through canals can solve water issues in agriculture as was seen during Mughal times. These storage tanks also help in keeping surrounding cool in Global warming era.",
+          "fodder_material": {
+            "data_definitions": "Traditional water harvesting systems as sustainable infrastructure.",
+            "case_studies": "Rani ki Vav (Gujarat), Ugrasen ki Baoli (Delhi), Tankas (Deccan).",
+            "mnemonics": "R-U-T (Rani, Ugrasen, Tankas)."
+          },
+          "question_id": "AnkitaJainRank32020GS111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the contributions made by Indians to the field of mathematics in ancient and medieval times.",
+          "answer": "Mathematics has been central to designs, architecture and learnings in India since time immemorial. The town planning of **Harappa** was based on measurement and geometry.\n\n### **Contributions by Indians**\n\n### **ANCIENT TIMES**\n1. **Pythagoras**, angles, etc :- **Sulva sutra** by **Baudhyan** in 6th century mentions about pythagoras and 'π'.\n2. **Apstambha** (2nd century BC) - gives reference to concepts of acute, obtuse and right angles.\n3. Notation system, decimal system, use of zero is also mentioned.\n4. **Aryabhatiya** of **Aryabhatt** talks about\n- decimal numbers\n- geometry, number theory.",
+          "fodder_material": {
+            "data_definitions": "Sulva Sutras (geometry), Aryabhatiya (astronomy/maths), Brahmasputa Siddhanta (zero).",
+            "case_studies": "Harappan town planning as evidence of early geometry.",
+            "mnemonics": "B-A-A-B (Baudhyan, Apstambha, Aryabhatt, Brahmagupta)."
+          },
+          "question_id": "AnkitaJainRank32020GS112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the contributions made by Indians to the field of mathematics in ancient and medieval times.",
+          "answer": "- trigonometry, **bijganita** (algebra) etc.\n- his **khagolshastra** talks about astronomy, eclipse, planets etc.\n- **Aryabhatt** calculated value of 'π' also.\n5. **Brahmasputa Siddhanta** was the first book to mention zero as a number - by **Brahmagupta** - 7th century AD.\n\n### **MEDIEVAL**\n1. Arithmetics (LCM, HCF) was mentioned in **Ganit sara sangraha** of **Mahavira**.\n2. **Bhaskaracharya** (12th century)\n↳ **Siddhanta Shiromani** talks about arithmetics, algebra, spheres, planets\n↳ He also introduced cyclic method to solve algebraic eqn.\n3. **Akbar** introduced mathematics as a subject of study among others\n4. **Faizi** translated **Bhaskaracharya's bejganita**\n\nThus, contribution by Indians to Mathematics was huge. Infact, Arabs used to call Maths '**Hindisat**' or Indian art which they learnt from India.",
+          "fodder_material": {
+            "data_definitions": "Hindisat (Arabic term for Indian Maths).",
+            "case_studies": "Bhaskaracharya's cyclic method.",
+            "mnemonics": "M-B-A (Mahavira, Bhaskaracharya, Aryabhatt)."
+          },
+          "question_id": "AnkitaJainRank32020GS112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Curzon's domestic and foreign policies were motivated by the urge to further strengthen the British position in India. Discuss.",
+          "answer": "**Lord Curzon** was viceroy of India during the late 19th and early 20th century.\n\n### **Domestic policies**\n\n(*) **University commission** (**Rayleigh commission**) which tightened control over universities\n\nStrengthened British Rule:\nAs at that time, **Swadeshi movement** was building momentum through student's participation. This policy tried to control them.\n\n(*) Restriction on press so that criticism of British rule could be checked. This strengthened the British control over India.",
+          "fodder_material": {
+            "data_definitions": "Curzon's policies: Imperial consolidation.",
+            "case_studies": "Rayleigh Commission, Partition of Bengal.",
+            "mnemonics": "C-U-R-Z-O-N (Control, Universities, Repression, Zamindari/Partition, Official Secrets, Nationalism-check)."
+          },
+          "question_id": "AnkitaJainRank32020GS113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Curzon's domestic and foreign policies were motivated by the urge to further strengthen the British position in India. Discuss.",
+          "answer": "* **Partition of Bengal** in 1905.\nAim\n→ officially to control the administration of Bengal with huge population - improve efficiency\nActually:\nTo divide and rule.\n• Bengalis were made minorities\n• division was on communal lines.\n\n### **International policies**\n→ Buffer states around India to check any aggression from other Imperial powers\ne.g. Russia in Tibet & Afghanistan\n→ **Young husband** was able to convince Tibetan government in favour of British Raj.\n→ Aggression in North-East India. In order to check neighborhood countries of Burma.\n\nThus, Curzon's policies were aimed at strengthening British rule in India. They were totally against Indian demand of '**Swaraj**'.",
+          "fodder_material": {
+            "data_definitions": "Buffer state policy, Divide and Rule.",
+            "case_studies": "Younghusband Expedition to Tibet.",
+            "mnemonics": "B-A-T (Buffer, Aggression, Tibet)."
+          },
+          "question_id": "AnkitaJainRank32020GS113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "The story of India's freedom struggle cannot be complete without recognizing the role that many leaders of North East India played during the time. Discuss.",
+          "answer": "Indian freedom struggle witnessed continuous contribution from North-Eastern part from beginning in 19th century till independence in 20th century.\n\nSome of the well known leaders of that time were: **Rani Gaidinliu** (Manipur, Nagaland), **Titu Mir**, **Dudu Mian**, **Bakshi Jayat Bondhu** etc.\n\n### **Role played**\n1. Tribal revolts contributed to local revolts against outsiders. This helped\n**Example:** **Santhal Rebellion** under **Sido** & **Kanhu**.\n\n2. Peasant Revolts against the colonial excesses and extortion under leadership of **Dudu Mian**, **Titu Mir**.",
+          "fodder_material": {
+            "data_definitions": "Regional resistance as part of national struggle.",
+            "case_studies": "Santhal Rebellion, Rani Gaidinliu's movement.",
+            "mnemonics": "R-T-D (Rani, Titu, Dudu)."
+          },
+          "question_id": "AnkitaJainRank32020GS114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "The story of India's freedom struggle cannot be complete without recognizing the role that many leaders of North East India played during the time. Discuss.",
+          "answer": "3. Guerella wars against efforts of British to deprive North-Eastern areas of their autonomy.\n4. Participation in National movements\n**Example:** **Cunningham Circular** was rolled out against students of Assam.\n5. Also supporting British in preventing infiltration of Burmese in India.\n\n### **Impact**\n1. kept the momentum through struggle high.\n2. Contributed to local awareness about exploitative nature of British Raj.\n3. **Netaji's INA** entered India through North-Eastern side.\n4. **Rani Gaidinliu** at age of 16 years unfurled Indian flag against British & embraced jail.\n5. The North-Eastern leaders contributed in nurturing idea of India as a Nation and North-east as its indispensable part.\n\nThus, contribution made by North-Eastern leaders throughout struggle kept India **UNITED** against exploitative colonial master.",
+          "fodder_material": {
+            "data_definitions": "Integration of North-East into national consciousness.",
+            "case_studies": "Cunningham Circular, INA entry.",
+            "mnemonics": "U-N-I-T-E (Unity, North-East, INA, Tribal, Empowerment)."
+          },
+          "question_id": "AnkitaJainRank32020GS114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "The peasant awakening seen in 1930s in India was largely a result of the combination of particular economic and political developments of that period. Discuss.",
+          "answer": "In 1930s, many peasant organisations such as **All-India Kisan Congress** etc. sprang up. Problems faced by kisans such as high rents became part of Indian struggle.\n\n### **Economic factors/developments**\n1. Degradation of rural economy after first world war (WWI)\n2. Depression of 1930s added to the miseries of farmers.\n3. De-industrialisation of Indian economy to industrialize Britain added to unemployment\n4. Unemployment & disguised unemployment has made farmers available for Indian freedom struggle.",
+          "fodder_material": {
+            "data_definitions": "Great Depression impact on Indian agriculture.",
+            "case_studies": "All-India Kisan Congress.",
+            "mnemonics": "D-D-D (Depression, De-industrialisation, Degradation)."
+          },
+          "question_id": "AnkitaJainRank32020GS115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "The peasant awakening seen in 1930s in India was largely a result of the combination of particular economic and political developments of that period. Discuss.",
+          "answer": "### **Political factors/developments**\n1. Inclusion of farmers' grievance in party manifestos.\n**Example:** **All-India kisan manifesto** inspired party's manifesto in elections in 1936.\n2. Emergence of political organizations specifically on peasant issues.\n**Example:** **Kisan Sanghans**.\n3. Participation by farmers in civil disobedience movement in 1930s.\n4. Role models who came from agricultural background\n**Example:** **Dr. Rajendra Prasad**, **Sardar Vallabhbhai Patel**.\n\nDue to these factors, and spread of communist ideals through media, peasant became aware about their exploitation as well as importance.\nThe participation by farmers in Indian struggle, thereafter, was seen. Infact, even today many elected representatives are former peasants. Thus, developments of 1930s has led to eternal peasant awakeng.",
+          "fodder_material": {
+            "data_definitions": "Peasant mobilization as a political force.",
+            "case_studies": "1936 Kisan Manifesto.",
+            "mnemonics": "P-A-R-T (Participation, Awareness, Role-models, Transformation)."
+          },
+          "question_id": "AnkitaJainRank32020GS115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "With modern education being introduced in India to meet the interests of the British, its reach was restricted and its character unsatisfactory. Discuss.",
+          "answer": "British from time to time tried to modernise education system in India through such as **Macaulay's minutes** (1830s), **Charles Wood's despatch**, commissions on education\n**Example:** **Rayleigh** etc. (1900s)\n\n### **Secured British Interests**\n1. They were aimed at building workforce for British empire in India and to control Indians through them.\n- **Macaulay's minutes**.\n2. Age limit was changed from time to time so as to control the strength of Indians in civil services.\n3. Oriental education was rejected and English education was promoted.",
+          "fodder_material": {
+            "data_definitions": "Downward filtration theory, Colonial education policy.",
+            "case_studies": "Macaulay's Minutes, Wood's Despatch.",
+            "mnemonics": "C-O-L-O-N-I-A-L (Control, Oriental-rejection, Limit-age, Official-workforce)."
+          },
+          "question_id": "AnkitaJainRank32020GS116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "With modern education being introduced in India to meet the interests of the British, its reach was restricted and its character unsatisfactory. Discuss.",
+          "answer": "### **Restricted reach**\n1. No. of schools opened up for masses was very less\n2. Education was in english, thus, creating language barrier.\n3. Expansive education could be afforded only by rich or upper middle class.\n4. Age limit in civil services was decreased to restrict entry of Indians.\n\n### **Unsatisfactory character**\n1. Financial support was insufficient - only 1 lakh rupees per year were budgeted to be spent on education.\n2. Science as in western world was promoted at the expense of traditional knowledge.\n3. Trickle down theory was promoted instead of education of masses.\n\nThus, the education reforms and system was not meant for Indians but for British interests only. Consequently, at the time of independence only 20% of population was literate.",
+          "fodder_material": {
+            "data_definitions": "Literacy rate at independence (20%).",
+            "case_studies": "Civil Service age limit restrictions.",
+            "mnemonics": "R-E-S-T (Restricted, English-medium, Science-bias, Trickle-down)."
+          },
+          "question_id": "AnkitaJainRank32020GS116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "The Sykes-Picot agreement had consequences that can still be seen in West Asia. Examine.",
+          "answer": "Western Asia or the Middle East comprises of Arab and Gulf nations such as Saudi Arab, UAE, Iran, Iraq, Israel, Palestine, Jordan, Syria, etc.\n\n**Sykes-Picot agreement** tried to solve the issue between Arab and western world with respect to Palestine & Israel.\n\n### **Positive impact**\n1. Arabs were united against the excesses of Israel against Palestinians.",
+          "fodder_material": {
+            "data_definitions": "Sykes-Picot Agreement (1916): Secret treaty dividing Ottoman Empire.",
+            "case_studies": "Israel-Palestine conflict.",
+            "mnemonics": "S-Y-K-E-S (Secret, Yielding-territory, Key-conflict, European-interference, Stability-loss)."
+          },
+          "question_id": "AnkitaJainRank32020GS117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "The Sykes-Picot agreement had consequences that can still be seen in West Asia. Examine.",
+          "answer": "2. legitimacy to Israel's existence was given.\n3. Palestine land was restored and their demands right to their land was recognized.\n\n### **Negative Impact**\n1. Divided the west Asia into west-supported population (Israel) and East-supported population (Arabic nations).\n2. Invited interference of European and western powers in the west Asia.\n3. Made Israel a monster and it started usurping lands in neighborhood\n**Example:** Golan heights, west bank region.\n4. made region vulnerable to USSR-USA conflict.\n\nConsequently, even today the region is unstable. **Arab spring** which originated in Tunisia has affected syria, Iraq, etc. Afghanistan is still facing issue of Taliban (emanated from USSR-USA rivalry), Israel-Palestine issue is still unresolved.",
+          "fodder_material": {
+            "data_definitions": "Geopolitical instability in West Asia.",
+            "case_studies": "Arab Spring, Golan Heights, West Bank.",
+            "mnemonics": "D-I-V-I-D-E (Divided-nations, Interference, Vulnerability, Israel-expansion, Destabilization)."
+          },
+          "question_id": "AnkitaJainRank32020GS117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Most of the factors responsible for Scramble for Africa had to do with events in Europe. Discuss.",
+          "answer": "Africa was scrambled during colonisation as well as decolonisation which was directly related to events in Europe.\n\n### **Events in Europe**\n1. Discovery of sea route and sea voyages\n2. Industrialisation in 18th century\n3. Rise of imperialism in 19th century\n4. First world war (WWI) in 1914-1919\n5. Rise of nationalism /decolonisation\n\n### **Factors Responsible for Scramble**\n1. Slave trade between Latin America, Europe and Africa via sea changed the demography.\n**Example:** Concentration of whites in South Africa.\n2. Exploitation of mines and minerals of Africa to fuel industrialization of Europe.\nAffected environmental condition.",
+          "fodder_material": {
+            "data_definitions": "Scramble for Africa: Imperial competition.",
+            "case_studies": "Slave trade, Industrialization.",
+            "mnemonics": "I-N-D-U-S-T-R-Y (Industrialization, Nationalism, Discovery, Unnatural-boundaries, Slave-trade, Trade-routes, Yielding-resources)."
+          },
+          "question_id": "AnkitaJainRank32020GS118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Most of the factors responsible for Scramble for Africa had to do with events in Europe. Discuss.",
+          "answer": "3. Colonisation of Africa by different imperial powers of Europe.\n**Example:** Portugal, Spain, France, Britain.\nNatural geographical boundaries were not respected while carving out colonies.\n4. Exploitation and fuelling tribal rivalries across unnatural borders by the imperial powers.\n**Example:** Hutsu Tribe.\n5. Change in socio-cultural state due to influx of different cultures\n**Example:** from Indian colony to African colony by British\n6. At the time of decolonisation, unnatural boundaries were drawn just like India.\n**Example:** Sahara, Morocco boundaries\n\nThus, scramble of Africa has roots in Europe. The rise of nationalism in Africa is also attributed to the learned leaders who got educated in Europe itself.",
+          "fodder_material": {
+            "data_definitions": "Arbitrary colonial borders.",
+            "case_studies": "Hutu tribe conflict, Sahara/Morocco borders.",
+            "mnemonics": "B-O-R-D-E-R (Boundaries, Oppression, Rivalries, Decolonization, Exploitation, Roots-in-Europe)."
+          },
+          "question_id": "AnkitaJainRank32020GS118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "What was the policy of apartheid prevalent in South Africa? Highlight the role played by prominent African leaders in bringing an end to it.",
+          "answer": "Due to discoveries of sea route, slave trade and colonisation, demography of South Africa got changed and it got dominated by whites.\n\n### **Policy of apartheid**\n1. The dominating whites believed in racial discrimination.\n2. So-called \"whites\" were considered superior than natives \"blacks\" because of skin-colour.\n3. Consequently, all important positions in bureaucracy/administration were manned by coloniser 'whites'.\n4. The natives were forced to do menial jobs and were treated inhumanely.",
+          "fodder_material": {
+            "data_definitions": "Apartheid: Institutionalized racial segregation.",
+            "case_studies": "South African racial hierarchy.",
+            "mnemonics": "R-A-C-E (Racial-superiority, Administration-control, Color-discrimination, Exploitation)."
+          },
+          "question_id": "AnkitaJainRank32020GS119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "What was the policy of apartheid prevalent in South Africa? Highlight the role played by prominent African leaders in bringing an end to it.",
+          "answer": "### **Role of leaders**\n1. **Nelson Mandela**, the most prominent leader of Africa, voiced against the discrimination.\n2. He was eventually jailed but he utilised the power of pen to create awareness against apartheid.\n**Example:** **long walk to freedom** by **Nelson Mandela**\n3. Strikes and campaigns were carried out against the exploitation.\n4. Problem was raised to national as well as inter-national organisation.\n5. **Gandhiji** and **Tolstoy** also contributed by teaching people non-violent satyagraha and civil disobedience.\n6. The fight against apartheid continued even after independence, until it was finally removed.\n\nToday, apartheid do not exist. But, if we look closely, it has taken a different shape. Today we have apartheid like condition due to economic inequality which we aim to eradicate.",
+          "fodder_material": {
+            "data_definitions": "Non-violent resistance (Satyagraha).",
+            "case_studies": "Nelson Mandela's Long Walk to Freedom.",
+            "mnemonics": "L-E-A-D (Leaders, Education/Pen, Activism, Disobedience)."
+          },
+          "question_id": "AnkitaJainRank32020GS119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "The involvement of local voluntary organizations or Non-Governmental Organizations (NGOs) has been an important feature of environmental movements in India. Elaborate.",
+          "answer": "Environmental movements were/are carried out to save environment from excesses of economic development.\n**Example:**\n• **Silent valley National park** movement\n• **Narmada Bachao Andolan**\n• Movement to save **Aravallis** etc.\n\nNon-Governmental organisation (NGOs) and local voluntary organisation has played important role in these movements.\n**Example:** **Medha Patkar's** organisation in **Narmada Bachao Andolan**.\n\n### **Benefits**\n1. local organisation helps in making people aware about the loss they will face due to vulnerable environment.\n2. act as intermediary between government and people.",
+          "fodder_material": {
+            "data_definitions": "NGOs as catalysts for environmental advocacy.",
+            "case_studies": "Narmada Bachao Andolan, Silent Valley.",
+            "mnemonics": "A-W-A-R-E (Awareness, Watchdog, Advocacy, Representation, Empowerment)."
+          },
+          "question_id": "AnkitaJainRank32020GS1110",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "The involvement of local voluntary organizations or Non-Governmental Organizations (NGOs) has been an important feature of environmental movements in India. Elaborate.",
+          "answer": "3. Help in organisation of people to fight for their rights.\n4. Invite media attention so that voice of local could reach authorities.\n5. Help in carrying out environment impact assessment.\n\n### **Concerns**\n1. Use of movements for publicising one's own organisation.\n2. Misleading people against government and provoking for civil disobedience.\n3. Black-mailing project proposer in name of environment-impact assessment\n\nTo resolve these issues, government should seek involvement of NGOs even before a movement could byan and iron-out the differences. These NGOs & local organisations have potential to strike a balance between economic development and environment conservation and promote **ONE WORLD, ONE HEALTH**",
+          "fodder_material": {
+            "data_definitions": "Environmental Impact Assessment (EIA).",
+            "case_studies": "NGO role in balancing development and conservation.",
+            "mnemonics": "B-A-L-A-N-C-E (Balance, Accountability, Local-voice, Assessment, Networking, Cooperation, Ethics)."
+          },
+          "question_id": "AnkitaJainRank32020GS1110",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "The architecture of Pallava kingdom has a distinctive style comprising of cave temples, monolithic temples and structural temples. Elaborate with examples.",
+          "answer": "**Pallavas** reigned in southern part of India around 7-9th century A.D.\n\n### **Development of architecture**\n\n(*) **CAVE TEMPLES**\n- Temple architecture developed in stages\n- Stage I comprises mostly of rock cut cave temples\n- During times of **Mahendravarman**\n- word '**Mandapa**' is used\n- **Example:** **Mandagapattu** rock cut temple",
+          "fodder_material": {
+            "data_definitions": "Pallava Architecture: Rock-cut to Structural transition.",
+            "case_studies": "Mandagapattu temple.",
+            "mnemonics": "C-M-S (Cave, Monolithic, Structural)."
+          },
+          "question_id": "AnkitaJainRank32020GS1111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "The architecture of Pallava kingdom has a distinctive style comprising of cave temples, monolithic temples and structural temples. Elaborate with examples.",
+          "answer": "* **MONOLITHIC TEMPLES**\n- Stage II of temple architecture development\n- **Narasimha** group of Pallavas\n- mandapa now becomes '**Rathas**'\n- **Example:** **Dharmaraj Rath**, **Draupadi Rath**\n- precursor to Dravidian style\n\n* **STRUCTURAL TEMPLES**\n- stage III -> **Rajsimha** group\n- stage IV -> **Nandi-varman** group.\n- Stage III marks the beginning of real structural temples.\n**Example:** **shore temple** at **Mahabalipuram**, Tamil Nadu.\n- stage IV -> development of small temples\n**Example:** **Vaikunda perumal temple**, **Mukteeswara temple** at **Kanchipuram**.\nThese developments acted as precursor to Dravidian style carried forward by the **Cholas**.",
+          "fodder_material": {
+            "data_definitions": "Dravidian style evolution.",
+            "case_studies": "Shore Temple, Rathas at Mahabalipuram.",
+            "mnemonics": "R-S-V (Rathas, Shore-temple, Vaikunda-perumal)."
+          },
+          "question_id": "AnkitaJainRank32020GS1111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "The architecture of Pallava kingdom has a distinctive style comprising of cave temples, monolithic temples and structural temples. Elaborate with examples.",
+          "answer": "### **Important features**\n→ Rock-cut temples initially (cave temples) - art of excavation\n→ Monolithic rathas - 5 rathas signify 5 different styles of architecture.\n- there were sculptures on the walls\n- most popular was **Mahishasura Mardini** ratha.\n→ Structural temples were built\n- using soft sand rocks\n- bricks, lion motifs etc.\n- dwarfed gopurams (gateways) compared to cholas' gopurams.\n**Pallavas** architectural style was continued and refined by **Cholas**. Apart from architecture then sculptures like **Arjuna's Penance** at **Mahabalipuram** are also popular.",
+          "fodder_material": {
+            "data_definitions": "Pallava-Chola architectural continuity.",
+            "case_studies": "Arjuna's Penance, Mahishasura Mardini.",
+            "mnemonics": "L-I-O-N (Lion-motifs, Iconic-sculptures, Ornamentation, Nagara-Dravidian-transition)."
+          },
+          "question_id": "AnkitaJainRank32020GS1111",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "The subject of Indian folk art paintings is as diverse as the Indian cultural milieu itself. Elucidate.",
+          "answer": "Paintings can be broadly classified into Imperial and Provincial/folk paintings. Imperial paintings flourished due to patronage of **Akbar**, **Jahangir** etc. However, folk paintings formed the part & parcel of Indian cultural milieu itself.\n\n**Bhimbetha** paintings\n- They are cave paintings.\n- scenes of hunting, celebrations, group hunting etc. are shown\n- represents the life as associated activities of people during paleolithic times\n\n**Mural paintings**\n- **Ajanta** paintings\n↳ wall paintings in **Ajanta** caves\n↳ during **Gupta** period.",
+          "fodder_material": {
+            "data_definitions": "Folk vs. Imperial art.",
+            "case_studies": "Bhimbetka, Ajanta.",
+            "mnemonics": "B-A-M (Bhimbetka, Ajanta, Mural)."
+          },
+          "question_id": "AnkitaJainRank32020GS1112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "The subject of Indian folk art paintings is as diverse as the Indian cultural milieu itself. Elucidate.",
+          "answer": "↳ Technique different from **Bhimbetka**\n↳ colours taken from natural sources.\n↳ illustrate the life of **Buddha**\n**Example:** **Padampani** painting\n- **Fresco** paintings\n↳ similar to **Ajanta** painting style\n↳ at **Lepakshi** temples.\n↳ secular theme than religious.\n\n**Warli** paintings\n↳ they are wall paintings\n↳ found in **Maharashtra**\n↳ depicts daily life scenes of local people\n\n**Rajasthani** provincial paintings\n↳ Hindu tradition,\n↳ mythology, battle, hunting, riding scenes\n↳ from mural, it became miniature overtime.\n\n**Kishangarh** school\n**Bundi** school\n**Mewad**\n**Jaipur**",
+          "fodder_material": {
+            "data_definitions": "Fresco technique, Miniature art.",
+            "case_studies": "Lepakshi, Warli, Rajasthani schools.",
+            "mnemonics": "W-A-R-L-I (Warli, Ajanta, Rajasthani, Lepakshi, Indian-tradition)."
+          },
+          "question_id": "AnkitaJainRank32020GS1112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "The subject of Indian folk art paintings is as diverse as the Indian cultural milieu itself. Elucidate.",
+          "answer": "**Pahari** paintings → **kullu**\n→ **Kangra**\n↳ discovered by **Lord Metcalfe** in **kangra** valley\n→ manyka\nchamba.\n→ love scenes of **Radha-Krishna**, Indian womanhood\n\n**Madhubani** paintings\n↳ **mithila** region in **Bihar**\n↳ hindu god, Goddesses, royal court scenes, wedding scenes etc.\n→ initially mural, then became miniature\n↳ at present, seen on clothings also.\n**Example:** sarees.\n\n**Kalamkari** paintings\n↳ Southern region comprising **Telangana**, **Andhra Pradesh** etc.\n↳ use of natural colours.\n\n• **Manjusha** painting → angika art - **Bihar**\n• **Patna Qalam** - scenes of daily life, **patna**, **Bihar**\n• **Bazaar** paintings - European influence, every day bazar theme of **Bengal-Bihar** region.\n\nThus, it could be seen that folk paintings were as diverse as The Indian culture.",
+          "fodder_material": {
+            "data_definitions": "Regional folk art diversity.",
+            "case_studies": "Madhubani, Kalamkari, Patna Qalam.",
+            "mnemonics": "M-P-K (Madhubani, Pahari, Kalamkari)."
+          },
+          "question_id": "AnkitaJainRank32020GS1112",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "A strong tradition of linguistic analysis developed in ancient India and there remained a continuous focus on its preservation and transmission. Elucidate.",
+          "answer": "There was consciousness of language in ancient times and hence, efforts were taken for its preservation & transmission. For instance, **Harappans** used a pictographic script and transmitted it through seals.\n\nLanguage in India belong to two families\n1. **Indo Aryan** - around 74% speakers\n2. **Dravidian** - around 23% speakers\nRest 3% speak **Austro-Asiatic**, **Tibeto Burman** etc.\n\n### **Development of Indo-Aryan languages:**\n• Old Indo-Aryan language - **Sanskrit** (around 1500 BC) -> vedas\n↳ language of the learned.\n• Middle Indo-aryan language:\n↳ **Pali**, **Prakrit**, **Ardhamagadhi**, **Apabhramsa**",
+          "fodder_material": {
+            "data_definitions": "Linguistic families in India.",
+            "case_studies": "Harappan script, Sanskrit as language of the learned.",
+            "mnemonics": "I-D-A (Indo-Aryan, Dravidian, Austro-Asiatic)."
+          },
+          "question_id": "AnkitaJainRank32020GS1113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "A strong tradition of linguistic analysis developed in ancient India and there remained a continuous focus on its preservation and transmission. Elucidate.",
+          "answer": "### **preservation & transmission**\n↳ **Pali** → Buddhist texts\n**Example:** 3 pitakas → **Abhidhamma**, **vinaya**, **sutra**\n↳ **Prakrit**, **Ardhamagadhi** → Jain texts\n**Example:** **Samaysar**.\n↳ **Apabhramsa** → local texts\n**Example:** folk literature of Hinduism & Jainism.\n• Modern - Indo-aryan language\n↳ **Assamese**, **Bengali**, **Marathi**, **Hindi** et.\n\n### **Dravidian languages**\n↳ Two branches\n↳ Central → **Telugu**, **Tamil**, **Kannada**\n↳ Southern → **Malayalam**, **Tamil**, **Kannada**.\n↳ Influence on some nearby regions were also seen\n**Example:** **Brahui** → **Baluchistan**",
+          "fodder_material": {
+            "data_definitions": "Buddhist and Jain literature preservation.",
+            "case_studies": "Tripitakas, Samaysar.",
+            "mnemonics": "P-A-S (Pali, Ardhamagadhi, Sanskrit)."
+          },
+          "question_id": "AnkitaJainRank32020GS1113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "A strong tradition of linguistic analysis developed in ancient India and there remained a continuous focus on its preservation and transmission. Elucidate.",
+          "answer": "• **Kuruch** & **Malto** - tribal areas of **Bengal**, **odisha**.\n• languages used by present-day tribals in these areas such as **Irula** tribe, **Nilgiri** tribes.\n\n### **Status of languages Today:**\n→ Schedule 8th of Indian constitution lists 22 officially recognized regional languages\n**Example:** **Assamese**, **Bodo**, **Dogri**, **Manipuri**, **Maithali**, **Hindi**, **Kannada**, **Tamil**, **Malayalam**, **Marathi**, **Gujarati** etc.\n→ **Hindi** & **English** are official languages\nGovernment of India takes continuous efforts for preservation and transmission of local texts\n**Example:** Digital library, Digitization of ancient manuscripts, scheme for preservation & protection of endangered languages (**SPPEL**).",
+          "fodder_material": {
+            "data_definitions": "8th Schedule of Constitution.",
+            "case_studies": "SPPEL scheme.",
+            "mnemonics": "S-P-E-L (Schedule, Preservation, Endangered, Languages)."
+          },
+          "question_id": "AnkitaJainRank32020GS1113",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Though India as a whole had been ruled by some emperors in the past, it was only in the 19th century that the concept of national identity and national consciousness emerged. Examine.",
+          "answer": "National identity and consciousness refers to the feeling of being united territorially, politically, socially, historically under one **SOVEREIGN**.\n\n### **Emperors in the past**\n- Southern kingdoms\n- under **Akbar**.\n**ASHOKAN EMPIRE** (ANCIENT)\n**AKBAR'S EMPIRE** (MEDIEVAL)\n\n• Geographically, the empires of **Ashoka** and **Akbar** were united and huge.\n• Rules and policies followed in these areas were also same.\n**Example:** Land Revenue under **Todarmal's Plan**",
+          "fodder_material": {
+            "data_definitions": "National identity vs. Imperial unity.",
+            "case_studies": "Ashokan and Mughal administrative unity.",
+            "mnemonics": "A-A-N (Ashoka, Akbar, National-identity)."
+          },
+          "question_id": "AnkitaJainRank32020GS1114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Though India as a whole had been ruled by some emperors in the past, it was only in the 19th century that the concept of national identity and national consciousness emerged. Examine.",
+          "answer": "But they were not a nation:\n• Feudalism contributed to scattered polity and more than one sovereign\n**Example:** **Takshila** in **Ashokan** times\n**Bahamani** in **Akbar's** times\n\n• Rulers under the rule of **Ashoka** and **Akbar**\n**Example:** **Rajputana** states in **Mughal** times\n• People were loyal to their respective state ruler instead of **Ashoka** or **Akbar** -\n\n### **Emergence of National identity and consciousness**\nEarly 19th century:\n↳ not much contribution to national identity as:\n* Tribal & peasant revolts were locally based on local issues.\n**Example:** **Santhal Rebellion** against outsiders and not necessarily British.\n* Socio-cultural diversity at every nook and corner concealing the",
+          "fodder_material": {
+            "data_definitions": "Feudalism as a barrier to national consciousness.",
+            "case_studies": "Santhal Rebellion.",
+            "mnemonics": "F-E-U-D-A-L (Feudalism, Empire, Unity-lack, Diversity, Autonomy, Local-loyalty)."
+          },
+          "question_id": "AnkitaJainRank32020GS1114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Though India as a whole had been ruled by some emperors in the past, it was only in the 19th century that the concept of national identity and national consciousness emerged. Examine.",
+          "answer": "consciousness.\n\n### **Revolt of 1857 (Two views)**\n• local issues of state of **Jhansi**, **Lucknow**, **Kanpur** etc.\n• limited geographical base - south not included\n• limited social base - intellectuals condemned.\n\n• first war of independence (**V.D. Savarkar**)\n• **Mughal** ruler was proclaimed emperor\n• covered a lot of geographical area in North & eastern India.\n\nlate 19th century.\n- emergence of locally based political organisations.\n**Example:** **Madras Presidency association**, **Bengal Bangabasha parishad**, **Bombay Presidency association**\n- formation of **Indian National Congress** in 1885.\n- unification of various local political organisation.\nHowever, social base was still limited to upper middle class intellectuals as social issues of peasants & labourers were not included.\n\nNational identity & consciousness started in 19th century but fully flourished in 20th century especially under leadership of **Bal Gangadhar Tilak** & **Gandhi**.",
+          "fodder_material": {
+            "data_definitions": "1857 Revolt: Interpretations.",
+            "case_studies": "INC formation, Presidency Associations.",
+            "mnemonics": "I-N-C (Intellectuals, National-identity, Congress)."
+          },
+          "question_id": "AnkitaJainRank32020GS1114",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the conditions and circumstances that led to the emergence of Socialist Movement in India? Analyse the impact of socialist ideas on the Indian National Movement.",
+          "answer": "Socialist ideas refers to ideas of common pool of resources under common public ownership. Means of production should be under public control.\n\n### **Emergence of socialist movements in India**\nConditions & circumstances:\n1. failure of methods of constitutional and political struggle under moderates\n**Example:** 1907 **Surat split** of Congress\n2. consciousness about imperialist & capitalist nexus\n**Example:** Economic drain theory of **Dadabhai Naoroji**\n• explanation by **Lala Lajpat Rai**\n3. first world war (WWI) unveiled the true face of British Colonisers.",
+          "fodder_material": {
+            "data_definitions": "Socialism: Public ownership of resources.",
+            "case_studies": "Surat Split, Drain Theory.",
+            "mnemonics": "S-O-C-I-A-L (Surat-split, Oppression, Capitalist-nexus, Imperialism, Awakening, Lala-Lajpat-Rai)."
+          },
+          "question_id": "AnkitaJainRank32020GS1115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the conditions and circumstances that led to the emergence of Socialist Movement in India? Analyse the impact of socialist ideas on the Indian National Movement.",
+          "answer": "4. Ruralisation of Indian economy due to competition from British exports\n5. Difficulties faced by private industries in establishment against British in India without state help.\n**Example:** steel industry\n6. Propagation of socialist ideas by revolutionary leaders.\n**Example:** **Bhagat singh** supported Marxist ideas and formed **Hindustan Socialist Republican Organisation** (**HSRA**)\n7. Peasant awakening in 1930s in the form of **All Indian Kisan Manifesto** & organisations\n\n### **Impact of Socialist ideas**\n\n### **Positive**\n1) Involvement of peasant and labour in national movement\n**Example:** Civil Disobedience movement",
+          "fodder_material": {
+            "data_definitions": "Socialist influence on revolutionary movements.",
+            "case_studies": "HSRA, Kisan Manifesto.",
+            "mnemonics": "P-E-A-S-A-N-T (Peasant-awakening, Economic-ruralization, Activism, Socialist-ideas, Awakening, National-movement, Trade-unionism)."
+          },
+          "question_id": "AnkitaJainRank32020GS1115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the conditions and circumstances that led to the emergence of Socialist Movement in India? Analyse the impact of socialist ideas on the Indian National Movement.",
+          "answer": "2) → redefined expectations and role of state - imperialism rejected\n3) → representation to all kinds classes in the **Indian National Congress**.\n4) → propagation of communist ideas under **M.N. Roy**, **Jawaharlal Nehru**, **Minoo Masani** etc.\n5) → **Bombay plan** formulated by industrialists emphasised state role in industrialisation.\n6) → Adoption of Mixed economy model by India post independence.\n7) → five-year plans were made.\n\n### **Negative:**\n1) → formation of splinter socialist parties after independence.\n2) → inherent problems in 5-year plans\n- lack of updation with changes in economy in 5-year period.\n3) → Slowed down development & growth as state had limited resources.\n\nSocialist ideas are integral part of Indian polity as mentioned in **PREAMBLE**. However, today India has refined them as per its own need for instance, doing away with planning Commisi. and establishing **NITI Aayog**.",
+          "fodder_material": {
+            "data_definitions": "Mixed economy, Five-Year Plans.",
+            "case_studies": "Bombay Plan, NITI Aayog.",
+            "mnemonics": "M-I-X-E-D (Mixed-economy, Industrialization, X-factor/Splinter-parties, Economic-planning, Development)."
+          },
+          "question_id": "AnkitaJainRank32020GS1115",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "The short-sightedness of Congress, Jinnah’s ambitions and British amorality – all played their part in the partition of India. Discuss.",
+          "answer": "British Raj partitioned India into dominion of India and dominion of Pakistan during the process of decolonisation in 1947. Consequently, Pakistan became independent on 14th Aug, 1947 and India on 15th Aug, 1947 after partition.\n\n### **Short-sightedness of Congress**\n1. agreed to **Jinnah's** demand of partition for the sake of independence.\n2. **Gandhiji** was against independence with partition.\n3. Congress was not successful in checking growth of communalism during freedom struggle.\n4. **Jawaharlal Nehru** argued that the leaders were getting weary after years of struggle and wanted quick resolution.",
+          "fodder_material": {
+            "data_definitions": "Partition: Congress, Jinnah, British roles.",
+            "case_studies": "1947 Partition.",
+            "mnemonics": "C-J-B (Congress, Jinnah, British)."
+          },
+          "question_id": "AnkitaJainRank32020GS1116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "The short-sightedness of Congress, Jinnah’s ambitions and British amorality – all played their part in the partition of India. Discuss.",
+          "answer": "### **Jinnah's ambition**\n1. **Jinnah** had wanted a separate nation for \"his muslim brothers\".\n2. He was politically ambitious and wanted to be at top political position & not under **Nehru**.\n**Example:** He became Governor-General of Pakistan Dominion post independence.\n3. He painted congress into non-muslim rather anti-muslim organisation and Muslim league as pro-muslim.\n4. He rejected august offer, crips mission, cabinet commission etc. as they did not promise separate nation.\n5. He declared **Direct Action** (communal riots) when his demand of separate nation wasn't fulfilled.\n\n### **British amorality**\n1. British had never wanted to decolonise Indian colony as evident from their August offer, Cripps mission etc.",
+          "fodder_material": {
+            "data_definitions": "Jinnah's Two-Nation Theory.",
+            "case_studies": "Direct Action Day.",
+            "mnemonics": "A-M-B-I-T-I-O-N (Ambition, Muslim-league, British-amorality, Independence, Two-nation, India-partition, Opposition, Nehru-Jinnah-rivalry)."
+          },
+          "question_id": "AnkitaJainRank32020GS1116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "The short-sightedness of Congress, Jinnah’s ambitions and British amorality – all played their part in the partition of India. Discuss.",
+          "answer": "2. At most, they wanted to Balkanize India as they leave it as evident from **wavell's plan** and **Mountbatten Balkan plan**.\n3. British strengthened their control by fuelling communal riots and division of Indian society - **DIVIDE & RULE**\n4. They had wanted to make Pakistan the indirectly controlled just like Northern Ireland out of Ireland.\n5. British supported formation of Muslim league in 1900s against Indian National Congress. Partition of Bengal on communal lines was a trailer.\nHowever, due to above reasons, partition of India became inevitable as leaders were able to foresee mass killings if not partitioned.\nThe ghost of partition still affect Indo-pakistan relations. Despite all this, India has taken confidence building measures to mitigate the bitterness & strengthen relations.",
+          "fodder_material": {
+            "data_definitions": "Balkanization, Divide and Rule.",
+            "case_studies": "Mountbatten Plan, Partition of Bengal.",
+            "mnemonics": "D-I-V-I-D-E (Divide-and-rule, Imperialism, Violence, Indirect-control, Division, End-of-empire)."
+          },
+          "question_id": "AnkitaJainRank32020GS1116",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "The Marathas had the potential to develop into a new pan-India empire replacing the Mughals, but that potential was never fully realized because of the nature of the Maratha polity itself. Discuss.",
+          "answer": "During late 18th century, **Marathas** emerged as one of the strong power in India and strongest in the western part. The strong and able leaders such as **Shivaji Maharaj**, **Bajirao** etc. strengthened it.\n\n**Mughals** used to rule pan-India directly or indirectly (through Nawabs etc.) and were in direct conflict with Rajaputas & **Marathas**.\n\n### **Potential**\n1. Army strength was way above the other powers except **Mughals**. It included cavalry, horses, elephants etc.\n2. Organization under of army under **Shivaji**. **Shivaji** also taught them Guilla techniques.",
+          "fodder_material": {
+            "data_definitions": "Maratha Polity: Potential vs. Reality.",
+            "case_studies": "Shivaji's military organization.",
+            "mnemonics": "M-A-R-A-T-H-A (Military, Administration, Rivalries, Army, Tactics, Holkars-Scindias, Ambition)."
+          },
+          "question_id": "AnkitaJainRank32020GS1117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "The Marathas had the potential to develop into a new pan-India empire replacing the Mughals, but that potential was never fully realized because of the nature of the Maratha polity itself. Discuss.",
+          "answer": "3. visionary and able leaders such as **Shivaji's** mother, **Sahuji**, **Bajirao Balaji** & peshwas)\n\n4. victory in wars against **Nizams** of **Hyderabad**, **Mysore**, and **Rajputs**\n**Rajputas** in North:\n\n5. Administrative skills of **shivaji** were well known and appreciated by even the **Mughals** (**Aurangzeb**)\n\n### **Maratha polity**\n**MUGHALS**\n**RAJPUTAS**\n**Sindias**\n**Holkars**\n**Peshwas**\n**Hyderabad**\n**Mysore**\n**Maratha Empire** in late 18th century",
+          "fodder_material": {
+            "data_definitions": "Maratha confederacy structure.",
+            "case_studies": "Peshwa administration.",
+            "mnemonics": "S-H-I-V-A-J-I (Shivaji, Holkars, Imperial-ambition, Victory, Administration, J-rivalries, India-pan)."
+          },
+          "question_id": "AnkitaJainRank32020GS1117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "The Marathas had the potential to develop into a new pan-India empire replacing the Mughals, but that potential was never fully realized because of the nature of the Maratha polity itself. Discuss.",
+          "answer": "### **Issues / non-realization of potential**\n1. Division of Marathan empire into **Holkars**, **Scindias**, **Peshevas** etc.\n2. Rivalry between the Marathan powers\n**Example:** **Scindia** didn't support (nominal) **Peshwa** in 1857 revolt.\n3. Rivalry within marathan feudatory\n[ ] after death of **Baji Rao I**, struggle for power & peshwa seat became evident\n4. Combined opposition from all fronts\n**Example:** **Rajputs** in north, **Mysore** & **Hyderabad** in East and South east respectively\n5. failure in assessing strength of rival\n**Example:** Third battle of **Panipat**, Marathan empire was brutally butchered.\n\nHowever, Marathan potential saw some success under earlier rulers like **Shivaji** who unified the powers and strengthened & established the **Marathas**.\n\nafter third battle of **Panipat**, inherent weakness in **Mughal** as well as **Marathan** Empire became evident.",
+          "fodder_material": {
+            "data_definitions": "Third Battle of Panipat (1761).",
+            "case_studies": "Maratha Confederacy fragmentation.",
+            "mnemonics": "P-A-N-I-P-A-T (Panipat-failure, Ambition, Non-unity, Internal-rivalry, Power-struggle, Assessment-failure, Territorial-division)."
+          },
+          "question_id": "AnkitaJainRank32020GS1117",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "The failures of February revolution were the primary reasons behind October revolution in Russia. Examine. Also, discuss the consequences of October revolution for Russia and the world.",
+          "answer": "In october manifesto (1905), **Russia** elected its representatives in Parliament called **Duma** and promised pay hike, cancellation of redemption payments, freedom of press etc. February & October revolutions of 1917 has its root in these promises.\n\n### **Failure of February revolution**\nFebruary revolution occured because unfulfillment of october manifesto, 1905, failure of **Stolypin's** land reforms, Industrial unrest, government repression through secret police, mass deportation etc.\n\nPromises made to control revolution\nsuch as against participation in first world war (WWI), rivalry between **Duma** and **Czars**, food inflation, etc.",
+          "fodder_material": {
+            "data_definitions": "February vs. October Revolution.",
+            "case_studies": "October Manifesto, Stolypin reforms.",
+            "mnemonics": "R-U-S-S-I-A (Revolution, Unrest, Stolypin, Secret-police, Inflation, Autocracy)."
+          },
+          "question_id": "AnkitaJainRank32020GS1118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "The failures of February revolution were the primary reasons behind October revolution in Russia. Examine. Also, discuss the consequences of October revolution for Russia and the world.",
+          "answer": "### **Reasons for october revolution (1917)**\n↳ Related to february revolution\n↳ failure of provisional government under **Kerensky**.\n↳ non-withdrawal from WWI\n↳ non-fulfilment of promise of land distribution and immediate elections\n↳ **Bolsheviks** strengthened post february revolution - forceful land evictions\n↳ Other factors\n↳ Rise of soviets:\n**Petrograd** soviet that governed **petrograd** after february revolution of 1917 asked soldiers to obey only soviet\n↳ Rise of **lenin**:\n↳ Returned from exile with German help - **RED GUARDS OF LENIN**\n↳ demanded all power to be vested in soviets\n↳ offered attractive reforms\n→ land distribution\n→ withdrawal WWI\n→ food inflation decrease",
+          "fodder_material": {
+            "data_definitions": "Bolsheviks, Soviets, Red Guards.",
+            "case_studies": "Lenin's return, Petrograd Soviet.",
+            "mnemonics": "L-E-N-I-N (Land, Elections, Non-withdrawal, Inflation-decrease, New-power)."
+          },
+          "question_id": "AnkitaJainRank32020GS1118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "The failures of February revolution were the primary reasons behind October revolution in Russia. Examine. Also, discuss the consequences of October revolution for Russia and the world.",
+          "answer": "### **Consequences**\n\n### **Russia**\n↳ platform for civil war (1918-20)\n↳ strengthened **Lenin** & his **Red Guards**.\n↳ **Mensheviks** (whites) weakened as they lost support of peasants\n↳ War communism\n↳ save resources for fighting the war\n↳ nationalization of factories\n↳ requisition of food grains to fed army\n↳ military control of rations, strict discipline for workers.\n\n### **World**\n↳ Inspired revolutionaries. **Example:** Increase in revolutionary ideas in Indian freedom struggle\n↳ established first communist state **USSR**\n↳ Alternative to capitalism\n↳ policy of appeasement\n↳ beginning of cold war.\n\nRussian Revolution led to the spread of socialist ideas across the world especially in colonised nations",
+          "fodder_material": {
+            "data_definitions": "War Communism, Cold War origins.",
+            "case_studies": "Red vs. White Army.",
+            "mnemonics": "C-O-M-M-U-N-I-S-M (Communism, October-revolution, Mensheviks, Military-control, USSR, Nationalization, Inspired-world, Socialism, Marxism)."
+          },
+          "question_id": "AnkitaJainRank32020GS1118",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "The League of Nations was only as strong as the determination of its leading members to stand up to fascist regimes. Examine in context of failure of the League of Nations.",
+          "answer": "After the conclusion of first world war, **League of Nations** was established 1920 in **VIENNA CONGRESS**. The aim was to strike a balance of power and collective security.\n\n### **Leading members**\n- Britain and France were dominant members, Italy less dominant\n- US did not join, Japan quit.\n- USSR was admitted very late (1934)\n\n### **Failures**\n1) to stand up against fascist powers\n- Japan attacked **Manchuria** (China)\n- Italy attacked **Abyssinia** (Ethiopia)\n- could not check rise of fascist **Germany**, **Italy** & **Japan**\n- policy of appeasement followed by France & Britain supported.",
+          "fodder_material": {
+            "data_definitions": "League of Nations: Collective security failure.",
+            "case_studies": "Manchuria, Abyssinia.",
+            "mnemonics": "L-E-A-G-U-E (Leading-members, Ethiopia, Appeasement, Germany-rise, Unilateral-actions, Exclusion-of-US)."
+          },
+          "question_id": "AnkitaJainRank32020GS1119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "The League of Nations was only as strong as the determination of its leading members to stand up to fascist regimes. Examine in context of failure of the League of Nations.",
+          "answer": "2) Allegation of an allies organisation\n↳ formed to implement treaty of **versailles** against **Germany**\n↳ unjust treaties of dominant members Britain & France.\n↳ Turkey, Italy were not satisfied.\n3) failure of disarmament (wilson's point)\n↳ Britain & France had not wanted self-disarmament\n4) No military force of own\n↳ option for countries to contribute as per their own will\n→ nullified responsibility.\n5) Failed to prevent world war II because could not control rise of fascist **Germany** and **Italy**.\n\n### **Minor Successes**\n↳ Resolution of minor international disputes\n→ Greece - Bulgaria\n→ Britain - Turkey\n→ Finland - Sweden",
+          "fodder_material": {
+            "data_definitions": "Treaty of Versailles, Disarmament failure.",
+            "case_studies": "Greece-Bulgaria dispute.",
+            "mnemonics": "F-A-I-L-U-R-E (Fascism, Allies-bias, Ineffective, Lack-of-military, Unjust-treaties, Responsibility-null, Economic-failure)."
+          },
+          "question_id": "AnkitaJainRank32020GS1119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "The League of Nations was only as strong as the determination of its leading members to stand up to fascist regimes. Examine in context of failure of the League of Nations.",
+          "answer": "(2) Economic & Social work\n↳ **ILO** for welfare of labours\n↳ Refugee organisations helped jews\n↳ Health organisation, Mandates Commission\n\nDue to big failures and minor successes league of Nation is criticised for being a tool of control by superpowers. Policy of appeasement led to a decline in its prestige.\nAfter conclusion of world war II, league of Nations lost relevance and **United Nations Organisation** was established\nIt is similar to league of Nations in some aspects such as social & economic development work. However, it is more focussed on good governance (**MDGs**, **SDGs**), and has greater prestige. So far, **UN** is able to avoid a third world war while league of Nations failed at preventing world war II.",
+          "fodder_material": {
+            "data_definitions": "UN vs. League of Nations.",
+            "case_studies": "ILO, MDGs, SDGs.",
+            "mnemonics": "U-N-I-T-E-D (UN, New-governance, International-cooperation, Trust, Economic-focus, Development)."
+          },
+          "question_id": "AnkitaJainRank32020GS1119",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "While the roots of Naga insurgency lay in issues of identity and ethnicity, over the course of time it has evolved into a complex problem with political, social and economic ramifications. Discuss.",
+          "answer": "Naga insurgency has kept North Eastern India unstable since British times.\nThere are demands of autonomy and separate state **Nagalim**.\n\n### **Roots of insurgency**\n1. Influx of outsiders during British time. This resulted into tribal revolts.\n2. Outsiders create an anxiety about identity and ethnicity, hence, insurgency.\n3. Promises of autonomy and self-government are half heartedly fulfilled.\n4. Issue across borders due to which it is difficult to fulfill demand of **Nagalim**.",
+          "fodder_material": {
+            "data_definitions": "Naga Insurgency: Identity and Ethnicity.",
+            "case_studies": "Nagalim demand.",
+            "mnemonics": "N-A-G-A (Nagalim, Autonomy, Grievances, Anxiety-of-identity)."
+          },
+          "question_id": "AnkitaJainRank32020GS1120",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "While the roots of Naga insurgency lay in issues of identity and ethnicity, over the course of time it has evolved into a complex problem with political, social and economic ramifications. Discuss.",
+          "answer": "5. Moreover, they demand a separate country carved out of **Assam**, **Manipur**, **Arunachal** as well. this is difficult to fulfill peacefully.\n\n### **Evolution**\n1. Started in British times in 19th century\n2. Continued in 20th century. Britain gave independence to India. So two views emerged.\nNagaland is an Indian territory (Government of India)\nNagaland is separate country and it has also become independent with independence from British Rule (Naga insurgents)\n3. Promises made by Indian Government through **Naga Accord**, or meetings with leaders are not completely fulfilled.",
+          "fodder_material": {
+            "data_definitions": "Naga Accord, Sovereignty vs. Autonomy.",
+            "case_studies": "Naga Accord.",
+            "mnemonics": "E-V-O-L-V-E (Evolution, Views-divergent, Outsiders, Land-claims, Violence, Ethnic-identity)."
+          },
+          "question_id": "AnkitaJainRank32020GS1120",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2020\\Ankita_Jain_Rank_3_2020_GS1_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "While the roots of Naga insurgency lay in issues of identity and ethnicity, over the course of time it has evolved into a complex problem with political, social and economic ramifications. Discuss.",
+          "answer": "### **Ramification**\nPolitical -> Insurgency\n-> emergence of splinter groups\n**Example:** **phizo's**, **Nagalim** (**NSCN**) etc.\n-> Multiple claims to state\n-> Government of **Nagaland** (constitutional)\n-> Insurgents supported state\n\nSocial -> social unrest\n-> delay in justice, quick justice offered by insurgent groups.\n-> loss of culture, fuelling anxiety of loss of identity.\n\nEconomic -> poor development of the region\n-> non-realisation of economic potential due to geography\n**Example:** hydropower generations.\n-> Issue of drug addiction due to porous borders -> less production\n\nTo resolve the Naga issue, we need holistic approach which includes development, eradication of insurgency, acknowledgement of tribal rights, and following **Nehru's Tribal Panchsheel** to give them maximum autonomy of self-governance.",
+          "fodder_material": {
+            "data_definitions": "Nehru's Tribal Panchsheel.",
+            "case_studies": "NSCN, Phizo's movement.",
+            "mnemonics": "P-A-N-C-H (Panchsheel, Autonomy, Nagaland, Culture, Holistic-development)."
+          },
+          "question_id": "AnkitaJainRank32020GS1120",
+          "similar_questions": []
+        }
+      ]
+    }
+  ]
+}

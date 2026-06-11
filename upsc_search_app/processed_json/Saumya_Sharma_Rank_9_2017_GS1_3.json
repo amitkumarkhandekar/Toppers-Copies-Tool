@@ -1,0 +1,1328 @@
+{
+  "candidate_name": "Saumya Sharma",
+  "candidate_rank": "9",
+  "candidate_year": "2017",
+  "extracted_date": "2026-06-11 10:04:19",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "1. The evolution of temple-building in India can be attributed to factors such as changing form of worship, improvement in the skills of the craftsmen and the increase in funding provided by kings and rich merchants. Examine.",
+          "answer": "India has a rich and varied history of **temple building**. Broadly, temple building depended upon:\n• The funding available\n• The needs of the society\n• The skill of the labourer.\n\n### **Changing forms of worship**\n• From the early Vedic ages, temples are usually not found as the society was pastoral and on the move. With the advent of the **Buddhism** we find numerous examples of cave, rock cut cave chaityas and viharas. **Example:** Lomus Rishi Cave, Karle Chaitya.\n• Over time, as the form of worship changed from worship of the elements to Brahmanical worship of a pantheon of gods, numerous temples came up.",
+          "fodder_material": {
+            "data_definitions": "Temple architecture evolution: Vedic (pastoral) -> Buddhist (rock-cut) -> Brahmanical (structural).",
+            "case_studies": "Lomus Rishi Cave, Karle Chaitya.",
+            "mnemonics": "F-S-S (Funding, Society, Skill)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS131",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "1. The evolution of temple-building in India can be attributed to factors such as changing form of worship, improvement in the skills of the craftsmen and the increase in funding provided by kings and rich merchants. Examine.",
+          "answer": "• With the increase in number of deities being worshipped, the **panchyatana** form of temples came up.\n• In line with the prevalent social norms, temples with erotic carvings came up. **Example:** Rajarani temple, Khajuraho temple.\n\nSo, As the form of worship changed from that of the elements to Yakshas to Buddhism to Brahmanism, temples accommodated the faith of the followers.\n\n### **Improvement in the skills**\n• The ancient craftsmen initially took to chiselling away at rock to produce imposing rock cut temples, **Example:** Kailasa temple @ Ellora.\n• There was also a proliferation of wood based temples, none of which have survived.\n• With time, the craftsman learned the art of making structural",
+          "fodder_material": {
+            "data_definitions": "Panchayatana: A temple complex with a main shrine and four subsidiary shrines.",
+            "case_studies": "Rajarani temple, Khajuraho temple, Kailasa temple at Ellora.",
+            "mnemonics": "P-E-S (Panchayatana, Erotic, Structural)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS131",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "1. The evolution of temple-building in India can be attributed to factors such as changing form of worship, improvement in the skills of the craftsmen and the increase in funding provided by kings and rich merchants. Examine.",
+          "answer": "temples, which led to imposing structural temples of **Dravida style**.\n• It also led to proliferation of Vihara and Nagara, Vesara, & Dravida style.\n\n### **Increase in funding provided:**\n• As kings sought to legitimise their position, they took to supporting temple building.\n• As funding increased, more elaborate form of temples could now be made. This was most sharply observed in the temples of **Gupta period**, and South India.\n• Even Merchants funded temple building. **Example:** Dilwara temple @ Mount Abu.\n\nTherefore, all three factors contributed to the shifting trends in temple building in India.",
+          "fodder_material": {
+            "data_definitions": "Temple Styles: Nagara (North), Dravida (South), Vesara (Hybrid).",
+            "case_studies": "Dilwara temple at Mount Abu.",
+            "mnemonics": "N-D-V (Nagara, Dravida, Vesara)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS131",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "2. Metal casting in India appears to be one of the oldest sculptural traditions. Discuss the significance of cire-perduor or \"lost wax\" technique in the sculptural tradition of India with examples from different regions.",
+          "answer": "India's rich heritage gives importance to **metal sculptures**.\n\n• The **lost wax technique** is one of the oldest techniques, dating from as far as the **Indus Valley civilisation**.\n\n• In this technique, a clay coating is made over a wax figurine. Once the clay is baked, a hole is made to drain out the wax, which is then filled with metal.\n\n• The mother goddess from Harappa is made using the lost wax technique.\n\n• Even after the end of the Indus Valley Civilisation, the lost wax technique did",
+          "fodder_material": {
+            "data_definitions": "Cire-perdue (Lost Wax): A process where a wax model is covered with clay, melted out, and replaced by molten metal.",
+            "case_studies": "Mother Goddess (Harappa).",
+            "mnemonics": "C-M-D (Clay, Melt, Drain)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS132",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "2. Metal casting in India appears to be one of the oldest sculptural traditions. Discuss the significance of cire-perduor or \"lost wax\" technique in the sculptural tradition of India with examples from different regions.",
+          "answer": "not disappear.\n• The southern sculptures of the **Chola period** used this technique very frequently.\n\n#### *Regional Examples*\n↳ The famous Tanjore sculpture of **Shiva in Tandava** is perhaps one of the most famous of all.\n\n• In north India, this technique was used to make metal sculptures of various Brahmanical gods.\n\n• In addition to making religious craft, this technique was also used to make different metal objects.",
+          "fodder_material": {
+            "data_definitions": "Chola Bronzes: Known for their exquisite craftsmanship and use of the lost wax technique.",
+            "case_studies": "Shiva Nataraja (Tanjore).",
+            "mnemonics": "C-S-T (Chola, Shiva, Tanjore)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS132",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "2. Metal casting in India appears to be one of the oldest sculptural traditions. Discuss the significance of cire-perduor or \"lost wax\" technique in the sculptural tradition of India with examples from different regions.",
+          "answer": "of daily use, such as Bells, Toys, utensils.\n\n• Even in the 21st century, the lost wax technique survives with many marginalised communities eking out their living by practising this art.\n\nTherefore, metal casting is a very significant art form in the history of India.",
+          "fodder_material": {
+            "data_definitions": "Significance: Preserves traditional craftsmanship and cultural continuity.",
+            "case_studies": "Dhokra art (tribal metal casting).",
+            "mnemonics": "T-T-U (Tradition, Toys, Utensils)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS132",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "3. India's middle ages brought about a very rich tradition of devotional literature of remarkable merit which dispels the assumption of a dark period of India's history. Elucidate.",
+          "answer": "- The middle ages world over were associated with dark times i.e. a time of immense superstition, dogmas and perverse notions surrounding every aspect of life.\n- While in India the picture was more or less true with the degradation of Hinduism into a rigid faith with untouchability being rife, it still led to a rich tradition of devotional literature being produced that is read to this date.\n\n### **Bhakti movement**\n- The advent of the **Bhakti movement** to counter Hinduism's rigidity produced one of the most remarkable",
+          "fodder_material": {
+            "data_definitions": "Bhakti Movement: A socio-religious movement emphasizing personal devotion to God, challenging caste rigidity.",
+            "case_studies": "Alvars and Nayanars.",
+            "mnemonics": "B-R-I (Bhakti, Rigidity, Inclusive)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS133",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "3. India's middle ages brought about a very rich tradition of devotional literature of remarkable merit which dispels the assumption of a dark period of India's history. Elucidate.",
+          "answer": "literature, such as\n↳ The **Nalayira Divyaprabandham**, the compilation of Alvar Saints\n↳ The Nayanar's **Tevaram**, compilation of song for Lord Shiva\n↳ Krishnadeva Raya's **Amuktamalyadam** celebrating the wedding of Lord Vishnu with Andal.\n\n• The Bhakti movement was also expressed by -\n↳ **Mirabai**, who wrote song in intense devotion of Lord Krishna\n↳ **Kabir**, whose Kabir Panth is still read.\n\n• It also saw proliferation of new faiths, such as",
+          "fodder_material": {
+            "data_definitions": "Literary contributions: Nalayira Divyaprabandham (Alvars), Tevaram (Nayanars), Amuktamalyadam (Krishnadeva Raya).",
+            "case_studies": "Mirabai, Kabir.",
+            "mnemonics": "N-T-A (Nalayira, Tevaram, Amuktamalyadam)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS133",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "3. India's middle ages brought about a very rich tradition of devotional literature of remarkable merit which dispels the assumption of a dark period of India's history. Elucidate.",
+          "answer": "Sikhism. The compilation of **Guru Granth Sahib** which combined and reflected the syncretic ethos of that time was a high point.\n\n• Additionally, the mughal emperors were big patrons of literature and art. Many secular works such as autobiographies were written.\n• This also gave an impetus to **Sufism**.\n\nThis rich tradition from India's middle ages was inclusive, saw equality of all humans, and is revered to this date. This, therefore, dispels the myth of middle ages being a dark period.",
+          "fodder_material": {
+            "data_definitions": "Syncretism: The blending of different religious and cultural traditions.",
+            "case_studies": "Guru Granth Sahib, Sufi literature.",
+            "mnemonics": "S-I-E (Sikhism, Inclusive, Equality)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS133",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "4. The outbreak of World War II in 1939 divided the nationalists over the next course of action in the freedom struggle. Elaborate. In this context, also examine the factors that led to INC launching the Quit India Movement.",
+          "answer": ". When the World War II broke out, the Indian nationalists were getting used to the Carrot and Stick Policy of the British.\n→ The 1935 Act was a disappointment\n→ The Round Table Conferences did not yield result\nThe call for **Poorna Swaraj** at the Lahore Session was disregarded by the British.\n\n. In this content, WWII's outbreak created divisions in the Congress party.\n↳ The first group wanted to support the British out of duty of being British subjects\n→ The second group was",
+          "fodder_material": {
+            "data_definitions": "WWII impact: Created a dilemma for Indian nationalists between supporting the war effort and demanding independence.",
+            "case_studies": "Lahore Session (1929), 1935 Act.",
+            "mnemonics": "D-D-D (Disappointment, Disregarded, Divisions)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS134",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "4. The outbreak of World War II in 1939 divided the nationalists over the next course of action in the freedom struggle. Elaborate. In this context, also examine the factors that led to INC launching the Quit India Movement.",
+          "answer": "against joining the war, but wanted to still help the British as the war was against fascism. **Example:** Nehru\nThe third group was totally against joining the war. It wanted to continue the fight for independence and wanted to attack the British at its weakest. **Example:** Bose.\n\nHowever, it was decided to support British in the WWII for the following reasons: -\n(1) Nationalists did not want to be seen as supporting Fascism\n(2) The threat of being attacked by Japan loomed large",
+          "fodder_material": {
+            "data_definitions": "Nationalist factions: Pro-war (Nehru), Anti-war (Bose).",
+            "case_studies": "Nehru's stance, Bose's stance.",
+            "mnemonics": "F-J-S (Fascism, Japan, Self-government)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS134",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "4. The outbreak of World War II in 1939 divided the nationalists over the next course of action in the freedom struggle. Elaborate. In this context, also examine the factors that led to INC launching the Quit India Movement.",
+          "answer": "(3) The British cabinet assured Indians of self government post the war.\nYet, this was in vain as the British did not wish to leave India.\n→ This led to Gandhi's call for the **Quit India movement**, which gave an ultimatum to the British to leave India.\n→ However, the British government caught wind of this, the movement was brutally suppressed even before starting. All leaders were sent to the prison & released only years later.",
+          "fodder_material": {
+            "data_definitions": "Quit India Movement (1942): A mass movement demanding an end to British rule.",
+            "case_studies": "Gandhi's ultimatum, mass imprisonment.",
+            "mnemonics": "U-S-P (Ultimatum, Suppression, Prison)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS134",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "5. How did the Indian industrialists contribute to the freedom struggle? Did the emergence of the materialistic trend during the later period of the struggle deter them from supporting the freedom struggle? Analyze.",
+          "answer": "• The Indian industrialists were a major force in the independence struggle. The first few leaders of the Indian National Congress were landed zamindars or industrialists.\n\n• Their major concern was:\n① The discrimination of Indian goods vis-a-vis British goods\n② loss of competitive advantage for Indian goods\n\n• The **drain theory** propounded by **Dadabhai Naoroji** & supported by **RC Dutt**, gave credence to the economic nature of the British Rule in India,\nPost which many petitions",
+          "fodder_material": {
+            "data_definitions": "Drain Theory: The systematic transfer of wealth from India to Britain.",
+            "case_studies": "Dadabhai Naoroji, RC Dutt.",
+            "mnemonics": "D-D-P (Drain, Discrimination, Petitions)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS135",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "5. How did the Indian industrialists contribute to the freedom struggle? Did the emergence of the materialistic trend during the later period of the struggle deter them from supporting the freedom struggle? Analyze.",
+          "answer": "were made to the British Government.\n. Yet,\n↳ Post WW I, the British industries suffered and the Indian industries got a boost.\n. The industrialists became more vocal proponents of freedom\n. In addition,\n↳ The **Bombay Plan** was released by the Industrialists\n↳ **FICCI** was started\n↳ Funding was provided to political parties\n↳ Economic Advice was provided.",
+          "fodder_material": {
+            "data_definitions": "Bombay Plan: A set of proposals for the development of the post-independence Indian economy.",
+            "case_studies": "FICCI, Bombay Plan.",
+            "mnemonics": "B-F-F (Bombay Plan, FICCI, Funding)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS135",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "5. How did the Indian industrialists contribute to the freedom struggle? Did the emergence of the materialistic trend during the later period of the struggle deter them from supporting the freedom struggle? Analyze.",
+          "answer": ". While the passing of the labour laws in 1920s was seen by the industrialists to be an effort by British Government to cut down competitiveness of Indian industry, by reducing working hours and reducing productivity of Indian labour, it cannot be said that the rise of socialism deterred industrialists\n↳ They continued to be a big supporter of independence\n↳ They reconciled the goals of socialism and their business by releasing the Bombay Plan and asking for government protectionism\n\nThis is proved by the fact that post independence, the industrialists contributed whole heartedly to nation building.",
+          "fodder_material": {
+            "data_definitions": "Industrialist support: Reconciled business interests with national independence goals.",
+            "case_studies": "Post-independence nation building.",
+            "mnemonics": "S-P-N (Socialism, Protectionism, Nation-building)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS135",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "6. The social-religious reform movements of the 19th and 20th century in British India not only tried to purge the Indian society of various social evils but also prepared the ground for the Indian freedom struggle. Analyze.",
+          "answer": "The socio-religious reform movements had a major role to play in India's freedom struggle.\n\n(A) Feeing the society of social evils\n. Hinduism had degenerated itself. The reformers used the Vedas and philosophy of **Vedanta** to reveal the illogicality of prevailing customs\n\n. **Ram Mohan Roy's** struggles ensured the outlawing of **sati**.\n. **Ishwar Chandra Vidyasagar** supported widow remarriage.\n. **BM Malabari's** efforts led to Age of Consent Act to curb child marriage.",
+          "fodder_material": {
+            "data_definitions": "Socio-religious reform: Movements aimed at modernizing Indian society by eradicating regressive practices.",
+            "case_studies": "Ram Mohan Roy (Sati), Vidyasagar (Widow Remarriage).",
+            "mnemonics": "R-V-M (Ram Mohan, Vidyasagar, Malabari)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS136",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "6. The social-religious reform movements of the 19th and 20th century in British India not only tried to purge the Indian society of various social evils but also prepared the ground for the Indian freedom struggle. Analyze.",
+          "answer": "• **Gopal Gokhale**, **Jyotiba & Savitri Phule** contributed to outlaying women's education\n\n• The work of **Dayanand Saraswati** and **Arya Samaj** worked towards achieving an egalitarian society.\n\n• Haithna Sabha Justice Party all worked towards ending social inequalities.\n\n(B) Preparing the ground for freedom struggle\n\n• The aforementioned activities in addition to making the society free from evils, also awakened feeling of nationalism.\n\n• In the wake of natios British",
+          "fodder_material": {
+            "data_definitions": "Egalitarianism: Promoting equality in society.",
+            "case_studies": "Arya Samaj, Justice Party.",
+            "mnemonics": "G-J-D (Gokhale, Jyotiba, Dayanand)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS136",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "6. The social-religious reform movements of the 19th and 20th century in British India not only tried to purge the Indian society of various social evils but also prepared the ground for the Indian freedom struggle. Analyze.",
+          "answer": "rule, the reformers used newspapers to publish a wide variety of articles which generated feelings of social and geographical unity in the populace that was hitherto missing.\n- This was invaluable as it made the work of later nationalists easier.\nA class of enlightened Indians believing in rationality and liberty helped the freedom movement achieve independence.",
+          "fodder_material": {
+            "data_definitions": "Nationalism: The sense of unity and identity among the people of a nation.",
+            "case_studies": "Role of newspapers in awakening nationalism.",
+            "mnemonics": "U-R-L (Unity, Rationality, Liberty)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS136",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "7. The dawn of 19th century was marked by large scale expansion of the British empire into India, especially during the governorship of Wellesley. Elaborate.",
+          "answer": "In the 19th century, the following changes took place in Britain\n→ Technological revolution\n→ Industrial revolution\n→ An increasing population with increased need for foodgrain and consumer goods.\n\n• In India, British found the ideal set of conditions to feed its economy. Instead of industrial revolution, commercial revolution took place in India through\n→ Duties on Indian exports\n→ India became a raw material supplier\n→ Agriculture food crops replaced by cash crops",
+          "fodder_material": {
+            "data_definitions": "Commercial Revolution: Transformation of India into a raw material supplier for British industries.",
+            "case_studies": "Shift to cash crops.",
+            "mnemonics": "T-I-C (Technological, Industrial, Commercial)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS137",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "7. The dawn of 19th century was marked by large scale expansion of the British empire into India, especially during the governorship of Wellesley. Elaborate.",
+          "answer": "• To bolster its aims, the British to expand trading co. sought political powers, made available to it by the Battle of Buxar wherein it got **Diwani rights**.\n• The British had certain territories under direct control. Yet, this did not satisfy the British.\n\n• Under **Wellesley**, the British adopted the policy of **Subsidiary alliance** wherein\n↳ Princely states had to station British troops and British resident\n↳ The British could annex anytime on the ground of mismanagement, as was done in Awadh.",
+          "fodder_material": {
+            "data_definitions": "Subsidiary Alliance: A policy where Indian states accepted British protection in exchange for stationing British troops.",
+            "case_studies": "Awadh annexation.",
+            "mnemonics": "S-A-M (Subsidiary, Annexation, Mismanagement)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS137",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "7. The dawn of 19th century was marked by large scale expansion of the British empire into India, especially during the governorship of Wellesley. Elaborate.",
+          "answer": "• Subsidiary alliance led to loss of external sovereignty and erosion of internal sovereignty for the states.\n• British also resorted to the **Doctrine of lapse** under **Dalhousie** wherein a state could be annexed if the ruler died without a heir. **Example:** Satara\n• These two policies, along with the policy of ring fence led to a large area coming under direct or indirect British control.\n• This large scale expansion, in turn, helped the British fulfil its aims in India.",
+          "fodder_material": {
+            "data_definitions": "Doctrine of Lapse: Policy where states without a natural heir were annexed by the British.",
+            "case_studies": "Satara.",
+            "mnemonics": "D-L-R (Doctrine, Lapse, Ring-fence)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS137",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "8. United States entered the Vietnam war incrementally, in a series of steps between 1950 and 1965. Elucidate. Also analyse the reasons for America's failure in the war.",
+          "answer": "- The entry of US into Vietnam leading to the war was a culmination of incremental steps based around cold war.\n- **Ho Chi Minh's** Vietminh succeeded in declaring independence from France in 1945.\n- Ho chi Minh had active support of the USSR in guerilla warfare.\n- The US under **Eisenhower** believed and feared in the theory of **Domino Effect**. It was felt that after North Korea; China, Vietnam too would become a part of USSR sphere of communism.\n- To prevent this, US entered Vietnam and declared war against Vietminh,",
+          "fodder_material": {
+            "data_definitions": "Domino Effect: The theory that if one country fell to communism, its neighbors would follow.",
+            "case_studies": "Ho Chi Minh, Eisenhower.",
+            "mnemonics": "D-C-V (Domino, Cold War, Vietnam)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS138",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "8. United States entered the Vietnam war incrementally, in a series of steps between 1950 and 1965. Elucidate. Also analyse the reasons for America's failure in the war.",
+          "answer": "which US thought was based in North Vietnam.\nThe broad steps were: -\n① Safe villages → moving some citizens into safe spaces\n② Indiscriminate bombing of North Vietnam, use of chemical agents such as **Napalm Jelly**.\n③ Continued bombing of the chi Minh trail and gradual reduction of troops.\n\nHowever, the intervention of US to safeguard capitalism in Vietnam failed. Reasons being:\n① Public support for Ho Chi Minh in Vietnam in face of brutal US repression strengthened Vietnamese Communism.",
+          "fodder_material": {
+            "data_definitions": "Napalm: A highly flammable, sticky substance used in warfare.",
+            "case_studies": "Ho Chi Minh Trail.",
+            "mnemonics": "S-B-C (Safe villages, Bombing, Chemical agents)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS138",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "8. United States entered the Vietnam war incrementally, in a series of steps between 1950 and 1965. Elucidate. Also analyse the reasons for America's failure in the war.",
+          "answer": "(2) Guerrilla Warfare & Ho Chi Minh trail which US could not completely destroy\n\n(3) Continued support of USSR & China for Ho Chi Minh\n\n(4) Build up of public opinion against the War in US\n↳ People thought the war was unnecessary and a waste of money.\n↳ The iconic image of the young girl running from Napalm Jelly, haunted the minds of many.\n\nAll this led to the calling off of the war.",
+          "fodder_material": {
+            "data_definitions": "Guerrilla Warfare: Irregular warfare where small groups use hit-and-run tactics.",
+            "case_studies": "Public opinion against the war.",
+            "mnemonics": "G-S-P (Guerrilla, Support, Public opinion)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS138",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "9. Even though there is much that is wrong with the European Union (EU), its achievements can not be discounted either. Discuss.",
+          "answer": "The European Union was the result of the **Maastricht treaty** in 1993. It is a political and economic union of 28 member countries.\n\n### **Criticisms :**\n\n① That the EU has often failed to avert crisis.\n**Example:** Greece bailout was an effect of lenient EU policies\n\n② That in a world of protectionism, EU has no place.\n\n③ That it should remain a mere economic union and not a political union as:\n- Each country should decide its own policies with",
+          "fodder_material": {
+            "data_definitions": "European Union: A political and economic union of European countries.",
+            "case_studies": "Greece bailout, Maastricht treaty.",
+            "mnemonics": "M-E-P (Maastricht, Economic, Political)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS139",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "9. Even though there is much that is wrong with the European Union (EU), its achievements can not be discounted either. Discuss.",
+          "answer": "respect to issues like migrants, social security.\n• The common standards set by the European Convention of Human Rights are rarely followed and are applied unevenly by members.\n(4) That **Brexit** spells the end of EU, and shows a lack of confidence in its policies-\nYet, not all is dry & sundry with EU. It has had many achievements too :-\n(1) **Schengen visa** for some EU countries has ensured more tourism revenue\n(2) Better utilisation of inland waterways & increased trade.\n**Example:** Rotterdam was the busiest port in the world a few years ago-",
+          "fodder_material": {
+            "data_definitions": "Schengen Area: An area comprising 26 European countries that have abolished passport and any other type of border control at their mutual borders.",
+            "case_studies": "Brexit, Rotterdam port.",
+            "mnemonics": "S-B-R (Schengen, Brexit, Rotterdam)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS139",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "9. Even though there is much that is wrong with the European Union (EU), its achievements can not be discounted either. Discuss.",
+          "answer": "3) Role of EU in global politics.\n↳ EU is known for progressive policies in fields of human rights and sustainable development.\n↳ It is a world leader in many areas, **Example:** Paris Climate Deal.\n\n4) The small states of Europe benefit in many ways socially, politically & economically from EU and it adds to their stability.\n\n3) Even within the EU, individual states are provided enough leeway to take own decisions & maintain political sovereignty.\n\nTherefore, the one off Brexit cannot be taken to discount achievements of EU, which has worked hard to promote European stability.",
+          "fodder_material": {
+            "data_definitions": "Global Role: EU's influence in international agreements and human rights.",
+            "case_studies": "Paris Climate Deal.",
+            "mnemonics": "P-S-S (Paris, Stability, Sovereignty)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS139",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "10. Despite being a failure, 1848 revolutions remain a watershed event in European History. Elaborate.",
+          "answer": "- The Revolutions of 1848 in Europe were a series of revolts against the ruling nobility in many parts of Europe.-\n\n- Held in the backdrop of the French Revolution, the revolutions signified a revolt of the common man from the clutches of the nobility.\n\n- The common man was oppressed, had to pay the most taxes. The desire was to have democracy and equality.\n\n- The revolutions affected Germany, Italy, Austria-Hungary. France too was affected",
+          "fodder_material": {
+            "data_definitions": "1848 Revolutions: A series of political upheavals throughout Europe, often called the 'Springtime of Nations'.",
+            "case_studies": "French Revolution influence.",
+            "mnemonics": "D-E-N (Democracy, Equality, Nobility)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1310",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "10. Despite being a failure, 1848 revolutions remain a watershed event in European History. Elaborate.",
+          "answer": "as it was dealing with post French revolution instability.\n\n- Yet, the aspirations of the revolting citizens were crushed and repressed with brute force.\n\n- Despite this, the revolutions remain a watched event in the history of Europe\n① while they brought little political change, with monarchy remaining predominant and only a few rights being given, the revolutions brought many socio-economic changes.\n\n② The hitherto oppressed class now saw itself as being",
+          "fodder_material": {
+            "data_definitions": "Socio-economic changes: The shift in power dynamics and awareness among the masses.",
+            "case_studies": "Repression of revolts.",
+            "mnemonics": "S-P-R (Socio-economic, Political, Repression)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1310",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "10. Despite being a failure, 1848 revolutions remain a watershed event in European History. Elaborate.",
+          "answer": "important.\n(3) The ruling nobility realised their precarious position that depended upon the support of the people.\nIt took steps to lessen the burden on peasants, and tried to work for their welfare.\n(4) They set the stage for future democratic governments in Europe.\nTherefore, although a failure the was were successful in that they led to a socio-political awakening of the masses.",
+          "fodder_material": {
+            "data_definitions": "Awakening: The increased political consciousness of the common people.",
+            "case_studies": "Peasant welfare reforms.",
+            "mnemonics": "A-W-A (Awakening, Welfare, Awareness)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1310",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "11. The events that led to the American Revolution had causes rooted in the social, economic, political and ideological context of that time. Elaborate. Also, bring out the influence that the American Revolution had on the French Revolution.",
+          "answer": "- After the age of discovery, many Europeans migrated to USA and set up their colonies there. Yet, increasing influence of Britain in various spheres led to the revolution.\n\n(A) Economic causes :-\n- The British Govt. was very interfering, and imposed a number of taxes on American colonies.\n- The immediate trigger of the revolution was the **Boston Tea Party** wherein crates of tea with high taxation were thrown into the Atlantic Ocean.\n- The 7 Yrs War",
+          "fodder_material": {
+            "data_definitions": "American Revolution: The conflict between the 13 American colonies and the British Empire.",
+            "case_studies": "Boston Tea Party, 7 Years War.",
+            "mnemonics": "E-P-S (Economic, Political, Social)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1311",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "11. The events that led to the American Revolution had causes rooted in the social, economic, political and ideological context of that time. Elaborate. Also, bring out the influence that the American Revolution had on the French Revolution.",
+          "answer": "(B) Political Causes -\n• The Boston Tea Party incident was followed by severe repression.\n• The Americans were not represented in the British Parliament.\nThe slogan was - **no taxation without representation**.\n• The British Govt prohibited the expansion of American settlements to safeguard Native American territories. This was despised.\n\n(C) Social Context -\n• Most of the settlers of American had left Europe to escape its rigid Catholic religion & other repressive policies.\n• They rejected the control of the perpetrators they escaped from.",
+          "fodder_material": {
+            "data_definitions": "No taxation without representation: The core political grievance of the American colonists.",
+            "case_studies": "British Parliament representation.",
+            "mnemonics": "N-T-R (No Taxation, Representation)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1311",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "11. The events that led to the American Revolution had causes rooted in the social, economic, political and ideological context of that time. Elaborate. Also, bring out the influence that the American Revolution had on the French Revolution.",
+          "answer": "(D) Ideological Content\n- Inspired by writings of **Montesquieu**, **Rosseau**\n- Ideas of liberty, equality, fraternity.\nThe American Revolution culminated with the American Constitution and the establishment of the first republic\n\nEffect of American Revolution on the French Revolution :-\nAfter seeing the courage of Americans & establishment of the first republic, French citizens were motivated to give effect to writings of French Philosophers and set a democratic republic for themselves.",
+          "fodder_material": {
+            "data_definitions": "Ideological influence: Enlightenment ideas of liberty, equality, and fraternity.",
+            "case_studies": "Montesquieu, Rousseau.",
+            "mnemonics": "L-E-F (Liberty, Equality, Fraternity)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1311",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "12. In the context of Punjab crisis it can be argued that language, religion and regionalism combined into a potentially explosive situation which political elites struggled to contain. Examine.",
+          "answer": "• In the aftermath of independence the government went back on its pre-independence promise of linguistic states.\n\n• The government did not want the bloodshed of Partition to repeat itself. Yet, linguistic states had to be formed.\n\n• In the case of Punjab, the problem was complex.\n↳ Punjabi language coexisted with Sikh religion, and Regionalism was strong.\n\n• The movement for **Khalistan** gained ground. Khalistan was to be an independent nation comprising of Punjabi.",
+          "fodder_material": {
+            "data_definitions": "Punjab Crisis: A period of political and social unrest in Punjab, driven by demands for autonomy and religious identity.",
+            "case_studies": "Khalistan movement.",
+            "mnemonics": "L-R-R (Language, Religion, Regionalism)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1312",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "12. In the context of Punjab crisis it can be argued that language, religion and regionalism combined into a potentially explosive situation which political elites struggled to contain. Examine.",
+          "answer": "Subas, to be governed as per Akal Panth.\n• To control the situation, the government carved out Punjab and separated Hindi speaking Haryana and Himachal Pradesh from it.\n• Yet, this did not control the desire to have Khalistan as it was based on religion and not language.\n• The problem of Khalistan was more complex due to\n→ Sikhs felt some Hindus were better off and took a large share of opportunities\n→ The Sikh diaspora in US, Canada, Uk, Australia was active in the demand and provided funding for Khalistanis.",
+          "fodder_material": {
+            "data_definitions": "Sikh Diaspora: The global community of Sikhs who played a role in the movement.",
+            "case_studies": "Formation of Haryana and Himachal Pradesh.",
+            "mnemonics": "D-H-K (Diaspora, Haryana, Khalistan)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1312",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "12. In the context of Punjab crisis it can be argued that language, religion and regionalism combined into a potentially explosive situation which political elites struggled to contain. Examine.",
+          "answer": "• The political class failed to judge the enormity of the situation.\n• **Operation Blue Star** led to desecration of Sikh Holy Place, the Golden temple which led to a period of noting and President's rule being imposed in the state.\n• This unfortunately culminated with the assassination of our ex-PM.\n• Even now, it cannot be said that the government has fully controlled the situation.\n↳ The drug menace, unemployment, poor education facilities in Punjab are keeping the movement alive.",
+          "fodder_material": {
+            "data_definitions": "Operation Blue Star: A military operation to remove militants from the Golden Temple.",
+            "case_studies": "Golden Temple, Assassination of PM.",
+            "mnemonics": "O-B-S (Operation Blue Star)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1312",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "13. What were the factors that led to the declaration of Emergency in 1975? Why is it considered as the dark period of Indian democracy? In this context, discuss the response to the imposition of emergency among the masses, media and political class.",
+          "answer": "• In the 1970s, **Raj Narain** filed a case in Allahabad High Court against **Indira Gandhi's** election.\n• The Court, in its judgment, declared the election of Indira Gandhi as invalid, and disqualified her.\n• This was responded to by the imposition of National Emergency on account of 'internal disturbance' under Art 352. An emergency was already in place on account of 'external aggression' courtesy Indo-Pak war.",
+          "fodder_material": {
+            "data_definitions": "Emergency (1975): A period of suspension of democratic rights and civil liberties.",
+            "case_studies": "Raj Narain case, Indira Gandhi.",
+            "mnemonics": "R-I-A (Raj Narain, Indira, Art 352)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1313",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "13. What were the factors that led to the declaration of Emergency in 1975? Why is it considered as the dark period of Indian democracy? In this context, discuss the response to the imposition of emergency among the masses, media and political class.",
+          "answer": "• Factors why emergency is called a 'dark period'\n↳ A mini constitution was enacted (**42nd Amendment**) which virtually changed the entire constitutional scheme.\n↳ Took away power of judicial review\n• Made DPSP trump Fundamental Rights.\n→ Immense political repression\n→ Habeas Corpus not in place, so many people went missing\n→ Forced sterilizations\n→ Clamping down and severe repression of media\nResponses to emergency\n• Masses\n- The masses proved the mettle of democracy by voting out",
+          "fodder_material": {
+            "data_definitions": "42nd Amendment: Known as the 'Mini Constitution', it significantly altered the Indian Constitution.",
+            "case_studies": "Habeas Corpus, Forced sterilizations.",
+            "mnemonics": "J-D-R (Judicial review, DPSP, Repression)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1313",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "13. What were the factors that led to the declaration of Emergency in 1975? Why is it considered as the dark period of Indian democracy? In this context, discuss the response to the imposition of emergency among the masses, media and political class.",
+          "answer": "the government and bringing in a new government.\n- They took to protests.\n\n• Media\n- It refused to be cowered down.\n- It focused, highlighted & revealed the excesses being committed even after the emergency was over.\n- To this date, the media ensures public memory does not fade.\n\n• Political Class\n- The **Janata Party** government that was elected in 1977 passed the **44th Constitutional Amendment Act** which restored the constitution to its original position.\n\nTherefore, even though emergency was a dark period, democracy won.",
+          "fodder_material": {
+            "data_definitions": "44th Amendment: Restored many of the provisions of the Constitution that were altered by the 42nd Amendment.",
+            "case_studies": "Janata Party government.",
+            "mnemonics": "J-M-P (Janata, Media, Protests)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1313",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "14. The role of women since independence has not been confined to issues of women alone, rather they have played an important role in the issues related to peasants, tribals, farmers, trade unions and environment. Discuss.",
+          "answer": "In pre independence India, while some women like **Sarojini Naidu** & **Annie Besant** were involved with issues of national importance, most women's role was confined to issues that affected women.\n\nPost independence, women have played a lead role in almost every sphere of democratic politics and civil society involved-\n\nPeasants & Farmers\nThe **Mazdoor Kisan Shakti Sangathan** of **Aruna Roy**, an ex-IAS officer is foremost in safeguarding peasant rights & working for RTI.\nRole of Women in Self Help",
+          "fodder_material": {
+            "data_definitions": "Women's role: Transition from women-centric issues to broader socio-political and economic issues.",
+            "case_studies": "Aruna Roy (MKSS).",
+            "mnemonics": "P-T-F (Peasants, Tribals, Farmers)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1314",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "14. The role of women since independence has not been confined to issues of women alone, rather they have played an important role in the issues related to peasants, tribals, farmers, trade unions and environment. Discuss.",
+          "answer": "Group formation cannot be highlighted enough. **Ela Singh** played a leading role.\n\n-> Tribals\n• The recent formation of **Jaglag** (Jagdalpur Legal Aid Group) by a group of women lawyers is working painstakingly to safeguard tribal rights in naxal infested Chhattisgarh.\n• From Sharmila's role in protecting Manipur's tribals from AFSPA.\n\n-> Environment\n• **Medha Patkar's** relentless efforts to save the villagers, farmers and community at large from adverse impacts of large dams.\n• Women spearheading",
+          "fodder_material": {
+            "data_definitions": "Civil Society: Organizations and movements that work for social change.",
+            "case_studies": "Jaglag, Medha Patkar.",
+            "mnemonics": "T-E-S (Tribals, Environment, Self-help)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1314",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "14. The role of women since independence has not been confined to issues of women alone, rather they have played an important role in the issues related to peasants, tribals, farmers, trade unions and environment. Discuss.",
+          "answer": "environment reforms as IAS officers, Forest Range officers, Professors & Politicians.\n→ Trade Unions\n• Many women lead trade unions, often forming women's wing in these.\n\nApart from civil society, women are moving ahead in the field of banking (**Arundhati Bhattacharya**, **Chanda Kochhar**), industry (PepsiCo **Indra Nooyi**), law (**Indira Jaisingh**), medicine and politics to work for issues that affect the society at large, and not only the women.",
+          "fodder_material": {
+            "data_definitions": "Leadership: Women in diverse professional fields contributing to societal development.",
+            "case_studies": "Arundhati Bhattacharya, Indra Nooyi.",
+            "mnemonics": "B-I-L (Banking, Industry, Law)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1314",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "15. Critically examine the point of view that cultural diversity in India has been a hindrance to the process of nation building.",
+          "answer": "India has a rich diversity of cultures, perhaps unmatched by any other country. Yet, it is being said that it is acting as a hindrance in formation of a unified India.\nArguments in favour of cultural diversity acting as an impediment\n(1) Most nations which are close knit and peaceful have a common language/ religion. **Example:** Poland; France; Malaysia\n(2) The cultural diversity encourages regional chauvinism\n(3) It gives rise to son of the soil theory\n(4) It leads to fears of regional movements turning",
+          "fodder_material": {
+            "data_definitions": "Cultural Diversity: The existence of a variety of cultural or ethnic groups within a society.",
+            "case_studies": "Poland, France, Malaysia.",
+            "mnemonics": "C-R-S (Cultural, Regional, Son-of-the-soil)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1315",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "15. Critically examine the point of view that cultural diversity in India has been a hindrance to the process of nation building.",
+          "answer": "violent. **Example:** Khalistan, Nagalim.\n\nArguments against:\n(1) India has survived the test of time.\n(2) The regional cultures have coexisted and co-developed, leading to formation of syncretic Indian culture.\n(3) It promotes nationbuilding by making people more tolerant and open to different new points.\n(4) It adds to India's soft power and boosts the confidence of Indians about their roots.\n\nTo conclude,\n- It cannot be said as a matter of fact that",
+          "fodder_material": {
+            "data_definitions": "Syncretism: The blending of different cultures into a unified whole.",
+            "case_studies": "Khalistan, Nagalim.",
+            "mnemonics": "T-S-S (Tolerance, Soft power, Syncretic)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1315",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "15. Critically examine the point of view that cultural diversity in India has been a hindrance to the process of nation building.",
+          "answer": "cultural diversity is a hindrance in nation building.\n\n- On the contrary, India has survived 70 years of being a democracy despite its dissimilar cultural traditions & numerous languages.\n\n- A few unfortunate regional chauvinism related incidents cannot be used to colour the entire Indian democracy experience.",
+          "fodder_material": {
+            "data_definitions": "Democracy: A system of government that thrives on diversity and inclusion.",
+            "case_studies": "Indian democracy experience.",
+            "mnemonics": "D-I-V (Democracy, Inclusion, Variety)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1315",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "16. Equality of opportunity requires not only open competition for advantaged positions but also fair access to qualifications required for those positions. Discuss in the Indian context.",
+          "answer": "Equality of opportunity is guaranteed by our constitution through Articles 14, 15, 16.\n\nFor substantive equality to exist over and above formal equality, it is necessary that\n(A) People have the means to achieve requisite educational qualifications\n↳ Through reservations in educational institutes of higher level\n→ Through Economically Weaker Section reservation under RTI in schools\n→ Through state scholarships for weaker sections",
+          "fodder_material": {
+            "data_definitions": "Substantive Equality: Equality of outcome, not just equality of opportunity.",
+            "case_studies": "Articles 14, 15, 16.",
+            "mnemonics": "R-S-E (Reservations, Scholarships, Education)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1316",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "16. Equality of opportunity requires not only open competition for advantaged positions but also fair access to qualifications required for those positions. Discuss in the Indian context.",
+          "answer": "And,\nB That people have the means to use these qualifications for advantaged positions.\n→ In the public sector, this is done through:\n- Reservation in competitive exams with relaxed standards.\n- Reservation in promotions\n- Reservation in other appointments\n→ In the private sector, this is achieved by:\n- The constitution which ensures non-discrimination, equality and abolition of untouchability.\nWhen these two are achieved,",
+          "fodder_material": {
+            "data_definitions": "Affirmative Action: Policies to improve the opportunities of historically disadvantaged groups.",
+            "case_studies": "Public sector reservations.",
+            "mnemonics": "P-P-A (Public, Private, Appointments)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1316",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "16. Equality of opportunity requires not only open competition for advantaged positions but also fair access to qualifications required for those positions. Discuss in the Indian context.",
+          "answer": "only then true equality is achieved, as one cannot fully achieve its goal without the other.\n• Reservations are therefore, a means of placing unequal equal. It is form of affirmative action, which is available not only for disadvantaged castes, but also for economically & socially backward classes to ensure substantive equality.",
+          "fodder_material": {
+            "data_definitions": "Substantive Equality: Ensuring everyone has the same starting point.",
+            "case_studies": "Affirmative action.",
+            "mnemonics": "E-Q-U (Equality, Qualifications, Unequal)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1316",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "17. Portrayal of stereotypical sensational images of women not only reduces their identity to a mere object of desire but also reinforces the patriarchal structure of the society. Discuss with examples.",
+          "answer": "• A stereotype refers to assumed characteristics painting an entire group with the same brush.\n• Irrespective of their truth/falsity, stereotypes are inherently harmful as they prevent a member of a social group from discarding the negative identities associated with the group.\n• Stereotypes against women constantly seek to reinforce patriarchy. They propagate the view that\n↳ women are incapable\n↳ women need men to protect them & take decisions\n↳ women are best suited",
+          "fodder_material": {
+            "data_definitions": "Stereotype: A widely held but fixed and oversimplified image or idea of a particular type of person.",
+            "case_studies": "Patriarchal structure.",
+            "mnemonics": "S-P-O (Stereotype, Patriarchy, Objectification)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1317",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "17. Portrayal of stereotypical sensational images of women not only reduces their identity to a mere object of desire but also reinforces the patriarchal structure of the society. Discuss with examples.",
+          "answer": "for household activities.\nExamples of stereotypes abound.\nTo cite a few;\n(1) That women are meant to look beautiful for men boosts the make up industry, and leads to young girls focusing too much on thin looks, ignoring their studies which clears the field for a lifetime of dependance\n\n(2) That women need to marry and run a household discourages many women from even appearing for tough jobs, such as the IAS\n\n(3) That women are bad drives discourages women from driving",
+          "fodder_material": {
+            "data_definitions": "Objectification: Treating a person as an object of desire.",
+            "case_studies": "Makeup industry, IAS aspirations.",
+            "mnemonics": "B-M-D (Beauty, Marriage, Driving)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1317",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "17. Portrayal of stereotypical sensational images of women not only reduces their identity to a mere object of desire but also reinforces the patriarchal structure of the society. Discuss with examples.",
+          "answer": "lest they should drive badly.\n(4) The many jokes on wives on social media downplay the economic worth of a woman's efforts, and brings them to apathy.\n(3) The widespread objectification of women leads to anxiety, self esteem & health disorders such as anorexia.\n(6) Stereotypes ensure girls are continued to be treated as a burden, their education neglected, and child marriage rampant.\nYet, despite the odds being against them, women have successfully broke free from many stereotypes and excelled in all fields - Sports, Commerce, Medicine, law.",
+          "fodder_material": {
+            "data_definitions": "Anorexia: An eating disorder characterized by an abnormally low body weight.",
+            "case_studies": "Social media jokes, child marriage.",
+            "mnemonics": "A-S-H (Anxiety, Self-esteem, Health)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1317",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "18. Explain the concept of planned obsolescence with examples and discuss its impact for an economy. In this context, comment on Indian society's move towards throwaway culture.",
+          "answer": "• Obsolescence refers to the becoming obsolete of a thing\n• **Planned obsolescence** refers to a business strategy wherein industrialists design & plan a product in a way that it becomes obsolete after a while and the customer has to purchase a new one.\n• The reason for this is that with better technological advances, the shelf life of products increased and manufacturers found this way to keep revenues going.\n• Examples\n↳ Computer softwares & apps which have to be updated",
+          "fodder_material": {
+            "data_definitions": "Planned Obsolescence: A policy of planning or designing a product with an artificially limited useful life.",
+            "case_studies": "Software updates.",
+            "mnemonics": "P-O-S (Planned, Obsolescence, Strategy)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1318",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "18. Explain the concept of planned obsolescence with examples and discuss its impact for an economy. In this context, comment on Indian society's move towards throwaway culture.",
+          "answer": "→ Poor quality of clothes which go bad in about a year\n→ Poor quality of wires, cords, charging cables.\n\nImpact on an Economy\n① May lead to wastage of both resources and money\n② May lead to stagnation in innovation as the same product is produced over and over without looking for new ways to retain consumer base\n③ leads to consumerism.\n④ Huge amount of waste generation\nConsumerism & Move towards throwaway culture→\n• With planned obsolescence, consumerism takes centre stage",
+          "fodder_material": {
+            "data_definitions": "Consumerism: The protection or promotion of the interests of consumers.",
+            "case_studies": "Waste generation.",
+            "mnemonics": "W-I-C (Wastage, Innovation, Consumerism)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1318",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 56
+      },
+      "qa_pairs": [
+        {
+          "question": "18. Explain the concept of planned obsolescence with examples and discuss its impact for an economy. In this context, comment on Indian society's move towards throwaway culture.",
+          "answer": "where consumers buy a product and throw it as soon as it loses value.\nThis refers to 'throw away' culture.\n**Example:** ① Shift to disposable diapers & sanitary pads\n② PET bottles which cannot be recycled\n③ Damaged electrical equipment\n\nThrowaway culture is also marked by a desire to have the best of a product, so a consumer buys the latest version even if it has no utility.\n\nDue to problems of wastage & waste generation, it is important to have a relook and move towards long lasting, sustainable products.",
+          "fodder_material": {
+            "data_definitions": "Throwaway Culture: A social phenomenon where products are used for a short time and then discarded.",
+            "case_studies": "Disposable diapers, PET bottles.",
+            "mnemonics": "T-W-S (Throwaway, Waste, Sustainability)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1318",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 57
+      },
+      "qa_pairs": [
+        {
+          "question": "19. Employment is a vital factor in empowerment of persons with disabilities. Analyse. Enumerate the steps taken by the government to increase employment of persons with disabilities.",
+          "answer": "• The biggest factor for the disempowerment of persons with disabilities remains their dependence on others. This dependence can be in the form of financial assistance, to help with filing bills & so on.\n\n• In this context, employment of persons with disabilities is essential for their employment\n① Employment gives self confidence as they now see themselves as an asset for society\n② It makes them independent, especially financially.\n③ Their widespread presence in economy ensures that",
+          "fodder_material": {
+            "data_definitions": "Empowerment: The process of becoming stronger and more confident, especially in controlling one's life.",
+            "case_studies": "Persons with disabilities.",
+            "mnemonics": "E-I-A (Employment, Independence, Asset)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1319",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 58
+      },
+      "qa_pairs": [
+        {
+          "question": "19. Employment is a vital factor in empowerment of persons with disabilities. Analyse. Enumerate the steps taken by the government to increase employment of persons with disabilities.",
+          "answer": "enabling features are introduced in infrastructure such as ramps, mics & speakers, text to speech technology.\n(4) This gives them functional ability, and also brings more employees into the economy.\nSteps taken by government:\n(1) The 1995 PWD Act provided for 3% reservation for persons with disabilities across government jobs, which has now been increased to 4% as per the 2016 Act.\n(2) **Sugamya Bharat Abhiyaan** to change attitudes and provide help to set up own",
+          "fodder_material": {
+            "data_definitions": "Sugamya Bharat Abhiyaan: Accessible India Campaign to make infrastructure accessible for PWDs.",
+            "case_studies": "PWD Act 2016.",
+            "mnemonics": "R-M-T (Ramps, Mics, Text-to-speech)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1319",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 59
+      },
+      "qa_pairs": [
+        {
+          "question": "19. Employment is a vital factor in empowerment of persons with disabilities. Analyse. Enumerate the steps taken by the government to increase employment of persons with disabilities.",
+          "answer": "self employment units.\n(3) **Adip Yojana**\n- To provide accessibility providing Aids to PWDs, to help them move around\n(4) Increasing access\n→ By making 50% of railway stations, 50% of government buildings accessible.\n→ By making government websites screen-reader accessible.\n(5) Accessible Banking\nAll these steps will ensure the increased employability & mobility of PWDs, which will enhance their independence & status.",
+          "fodder_material": {
+            "data_definitions": "ADIP Yojana: Assistance to Disabled Persons for purchasing/fitting of aids/appliances.",
+            "case_studies": "Accessible Banking.",
+            "mnemonics": "A-S-A (ADIP, Sugamya, Accessible)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1319",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 60
+      },
+      "qa_pairs": [
+        {
+          "question": "20. While many see globalisation as synonymous with westernisation, evidence suggests that the process of globalisation has not been a one way street. Comment.",
+          "answer": "• It would be factually incorrect to associate globalisation with westernisation.\n• As the name suggests, globalisation refers to a global phenomenon, where cultures have permeated across the globe.\nThat globalisation has been a two way street :-\n\n(1) Economically\n↳ while FDI and foreign goods have flooded our markets it also has led to transfer of Indian labour, and raw material to world markets\n\n(2) Socially\nMigration has been happening both ways. Tourism too.",
+          "fodder_material": {
+            "data_definitions": "Globalization: The process of interaction and integration among people, companies, and governments worldwide.",
+            "case_studies": "FDI, Migration.",
+            "mnemonics": "E-S-C (Economic, Social, Cultural)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1320",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 61
+      },
+      "qa_pairs": [
+        {
+          "question": "20. While many see globalisation as synonymous with westernisation, evidence suggests that the process of globalisation has not been a one way street. Comment.",
+          "answer": "is two sided.\n(3) Culturally\n- while western culture trickles into our society, Indian culture such as **yoga**, Indian food is also prevalent in the west. **Example:** A few years, butter chicken tikka was named the national dish of UK for one year.\n\n(4) Politically\n- While Trump's nomination affected the rest of the world, regional political instability like Syrian war and South China Sea dispute too has global ramifications.\n(5) Legal\n- while most treaties",
+          "fodder_material": {
+            "data_definitions": "Cultural Exchange: The mutual sharing of cultural elements between societies.",
+            "case_studies": "Yoga, Butter Chicken.",
+            "mnemonics": "Y-F-P (Yoga, Food, Politics)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1320",
+          "similar_questions": []
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2017\\Saumya_Sharma_Rank_9_2017_GS1_3.pdf",
+        "page_number": 62
+      },
+      "qa_pairs": [
+        {
+          "question": "20. While many see globalisation as synonymous with westernisation, evidence suggests that the process of globalisation has not been a one way street. Comment.",
+          "answer": "from westernised powers, regional groupings such as **ASEAN** and others such as **BRICS** are ensuring that policies of developing countries have an effect on the world scene.\n\nTherefore, it is certainly a two way street with equal contribution and mixing of material culture; although western culture may seem to dominate.",
+          "fodder_material": {
+            "data_definitions": "Regional Groupings: Organizations like ASEAN and BRICS that influence global policies.",
+            "case_studies": "ASEAN, BRICS.",
+            "mnemonics": "A-B-D (ASEAN, BRICS, Developing)."
+          },
+          "question_id": "SaumyaSharmaRank92017GS1320",
+          "similar_questions": []
+        }
+      ]
+    }
+  ]
+}

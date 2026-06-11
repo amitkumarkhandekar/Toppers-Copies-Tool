@@ -20,7 +20,9 @@
             "data_definitions": "Equatorial regions (10° N-S) are characterized by high temperature and rainfall, supporting dense evergreen forests.",
             "case_studies": "Congo Basin and Amazon Basin as regions with high timber potential but low industrial processing.",
             "mnemonics": "L-A-C (Lack of Capital, Appropriate technology, Capital/Expertise)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS111",
+          "similar_questions": []
         }
       ]
     },
@@ -40,7 +42,9 @@
             "data_definitions": "Plantation agriculture is a form of commercial farming where crops are grown for profit.",
             "case_studies": "Rubber plantations in Malaysia and Indonesia.",
             "mnemonics": "C-R-E-D (Carbon sinks, Rubber, Environmental implications, Deforestation)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS111",
+          "similar_questions": []
         }
       ]
     },
@@ -60,7 +64,9 @@
             "data_definitions": "Footloose industries: Industries not dependent on raw material proximity; often high-tech or light manufacturing.",
             "case_studies": "Software industry in Bangalore, Electronics assembly in Noida.",
             "mnemonics": "M-R-L-T-C (Market, Raw materials, Labour, Transport, Communication)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS112",
+          "similar_questions": []
         }
       ]
     },
@@ -80,7 +86,9 @@
             "data_definitions": "Logistics parks: Specialized areas for storage and distribution of goods.",
             "case_studies": "Delhi-Mumbai Industrial Corridor (DMIC).",
             "mnemonics": "M-R-L-T (Market, Raw materials, Labour, Transport)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS112",
+          "similar_questions": []
         }
       ]
     },
@@ -100,7 +108,9 @@
             "data_definitions": "Outsourcing: Contracting business processes to external providers.",
             "case_studies": "BPO sector in India.",
             "mnemonics": "C-O-M (Communication, Outsourcing, Manpower)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS112",
+          "similar_questions": []
         }
       ]
     },
@@ -120,7 +130,9 @@
             "data_definitions": "Insolation: Incoming solar radiation. Lapse rate: Rate of temperature decrease with altitude.",
             "case_studies": "Tropical rainforests vs. Tundra vegetation.",
             "mnemonics": "L-A-T (Latitude, Altitude, Temperature)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS113",
+          "similar_questions": []
         }
       ]
     },
@@ -140,7 +152,9 @@
             "data_definitions": "Vertical zonation: Change in vegetation with elevation.",
             "case_studies": "Mt. Kilimanjaro and Mt. Chimborazo showing snow-capped peaks in tropical zones.",
             "mnemonics": "H-A-L (Humboldt, Altitude, Latitude)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS113",
+          "similar_questions": []
         }
       ]
     },
@@ -160,7 +174,9 @@
             "data_definitions": "Retting: Process of using water to separate jute fibers from the stem.",
             "case_studies": "West Bengal as the hub of Jute production.",
             "mnemonics": "E-E-C (Ecological, Economic, Competitive)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS114",
+          "similar_questions": []
         }
       ]
     },
@@ -180,7 +196,9 @@
             "data_definitions": "Jute Technology Mission (JTM): Aimed at improving yield and quality.",
             "case_studies": "Impact of partition on Jute mills in Kolkata.",
             "mnemonics": "D-R-Q (Demand, Revenue, Quality)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS114",
+          "similar_questions": []
         }
       ]
     },
@@ -200,7 +218,9 @@
             "data_definitions": "Diversification: Using jute for non-packaging products like handicrafts.",
             "case_studies": "Jute diversification schemes.",
             "mnemonics": "P-I-S (Policies, Incentives, Support)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS114",
+          "similar_questions": []
         }
       ]
     },
@@ -220,7 +240,9 @@
             "data_definitions": "Pressure belts: Equatorial Low, Subtropical High, Subpolar Low, Polar High.",
             "case_studies": "Trade winds causing deserts on western margins (e.g., Sahara).",
             "mnemonics": "T-W-P (Trade winds, Westerlies, Pressure belts)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS115",
+          "similar_questions": []
         }
       ]
     },
@@ -240,7 +262,9 @@
             "data_definitions": "Monsoon: Seasonal reversal of winds.",
             "case_studies": "Mediterranean climate regions (California, Chile, South Africa).",
             "mnemonics": "S-M-T (Shift, Monsoon, Trade winds)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS115",
+          "similar_questions": []
         }
       ]
     },
@@ -260,7 +284,9 @@
             "data_definitions": "Westerlies: Prevailing winds from the west toward the east in the middle latitudes.",
             "case_studies": "Winter rainfall in Mediterranean regions.",
             "mnemonics": "W-W-W (Westerlies, Winter, Wet)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS115",
+          "similar_questions": []
         }
       ]
     },
@@ -280,7 +306,9 @@
             "data_definitions": "Extra-tropical cyclones: Frontal systems in mid-latitudes.",
             "case_studies": "Mid-latitude storms in Europe/North America.",
             "mnemonics": "F-O-R-M (Frontal, Origin, Rotation, Movement)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS116",
+          "similar_questions": []
         }
       ]
     },
@@ -300,7 +328,9 @@
             "data_definitions": "Isobars: Lines of equal pressure.",
             "case_studies": "Cyclone Phailin (Tropical).",
             "mnemonics": "F-I-S-H (Frontal, Isobars, Speed, Heat)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS116",
+          "similar_questions": []
         }
       ]
     },
@@ -320,7 +350,9 @@
             "data_definitions": "Latent heat: Energy released during condensation.",
             "case_studies": "Landfall of cyclones in Odisha.",
             "mnemonics": "L-O-S-S (Latent heat, Ocean, Source, Surface)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS116",
+          "similar_questions": []
         }
       ]
     },
@@ -340,7 +372,9 @@
             "data_definitions": "Seismic waves: P-waves (Primary), S-waves (Secondary), Surface waves (Love/Rayleigh).",
             "case_studies": "Himalayan earthquakes (Tectonic).",
             "mnemonics": "P-S-L-R (Primary, Secondary, Love, Rayleigh)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS117",
+          "similar_questions": []
         }
       ]
     },
@@ -360,7 +394,9 @@
             "data_definitions": "Asthenosphere: Semi-plastic layer below lithosphere.",
             "case_studies": "Destructive nature of Love waves.",
             "mnemonics": "P-S-L (Primary-Push, Secondary-Shear, Love-Lateral)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS117",
+          "similar_questions": []
         }
       ]
     },
@@ -380,7 +416,9 @@
             "data_definitions": "Reservoir Induced Seismicity (RIS): Earthquakes caused by water pressure in dams.",
             "case_studies": "Koyna Dam earthquake.",
             "mnemonics": "T-H-S (Tectonic, Human-induced, Shallow/Deep)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS117",
+          "similar_questions": []
         }
       ]
     },
@@ -400,7 +438,9 @@
             "data_definitions": "Monsoon: Seasonal wind reversal. Tibetan Plateau: 'Third Pole' and heat source.",
             "case_studies": "Monsoon in South East Asia and Australia.",
             "mnemonics": "T-H-A-T (Tibetan, Heat, Anti-cyclone, Tibetan)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS118",
+          "similar_questions": []
         }
       ]
     },
@@ -420,7 +460,9 @@
             "data_definitions": "Jet Stream: High altitude winds influencing monsoon onset.",
             "case_studies": "Tibetan Plateau's role in Indian Monsoon.",
             "mnemonics": "H-P-L-P (High Pressure, Low Pressure)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS118",
+          "similar_questions": []
         }
       ]
     },
@@ -440,7 +482,9 @@
             "data_definitions": "REEs: 17 elements including Lanthanides. Used in high-tech electronics.",
             "case_studies": "China's dominance in REE production.",
             "mnemonics": "E-D-E (Electronics, Defence, Energy)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS119",
+          "similar_questions": []
         }
       ]
     },
@@ -460,7 +504,9 @@
             "data_definitions": "Monazite sands: Source of REEs in India.",
             "case_studies": "India-Japan cooperation on REEs.",
             "mnemonics": "E-X-T (Exploration, Extraction, Technology)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS119",
+          "similar_questions": []
         }
       ]
     },
@@ -480,7 +526,9 @@
             "data_definitions": "IWT: Transport via rivers, canals, and backwaters.",
             "case_studies": "National Waterway 1 (Ganga).",
             "mnemonics": "C-E-P (Cost-effective, Eco-friendly, Potential)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1110",
+          "similar_questions": []
         }
       ]
     },
@@ -500,7 +548,9 @@
             "data_definitions": "Federalism: Division of power between Centre and States.",
             "case_studies": "Inter-state water disputes (e.g., Cauvery).",
             "mnemonics": "S-D-F (Small rivers, Disputes, Federalism)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1110",
+          "similar_questions": []
         }
       ]
     },
@@ -520,7 +570,9 @@
             "data_definitions": "Coral Bleaching: Expulsion of symbiotic algae (Zooxanthellae).",
             "case_studies": "Coral bleaching in Lakshadweep.",
             "mnemonics": "T-P-A (Temperature, Pollution, Anthropogenic)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1111",
+          "similar_questions": []
         }
       ]
     },
@@ -540,7 +592,9 @@
             "data_definitions": "Ocean Acidification: Lowering of pH due to CO2 absorption.",
             "case_studies": "Impact of El Nino on Great Barrier Reef.",
             "mnemonics": "E-A-T (El Nino, Acidification, Temperature)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1111",
+          "similar_questions": []
         }
       ]
     },
@@ -560,7 +614,9 @@
             "data_definitions": "Zooxanthellae: Symbiotic algae in coral tissues.",
             "case_studies": "Global bleaching events.",
             "mnemonics": "B-L-E-A-C-H (Bleaching, Loss, El Nino, Algae, Coral, Heat)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1111",
+          "similar_questions": []
         }
       ]
     },
@@ -580,7 +636,9 @@
             "data_definitions": "MSW: Solid waste from households and commercial activities.",
             "case_studies": "Swachh Bharat Mission initiatives.",
             "mnemonics": "L-I-D (Landfills, Incineration, Drainage)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1112",
+          "similar_questions": []
         }
       ]
     },
@@ -600,7 +658,9 @@
             "data_definitions": "WtE: Converting waste into electricity or heat.",
             "case_studies": "Okhla Waste-to-Energy plant.",
             "mnemonics": "W-E-S (Waste, Energy, Security)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1112",
+          "similar_questions": []
         }
       ]
     },
@@ -620,7 +680,9 @@
             "data_definitions": "Ozone hole: Depletion below 220 Dobson Units. Polar Vortex: Cyclonic wind system.",
             "case_studies": "Antarctic ozone hole discovery.",
             "mnemonics": "P-S-C (Polar Stratospheric Clouds, CFCs, Chlorine)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1113",
+          "similar_questions": []
         }
       ]
     },
@@ -640,7 +702,9 @@
             "data_definitions": "UV-B radiation: Harmful rays blocked by ozone.",
             "case_studies": "Montreal Protocol success.",
             "mnemonics": "S-C-A-N (Skin Cancer, Climate, Atmosphere, Nature)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1113",
+          "similar_questions": []
         }
       ]
     },
@@ -660,7 +724,9 @@
             "data_definitions": "HFCs: Greenhouse gases used in refrigeration.",
             "case_studies": "Kigali Amendment to Montreal Protocol.",
             "mnemonics": "M-K-H (Montreal, Kyoto, HFCs)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1114",
+          "similar_questions": []
         }
       ]
     },
@@ -680,7 +746,9 @@
             "data_definitions": "CBDR: Common But Differentiated Responsibilities.",
             "case_studies": "India's stance in climate negotiations.",
             "mnemonics": "T-T-C (Targets, Technology, Commitments)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1114",
+          "similar_questions": []
         }
       ]
     },
@@ -700,7 +768,9 @@
             "data_definitions": "Wetlands: Areas of marsh, fen, peatland or water.",
             "case_studies": "Chilika Lake, Keoladeo National Park.",
             "mnemonics": "E-C-O (Economic, Check, Organisms)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1115",
+          "similar_questions": []
         }
       ]
     },
@@ -720,7 +790,9 @@
             "data_definitions": "Ramsar Convention: International treaty for wetland conservation.",
             "case_studies": "Ramsar sites in India.",
             "mnemonics": "R-A-M (Ramsar, Awareness, Management)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1115",
+          "similar_questions": []
         }
       ]
     },
@@ -740,7 +812,9 @@
             "data_definitions": "Cloud burst: >100mm rainfall in an hour over a small area.",
             "case_studies": "Uttarakhand 2013 floods.",
             "mnemonics": "C-A-U-S-E (Cloud burst, Area, Uttarakhand, Sudden, Event)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1116",
+          "similar_questions": []
         }
       ]
     },
@@ -760,7 +834,9 @@
             "data_definitions": "Adiabatic cooling: Cooling of air as it rises.",
             "case_studies": "Himalayan orographic rainfall.",
             "mnemonics": "O-R-O (Orographic, Rain, Obstruction)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1116",
+          "similar_questions": []
         }
       ]
     },
@@ -780,7 +856,9 @@
             "data_definitions": "Tsunami: Seismic sea waves caused by underwater earthquakes.",
             "case_studies": "2004 Indian Ocean Tsunami.",
             "mnemonics": "T-E-C (Tectonic, Earthquake, Coastal)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1117",
+          "similar_questions": []
         }
       ]
     },
@@ -800,7 +878,9 @@
             "data_definitions": "Early Warning System: Real-time monitoring and alert.",
             "case_studies": "INCOIS (Indian National Centre for Ocean Information Services).",
             "mnemonics": "W-A-R-N (Warning, Awareness, Research, Networking)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1117",
+          "similar_questions": []
         }
       ]
     },
@@ -820,7 +900,9 @@
             "data_definitions": "CBDM: Bottom-up approach to disaster management.",
             "case_studies": "Community-led flood management in Odisha.",
             "mnemonics": "C-O-M-M (Community, Outreach, Mitigation, Management)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1118",
+          "similar_questions": []
         }
       ]
     },
@@ -840,7 +922,9 @@
             "data_definitions": "Resilience: Ability to recover from disaster.",
             "case_studies": "Role of local NGOs in disaster response.",
             "mnemonics": "A-R-C (Awareness, Research, Capacity)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1118",
+          "similar_questions": []
         }
       ]
     },
@@ -860,7 +944,9 @@
             "data_definitions": "3 Rs: Risk Reduction, Response, Recovery.",
             "case_studies": "Disaster management cycle.",
             "mnemonics": "R-R-R (Risk, Response, Recovery)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1118",
+          "similar_questions": []
         }
       ]
     },
@@ -880,7 +966,9 @@
             "data_definitions": "NDMA: Apex body for disaster management in India.",
             "case_studies": "Uttarakhand 2013 floods.",
             "mnemonics": "L-A-W (Legal, Authority, Weakness)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1119",
+          "similar_questions": []
         }
       ]
     },
@@ -900,7 +988,9 @@
             "data_definitions": "CAG: Comptroller and Auditor General.",
             "case_studies": "Cyclone Phailin and Hudhud success.",
             "mnemonics": "P-L-A-N (Preparedness, Leadership, Audit, Networking)."
-          }
+          },
+          "question_id": "TinaDabiRank12015GS1119",
+          "similar_questions": []
         }
       ]
     }
