@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Aditya Shrivastav",
+  "candidate_rank": "1",
+  "candidate_year": "2023",
+  "extracted_date": "2026-06-13 22:01:56",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Employment problems of rural and urban areas differ in nature, but their solutions are interdependent and interrelated. Analyze.",
+          "answer": "According to **CMIE data**, 8% is the current unemployment rate in the country.\n\n### **Difference between rural & urban employment issue**\n1) Rural areas have issue of **disguised unemployment** in agriculture\n↳ Urban areas have **structural unemployment** due to mismatch between skills required & possessing.\n2) Lack of employment in rural areas make people fall back to **MNREGA** -> Urban areas don't have employment guarantee.\n3) Closely knit society in rural area provides social security net - not",
+          "fodder_material": {
+            "data_definitions": "CMIE unemployment data; Disguised vs Structural unemployment definitions.",
+            "case_studies": "MNREGA (Rural), MUKTA scheme (Odisha - Urban).",
+            "mnemonics": "PURA (Provision of Urban Amenities in Rural Areas) vision."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Employment problems of rural and urban areas differ in nature, but their solutions are interdependent and interrelated. Analyze.",
+          "answer": "available in urban area.\n4) Higher inflation in urban areas => more need for employment with better wages than compared to rural areas.\n\n### **Interrelated solution**\n1) **PURA** vision of Dr Kalam to integrate rural and urban economy.\n2) Prevent congestion in urban area by rural development -> focus on **food processing sector** => reduce food inflation.\n3) Provision of urban employment guarantee in line with **MUKTA scheme** of Odisha => domestic demand for rural goods.\n4) Export driven solution for holistic development of country - in line with target of **one district one product**.\nThis will help simultaneously harness the rural & urban demographic dividend for $5 trillion economy.",
+          "fodder_material": {
+            "data_definitions": "$5 trillion economy target.",
+            "case_studies": "PURA vision, MUKTA scheme, One District One Product (ODOP).",
+            "mnemonics": "PURA (Provision of Urban Amenities in Rural Areas)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Imported inflation is compounding the challenges of post-pandemic recovery for the Indian economy. Discuss.",
+          "answer": "Recent case of **Ukraine crisis** pushed crude oil prices above $120/barrel against budget estimate of $75/barrel.\nThis led to imported inflation with **CPI** remaining above 4% and **WPI** in double digits for past 12 months.\n\n### **Compounding challenges**\n1) Denting domestic demand due to high inflation on all items\n↳ non essentials suffer most.\n2) Reducing savings and disposable income → lack of investment.\n3) Agriculture suffers due to lack of transport affordability → food wastage\n4) Export competitiveness dents due to",
+          "fodder_material": {
+            "data_definitions": "Imported inflation; CPI/WPI trends; Twin deficit theory.",
+            "case_studies": "Ukraine crisis impact on crude oil.",
+            "mnemonics": "Twin Deficit Theory."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Imported inflation is compounding the challenges of post-pandemic recovery for the Indian economy. Discuss.",
+          "answer": "costly inputs\n5) **FPI** and **FDI** inflows decrease due to reduced investor sentiment\n↳ recent **Black Swan report** by RBI warns\n6) Pressure on fiscal space due to force to reduce subsidy tax and increase subsidy - recent cuts on excise duty of petrol\n7) Can enhance current account deficit due to spillover by twin deficit theory\n8) Reduce the borrowing willingness due high interest rates & reduce investment\n\n### **Need of the hour**\n1) Reduce non-essential imports - increase in custom duty on gold to 12.5% in right direction.\n2) Increase policy rates and focus on resilience of supply chain.\nThis will help improve the regressive inflationary tax on people & make economy rebound.",
+          "fodder_material": {
+            "data_definitions": "FPI/FDI; Current Account Deficit; Twin Deficit Theory.",
+            "case_studies": "RBI Black Swan report; Excise duty cuts on petrol.",
+            "mnemonics": "FDI (Foreign Direct Investment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) What do you understand by natural farming? How can it help in building climate resilient agriculture?",
+          "answer": "The concept of **natural farming** was given by **Subhash Palekar**. This has been also stressed in this year's budget (2022-23).\n\n### **Components of natural farming**\n→ **Jeevamruta** = use of cowdung, etc. as natural fertilizer.\n→ **Beejamruta** = treatment of seeds to protect from infections.\n→ **Acchadana** = mulching to protect soil & moisture.\n→ **Whapasa** for climate appropriate irrigation\n\n### **Building climate resilient agriculture**\n1) India already ranks 7th on **Global Climate Risk Index** - Monsoon variation will increase according to **IPCC report**.\n2) Jeevamruta can decrease reliance on chemical fertilizers.",
+          "fodder_material": {
+            "data_definitions": "Natural farming components (Jeevamruta, Beejamruta, Acchadana, Whapasa).",
+            "case_studies": "Subhash Palekar Natural Farming (SPNF); Global Climate Risk Index.",
+            "mnemonics": "JBAW (Jeevamruta, Beejamruta, Acchadana, Whapasa)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) What do you understand by natural farming? How can it help in building climate resilient agriculture?",
+          "answer": "↳ Improve **NPK ratio** from current 8:4:1 to ideal 4:2:1\n↳ restore soil organic carbon lost by years of mineralization.\n3) Beejamruta can help reduce need for pesticides → harmony with local ecology\n**Example:** use of ladybird as biopesticide\n4) Mulching can help reduce loss of water → check loss of groundwater as in Punjab.\n5) Mulching can also prevent provide the needed fertilizer if ploughed back.\n6) Whapasa can prevent runoff and eutrophication → uphold **SDG-14**\n7) Whapasa can also reduce costs and promote climate resilience in 50% rainfed area.\nThus quick move to natural farming is needed while ensuring that food security is not hampered. This can help double farmers incomes in near future",
+          "fodder_material": {
+            "data_definitions": "NPK ratio; Soil organic carbon.",
+            "case_studies": "Punjab groundwater crisis; SDG-14.",
+            "mnemonics": "NPK (Nitrogen, Phosphorus, Potassium)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Food Processing sector must be developed as one of the principal industries in the country for reasons that go beyond agriculture. Elucidate.",
+          "answer": "Food processing contributes 1.6% to GDP and employs 1.93 million people as of 2021.\n\n### **Food processing for agricultural reasons**\n1) Promote farmer income realization\n2) Prevent wastage of food due to post harvest loss - ₹92000 (NITI Aayog data)\n3) Benefit agricultural forward linkages by providing raw materials to FPIs.\n\n### **Food processing beyond agriculture**\n1) Employment of unskilled labour in economy - **CMIE data** showed unemployment rate at 7.8% in June, 2022\n2) Promote **SDG 2** by jams and cheese in mid day meal for tackling hunger",
+          "fodder_material": {
+            "data_definitions": "Food processing contribution to GDP; Post-harvest loss data.",
+            "case_studies": "NITI Aayog data; CMIE data; SDG 2.",
+            "mnemonics": "FPI (Food Processing Industries)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Food Processing sector must be developed as one of the principal industries in the country for reasons that go beyond agriculture. Elucidate.",
+          "answer": "3) Check malnutrition by food fortification.\n**Example:** iron in rice to tackle anaemia.\n\n4) Promote value added exports and help achieve $ 800 billion export target for 2022-23.\n\n5) Augment secondary sector GVA - currently 9% contribution.\n\n6) Tap the potential of millets like ragi bread - 2023 as International year of millets.\n\n7) Gender empowerment since 70% of the workers are women.\n\n8) Establish technologically advanced factories like atmospheric steamed canner.\n\n9) Targetted market innovation for all segments like ready to eat for working middle class.\n\nSteps like **PM Kisan Sampada** are in right direction to make India a food factory of the world.",
+          "fodder_material": {
+            "data_definitions": "Food fortification; GVA (Gross Value Added).",
+            "case_studies": "PM Kisan Sampada; International Year of Millets 2023.",
+            "mnemonics": "PMKSY (PM Kisan Sampada Yojana)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Space based technologies are helpful in not only monitoring development, but also enhancing it. Discuss.",
+          "answer": "Space sector in India is growing at a rapid pace and currently contributes 0.25% to GDP - expected to become 4 times by 2024.\n\n### **[Space technology for monitoring development]**\n\n1) Satellite imaging for mineral exploration and monitoring of infrastructure, mining etc.\n2) Remote sensing for data land records and digitization & rights of people secured.\n3) Resource scanning as in Jharkhand region to promote effective bidding of mines.\n4) Monitoring of critical infrastructure like pipeline to protect from Naxalites & foreign enemies.\n5) Helping policy formulation by mapping water resources.",
+          "fodder_material": {
+            "data_definitions": "Remote sensing; Satellite imaging.",
+            "case_studies": "Jharkhand mining resource scanning.",
+            "mnemonics": "ISRO (Indian Space Research Organisation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Space based technologies are helpful in not only monitoring development, but also enhancing it. Discuss.",
+          "answer": "### **Space technology to enhance development**\n1) Space tourism can open employment and GDP growth opportunities.\n2) Efforts of **NSIL** and **ISRO** are leading to export oriented development of space services.\n3) Infiltration of internet to all areas via **LPWAN** gateways.\n4) Satellite based education to remote areas via **Swayam** portal augmentation\n5) Telemedicine penetration to remote areas.\nHowever India still has only 2% share in global space sector → need for incentives, handholding by ISRO is needed to bring out true potential of the sector.",
+          "fodder_material": {
+            "data_definitions": "LPWAN (Low Power Wide Area Network); Space tourism.",
+            "case_studies": "NSIL; Swayam portal.",
+            "mnemonics": "NSIL (NewSpace India Limited)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) How are fuel cell electric vehicle (FCEV) different from battery electric vehicle (BEV)? Highlighting advantages of electric vehicles, suggest measures for accelerating e-mobility adoption in the country.",
+          "answer": "**FAME scheme** of government pushed ahead the adoption of electric vehicles.\n\n### **Difference**\nFuel cell vehicle | Electric battery vehicle\n1) Uses fuel like hydrogen to generate electricity in-situ\n1) Use batteries which are already charged - with DC electricity.\n2) Needs refuelment & no charging.\n2) Needs special charging infrastructure\n3) Can be refuelled in 5 minutes\n3) Need at least 40-60 minutes to recharge.\n\n### **Advantages of electric vehicles**\n1) Promote national autonomy by reducing dependence on oil imports (~85% dependency)\n2) Environmental pollution reduction - no particulate matter, SO2, NO2, etc. given.",
+          "fodder_material": {
+            "data_definitions": "FCEV vs BEV; Oil import dependency.",
+            "case_studies": "FAME scheme.",
+            "mnemonics": "FAME (Faster Adoption and Manufacturing of Hybrid and Electric Vehicles)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) How are fuel cell electric vehicle (FCEV) different from battery electric vehicle (BEV)? Highlighting advantages of electric vehicles, suggest measures for accelerating e-mobility adoption in the country.",
+          "answer": "3) Hasten achievement of **Panchamrit** targets by reducing GHG emission.\n4) Boost economic growth - help achieve $5 trillion economy by 2025.\n5) Provide employment opportunities in charging and manufacturing establishment.\n6) Improve mobility index of the country as the subsidy makes EV cheaper.\n\n### **Way ahead for adoption**\n1) Subsidy to promote adoption. **Example:** Delhi govt giving 1.5 lakh subsidy on cars (electric)\n2) Quick promotion of charging infrastructure to promote buyer confidence.\n3) R&D to prevent thermal runoff and related danger to people.\n4) Expand **PLI scheme** to include all components of electric vehicle supply chain.\nThis will help simultaneous achievement of **Article 48A** vision and SDGs",
+          "fodder_material": {
+            "data_definitions": "Panchamrit targets; PLI (Production Linked Incentive).",
+            "case_studies": "Delhi EV policy; Article 48A.",
+            "mnemonics": "PLI (Production Linked Incentive)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Ensuring sustainable consumption and production patterns for an environmentally conscious world is not possible without fundamental changes in lifestyle. Discuss this statement in light of Lifestyle for the Environment (LiFE) Movement.",
+          "answer": "The lifestyle of modern era is characterized by consumerism and linearity in economies as seen with **Great Garbage Patch** of Pacific.\n\n### **Need for sustainable consumption & production**\n\n1) Plastic waste is causing havoc in all ecosystems. - Now found in fresh antarctic snow to deep ocean to human blood\n\n2) Fast fashion has turned **Atacama Desert** into dump site of clothes\n↳ ecology affected\n\n3) Ever increasing waste generation and limited recycling - only 25% of municipal waste recycled.",
+          "fodder_material": {
+            "data_definitions": "Sustainable consumption; Linear economy.",
+            "case_studies": "Great Pacific Garbage Patch; Atacama Desert fast fashion dump.",
+            "mnemonics": "LiFE (Lifestyle for Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Ensuring sustainable consumption and production patterns for an environmentally conscious world is not possible without fundamental changes in lifestyle. Discuss this statement in light of Lifestyle for the Environment (LiFE) Movement.",
+          "answer": "4) Air pollution due to vehicle usage as in Delhi - every person rides a car despite pooling being better option.\n5) Water wastage and pollution → water crisis as in Chennai due to polluted Adyar river.\n6) Profit motive of corporates leading to issues around health and environmental degradation.\nThis lead to **Lifestyle for Environment (LiFE)** campaign which envisages-\n1) Healthy and environmentally compatible lifestyle.\n2) Can be achieved by value education and awareness among the people.\n3) Government decision to eliminate single use plastic in right direction (from 01.07.2022)\n4) Promote mindful and deliberate utilization instead of mindless destruction.\nThis will help to promote the motto of **Pro Planet People** for sustainability.",
+          "fodder_material": {
+            "data_definitions": "Single-use plastic ban.",
+            "case_studies": "LiFE campaign; Pro Planet People.",
+            "mnemonics": "LiFE (Lifestyle for Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Managing risks, rather than impacts, lies at the core of effective disaster management strategy. In light of this statement, describe the flood risk profile of India and evaluate preparedness for effective flood management.",
+          "answer": "In India, about 12% of land is flood prone and this is distributed mostly along the foothills of Himalayas and Western Ghats.\n\n### **Managing risks**\n\n1) Flood zonation mapping as recommended by **NDMA** guidelines\n\n2) Preparation of local capacity and preparedness - **2nd ARC**\n\n3) Early warning systems.\n\n4) Environmentally sensitive development as pointed by **Gadgil Committee**\n\nThese can go a long way to increase effectiveness of the disaster management strategy.",
+          "fodder_material": {
+            "data_definitions": "Flood risk profile; Disaster risk management.",
+            "case_studies": "NDMA guidelines; 2nd ARC; Gadgil Committee.",
+            "mnemonics": "NDMA (National Disaster Management Authority)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Discuss the salient features of Agnipath scheme. Underlining the benefits of the scheme, mention ways to overcome associated challenges.",
+          "answer": "**Agnipath scheme** was launched recently by the government to introduce 4 year tour of duty in the armed forces.\n\n### **Salient features**\n-> Taking in youth in age bracket of 17-21 years.\n-> Train them with advanced technology and technique of asset for the nation.\n-> Salary in range of 30000 to 40000 per month + 11 lakh lumpsum at retirement.\n-> Preference to these youth in other government jobs like **CRPF**, etc.\n\n### **Benefits of the scheme**\n-> Reduce pressure on government finances since more than 60% defence expenditure goes to pension and salary.\n-> Create future assets for country and a reserve force for exigencies.",
+          "fodder_material": {
+            "data_definitions": "Agnipath scheme; Tour of duty.",
+            "case_studies": "CRPF recruitment preference.",
+            "mnemonics": "Agniveer."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Discuss the salient features of Agnipath scheme. Underlining the benefits of the scheme, mention ways to overcome associated challenges.",
+          "answer": "↳ Tap energy of youth and reduce average age of army from 31 to less than 25 years.\n\n### **Challenges associated**\n↳ Concerns around future employment as 75% recruits won't be retained by the Armed forces.\n→ Concerns around discrimination against people whose age crossed 21 years due to no recruitment in 2021 & 2020.\n↳ Only few departments and companies have showed willingness to employ them.\n\n### **Solutions**\n↳ Reservation in **CAPF**, etc is a step in right direction - Can include in paramilitary too.\n→ Role based focus in scheme for professional competency development (learn from **Karmayogi mission**).\n↳ Collaboration with private sector to fully utilize potential of trained youth in swimming training, fitness, etc.\nThese will make the agniveers secure assets of the nation & promote human capital",
+          "fodder_material": {
+            "data_definitions": "Human capital; CAPF (Central Armed Police Forces).",
+            "case_studies": "Karmayogi mission.",
+            "mnemonics": "CAPF (Central Armed Police Forces)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Examine how advancements in technology has allowed organize crime syndicates to not only expand but also diversify their activities. Also recommend suitable measures to tackle the menace of organized crime.",
+          "answer": "Organized crime syndicates have been a threat to India since Dawood's Statement after 1993 Mumbai blasts.\n\n### **Technology driven expansion**\n1) **Dark web** has enabled\n↳ Demand based pornography as seen in the Syrian case\n↳ Drugs trafficking below the nose of security agencies\n↳ use of **TOR** in Arab Spring for arms smuggling\n↳ Human trafficking as prevalent in the regime of **ISIS** linked crimes.\n\n2) **Crypto currency** has made the transactions anonymous. **Example:** use of bitcoin for funding of terrorists.",
+          "fodder_material": {
+            "data_definitions": "Dark web; TOR; Cryptocurrency.",
+            "case_studies": "1993 Mumbai blasts; ISIS; Arab Spring.",
+            "mnemonics": "TOR (The Onion Router)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Examine how advancements in technology has allowed organize crime syndicates to not only expand but also diversify their activities. Also recommend suitable measures to tackle the menace of organized crime.",
+          "answer": "### **Diversified organized crime**\n1) Impostering and identity theft utilizing deep learning and deep fake technology.\n2) Crypto based money laundering due to ease of movement & no checks.\n3) Drone based smuggling of drugs and arms as reported across **LoC**.\n\n### **Suitable measures**\n1) Creation of a cyber army with specialists to tackle Tor related crimes.\n2) Central command in line with **CDS** for coordination and comprehensive intelligence.\n3) Use of deep learning to track phrases and catch smuggling.\n4) Learnings from Israel about use of technology to counter technology.\n5) Dedicated cybercrime cells at district and state level (**Inderjeet Rao committee**).\nThis will help make our security regime resilient of 4th industrial revolution.",
+          "fodder_material": {
+            "data_definitions": "Deep fake; Money laundering.",
+            "case_studies": "Inderjeet Rao committee; CDS (Chief of Defence Staff).",
+            "mnemonics": "CDS (Chief of Defence Staff)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Achievement of a 400 billion USD merchandise export is a result of concerted and collective efforts towards an Atmanirbhar Bharat. Identify various factors responsible for this feat. What measures will you suggest to place India at the centre of global supply chains?",
+          "answer": "India crossed the 400 billion dollar in FY22 merchandise exports, highest-ever and 40% increase from FY21.\n\nThis can be said to be result of collective & concerted efforts as-\n1) Petroleum products saw rise of 114%.\n2) Electronic & engineering goods saw rise of 35%.\n3) Agricultural exports rose by 20%.\n4) Gems & jewellery exports by 30%.\n\n### **Factors responsible**\n1) Government will as the target had been set in Budget speech.\n2) Measures like single window clearance for country of origin → better **FTA** utilization.\n3) Agricultural resilience to Pandemic.",
+          "fodder_material": {
+            "data_definitions": "Merchandise exports; FTA (Free Trade Agreement).",
+            "case_studies": "Atmanirbhar Bharat.",
+            "mnemonics": "FTA (Free Trade Agreement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Achievement of a 400 billion USD merchandise export is a result of concerted and collective efforts towards an Atmanirbhar Bharat. Identify various factors responsible for this feat. What measures will you suggest to place India at the centre of global supply chains?",
+          "answer": "-> highest agricultural exports.\n4) Reopening of world economy post COVID\n-> highest demand for petroleum products.\n5) Consumer confidence reviving as can be seen from jump in non-essential exports like gems and jewellery.\n6) Efforts of tax authorities and schemes like **RoDTEP** -> increasing export competitiveness\n7) Depreciating rupee which has now crossed ₹80/dollar mark.\n8) **PLI scheme** leading to greater indigenous production and export.\n9) Image of India as net security provider leading to high of ₹13000 crore defence export.\n10) COVID impact on supply chains like of Vietnam -> Indian exports gain market\n\n### **Suggestion to place India at Centre of Global Supply chain**\n1) Improving ease of doing business like contract enforcement, etc. -> attract",
+          "fodder_material": {
+            "data_definitions": "RoDTEP (Remission of Duties and Taxes on Exported Products); PLI scheme.",
+            "case_studies": "Vietnam supply chain impact.",
+            "mnemonics": "PLI (Production Linked Incentive)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Achievement of a 400 billion USD merchandise export is a result of concerted and collective efforts towards an Atmanirbhar Bharat. Identify various factors responsible for this feat. What measures will you suggest to place India at the centre of global supply chains?",
+          "answer": "foreign capital & expertise\n2) Government investment in sectors for promoting regional growth leading to lower input cost\n↳ example of UP can be emulated.\n3) Quick finalization of **FTAs** with European Union, etc - **CEPA** with UAE in right direction.\n4) Leverage strengths like in natural fibre to fight climate impact of synthetic fibre in fashion → boost cotton & jute exports (textile)\n5) Leverage china plus one strategy regime to gain markets by providing competitive price\n6) Technology upgradation in key sectors like electronics, etc. to improve product quality.\n7) Focus on branding - hire IIM student as interns.\n8) Focus on food processing in line with demands of foreign market - Involve embassies\nThis will help make India a giant in global supply chain and also introduce resilience in the supply chains.",
+          "fodder_material": {
+            "data_definitions": "China plus one strategy; CEPA (Comprehensive Economic Partnership Agreement).",
+            "case_studies": "CEPA with UAE.",
+            "mnemonics": "CEPA (Comprehensive Economic Partnership Agreement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Fintech is facilitating financial inclusions through innovations, but reaping its developmental potential requires overcoming critical hurdles. Analyze.",
+          "answer": "Fintech is currently contributing a small amount to GDP but reports say it can provide $1 trillion boost to GDP by 2025.\n\n### **Facilitating financial inclusion**\n\n1) Reaching the unbanked via technology as in case of **UPI** infiltration favouring Paytm usage in rural areas.\n\n2) Providing cheaper credit accessibility as by HDFC tied PayZapp => freeing from menace of moneylender.\n\n3) Facilitating digital payments and helping small vendors - Gpay as the saviour.\n\n4) Providing discounting services to **MSME** receivables as being done by **TReDS**.\n\n5) Promoting savings and financial literacy via its reachout offices.\n\n6) Help women empowerment by empowering.",
+          "fodder_material": {
+            "data_definitions": "Fintech; Financial inclusion; MSME.",
+            "case_studies": "UPI; TReDS (Trade Receivables Discounting System).",
+            "mnemonics": "UPI (Unified Payments Interface)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Fintech is facilitating financial inclusions through innovations, but reaping its developmental potential requires overcoming critical hurdles. Analyze.",
+          "answer": "SHGs -> pointed by Patiben bags leader in Gujarat\n\n### **Challenges faced by fintech**\n1) Government regulations like recent **RBI** ban on giving credit by fintech players.\n↳ entire business model of Lazypay etc can collapse.\n2) Digital divide as **NSSO** data shows 14% rural internet penetration vs 42% urban.\n3) Low transaction margins due to lack of uniqueness in product.\n4) Lack of brand image -> easily replaceable as seen in recent survey by Bharat Pe.\n5) Lack of trust especially among the elderly -> prefer relationship finance.\n\n### **Solutions to above challenges**\n1) Promoting resilience by strengthening RBI support like by **Regulatory Sandbox**.\n↳ can help promote innovation by fintech companies.",
+          "fodder_material": {
+            "data_definitions": "Digital divide; Regulatory Sandbox.",
+            "case_studies": "RBI regulations; NSSO data.",
+            "mnemonics": "RBI (Reserve Bank of India)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Fintech is facilitating financial inclusions through innovations, but reaping its developmental potential requires overcoming critical hurdles. Analyze.",
+          "answer": "2) Digital literacy and financial literacy campaigns for adoption.\n3) Focus on building relationships by fintech → bring elderly customers.\n4) Liberal policy with agile approach by government → feedback driven.\n5) Bridge digital divide via **BharatNet** and **PM Wani** speed up.\nThis will help achieve inclusive growth and achieve **SDG-10**.",
+          "fodder_material": {
+            "data_definitions": "Digital literacy; SDG-10.",
+            "case_studies": "BharatNet; PM Wani.",
+            "mnemonics": "PM Wani (Prime Minister Wi-Fi Access Network Interface)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) The fundamental problem in agriculture is not the availability of resources, but their inefficient use. Comment.",
+          "answer": "Agriculture contributes 20% to GDP but utilizes 90% of all water used. It gives employment to 45% people but mostly has disguised unemployment.\n\n### **Problems with availability of resources**\n\n1) Lack of irrigation facility as in Central and Western India - 55% area is rainfed.\n\n2) Lack of credit availability -> 52% households have loans but 40% only from formal sources.\n\n3) Lack of forward linkages - storage and transport infrastructure missing as pointed by **Shanta Kumar committee**.\n\nHowever, major issue is wasteful use of resources where they are available.",
+          "fodder_material": {
+            "data_definitions": "Disguised unemployment; Rainfed agriculture.",
+            "case_studies": "Shanta Kumar committee.",
+            "mnemonics": "MSP (Minimum Support Price)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) The fundamental problem in agriculture is not the availability of resources, but their inefficient use. Comment.",
+          "answer": "1) Overexploitation of groundwater as in Punjab due to electricity subsidy.\n2) Overuse of urea & other fertilizer -> 8:4:1 **NPK ratio** against ideal of 4:2:1.\n3) Wasteful utilization of credit from **Kisan Credit card** as seen recently from Odisha.\n4) Runoff of water due to bad irrigation leading to eutrophication.\n5) **MSP** utilization restricted to only certain regions and monopolized by rich farmers & poor farmer suffer.\n6) Land degradation due to practice of fallowing in rainfed areas.\n7) Shifting cultivation & jhum as in north east leading to soil erosion and fertility loss.\n\nThis calls for steps to improve the utilization of available resources.",
+          "fodder_material": {
+            "data_definitions": "NPK ratio; Eutrophication; Shifting cultivation.",
+            "case_studies": "Kisan Credit Card; MSP.",
+            "mnemonics": "NPK (Nitrogen, Phosphorus, Potassium)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) The fundamental problem in agriculture is not the availability of resources, but their inefficient use. Comment.",
+          "answer": "1) Adoption of micro-irrigation for better water use efficiency.\n2) Use of **E-nepi** with soil health card - integrate to optimize fertilizer usage.\n3) Separate feeder for electricity to agriculture as in Gujarat -> rationalize electricity subsidy.\n4) Promote crop diversification to reduce loss of soil organic carbon by monoculture\n5) MSP decentralization for agro-climatic agriculture.\n6) Awareness and education to farmers - strengthen extension services.\nThis will help in doubling farmer income by 2024 and introduce element of sustainability in agriculture.",
+          "fodder_material": {
+            "data_definitions": "Micro-irrigation; Soil Health Card.",
+            "case_studies": "Gujarat electricity feeder separation.",
+            "mnemonics": "MSP (Minimum Support Price)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Encouraging livestock through mixed farming can be the answer to the triple burden of low farm income, increasing land fragmentation and plummeting productivity in the agriculture sector. Discuss.",
+          "answer": "Current farming system faces multiply whammy due to being outdated and partly due to exploitation as shown,\n\n### **Low farm income**\n1) **Shanta Kumar Committee** showed that farmers get only 15% of market price\n↳ drops to 9% for onion farmers.\n2) Average household income is only ₹6700 according to **NABARD**.\n3) Huge burden of loans as average loan amount is ₹74000 among 52% farm houses.\n\n### **Increasing Land Fragmentation**\n1) 86% farmers are small and marginal with less than 2 hectare land.\n2) Further fragmentation due to inheritance",
+          "fodder_material": {
+            "data_definitions": "Land fragmentation; Small and marginal farmers.",
+            "case_studies": "Shanta Kumar Committee; NABARD data.",
+            "mnemonics": "NABARD (National Bank for Agriculture and Rural Development)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Encouraging livestock through mixed farming can be the answer to the triple burden of low farm income, increasing land fragmentation and plummeting productivity in the agriculture sector. Discuss.",
+          "answer": "and other reasons.\n\n### **Plummeting productivity**\n\n1) India ranks 7th in **Global Climate risk index** & heatwaves/erratic monsoon hamper productivity -> wheat exports stopped in 2022 due to low production.\n\n2) **IPCC report** says rice productivity can drop by 20-30% due to climate change.\n\nThis calls for climate resilient agriculture and mixed farming to provide buffer from climate change.\n\n### **Role of livestock**\n\n↳ Can help provide additional income via milk and other processed products like ghee.\n↳ Reduce input cost as desi breeds can live on agricultural waste.\n↳ Can be maintained on smaller land and gives much higher productivity.",
+          "fodder_material": {
+            "data_definitions": "Climate resilient agriculture; Mixed farming.",
+            "case_studies": "IPCC report; Global Climate Risk Index.",
+            "mnemonics": "IPCC (Intergovernmental Panel on Climate Change)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Encouraging livestock through mixed farming can be the answer to the triple burden of low farm income, increasing land fragmentation and plummeting productivity in the agriculture sector. Discuss.",
+          "answer": "per acre than all crops\n↳ Supplement household nutritional needs via dahi, butter, etc.\n↳ Demand in global market for **A2 milk** (protein) => export potential\n↳ Setting up food processing units under **PMFME scheme** => produce chicken wings, cheese and other high income products.\n\n### **Steps which can be taken**\n1) Integration of agriculture with livestock rearing => growing fodder on part of land.\n2) Use of technology like **IndiGAU** for better health tracking.\n3) **Harit Dhara** feed to make livestock rearing climate friendly.\n4) Government can provide for forward linkages to market via **PPP model**.\nThis will help make agriculture remunerative again for the farmer and prevent Vidharba type suicides.",
+          "fodder_material": {
+            "data_definitions": "A2 milk; PMFME (Pradhan Mantri Formalisation of Micro food processing Enterprises).",
+            "case_studies": "IndiGAU; Harit Dhara.",
+            "mnemonics": "PMFME (Pradhan Mantri Formalisation of Micro food processing Enterprises)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) New age digital technologies are creating disruptions that open fascinating opportunities and pose frightening threats. Give an account of how digital disruptive technologies are changing our lives.",
+          "answer": "**4th Industrial Revolution** and **Web 3.0** have opened a plethora of technologies to the world.\n\n### **[Opportunities by new technologies]**\n1) Drones can be used for mapping, delivery of food and medicine.\n↳ **PM Swamitva** used this for land record digitization.\n2) Artificial intelligence can help provide targetted education and health, assess risk to bank frauds (as being done by American Express), create new opportunities for employment.\n3) Augmented and Virtual reality can help develop indigenous gaming eco-",
+          "fodder_material": {
+            "data_definitions": "4th Industrial Revolution; Web 3.0; AI.",
+            "case_studies": "PM Swamitva; American Express AI.",
+            "mnemonics": "AI (Artificial Intelligence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) New age digital technologies are creating disruptions that open fascinating opportunities and pose frightening threats. Give an account of how digital disruptive technologies are changing our lives.",
+          "answer": "system and promote game based learning\n4) **Blockchain** can help in peer to peer lending, safeguard data from breach, elections via smart contract (as in Singapore) and assure privacy of data as by Brave browser\n5) Internet of things can help in real time data gathering about soil, crops, rains, moisture, etc. via sensors.\n6) Space based technology like **LPWAN** gateways can help in providing internet to remote areas => inclusivity\n\n### **Threats by modern technology**\n1) Use of drones by terrorists to harm security - recent J&K airbase attack.\n2) Use of crypto currency for smuggling and money laundering on the dark web - recent Accenture report.",
+          "fodder_material": {
+            "data_definitions": "Blockchain; IoT (Internet of Things).",
+            "case_studies": "Accenture report; J&K airbase attack.",
+            "mnemonics": "IoT (Internet of Things)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) New age digital technologies are creating disruptions that open fascinating opportunities and pose frightening threats. Give an account of how digital disruptive technologies are changing our lives.",
+          "answer": "3) Cyber attacks as recently by **Red Echo** in Maharashtra power grid\n4) Deepening inequality due to existing digital divide - away from **SDG10**\n5) Militarization of space leading to new front of warfare.\n6) Social media related fake news as seen in 2013 Muzaffarnagar riots\n7) Radicalization via facebook and whatsapp - **ISIS** recruitment case in Kerala.\n\n### **Need of the hour**\n1) Creating of cyber deterrence capability to deter state actors from cyber attacks.\n2) Educating people about threats of tech - include chapter in school books.\n3) Central agency like **CERT-In** to be decentralized according to **Gulshan Rai Committee**.\nThese will help to make India harness the potential of technology with security.",
+          "fodder_material": {
+            "data_definitions": "Cyber deterrence; Digital divide.",
+            "case_studies": "Red Echo; Gulshan Rai Committee; CERT-In.",
+            "mnemonics": "CERT-In (Indian Computer Emergency Response Team)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Nanotechnology is an inter-disciplinary and inter-connected science that has revolutionary applications across sectors. In this perspective, discuss the relevance of nanotechnology for socio-economic development in the country.",
+          "answer": "**Nanotechnology** refers to the use of quantum properties which exist when we move to size dimensions of less than 100 nm range.\n\n### **Nanotechnology as inter-disciplinary and interconnected Science**\n\n1) Harnessing chemistry concepts about reactivity - increases with increase in surface area.\n2) Harnessing physics concepts that optical and electro-magnetic properties change when size of particle approaches wavelength.\n3) Harnessing biology concepts which show that bacteria and virus are larger than 10nm & can't enter into mess mesh sizes smaller than that.",
+          "fodder_material": {
+            "data_definitions": "Nanotechnology; Quantum properties.",
+            "case_studies": "Nano-scale applications.",
+            "mnemonics": "Nano (10^-9 meters)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Nanotechnology is an inter-disciplinary and inter-connected science that has revolutionary applications across sectors. In this perspective, discuss the relevance of nanotechnology for socio-economic development in the country.",
+          "answer": "### **Nano technology for social development**\n1) Promote health of people by\n↳ usage of carbon nanotubes for replacing blood vessels in surgery.\n↳ usage of biosensors made of nanoparticles for detecting and treating cancers.\n↳ Targetted drug delivery reducing side effects as caused by radiation therapy.\n2) Promote nutrition by food fortification with nano iron and nano folic acid for greater absorption => tackle anaemia\n3) Promote employment and jobs - higher pay package due to emerging tech.\n\n### **Nano technology for economic development**\n1) Efficient energy generation - gold nano particle can increase solar module efficiency by 30%.",
+          "fodder_material": {
+            "data_definitions": "Carbon nanotubes; Biosensors; Food fortification.",
+            "case_studies": "Nano-medicine.",
+            "mnemonics": "Nano (10^-9 meters)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Nanotechnology is an inter-disciplinary and inter-connected science that has revolutionary applications across sectors. In this perspective, discuss the relevance of nanotechnology for socio-economic development in the country.",
+          "answer": "2) Efficient biosensors to track soil & water in agriculture → data driven cultivation\n3) Targetted pesticide delivery → less chance of contamination → higher exports\n4) Nanotechnology usage can lead to more luminosity in nano-LED and lesser costs of energy\n5) Economy around waste recycling\n↳ higher reactivity can help remediation.\n6) Newer research can open plethora of opportunities → tag and trace ability\n7) Prevent food wastage - nano clay doesn't allow bacteria & virus infiltration\nGovernment steps like **Nano Mission** by Dept of IT are steps in the right direction to promote nanotech for improving human development and economic growth in the country.",
+          "fodder_material": {
+            "data_definitions": "Nano-LED; Nano-clay.",
+            "case_studies": "Nano Mission.",
+            "mnemonics": "Nano (10^-9 meters)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Groundwater is an invisible resource that is critical for climate resilience. Discuss the challenges associated with groundwater management and its role in sustainable development.",
+          "answer": "Groundwater has been overexploited in 17% of areas according to **CGWA** data. In cities like Delhi it has gone down by >4m in 2 decades.\n\n### **[Invisible groundwater]**\n\n1) Agriculture uses 90% groundwater leading to virtual water export\n↳ rice uses 3000 litre/kg water & is largest commodity in agri-export basket\n2) Pollution of groundwater\n↳ Arsenic contamination in West Bengal\n↳ Nitrate contamination all over India\n3) Illegal submersible usage in urban area → wastage of groundwater as seen in Chennai crisis.\n4) Saltwater encroachment as seen in coastal areas.",
+          "fodder_material": {
+            "data_definitions": "Virtual water; Groundwater overexploitation.",
+            "case_studies": "CGWA data; Chennai water crisis.",
+            "mnemonics": "CGWA (Central Ground Water Authority)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Groundwater is an invisible resource that is critical for climate resilience. Discuss the challenges associated with groundwater management and its role in sustainable development.",
+          "answer": "### **Role of making groundwater visible for climate resilience**\n\n1) Promote vegetation support and sustainable agriculture due to being available.\n\n2) Fulfil drinking water needs in areas like Dantewada where <20% houses have water supply.\n\n3) Lesser health issues due to clean water - prevent diseases like methamoglobinaemia.\n\n4) Rainwater harvesting like **Taniswada model** can help recharge rainwater into ground -> prevent flooding of areas.\n\n5) Simultaneous management of groundwater and infrastructure as in **Bifthana pattern** can help promote resilience.",
+          "fodder_material": {
+            "data_definitions": "Rainwater harvesting; Climate resilience.",
+            "case_studies": "Taniswada model; Bifthana pattern.",
+            "mnemonics": "SDG (Sustainable Development Goals)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Groundwater is an invisible resource that is critical for climate resilience. Discuss the challenges associated with groundwater management and its role in sustainable development.",
+          "answer": "### **Role in sustainable development**\n\n1) Important for **SDG-5** since women face disproportionate burden of water crisis.\n2) Important for **SDG-6** to provide clean water and sanitation for all.\n3) Important for **SDG-11** to promote sustainable cities unlike what happened in Cape Town (groundwater ran out).\n4) Important for **SDG-15** to promote life on land as biodiversity is direct function of soil moisture & water table.\n5) Important for **SDG-10** to reduce inequality as burden of less water is faced mostly by the poor.\n\n### **Need of the Hour**\n1) Following Chennai's model for wastewater treatment & recharge.\n2) Rationalize power subsidy as in Punjab to prevent overuse.\nThis will help achieve **SDG 8** & climate resilience with use of groundwater as an agent.",
+          "fodder_material": {
+            "data_definitions": "SDG 5, 6, 11, 15, 10.",
+            "case_studies": "Cape Town water crisis.",
+            "mnemonics": "SDG (Sustainable Development Goals)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Single use plastic (SUP) is a health, economic and environmental scourge, that requires governments to regulate, businesses to innovate and individuals to act. Examine in context of recently introduced ban on SUPs.",
+          "answer": "Single use plastic is generated to the tune of 3.5 million tonnes in India with most of it ending up unrecycled on land & in water.\n\n### **SUP = Health Scourge**\n\n1) Plastic microparticles found in human blood - **PET** plastic from bottles.\n2) Health of animals like cows affected due to consumption -> die to chocking.\n\n### **SUP = Economic Scourge**\n\n1) Large part of resources are spent on collecting and removing plastics from drains, roads, etc.\n2) Urban floods occur due to chocking of drains by plastic which is now being",
+          "fodder_material": {
+            "data_definitions": "Single-use plastic (SUP); Microplastics.",
+            "case_studies": "PET plastic.",
+            "mnemonics": "SUP (Single Use Plastic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Single use plastic (SUP) is a health, economic and environmental scourge, that requires governments to regulate, businesses to innovate and individuals to act. Examine in context of recently introduced ban on SUPs.",
+          "answer": "generated unprecedently - seen in Delhi case\n\n### **SUP = environmental scourge**\n1) **Great Pacific Garbage patch** and microplastics found in gut of marine animals.\n2) Microplastics in fresh antarctic snow can exacerbate glacier melting & hence climate change.\n\nSeeing all this government banned single use plastic from 1st July 2022. This will help -\n\n### **Government to regulate**\n1) Reducing usage and increasing recycling of plastic.\n2) Can introduce a certification scheme and enable trading of credits for plastic usage and recycling.\n3) Fines from breach can be used to",
+          "fodder_material": {
+            "data_definitions": "Great Pacific Garbage Patch.",
+            "case_studies": "SUP ban 2022.",
+            "mnemonics": "SUP (Single Use Plastic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Single use plastic (SUP) is a health, economic and environmental scourge, that requires governments to regulate, businesses to innovate and individuals to act. Examine in context of recently introduced ban on SUPs.",
+          "answer": "establish recycling infrastructure.\n\n### **Business to innovate**\n1) Find alternative cheap replacement to plastic which is environment friendly.\n2) Bring down cost of recyclable plastic\n\n### **Individuals to act**\n1) Awareness about the harms of plastic usage & voluntary compliance.\n2) Can help start movement like **LiFE** by PM -> use of climate friendly lifestyle\n3) Rest of them can bow down to social stigma as & when it gets attached to plastic use.\n\nHowever lack of feasible alternative is a key issue. Need of the hour is to spend on R&D for finding the same by government and private collaboration.",
+          "fodder_material": {
+            "data_definitions": "R&D (Research and Development).",
+            "case_studies": "LiFE movement.",
+            "mnemonics": "LiFE (Lifestyle for Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) In what ways management of maritime borders differ from that of territorial borders? Also, analyze various vulnerabilities that arise from a large maritime boundary of the country.",
+          "answer": "India has a 7500 km long maritime boundary which makes India vulnerable to variety of security threats as highlighted by **26/11 Mumbai attacks**\n\n### **Management differences**\n\nMaritime borders | Land borders\n1) Not possible to build fences due to ambiguous nature.\n1) Fences have been built with Pakistan border.\n2) Not an abrupt boundary - territorial waters followed by **EEZ** -> fishermen suffer as in Sri Lankan case due to lack of clarity\n2) Abrupt boundary making management easier due to demarcation\n3) One force cannot guard -> need layered security regime\n3) One border one force possible - **Madhav Godbole committee**",
+          "fodder_material": {
+            "data_definitions": "Maritime boundary; EEZ (Exclusive Economic Zone).",
+            "case_studies": "26/11 Mumbai attacks; Madhav Godbole committee.",
+            "mnemonics": "EEZ (Exclusive Economic Zone)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) In what ways management of maritime borders differ from that of territorial borders? Also, analyze various vulnerabilities that arise from a large maritime boundary of the country.",
+          "answer": "4) Large gaps/vulnerability due to no clear route of movement.\n5) Piracy and related attacks as in Creek of Gujarat and Sunderban.\n\n4) Easier to regulate movement in most cases.\n5) Infiltration more difficult and piracy type things absent.\n\n### **Vulnerabilities from long maritime boundary**\n1) Increase in criminal activity in India Ocean region due to Somalian Coast → threats of piracy & arms smuggling\n2) Multiple states involvement leading to issues of coordination\n↳ no central command as of now.\n3) Jurisdictional issues due to overlap and lack of clear boundaries.\n4) Fishermen community have discontent due to poor living standard",
+          "fodder_material": {
+            "data_definitions": "Piracy; Arms smuggling.",
+            "case_studies": "Somalian Coast piracy.",
+            "mnemonics": "LoC (Line of Control)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) In what ways management of maritime borders differ from that of territorial borders? Also, analyze various vulnerabilities that arise from a large maritime boundary of the country.",
+          "answer": "→ can't function as \"eyes & ears\"\n5) Lack of technological upgradation leading to gaps and vulnerability in coasts.\n6) Not adequate manpower - only 25% of sanctioned strength in marine police.\n7) Only 31% of required infrastructure exists → **Kargil Review Committee**\n\n### **Need of the hour**\n1) Creating an apex body for coordination - **Kargil Review Committee**\n2) Creation of Central Marine Police force like **CAPF** to augment capacity.\n3) Heightened vigil of riverine and marine borders using laser walls - **Madhukar Gupta Committee**\n4) Comprehensive legislation to lay out roles for all stakeholders.\nThis will help make borders a phenomenon of development with security.",
+          "fodder_material": {
+            "data_definitions": "Marine police; Laser walls.",
+            "case_studies": "Kargil Review Committee; Madhukar Gupta Committee.",
+            "mnemonics": "CAPF (Central Armed Police Forces)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Cyberthreats can wage a dual war on the state and citizens, disrupting the national security as well as social stability. Explain.",
+          "answer": "Cyberthreats are increasing year on year as **NCRB** data shows 11.8% increase in FY 20-21.\n\n### **Dual war by cyberthreats**\n\n### **On Citizens**\n1) OTP related fraud leading to economic loss\n2) Identity theft and breach of privacy (**Article 21**)\n3) Ransomware attacks leading to compromise of key resources.\n\n### **On State**\n1) Attacks on critical infrastructure as seen by Colonial pipeline ransomware attack (USA)\n2) State sponsored attacks as on Mumbai power grid by **Red Echo**.\n3) **Log4shell** can compromise governments systems - still depend on open source\n\n**NSA Doval** has said that use of social media and civil society can wage dual war",
+          "fodder_material": {
+            "data_definitions": "Cyberthreats; Ransomware; Identity theft.",
+            "case_studies": "NCRB data; Colonial pipeline; Red Echo; Log4shell.",
+            "mnemonics": "NSA (National Security Advisor)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Cyberthreats can wage a dual war on the state and citizens, disrupting the national security as well as social stability. Explain.",
+          "answer": "against citizen as well as State.\n\n### **Disrupting national security**\n1) Increasing success in attacks on organizations from 44% to 61% in past 2 years - **Accenture report**\n↳ shows improving ability against security\n2) **Pegasus** case highlighted role of zero click malware attacks on sensitive individuals -\n3) Use of social media to hamper national security as seen by mobilization done during Pulwama + stone pelting in J&K\n\n### **Disrupting social fabric**\n1) Role of fake news being run maliciously on whatsapp, etc.\n↳ led to mob lynching as in Pehlu Khan case\n↳ communal riots as in 2013 Muzaffarnagar.",
+          "fodder_material": {
+            "data_definitions": "Zero click malware; Fake news.",
+            "case_studies": "Pegasus; Pulwama; Pehlu Khan case.",
+            "mnemonics": "J&K (Jammu and Kashmir)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2023\\Aditya_Shrivastav_Rank_1_GS32.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Cyberthreats can wage a dual war on the state and citizens, disrupting the national security as well as social stability. Explain.",
+          "answer": "2) Radicalization by **ISIS** in Kerala using Social media\n3) Dark web, for drug trafficking -> menace of rave parties in urban areas.\n4) Distrust and discrimination among & against certain religions due to spillover of threat perception.\n\n### **Need of the hour**\n1) Sectoral Certs instead of Central Cert In\n↳ **Gulshan Rai Committee**\n2) Dedicated cybercrime cells in districts\n↳ **Inderjeet Rao Committee**\n3) Use of deep learning to catch phrases leading to radicalization.\n4) Comprehensive hate speech legislation within ambit of **IT Act**.\n5) Layered security structure with multiple point authentication.\n6) Certification for best practices.\nThis will help to make cyber surakshit bharat a reality.",
+          "fodder_material": {
+            "data_definitions": "Radicalization; IT Act.",
+            "case_studies": "Gulshan Rai Committee; Inderjeet Rao Committee.",
+            "mnemonics": "IT Act (Information Technology Act)."
+          }
+        }
+      ]
+    }
+  ]
+}

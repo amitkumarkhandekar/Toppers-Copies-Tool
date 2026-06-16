@@ -1,0 +1,88 @@
+{
+  "candidate_name": "Aditya Shrivastav",
+  "candidate_rank": "1",
+  "candidate_year": "2023",
+  "extracted_date": "2026-06-16 11:19:07",
+  "processed_documents": [
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics - in private and public relationships.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2023\\Aditya_Shrivastav_Rank_1_Ethics 8.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "The logic of limitless wealth lies in the basic human instinct for furthering self-interest in the form of profit. In this context, do you think there is a possibility of pursuing ethical capitalism?",
+          "answer": "The basic human instinct are programmed with individualistic approach of ensuring survival of self. However; in the modern age; these present as desire for **limitless wealth** leading to -\n\n1) Compromise on value of Gandhian Trusteeship\n2) Against value of temperance\n3) Leads to compromise of collective interest\n4) Against utilitarianism => does not ensure maximum happiness of all.\n5) Promotes self over all others.\n\nThis makes it a vice which needs to be resolved via aiming for **ethical capitalism** -",
+          "fodder_material": {
+            "data_definitions": "Ethical capitalism: A system where profit-making is balanced with social responsibility and ethical conduct.",
+            "case_studies": "Warren Buffet's philosophy on inclusivity and profit channelization.",
+            "mnemonics": "T-I-C-S (Trusteeship, Inclusivity, Conservation, Sustainability)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics - in private and public relationships.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2023\\Aditya_Shrivastav_Rank_1_Ethics 8.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "The logic of limitless wealth lies in the basic human instinct for furthering self-interest in the form of profit. In this context, do you think there is a possibility of pursuing ethical capitalism?",
+          "answer": "1) Uphold spirit of corporate social responsibility ⇒ give back part of profits to society.\n2) Engage in conservation of environment for sustainability.\n3) Train workers according to expertise of the company ⇒ ensure supply of trusted workers.\n4) Channelize profits towards inclusivity for better innovation and diverse opinions (held by Warren Buffet).\n\nThis can help make a case for ethical capitalism to ensure Gandhi's Sarvodaya while upholding the corporate value of profitability.",
+          "fodder_material": {
+            "data_definitions": "Sarvodaya: The welfare of all.",
+            "case_studies": "Warren Buffet's philanthropic approach.",
+            "mnemonics": "C-E-T-I (CSR, Environment, Training, Inclusivity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "MoralThinkers & Public Values",
+      "syllabus_point": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2023\\Aditya_Shrivastav_Rank_1_Ethics 8.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "If a law is unjust, a man is not only right to disobey it, he is obligated to do so. Discuss.",
+          "answer": "Law refers to the broad consensus which has been created in the society and codified for application.\n\nHowever law can be unjust\n1) Salt tax was called unjust by Gandhi\n2) Naaz foundation efforts helped understand Section 377 as unjust to homosexuals.\n\nIn such cases, the higher morality of the individual takes precedence over the archaic law to help bring about change in the direction of social change.\n\nDuty of individual\nIn such a case, the individual has the responsibility to—",
+          "fodder_material": {
+            "data_definitions": "Civil Disobedience: The active, professed refusal of a citizen to obey certain laws, demands, orders or commands of a government.",
+            "case_studies": "Gandhi's Salt Satyagraha, Section 377 (Naaz Foundation case).",
+            "mnemonics": "C-A-R-E (Conscience, Awareness, Repeal, Engagement)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "MoralThinkers & Public Values",
+      "syllabus_point": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2023\\Aditya_Shrivastav_Rank_1_Ethics 8.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "If a law is unjust, a man is not only right to disobey it, he is obligated to do so. Discuss.",
+          "answer": "1) Act with the spirit of Nishkam Karma.\n2) Work towards telling people about what is right and spread awareness.\n3) If he/she is a civil servant, can adopt the grievance mechanism under relevant provisions of laws for influencing policy.\n4) If common citizen, can work with civil society or pressure groups for the repeal of law.\n5) All of them can approach the court to get their rights upheld as in Section 377 case.\n\nThis will ensure that the individual does not bow down to injustice, while also taking care that its not his individual morality but the larger consensus which shapes the law for welfare of all and Rawlsian Justice.",
+          "fodder_material": {
+            "data_definitions": "Rawlsian Justice: Fairness as justice, focusing on the least advantaged.",
+            "case_studies": "Section 377 verdict.",
+            "mnemonics": "N-A-G-C-A (Nishkam, Awareness, Grievance, Civil Society, Approach Court)"
+          }
+        }
+      ]
+    }
+  ]
+}

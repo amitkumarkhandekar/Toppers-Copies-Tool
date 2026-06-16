@@ -1,0 +1,928 @@
+{
+  "candidate_name": "Diksha Joshi",
+  "candidate_rank": "19",
+  "candidate_year": "2021",
+  "extracted_date": "2026-06-12 11:21:00",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlighting the conditions that are conducive for the formation of Karst topography, discuss its distribution around the world.",
+          "answer": "### **Karst Topography**\n\n**Karst topography** refers to the occurrence of various geomorphological features on sedimentary rocks due to the action of ground-water.\n\n#### *Conditions for Karst Topography*:\n\n1. Presence of sedimentary rocks / soft-rocks that can be easily eroded by water.\n2. Presence of ground-water: that is the eroding agent.\n3. Humid condition to maintain moisture.\n\n[Diagrams]\n- Stalactite\n- Stalk\n- Stalagmite\n- Depositional features\n- Lapies\n- Uvalas\n- Sinkholes, Pools.\n\n★ **KARST TOPOGRAPHY** features",
+          "fodder_material": {
+            "data_definitions": "Karst topography is a landscape formed from the dissolution of soluble rocks such as limestone, dolomite, and gypsum.",
+            "case_studies": "The Karst region in Slovenia, the Dinaric Alps, and the limestone regions of the Himalayas.",
+            "mnemonics": "L-S-U (Lapies, Sinkholes, Uvalas)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlighting the conditions that are conducive for the formation of Karst topography, discuss its distribution around the world.",
+          "answer": "→ **[Distribution of Karst Topography]**:\n\n(1) Commonly seen in sedimentary Belt \n**Example:** Mountaineous areas of **Himalayas** & **Alps**.\n\n(2) [Map diagram with crosses representing Karst locations] \n**Himalayan Belt** [**Example:** Caves in Uttarakhand, Arunachal Pradesh.]\n\nMostly restricted to the northern hemisphere in the sub-Tropical regions beyond 30°N latitude.\n\n(3) Common in areas of continent-continent or ocean-continent convergence.\n\n**Karst Topography** thus is responsible for formation of beautiful caves & its morphology serving as source of study for geologist & an attraction for tourism.",
+          "fodder_material": {
+            "data_definitions": "Karst landscapes are characterized by closed depressions or sinkholes, caves, and sinking streams.",
+            "case_studies": "Caves in Uttarakhand and Arunachal Pradesh.",
+            "mnemonics": "H-A-C (Himalayas, Alps, Convergence zones)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "The extraction of groundwater in India has reached a level that is threatening the water security in the country. Analyse the guidelines issued by the Central Ground Water Authority in this regard.",
+          "answer": "India extracts almost 25% of groundwater for activities related to agriculture & industry making it the largest ground-water exploiter.\n\n### **Groundwater extraction: A threat**\n\n(1) Excessive extraction for agriculture \n**Example:** Fertile Belt of **Punjab** & **Haryana**.\n\n(2) Use of water in industries\n**Example:** Coal washing\n\n(3) Result is drying up of wells → water scarcity\n\n(4) Increasing contaminants in water\n**Example:** Presence of radioactive elements in **Bihar** OR arsenic in **West-Bengal** due to over-exploitation of water. Thus, water left unfit for consumption.",
+          "fodder_material": {
+            "data_definitions": "CGWA is a statutory body under the Ministry of Jal Shakti, constituted under the Environment (Protection) Act, 1986.",
+            "case_studies": "Arsenic contamination in West Bengal and radioactive elements in Bihar groundwater.",
+            "mnemonics": "A-I-D (Agriculture, Industry, Depletion)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "The extraction of groundwater in India has reached a level that is threatening the water security in the country. Analyse the guidelines issued by the Central Ground Water Authority in this regard.",
+          "answer": "- **Guidelines of CGWA**:\n(1) NOC needed for ground water extraction by housing societies, industries etc.\n(2) No extraction allowed within 500m of wetland area.\n(3) Installation of water-meters needed by those using ground-water.\n(4) Penal provisions for violation of above norms.\n\nHowever, certain activities **Example:** agriculture & main cause of extraction is exempted and over-exploiters being only fined and allowed to continue extraction are some loopholes in the guidelines.\n\nMaintaining appropriate levels of ground-water by use of techniques like **rain-water harvesting** can be helpful to address this crisis.",
+          "fodder_material": {
+            "data_definitions": "NOC (No Objection Certificate) is mandatory for industrial groundwater extraction.",
+            "case_studies": "Rainwater harvesting success in Tamil Nadu.",
+            "mnemonics": "N-W-M-P (NOC, Wetland, Metering, Penalties)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the challenges that lie in harnessing the potential of hydroelectricity in North-East India.",
+          "answer": "Hydroelectric potential of **North-Eastern India** remains extremely high due to presence of fast-flowing rivers like **Brahmaputra** that can help address our energy needs.\n\n[Diagram: A sketch of the Indian map highlighting the North-East region with arrows pointing to Brahmaputra River, Teesta River, Dibang R., Dihang R., Manas R., Kameng R., Barak River, and a mark for 'Eri hydro project'. The legend indicates: 4 Rivers with Hydro Potential.]\n\n### **Challenges in Harnessing potential**:\n\n(1) Rugged topography of **North-East** & thus, construction activity becomes difficult.\n\n(2) Limited infrastructure and technological capability of India.\nMost projects are small-hydro.",
+          "fodder_material": {
+            "data_definitions": "Hydroelectric power is a renewable energy source derived from the kinetic energy of flowing water.",
+            "case_studies": "Brahmaputra river system potential.",
+            "mnemonics": "R-I-T (Rugged topography, Infrastructure, Trans-boundary)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the challenges that lie in harnessing the potential of hydroelectricity in North-East India.",
+          "answer": "projects [<25 Kwh] and large one remains unexplored.\n(3) Trans-Boundary issue: Rivers like **Brahmaputra** originate in **China** & no proper water-sharing agreement in this regard.\n\n→ **To address the challenges**:\n\n(1) Invest more on large-projects as Hydro-energy being renewable is sustainable in long-run.\n\n(2) collaboration with neighbours **Example:** Projects like **Kholongchu** with **Bhutan** OR Better collaboration using platform like **Mekong-Ganga** for north-east as well.\n\n(3) Addressing issue of rehabilitation & loss of livelihood post dam construction.\n\nLimited presence of non-renewable sources like coal makes it necessary to tap hydro energy as source of electricity & north-east can be helpful in this regard.",
+          "fodder_material": {
+            "data_definitions": "Trans-boundary water issues involve international cooperation for shared river basins.",
+            "case_studies": "Kholongchu Hydroelectric Project (Bhutan-India).",
+            "mnemonics": "I-C-R (Investment, Collaboration, Rehabilitation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of various recent studies, discuss how climate change is affecting the jet streams.",
+          "answer": "**Jet streams** refers to those geostrophic winds that blow in upper atmosphere from West to East direction.\n\n### **Effect of climate change on Jet streams**\n\n(1) Jet streams becoming weaker & thus phenomenon of occurrence of western disturbance and winter rainfall in India being impacted.\n\n(2) Climate change causing late withdrawal of westerly jet stream delaying arriving of **Indian Monsoon**.\n\n(3) Occurrence of **Polar Vortex** which strengthened causing severe chilling",
+          "fodder_material": {
+            "data_definitions": "Jet streams are narrow bands of strong wind in the upper levels of the atmosphere.",
+            "case_studies": "Impact of Polar Vortex on North American winter.",
+            "mnemonics": "W-D-P (Weakening, Delay, Polar Vortex)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of various recent studies, discuss how climate change is affecting the jet streams.",
+          "answer": "Waves across the **North America** can be attributed to climate change.\n\n[Diagram: A crude sketch of the world map showing a polar vortex above North America and wavy jet streams across the globe.]\n\n**Polar vortex**:\nLow pressure system affecting **North America**.\n\n**Implications**:\n(1) Decrease rainfall in some areas and excessive in the other.\n(2) To strong winter.\n(3) Impact on **Indian Monsoon** delaying its arrival.\n\nThus, climate change studies need to be further enhanced to assess greater impact on jet streams & ways to reduce the impact.",
+          "fodder_material": {
+            "data_definitions": "Polar Vortex is a large area of low pressure and cold air surrounding both of the Earth's poles.",
+            "case_studies": "North American winter weather anomalies.",
+            "mnemonics": "I-D-I (Implications, Delay, Impact)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlighting the distribution of coal in India, discuss the issues associated with coal mining.",
+          "answer": "→ **Coal & a non-renewable energy source** remains the mainstay of production of electricity in **India**.\n\n### **Distribution of coal In India**:\n(1) 4 varieties of coal found in India\n**Bituminous** = Maximum.\n(2) Occurrence in 2 major systems\n**Gondwana** Deposit [In Eastern India]\n**Tertiary** Deposit [In North Eastern]\n\n[Diagram description:]\nJammu Kashmir [Peat deposit]\nJharkhand [Jharia, Ramiganj]\nChattisgarh\nAssam & A.P. [Namchik Namphuk.]\nTertiary coal deposits.\nWest Bengal\nOrissa [Talcher.]\nNeyveli [Tamil nadu] lignite coal.\n\n**GONDAWANA** Deposit\n\n**COAL IN INDIA**",
+          "fodder_material": {
+            "data_definitions": "Coal is a combustible black or brownish-black sedimentary rock, formed as rock strata called coal seams.",
+            "case_studies": "Jharia coalfields in Jharkhand, Talcher in Odisha.",
+            "mnemonics": "G-T (Gondwana, Tertiary)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlighting the distribution of coal in India, discuss the issues associated with coal mining.",
+          "answer": "- **Issues associated with coal-mining**:\n\n(1) Older techniques: **Example:** manual labour excessively used. -> risking life\n\n(2) Environmental concern: Pollution due to excessive dust, release of harmful pollutants NO2, SO2 etc.\n\n(3) Transportation to industries: costly process + additional legal requirement **Example:** washing: adding to the cost.\n\n(4) Location of coal-mines and issue of **Tribal Rights**.\n\n(5) Leasing of coal-mines on contract Basis of separate permits for coal & methane extraction.\n\nSome issues have been resolved with guidelines on cover-transport instead of washing and auctioning mines with one tender for coal & CBM.\n\nThis is expected to improve the coal recovery & reduce cost of production.",
+          "fodder_material": {
+            "data_definitions": "CBM (Coal Bed Methane) is a form of natural gas extracted from coal beds.",
+            "case_studies": "Tribal rights issues in coal-rich regions.",
+            "mnemonics": "O-E-T-T-L (Older techniques, Environmental, Transportation, Tribal rights, Leasing)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the efforts India has taken towards achieving the goals of the Strategic Plan for Biodiversity (2011-2020).",
+          "answer": "Indian sub continent has 2.1% of the world biodiversity and 2 major biodiversity hotspots of **Indo-Burma** & **Western ghats** & thus, its biodiversity efforts become significant.\n\n→ **[goals of SPB (2011-20) ]** → **[Indian effort]**\n\n(1) Address cause of Biodiversity loss [A] → (1) signing for **Convention on Biodiversity Act**\n\n(2) Reduce Pressure [B] → (2) Establishment of 3 tier mechanism in form of National, State Biodiversity Authority & Biodiversity Management Committee at local level.",
+          "fodder_material": {
+            "data_definitions": "The Strategic Plan for Biodiversity (2011-2020) included the Aichi Biodiversity Targets.",
+            "case_studies": "Western Ghats and Indo-Burma biodiversity hotspots.",
+            "mnemonics": "A-R-I-H-C (Address, Reduce, Increase, Help, Capacity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the efforts India has taken towards achieving the goals of the Strategic Plan for Biodiversity (2011-2020).",
+          "answer": "(3) All approvals with regard to IPR of Biodiversity for need approval of National Authority – Promoting fair & equitable sharing.\n\n(4) Local Biodiversity Registers are being maintained by Biodiversity Management Committees to find cause & address the issue of BD loss.\n\n(5) Involvement of local communities **Example:** **Singchung Bugun** in **Arunachal Pradesh** for declaration of Biodiversity heritage sites to conserve BD.\n\nIt is with these consistent efforts that India has been moving a successful pace & has achieved 6/12 targets partially at the end of UN Decade of Biodiversity which is commendable compared to world average.",
+          "fodder_material": {
+            "data_definitions": "IPR (Intellectual Property Rights) in biodiversity ensures fair benefit sharing.",
+            "case_studies": "Singchung Bugun Village Community Reserve.",
+            "mnemonics": "I-L-I (IPR, Local Registers, Involvement)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the concept of Ecosystem Restoration. What are the challenges and opportunities associated with this concept?",
+          "answer": "**Ecosystem restoration** refers to the process of re-establishing the already degraded ecosystem OR conserving the one at risk of degradation.\n\n→ **opportunities of Ecosystem Restoration**\n(1) Prevents further degradation: Due to issue of climate change, industrialisation etc. pollution & land degradation are seen which can be reduced.\n\n(2) Restore the degraded system:\n**Example:** **AFR 100x100** working to restore degraded land in the **African** continent to prevent land degradation\n\n(3) focuses on use of sustainable practices in line with **SDG**\n**Example:** Promotion of marine fisheries instead of animal protein which is more polluting.",
+          "fodder_material": {
+            "data_definitions": "Ecosystem restoration is the process of assisting the recovery of an ecosystem that has been degraded, damaged, or destroyed.",
+            "case_studies": "AFR100 (African Forest Landscape Restoration Initiative).",
+            "mnemonics": "P-R-S (Prevents, Restore, Sustainable)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the concept of Ecosystem Restoration. What are the challenges and opportunities associated with this concept?",
+          "answer": "(4) Has helped in restoration of mangrove system and corals further protecting against damage by natural hazards.\n\n### **Challenges**:\n\n(1) Targets made on land restoration 350 mn hectare by 2030 whereas water ecosystem remains unaddressed.\n\n(2) International collaboration: need for all countries to set goals like **NDC** of **Paris Agreement** with constant reviews.\n\n(3) Inadequacy of funds to invest in ecosystem restoration.\n\nRealising the importance of ecosystem restoration **UN** has declared 2021-30 as decade on ecosystem restoration for better collaboration across globe in this regard.",
+          "fodder_material": {
+            "data_definitions": "NDC (Nationally Determined Contributions) are climate action plans to cut emissions.",
+            "case_studies": "UN Decade on Ecosystem Restoration (2021-2030).",
+            "mnemonics": "T-I-F (Targets, International, Funds)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the challenges associated with rapidly increasing biomedical waste in India. Also, state the key features of the Bio-medical Waste Management (Amendment) Rules, 2018.",
+          "answer": "**Bio medical waste** refers to waste generated by hospitals and other health care facilities that has potential to cause health hazard.\n\n### **Challenges with Biomedical waste management**:\n\n(1) Increasing amount especially after **COVID-pandemic** due to rising no. of health facilities.\n\n(2) Issue of pre-treatment, storage and disposal without contaminating the environment.\n\n(3) Improper training of health care staff on disposal of Biomedical waste resulting in mixing with other solid waste.\n\n(4) Not following guidelines on how to collect and dispose waste as laid down by **WHO** & **CPCB**.",
+          "fodder_material": {
+            "data_definitions": "Biomedical waste is any waste generated during the diagnosis, treatment, or immunization of human beings or animals.",
+            "case_studies": "COVID-19 pandemic waste management challenges.",
+            "mnemonics": "I-I-I-N (Increasing, Issue, Improper, Not following)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Give an account of the challenges associated with rapidly increasing biomedical waste in India. Also, state the key features of the Bio-medical Waste Management (Amendment) Rules, 2018.",
+          "answer": "- **features of Biomedical Waste management Rules, 2018**:\n(1) Phasing out use of chlorinated plastic Bags & gloves.\n(2) Separate waste into 4 categories: Yellow, Blue, Red, white Bin maintained for it.\n(3) Pre-treatment of waste before transport and common disposal facility within 75km radius.\n(4) Bar-coding of waste to track for proper disposal.\n(5) Monthly updation by health facility on website regarding waste generated & disposed.\n(6) Training of staff on waste disposal.\n\nWith potential health hazard a proper & safe disposal of Biomedical waste is must for medical staff & people in general.",
+          "fodder_material": {
+            "data_definitions": "CPCB (Central Pollution Control Board) guidelines regulate biomedical waste management.",
+            "case_studies": "Implementation of color-coded bins in hospitals.",
+            "mnemonics": "P-S-P-B-M-T (Phasing, Separate, Pre-treatment, Bar-coding, Monthly, Training)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role played by local bodies in various phases of disaster management.",
+          "answer": "**Disaster Management** refers to the process of using techniques & process to mitigate the impact of disaster & protect the critical infrastructure associated with it.\n\n### **Disaster Management in India**\nNational level -> **NDMA** -> **NDRF** [PM & Cabinet Secretary incharge]\nState level -> **SDMA** -> **SDRF** [CM & Chief Secretary]\nLocal level -> **DDMA** [District Magistrate & other authorities]\nCommunity level\n\n→ **Role of local Bodies in DM**:\n\n(1) Local Bodies form a link between community & higher level & can help in providing right",
+          "fodder_material": {
+            "data_definitions": "Disaster Management Act, 2005 provides the legal framework for disaster management in India.",
+            "case_studies": "Role of Panchayati Raj Institutions in disaster response.",
+            "mnemonics": "L-L-L (Link, Local, Level)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role played by local bodies in various phases of disaster management.",
+          "answer": "training **Example:** Mock drills] or arrangement for rehabilitation centre to mitigate risk prior to occurrence of disaster.\n\n(2) During disaster: Local Bodies are familiar with the area, can help in quick assessment & early mitigation response.\n\n(3) After disaster: To provide right medical aid, collaborate with **NGOs** & government above for fund & rehabilitation, medical aid etc.\nLocal Body also help to **Build Back Better** & disaster resilient infrastructure.\n\nAn integrated approach & a planned methodology is a must to minimise disaster loss & local bodies can serve as a crucial link in this regard.",
+          "fodder_material": {
+            "data_definitions": "Build Back Better is a strategy to increase resilience during recovery.",
+            "case_studies": "Community-based disaster risk management.",
+            "mnemonics": "P-D-A (Pre, During, After)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by impact based forecasting in disaster management? How can such forecasting strengthen the disaster management preparedness?",
+          "answer": "**Impact Based forecasting** offers to use of techniques to assess not only when & where will the disaster strike but also how it will impact the people around.\n\n### **Disaster forecast**\n**Example:**\nProbability of occurrence of cyclone -> Cyclone will strike east coast of **Orissa** on Date & Time -> Impact forecasting cyclone will strike east coast of **Orissa** on Date, Time, Radius, no. of people that will be affected, property lost etc.\n\n### **Importance of impact forecasting**:\n(1) Prediction of not only the occurrence of disaster but its impact on community & man & animal], property, environment etc.",
+          "fodder_material": {
+            "data_definitions": "Impact-based forecasting shifts the focus from 'what the weather will be' to 'what the weather will do'.",
+            "case_studies": "Cyclone early warning systems in Odisha.",
+            "mnemonics": "W-W-W (When, Where, What)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by impact based forecasting in disaster management? How can such forecasting strengthen the disaster management preparedness?",
+          "answer": "(2) Better guide for early evacuation to minimise loss.\n(3) Better targeting of affected population → quick help can reach.\n(4) can help build-Back Better by understanding the scale of destruction brought about by the disaster.\n\nImpact Based forecasting as a new step in **Disaster Management** can be extremely helpful to mitigate the catastrophic loss caused by disasters.",
+          "fodder_material": {
+            "data_definitions": "Early warning systems are critical for disaster risk reduction.",
+            "case_studies": "Evacuation strategies in coastal India.",
+            "mnemonics": "E-T-B (Evacuation, Targeting, Build-Back)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Plate tectonics, which is a unifying theory combining the continental drift and seafloor spreading theories, explains many features and processes that we find on the Earth. Discuss.",
+          "answer": "**Plate tectonics** refers to irregular-shaped slab like plates present on earth crust above the molten magma responsible for occurrence of geophysical phenomenon like earthquake & volcanism.\n\n→ **Plate tectonics theory**:\n\n(1) It says the crust of earth is divided into many plates:\n\n7 major Plate\nOther Minor Plates.\n\n[Diagram representing N. American Plate, Eurasian Plate, S. American Plate, African Plate, Australian Plate, and Antartic Plate with indicators for convergent and divergent plate boundaries.]\n\nXX = Convergent Plate\n/// = Divergent plate",
+          "fodder_material": {
+            "data_definitions": "Plate tectonics is the scientific theory that describes the large-scale motion of the plates making up Earth's lithosphere.",
+            "case_studies": "Himalayan formation (convergent), Mid-Atlantic Ridge (divergent).",
+            "mnemonics": "C-D-T (Convergent, Divergent, Transform)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Plate tectonics, which is a unifying theory combining the continental drift and seafloor spreading theories, explains many features and processes that we find on the Earth. Discuss.",
+          "answer": "(2) Collision and separation of these plates floating on hot magma result in occurrence of earthquake OR volcanoes.\n\n(3) Interaction occurs in 3 ways:\n\n[CONVERGENT] [BOUNDARY]\n* Two plates collide here. Benioff zone\nDenser | Lighter Plate | Plate [Subducts]\n* Interaction could be: ocean - ocean, ocean - continent **Example:** Rockies OR Andes Mountain, Continent - Continent **Example:** Himalayas\n* Result in formation of fold mountains **Example:** Alps or Himalayas.\n\n[DIVERGENT] [BOUNDARY]\n* Two plates drift apart at the divergent boundary | <- | -> |\n* Mid-ocean ridges: **Example:** Iceland is a common example\n* It results in formation of new oceanic plate at the ridges.\n\n[TRANSFORM]\n* Plates slide past one another | ^ | v |\n* **Example:** San Andreas fault in California\n* High Magnitude Earthquake occur here",
+          "fodder_material": {
+            "data_definitions": "Benioff zone is a planar zone of seismicity corresponding with the down-going slab in a subduction zone.",
+            "case_studies": "San Andreas Fault, Himalayas, Andes.",
+            "mnemonics": "C-D-T (Convergent, Divergent, Transform)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Plate tectonics, which is a unifying theory combining the continental drift and seafloor spreading theories, explains many features and processes that we find on the Earth. Discuss.",
+          "answer": "• High velocity earthquakes are common in such area.\n**Example:** Zone Ⅴ of **Indian Earthquake** mapping\n\nSimilar concept of oceanic plate formation explained in **SEA-FLOOR** spreading theory\n\n[3][2][1] [1][2][3]\nNew plates ← Destruction at oceanic trenches.\n\n↑↑↑\n- At Mid-oceanic ridge.\n- occurrence of volcanoes & earthquake.\n\nThus, plate tectonics has been able to provide a satisfactory explanation on occurrence of features like fold mountains or volcanoes across globe though a continuous research for Better understanding is needed.",
+          "fodder_material": {
+            "data_definitions": "Seafloor spreading is a process that occurs at mid-ocean ridges, where new oceanic crust is formed.",
+            "case_studies": "Mid-Atlantic Ridge.",
+            "mnemonics": "S-F-S (Seafloor Spreading)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "The pattern of the Indian monsoon has been witnessing changes in recent decades. Examine in the light of recent studies linking this phenomenon to climate change.",
+          "answer": "Over 2/3rd of **Indian** population is dependent on the monsoon for its survival and thus, a study of charging trend becomes important.\n\n### **[classical features of Indian Monsoon:]**\n\n(1) Starts in month June → last till Sept.\n(2) Intra-regional variation:\n• South India rain before North\n• South India = longer duration\n(3) Occurs due to withdrawal of western jet streams and Northward shift of **ITCZ**.\n(4) It rains in \"Burst\": ie. mostly pours in India.\n(5) Breaks occur in between when rain-carrying depressions are not",
+          "fodder_material": {
+            "data_definitions": "ITCZ (Inter-Tropical Convergence Zone) is a low-pressure belt around the equator where trade winds converge.",
+            "case_studies": "Indian Monsoon variability.",
+            "mnemonics": "J-S-I-B (June-Sept, ITCZ, Burst, Breaks)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "The pattern of the Indian monsoon has been witnessing changes in recent decades. Examine in the light of recent studies linking this phenomenon to climate change.",
+          "answer": "very frequent along monsoon trough.\n\n→ **[changes witnessed in Indian Monsoon :-]**\n\n(1) late start & early withdrawal\n• Start: from July, Withdraws: Aug/Early september\n\n(2) increasing number of breaks in between causing prolonged dry-spell.\n\n(3) Excessive rain in some areas & dryness in other.\n\n[Diagram of India with arrows showing S-W Monsoon, Arabian Sea, Bay of Bengal, June, Mid-July, and ITCZ, labeled \"Indian Monsoon\"]\n\n→ **[changes :- linkage with climate change]**\n\n(1) Increasing global warming:\nTemperature increasing in **Arabian Sea** → occurrence of positive **Indian ocean Dipole** → increased",
+          "fodder_material": {
+            "data_definitions": "Indian Ocean Dipole (IOD) is an irregular oscillation of sea-surface temperatures in which the western Indian Ocean becomes alternately warmer and then colder than the eastern part.",
+            "case_studies": "Positive IOD impact on Indian rainfall.",
+            "mnemonics": "G-I-E (Global warming, IOD, El-Nino)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "The pattern of the Indian monsoon has been witnessing changes in recent decades. Examine in the light of recent studies linking this phenomenon to climate change.",
+          "answer": "rain in Western Coast than Eastern coast\n(2) **El-Nino** [ warm water off the coast of **Peru**] → increasing in frequency → Thus, delayed monsoon → Increase chances of drought occurrence.\n(3) Alteration in ocean-conveyor Belt [& **Maddon-Jullian oscillation**.] thus less depression formed in **Bay of Bengal** & less rain.\n\n[Map sketch showing global landmasses, including:]\n- [El-Nino] pointing to Warm water near South America\n- ↓ Rainfall\n- ↑ cold\n- ↑ Warm\n- ↑ cold water\n- Warming of **Arabian Sea** (+ve IOD.)\n\nAddressing climate change and adopting sustainable practices such as Reduce & Reuse will reduce global warming helping to bring **Indian Monsoon** Back to its original form.",
+          "fodder_material": {
+            "data_definitions": "El-Nino is the warm phase of the El Niño–Southern Oscillation (ENSO) and is associated with a band of warm ocean water that develops in the central and east-central equatorial Pacific.",
+            "case_studies": "El-Nino impact on Indian drought.",
+            "mnemonics": "E-I-M (El-Nino, IOD, MJO)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlight the reasons behind high concentration of plantations in South India. Also, give an account of the significance and challenges that the plantation sector of South India is confronted with.",
+          "answer": "**Plantation industry** largely involves cultivation of crops like rubber, tea & coffee for mostly economic purpose rather than subsistence.\n\n### **Reasons for high plantation in South**\n\n1) Climatic condition\n**Example:** Equatorial/ Tropical condition conducive for rubber production\n\n2) Availability of labour to work in plantation sector **Example:** in states like **Karnataka** cultivating coffee.\n\n3) Presence of well-connected transport network **Example:** Railways & Ports for international",
+          "fodder_material": {
+            "data_definitions": "Plantation agriculture is a type of commercial farming where a single crop is grown for the entire year.",
+            "case_studies": "Coffee plantations in Karnataka.",
+            "mnemonics": "C-L-T (Climatic, Labour, Transport)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlight the reasons behind high concentration of plantations in South India. Also, give an account of the significance and challenges that the plantation sector of South India is confronted with.",
+          "answer": "transport.\n\n→ **[significance]**:\n(1) Economic returns: **India** 2nd largest tea producer & 2nd largest sugarcane producer.\n(2) Employment opportunities to locals.\n(3) Better growth & development due to transport; market growth thus, better development indicators **Example:** healthcare & literacy for people.\n\n→ **[challenges]**:\n(1) use of older techniques:\nmanual plucking of cocoa Beans,\n\n(2) Adverse impact of climate:\n**Example:** Excessive rainfall harmful for",
+          "fodder_material": {
+            "data_definitions": "Plantation crops are high-value commercial crops.",
+            "case_studies": "Tea production in India.",
+            "mnemonics": "E-E-B (Economic, Employment, Better growth)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlight the reasons behind high concentration of plantations in South India. Also, give an account of the significance and challenges that the plantation sector of South India is confronted with.",
+          "answer": "coffee\n(3) competition from other countries\n**Example:** **Brazil** in sugarcane\n**Indonesia** in rubber\n(4) lack of government support\n**Example:** No dedicated export centre & issues with approval & international trade.\n\nhowever, with consistent efforts of government such issues could be resolved for better growth of the sector.",
+          "fodder_material": {
+            "data_definitions": "Global competition in plantation crops.",
+            "case_studies": "Brazil's sugarcane dominance.",
+            "mnemonics": "O-A-C-L (Older techniques, Adverse climate, Competition, Lack of support)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you mean by industrial inertia? Bring out the factors that contribute to industrial inertia and also give a few examples from the Indian context.",
+          "answer": "**Industrial inertia** refers to inability of industrial sector to manufacturing to grow at the same pace as the other sector.\n\nCurrent growth in manufacturing remains at 14%\n\n→ **factors for industrial inertia**:\n(1) Lesser investment **Example:**\nAfter 2nd **FYP** with focus on heavy industries, manufacturing is largely ignored.\n\n(2) competition from other countries\n**Example:** **Bangladesh** progress in Jute industry.",
+          "fodder_material": {
+            "data_definitions": "Industrial inertia is the tendency of an industry to remain in its existing location even after the original advantages have disappeared.",
+            "case_studies": "Jute industry in Bangladesh vs India.",
+            "mnemonics": "I-C-L (Investment, Competition, Laws)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you mean by industrial inertia? Bring out the factors that contribute to industrial inertia and also give a few examples from the Indian context.",
+          "answer": "(3) Too complex laws:\n**Example:** laws with land acquisition & resolving dispute remaining time taking\n\nWith focus on Industrial sector via initiatives like **Make in India** & **Vocal for local**. Industrial sector is likely to boom with further improvement in **EODB** ranking attracting investment.",
+          "fodder_material": {
+            "data_definitions": "EODB (Ease of Doing Business) index measures the regulatory environment for business.",
+            "case_studies": "Make in India initiative.",
+            "mnemonics": "L-C-L (Lesser investment, Competition, Laws)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Identify the causes behind the prevalence of various forms of human-wildlife conflicts in India. Also mention the steps taken by the government to prevent these, with emphasis on the \"Landscape Approach to address Human-Elephant Conflicts\".",
+          "answer": "**Human-wildlife conflict** have been increasing in recent times due to increasing encroachment of humans on forest land for development purposes.\n\n→ **[causes of human-wildlife conflict]**:\n\n(1) Increasing deforestation for construction of industries → loss of habitat for animals → migrate to human settlement for food.\n\n(2) Increased human activity in forest\n**Example:** passage of roadways between **National Park** or tourism such as forest camp.",
+          "fodder_material": {
+            "data_definitions": "Human-wildlife conflict refers to the interaction between wild animals and people and the resulting negative impact on people or their resources, or wild animals or their habitat.",
+            "case_studies": "Human-elephant conflict in India.",
+            "mnemonics": "D-A-T-L (Deforestation, Activity, Trading, Lack of measures)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Identify the causes behind the prevalence of various forms of human-wildlife conflicts in India. Also mention the steps taken by the government to prevent these, with emphasis on the \"Landscape Approach to address Human-Elephant Conflicts\".",
+          "answer": "(3) Trading of animals **Example:** Elephant for tusk or tigers for skin.\n\n(4) Lack of stringent measures to address wildlife crimes.\n**Example:** Illegal trade occurring across Borders of **China** & **Nepal**.\n\n→ **Steps taken to deal with wildlife conflict**:\n\n(1) Legal measures → **Example:** **Wild life Protection, 1972** which provides protection to animals listed in Schedule 1 and 2 prohibiting their killing.\n\n(2) Protecting animal habitat →\n**Example:** Declaration of **National Parks** & **Wildlife Sanctuary** restricting human activities + Provision to declare **Eco-sensitive zone** as additional protection.\n\n(3) International collaboration → **Example:**",
+          "fodder_material": {
+            "data_definitions": "Wildlife Protection Act, 1972 provides for the protection of wild animals, birds, and plants.",
+            "case_studies": "Eco-sensitive zones around protected areas.",
+            "mnemonics": "L-P-I-A (Legal, Protecting, International, Awareness)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Identify the causes behind the prevalence of various forms of human-wildlife conflicts in India. Also mention the steps taken by the government to prevent these, with emphasis on the \"Landscape Approach to address Human-Elephant Conflicts\".",
+          "answer": "**UNESCO's Man & Biosphere programme** OR **CITES** - dealing with illegal trade.\n\n(4) Raising awareness & use of locals:\n**Example:** Declaration of **Biodiversity heritage sites** OR community reserves + construction of **Eco-bridges** for animal passage.\n\n(*) **Landscape Approach Human-Elephant conflict**:\n(1) To identify sites with maximum elephant population. & landscape identification.]\n(2) Declaration of **Elephant Reserve** to restrict human activities.\n(3) Involvement of locals as custodians of elephants\n(4) Coordination with **MIKE** programme for transboundary movement\n\n* **Elephant Hotspots**\nArticle 48-A of constitution calls of environment protection & preserving **Biodiversity** and thus, must be adhered to for Better co-existence",
+          "fodder_material": {
+            "data_definitions": "MIKE (Monitoring of Illegal Killing of Elephants) is an international collaboration.",
+            "case_studies": "Eco-bridges for wildlife passage.",
+            "mnemonics": "L-A-N-D (Landscape, Awareness, National Parks, Declaration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess India's vulnerability to flash floods and suggest measures for better resilience to flash floods. In this context, also briefly highlight the significance of recently launched Flash Flood Guidance System (FFGS) operated by the Indian Meteorological Department (IMD).",
+          "answer": "According to **NDMA**, 12% of the area in **India** is prone to flooding with recent times seeing rise in flash floods [**Example:** **Uttarakhand** floods, 2013.]\n\n→ **| India's vulnerability to flash-floods :**\n\n(1) Physical vulnerability:\nAreas **Example:** **Himalayan** belt or cities with excessive urbanisation are more prone to flash floods.\n\n(2) Climatic vulnerability:\nRising global warming → melting glaciers + Excessive & untimely rainfall ↓ |Flooding| ← Overflow of lakes & rivers",
+          "fodder_material": {
+            "data_definitions": "Flash floods are rapid flooding of low-lying areas, washes, rivers, dry lakes, and basins.",
+            "case_studies": "Uttarakhand floods 2013.",
+            "mnemonics": "P-C-S-E (Physical, Climatic, Social, Economic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess India's vulnerability to flash floods and suggest measures for better resilience to flash floods. In this context, also briefly highlight the significance of recently launched Flash Flood Guidance System (FFGS) operated by the Indian Meteorological Department (IMD).",
+          "answer": "(3) Social vulnerability:\nPoor living in slums or Kutcha houses are more likely to suffer, Women & children largely affected\n(4) Economic vulnerability:\nLack of funding to manage disaster, provide food & basic necessities & too much reliance on donation\n\n→ **To enhance resilience**\n[Structural Measures] [Non-structural Measures]\n→ Build Better infrastructure resilient houses in prone areas\n→ Hazard zonation Mapping\n→ Construction of artificial levees & canals to drain water\n→ Redirecting water via interlinking projects [Surplus → Deficit area]\n→ Development of early warning system providing information of cloudburst etc.\n→ Mock-drills to train staff & locals\n→ Early evacuation & response",
+          "fodder_material": {
+            "data_definitions": "Structural measures involve physical construction to reduce disaster impact.",
+            "case_studies": "Hazard zonation mapping in flood-prone areas.",
+            "mnemonics": "S-N (Structural, Non-structural)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess India's vulnerability to flash floods and suggest measures for better resilience to flash floods. In this context, also briefly highlight the significance of recently launched Flash Flood Guidance System (FFGS) operated by the Indian Meteorological Department (IMD).",
+          "answer": "→ Construction of houses away from river beds.\n**RIVER | No Construction | for grazing | Judicious Housing**\n\n→ Regular desilting of rivers\n→ Construction of rehabilitation shelters.\n\nin support of **NDRF** & **SDRF**.\n→ use of media to provide right information\n→ Coordinate with locals to provide food, clean water etc when supply is cut off.\n\n→ **Significance of FFGS**:\n(1) Early warning on occurrence can be provided **Example:** - cloudburst information\n(2) Early evacuation of vulnerable community can be done.\n(3) Better coordination with local to minimise loss.\n\nflash floods have been creating havocs in recent times & a coordinated response at centre & local level is needed to better manage the disaster.",
+          "fodder_material": {
+            "data_definitions": "FFGS (Flash Flood Guidance System) provides real-time guidance for flash flood forecasting.",
+            "case_studies": "IMD's role in disaster management.",
+            "mnemonics": "E-E-C (Early warning, Evacuation, Coordination)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Marine litter is not just an environmental issue but poses a socio-economic challenge as well. Discuss. Also, enumerate the initiatives taken by the global community to reduce marine litter.",
+          "answer": "The presence of \"Great Garbage Patch\" in the **Pacific** ocean is an indicator of rising levels of marine litter harming both the environment & the people across.\n\n### **Marine litter :- an environmental issue**\n\n(1) According to **UNEP** reports 25% of marine waste is plastic waste.\nMicroplastic is non-biodegradable affecting fishes & causing large scale deaths.\n\n(2) Bleaching of corals due to dumping of harmful chemicals from ships of industries causing rising sea temperature.\n\n(3) Harmful chemicals & plastic leaving water unfit for marine **Biodiversity**",
+          "fodder_material": {
+            "data_definitions": "Marine litter is any persistent, manufactured or processed solid material discarded, disposed of or abandoned in the marine and coastal environment.",
+            "case_studies": "Great Pacific Garbage Patch.",
+            "mnemonics": "P-B-H (Plastic, Bleaching, Harmful chemicals)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Marine litter is not just an environmental issue but poses a socio-economic challenge as well. Discuss. Also, enumerate the initiatives taken by the global community to reduce marine litter.",
+          "answer": "**Eutrophication** -> causing ↓ **BOD** -> occurrence of Dead zones is increasing\n\n(4) An overall impact on global climate resulting in glacial melting **Example:** **Arctic** melting.\n\n### **Marine litter :- Socio-economic challenge**\n\n(1) via **Biomagnification** marine pollutants reaching humans causing illness **Example:** **Minamata Disease** -> Thus, increase healthcare expenditure.\n\n(2) Poor living along coastal areas worst affected by waste of rich :- strengthening idea of inequality.\n\n(3) Increase expenditure to clean marine litter **Example:** on oil spills OR plastic waste divert funds from other areas. such as health care OR education.",
+          "fodder_material": {
+            "data_definitions": "Biomagnification is the concentration of toxins in an organism as a result of its ingesting other plants or animals in which the toxins are more widely disbursed.",
+            "case_studies": "Minamata disease (mercury poisoning).",
+            "mnemonics": "B-I-E (Biomagnification, Inequality, Expenditure)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Marine litter is not just an environmental issue but poses a socio-economic challenge as well. Discuss. Also, enumerate the initiatives taken by the global community to reduce marine litter.",
+          "answer": "→ **Initiative taken to reduce marine litter**\n1.) **London Convention, 1972** OR **MARPOL** prohibits dumping of waste from ships in sea.\n2.) **Honolulu strategy** by **UNEP** → To clean marine litter.\n3.) Ban of use of microbeads in cosmetics affecting fisheries.\n4.) Phasing out multilayered plastic and switching to use of **Biodegradable Plastic**.\n5.) Use of **Bioremediation** techniques to clean up oceans **Example:** **Oilzapper** to clean oil spills.\n\nCollaboration at international level and use of locals to clean marine waste can help curb this problem. **Kerala's Suchitwa Mission** could be a good example.",
+          "fodder_material": {
+            "data_definitions": "Bioremediation is the use of either naturally occurring or deliberately introduced microorganisms to consume and break down environmental pollutants.",
+            "case_studies": "Suchitwa Mission (Kerala).",
+            "mnemonics": "L-H-B-P-B (London, Honolulu, Ban, Phasing, Bioremediation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "India's response to the Covid-19 pandemic has brought to the fore several inadequacies and ambiguities in India's disaster management framework. Discuss.",
+          "answer": "**COVID-19 pandemic** has been the worst biological disaster of the recent times affecting social, political & economic activity across the globe.\n\n→ **Issues during management of COVID-19 pandemic**:\n\n(1) Lack of clear-cut laws to deal with biological disaster.\n**Example:** Use of **Epidemic Diseases Act, 1879** which was a pre-colonial law not updated with current time.\n\n(2) Unclear provisions on handling biological disaster **Example:** **NDMA, 2005** has guidelines on DO's & DON'T for earthquake, flood etc but lacking for epidemics.",
+          "fodder_material": {
+            "data_definitions": "Biological disaster is a disaster caused by the exposure to living organisms and their toxic substances.",
+            "case_studies": "COVID-19 pandemic management.",
+            "mnemonics": "L-U-I-U (Laws, Unclear, Improper, Unequipped)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "India's response to the Covid-19 pandemic has brought to the fore several inadequacies and ambiguities in India's disaster management framework. Discuss.",
+          "answer": "(3) Improper surveillance and case identification due to lack of techniques on epidemic management & lack of funds.\n\n(4) Unequipped hospitals [ **Example:** lack of medical O2 or adequate beds ] and hospital staff [ lacking training ] to deal with such cases.\n\n(5) No standard guiding body once disaster occurs **Example:** Treatment protocols varied across the country.\n\n(6) Lack of **R&D** for identification of viral etiology or vaccine development only **ICMR** handling majority of work.\n\n(7) Infodemic :- Providing public with wrong information on illness, how to handle lockdown situation etc. creating panic.\n\n(8) funding issues:- **NDRF** responsible to deal with majority disasters.",
+          "fodder_material": {
+            "data_definitions": "Infodemic is an excessive amount of information about a problem, which makes it difficult to identify a solution.",
+            "case_studies": "ICMR's role in COVID-19.",
+            "mnemonics": "I-U-N-L-I-F (Improper, Unequipped, No standard, Lack of R&D, Infodemic, Funding)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "India's response to the Covid-19 pandemic has brought to the fore several inadequacies and ambiguities in India's disaster management framework. Discuss.",
+          "answer": "- **Steps that can be taken to address this**:\n(1) Revamping laws & repeal of old laws\n(2) clear guidelines on surveillance\n**Example:** Improvement in **Integrated Disease surveillance Programme**\n(3) Investment in healthcare infrastructure\nIncrease current **GDP** for expenditure to 6%\n(4) focus on **R&D** for faster vaccine development.\n\n**COVID-19 pandemic** has affected all sectors & to avert such a crisis in future right approach of disaster management is needed.",
+          "fodder_material": {
+            "data_definitions": "IDSP (Integrated Disease Surveillance Programme) is a decentralized, state-based surveillance system.",
+            "case_studies": "Healthcare infrastructure investment.",
+            "mnemonics": "R-C-I-F (Revamping, Clear guidelines, Investment, Focus)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of the increasing Industrial disasters in India, examine the reasons for their occurrence. Discuss the steps that have been taken to deal with industrial disasters.",
+          "answer": "The leak of styrene gas from **LG polymer** plant recently has once again brought the issue of industrial disaster to limelight.\n\n**Industrial disaster** refers to any mishap occurring in an industry due to lack of proper standards or human negligence resulting in loss of life & damage to the environment.\n\n### **Reasons for occurrence of Industrial disaster**\n\n1) Not following proper standards with regard to use & storage of hazardous chemicals in industries.\n\n2) Inherent nature of industry\n**Example:** Presence of machines\nComplicated wiring system etc.\nincreasing the risk.",
+          "fodder_material": {
+            "data_definitions": "Industrial disaster is a disaster that occurs in an industrial setting, often involving hazardous materials.",
+            "case_studies": "LG Polymers gas leak (Visakhapatnam).",
+            "mnemonics": "S-I-H-L (Standards, Inherent, Human, Lack of guidelines)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of the increasing Industrial disasters in India, examine the reasons for their occurrence. Discuss the steps that have been taken to deal with industrial disasters.",
+          "answer": "3) Human negligence occurring due to various reasons **Example:** over working by labours, lack of training & skill on operation of machines etc.\n\n4) Lack of clear guidelines & requisite knowledge of DOS & DO NOTS during disaster.\n\n### **Steps taken to deal with Industrial Disasters**\n\n(1) Legal Provisions:\n* Presence of laws **Example:** Manufacture, Storage & use of Hazardous chemicals Act OR **Environment Protection Act** that regulate mechanism with regard to use of equipments & chemicals in Industry.\n* Doctrine of **Absolute liability** after **M.C. Mehta case** wherein industry owes absolute, non-delegable duty for occurrence of disaster\n* **Public Liability Act, 1991**:- asking",
+          "fodder_material": {
+            "data_definitions": "Absolute Liability is a legal doctrine where a party is held responsible for damages regardless of fault.",
+            "case_studies": "M.C. Mehta vs Union of India (Oleum gas leak case).",
+            "mnemonics": "L-A-P (Legal, Absolute, Public)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Diksha_Joshi_Rank_19_2021_GS1_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of the increasing Industrial disasters in India, examine the reasons for their occurrence. Discuss the steps that have been taken to deal with industrial disasters.",
+          "answer": "industries to provide compensation in case of a disaster.\n\n(2) Disaster Management Skills:\n\n**PRE-DISASTER**\n↓\n• follow guidelines with use of chemicals\n• Hazard Mapping of areas prone to disaster\n• Training of DOS & DON'T to the staff.\n\n**DURING DISASTER**\n↓\n• Immediate Response\n• Evacuation of victims within industry & around the settlement\n\n**POST-DISASTER**\n↓\n• Provision of 1st aid to victims\n• Strengthening loops to Build Better structures.\n\nWith growth of manufacturing sector occurrence of disaster is likely situation & thus, careful planning & immediate response can help minimise the loss.",
+          "fodder_material": {
+            "data_definitions": "Hazard mapping is the process of identifying and mapping areas prone to specific hazards.",
+            "case_studies": "Industrial disaster management protocols.",
+            "mnemonics": "P-D-P (Pre, During, Post)"
+          }
+        }
+      ]
+    }
+  ]
+}

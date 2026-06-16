@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Shakti Dubey",
+  "candidate_rank": "1",
+  "candidate_year": "2024",
+  "extracted_date": "2026-06-13 23:00:37",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the reasons behind the inefficient use of water in Indian agriculture? Suggest measures to improve water use efficiency.",
+          "answer": "Water is a very important component in Indian agriculture, the per capita availability of water in India has significantly declined:\n\n1950 -> 2011 ---> 2050\n5000 m3/year 1700 m3/y 1000m3/y\n\nand thus India has been classified as water-stressed.\n\n### **Reason behind inefficient use:**\n(1) Lack of awareness among farmers about the importance of natural resources.\n(2) Green revolution has tilted the Indian agriculture towards water-intensive crops even in water scarce areas **Example:** Punjab, West UP, Haryana etc.\n(3) **MSP regime** has also distorted",
+          "fodder_material": {
+            "data_definitions": "Per capita water availability in India has declined from 5000 m3/year (1950) to 1700 m3/year (2011), projected to reach 1000 m3/year by 2050.",
+            "case_studies": "Punjab's 24x7 metered water supply model; SWAR (System of Water for Agricultural Rejuvenation) in Hyderabad.",
+            "mnemonics": "W-A-T-E-R (Wasteful practices, Awareness gap, Technology deficit, Excessive MSP, Resource depletion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the reasons behind the inefficient use of water in Indian agriculture? Suggest measures to improve water use efficiency.",
+          "answer": "cropping pattern in favour of cereal crops **Example:** rice.\n(4) subsidy on electricity which has made water extraction easy.\n\n### **Measure to improve water-use:**\n(1) 24x7 metered water supply model of Punjab must be replicated.\n(2) **Dalwai committee** - recommended the use of micro irrigation facilities.\n(3) Awareness among farmers about water table & types of crop.\n(4) covering millets (water scarce crop) under MSP to encourage farmer.\n(5) use of rootzone watering system (**SWAR**) Hyderabad for targeted water delivery.\n\nThis will not only enhance water use efficiency in agriculture but will also instill responsible behaviours in farmers.",
+          "fodder_material": {
+            "data_definitions": "Micro-irrigation (Drip/Sprinkler) can increase water use efficiency by 40-60%.",
+            "case_studies": "Dalwai Committee Report on Doubling Farmers' Income.",
+            "mnemonics": "M-I-L-L-E-T-S (Micro-irrigation, Incentivize millets, Land-water mapping, Localized delivery, Education, Tariff reform)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the social, economic and environmental benefits of diversifying the food basket under the Public Distribution System (PDS) in India?",
+          "answer": "**PDS** is a food security system in India mandated under **National Food Security Act, 2013**, which aims to ensure a minimum nutrient security for its citizen.\n\n### **Diversification of food Basket under PDS:**\nRice and wheat are two major crops distributed under PDS system however the government must diversify the basket to ensure food security + Nutrition security.\n\n(1) **Social Benefit:** Inclusion of pulses, millets and dairy products can help India in solving its problem of hidden hunger, malnutrition and ensure",
+          "fodder_material": {
+            "data_definitions": "Hidden hunger refers to micronutrient deficiency despite adequate caloric intake.",
+            "case_studies": "NFSA 2013 mandate for nutritional security.",
+            "mnemonics": "S-E-E (Social, Economic, Environmental benefits)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the social, economic and environmental benefits of diversifying the food basket under the Public Distribution System (PDS) in India?",
+          "answer": "better physical & mental development.\n\n**Economic Benefit:** Inclusion of more crops - will call for more government procurement of millets / dairy products etc thus ensuring better price realisation for farmers & also decrease out of pocket expenditure of consumers at PDS.\n\n**Environmental Benefit:** It will shift the focus of farmers from cereal crops to other nutritious as well as sustainable crops like **Millets** - These can be grown in water scarce condition also.\n\nThus diversification of PDS basket will not only help in achieve **SDG-2 (Hunger)** but also **SDG 1 (Poverty)**, **SDG-11 (Climate Action)**.",
+          "fodder_material": {
+            "data_definitions": "Millets are climate-resilient, nutrient-dense crops requiring less water.",
+            "case_studies": "International Year of Millets 2023.",
+            "mnemonics": "M-I-L-L-E-T (More nutrition, Income boost, Low water, Less poverty, Environmental sustainability, Targeted procurement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Can re-energising the livestock sector be the key to sustainable livelihood and increasing the income of Indian farmers? Give reasons in support of your answer.",
+          "answer": "**Dalwai committee** in its report has provided for **Integrated farming method** as one of the best approach of doubling the farm income. One of the major contribution in Integrated farming can be made by: Animal husbandry i.e the live-stock sector.\n\n### **Livestock sector:**\nIndia has the largest population of livestock in the world and hence it can be used for boosting farmer income -\n(1) This can act as an insurance against crop failures.\n(2) India has already developed",
+          "fodder_material": {
+            "data_definitions": "Livestock sector contributes significantly to the GVA of the agriculture sector.",
+            "case_studies": "Dalwai Committee on Doubling Farmers' Income.",
+            "mnemonics": "L-I-V-E (Livelihood, Insurance, Value-addition, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Can re-energising the livestock sector be the key to sustainable livelihood and increasing the income of Indian farmers? Give reasons in support of your answer.",
+          "answer": "a huge potential in fisheries - (3rd largest exporter).\n(3) According to **economic survey 2020-21** - Dairy has contributed 5% to the GVA of the country.\n\nHowever there are certain issue i.e:\n(i) Increasing diseases in cattles **Example:** LSD, etc.\n(ii) Our products are not widely demanded in international market because of sanitary & phytosanitary measures.\n(iii) Lack of skilled workforce in Animal husbandry / livestock rearing.\n\nThus Government has taken several measures **Example:** **PM-Matsya Sampada Yojana**, Vaccination against LSD, Foot & Mouth, etc, **FIDF**, **AIDF**, **APEDA**, **MPEDA**, etc.\n\nLivestock sector thus has a potential to augment agriculture into a profitable business and thus must be harnessed.",
+          "fodder_material": {
+            "data_definitions": "LSD (Lumpy Skin Disease) is a major viral threat to cattle.",
+            "case_studies": "PM-Matsya Sampada Yojana, FIDF (Fisheries and Aquaculture Infrastructure Development Fund).",
+            "mnemonics": "V-A-C-C-I-N-E (Veterinary care, Awareness, Credit, Capacity building, Infrastructure, Nutrition, Export focus)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you agree that high economic growth in the post-reform period has not resulted in growth trickling down to the marginalised sections, rendering inclusive growth a major concern? Justify your answer.",
+          "answer": "**Inclusive growth** is a qualitative term which is based on the idea of \"reaching the last mile\" and \"leaving no-one behind\".\n\n(1) Post-LPG reform we have witnessed an increase in inequality in India.\n(2) The growth has not percolated to the bottom most layer.\n(3) According to **NFHS-5** rural areas have >59% of the undernourished or malnourished population.\n(4) According to **Tendulkar committee** 22% of population is still below poverty line.",
+          "fodder_material": {
+            "data_definitions": "Inclusive growth: Economic growth that creates opportunity for all segments of the population and distributes the dividends of increased prosperity.",
+            "case_studies": "NFHS-5 data on malnutrition; Tendulkar Committee poverty estimates.",
+            "mnemonics": "I-N-C-L-U-S-I-V-E (Inequality, Nutrition, Consumption, Literacy, Unemployment, Social-security, Infrastructure, Vulnerability, Equity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you agree that high economic growth in the post-reform period has not resulted in growth trickling down to the marginalised sections, rendering inclusive growth a major concern? Justify your answer.",
+          "answer": "(5) According to **ASER report** literacy rate of India is 86% only.\n(6) The tribal population and the tribal area suffer from the problem of resource curse.\n(7) There is developmental deficit in several areas which has manifested in form of Naxalism, LWE etc.\n(8) According to **Sachar committee report**, Muslims in India have socio-economic indicators even worse than the lowest section.\n\nThus, there has been concentration of benefit in the top tier, so the need is to adopt a **Bottom-Up Approach** to ensure sustainable development along with inclusive growth.",
+          "fodder_material": {
+            "data_definitions": "Resource Curse: Paradox where countries/regions with abundant natural resources have less economic growth and worse development outcomes.",
+            "case_studies": "Sachar Committee Report on socio-economic status of Muslims.",
+            "mnemonics": "B-O-T-T-O-M (Balanced development, Opportunities, Targeted interventions, Transparency, Outreach, Monitoring)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Evaluate the outcome of the National Clean Air Programme (NCAP). How can Mission LiFE reinvigorate the NCAP in addressing the issue of air pollution?",
+          "answer": "**Mission LiFE** i.e, lifestyle for environment has been put forward by India at the recent **COP 27** summit.\n\n### **Outcome of NCAP:**\n(i) **NCAP** was launched by India in 2019.\n(ii) Aim was to tackle the problem of air pollution & betterment of air quality.\n(iii) Thus India has come up with **Air Quality Index** which measures 8 pollutants - CO, O3, CH4, PM2.5, PM10, NH3, Pb, NO.\n(iv) Based on the air quality there is a colour coded warning system.",
+          "fodder_material": {
+            "data_definitions": "NCAP: National Clean Air Programme, a time-bound national level strategy to tackle air pollution.",
+            "case_studies": "COP27 Mission LiFE initiative.",
+            "mnemonics": "A-I-R (Awareness, Implementation, Reduction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Evaluate the outcome of the National Clean Air Programme (NCAP). How can Mission LiFE reinvigorate the NCAP in addressing the issue of air pollution?",
+          "answer": "(v) Various colour codes are: Red (very poor quality); Orange (poor quality); Yellow (moderate), Green (good).\nBased on colour code actions are taken **Example:** Banning construction activity, Odd-even scheme in Delhi, etc.\n\n### **Mission LiFE & NCAP:**\nFocus of mission LiFE is to push a environment friendly lifestyle.\nThus it can help in tackling air pollution in following way:\n(1) Avoid vehicle for short distance transport.\n(2) Using public transport over private transport.\n(3) Afforestation drives.\n(4) Avoiding use of crackers, etc.\n\nThus these little contribution by each can create an everlasting impact on health of air.",
+          "fodder_material": {
+            "data_definitions": "Mission LiFE: Pro-Planet People (P3) approach to climate change.",
+            "case_studies": "Delhi's Odd-Even scheme.",
+            "mnemonics": "L-I-F-E (Lifestyle, Individual, Future, Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impact of wildfires on the ecosystem. Describe the significance of the UNEP's Fire Ready Formula in dealing with the menace of wildfires.",
+          "answer": "With the advent of 21st century the climate change & its impact has become quiet evident in the form of extreme weather events. One such event is - wildfires.\n\n### **Impact of wildfires:**\n(1) It leads to destruction of the forest resources **Example:** Amazon forest fire has led to destruction of more 1/5th of the forest area.\n(2) Destroys the biodiversity, i.e, the flora and fauna.\n(3) Impacts the health of animals **Example:** koala who were impact in Australian wildfire.",
+          "fodder_material": {
+            "data_definitions": "Wildfire: Uncontrolled fire in a forest, grassland, or brushland.",
+            "case_studies": "Amazon forest fires, Australian wildfires.",
+            "mnemonics": "F-I-R-E (Flora/Fauna loss, Infrastructure damage, Release of GHGs, Ecological imbalance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impact of wildfires on the ecosystem. Describe the significance of the UNEP's Fire Ready Formula in dealing with the menace of wildfires.",
+          "answer": "(4) Release of greenhouse gases **Example:** CH4, CO2 etc impacting air quality.\n(5) Disturbs the ecological balance.\n(6) Carbon sequestration source, becomes source of carbon release.\n\n### **UNEP Fire Ready Formula:**\nWith increasing incidents of wildfire **UNEP** has given its formula to reduce the chances of wildfires:\n(1) Creating breaks in the forest so as to avoid rapid spread of fire.\n(2) Using an emergency alert system to remain informed such that immediate action can be taken.\n(3) Removing of dead leaves from forest to avoid friction of fire.\n\nThis can help us save the vast forest reserve of the world.",
+          "fodder_material": {
+            "data_definitions": "UNEP Fire Ready Formula: A framework for integrated fire management.",
+            "case_studies": "UNEP's global wildfire report.",
+            "mnemonics": "B-A-R (Breaks, Alerts, Removal of fuel)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Indian Space Research Organization (ISRO) launched its new rocket called Small Satellite Launch Vehicle (SSLV). What are its advantages? How can SSLVs be a game changer for ISRO in the years to come?",
+          "answer": "**Small Satellite launch vehicle (SSLV)** is a next generation launch vehicle which can prove to be a game changer in satellite launch technology.\n\n### **Advantages:**\n(1) It is used to carry light weight satellites.\n(2) Will place these satellites in low earth orbit.\n(3) It can be used for launch of nano satellites **Example:** cubesat.\n(4) This will lower the cost and enhance the efficiency.",
+          "fodder_material": {
+            "data_definitions": "SSLV: ISRO's launch vehicle designed for small satellites (up to 500kg) to LEO.",
+            "case_studies": "ISRO's SSLV-D1/D2 missions.",
+            "mnemonics": "S-M-A-L-L (Small satellites, Modular, Affordable, Low-cost, Launch-on-demand)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Indian Space Research Organization (ISRO) launched its new rocket called Small Satellite Launch Vehicle (SSLV). What are its advantages? How can SSLVs be a game changer for ISRO in the years to come?",
+          "answer": "(5) This will attract private sector in satellite launch.\n(6) It will also diversify ISRO's launch capability.\n(7) Increased flexibility.\n(8) decrease infrastructural requirement.\n(9) With an advent of age of Small satellite - SSLV will prove to be a game changer as it will reduce input cost, fuel requirement, the weight of satellites.\n\nThus, it is another achievement of **ISRO** in leaving its mark in the satellite launch technology at the Global level.",
+          "fodder_material": {
+            "data_definitions": "LEO (Low Earth Orbit): Orbit between 160km and 2000km above Earth.",
+            "case_studies": "NewSpace India Limited (NSIL) commercialization.",
+            "mnemonics": "F-A-S-T (Flexible, Affordable, Small-satellite focus, Turnaround time)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is biopiracy a cause of great concern to the existing traditional knowledge of the developing world? What steps have been taken by the government of India for protecting the existing traditional Indian knowledge?",
+          "answer": "**Biopiracy** is defined as an act of commercially exploiting naturally occurring biological material belonging to a particular community without providing them their required compensation.\n\n**Example:** Recently, the west has been trying to patent the use of curcumin in treatment of various diseases - which is a chemical present in Turmeric and has been in use as a part of traditional medicine in India since ages.",
+          "fodder_material": {
+            "data_definitions": "Biopiracy: Unauthorized appropriation of biological resources and/or associated traditional knowledge.",
+            "case_studies": "Turmeric/Curcumin patent case.",
+            "mnemonics": "P-I-R-A-T-E (Patent issues, Indigenous rights, Resource exploitation, Access/Benefit sharing, Traditional knowledge, Economic loss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is biopiracy a cause of great concern to the existing traditional knowledge of the developing world? What steps have been taken by the government of India for protecting the existing traditional Indian knowledge?",
+          "answer": "### **Cause of concern:**\n(1) As it deprives the original community of its benefit.\n(2) It leads to economic loss to the country as well as the community.\n\n### **Steps taken by government:**\n(1) A strict **IPR** regime.\n(2) **Geographical Indication Tag (GI Tag)**.\n(3) Regulatory framework.\n(4) India is creating a **Traditional knowledge data centre** for better management of our resources.\n\nThus it will help India in preventing biopiracy along with ownership of its traditional knowledge.",
+          "fodder_material": {
+            "data_definitions": "TKDL (Traditional Knowledge Digital Library): A database to prevent misappropriation of traditional knowledge.",
+            "case_studies": "GI Tagging of Basmati, Darjeeling Tea.",
+            "mnemonics": "P-R-O-T-E-C-T (Patent, Regulation, Ownership, Traditional knowledge, Enforcement, Certification, Tagging)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the challenges faced by the Assam Rifles with regard to border management and tackling of insurgency in North-East India? Discuss how these challenges require a reorientation of the force.",
+          "answer": "**Assam Rifles** are specialised forces that are placed on the India-Myanmar border guarding 90% of the North-eastern external frontier.\n\n[Diagram: Assam Rifles, N.E India, Myanmar, Golden Triangle, Laos, Thailand]\n\n### **Challenges faced by Assam Rifles:**\n(1) Porous border which made infiltration easy.\n(2) Rough terrain that makes it difficult to guard the region.",
+          "fodder_material": {
+            "data_definitions": "Assam Rifles: Oldest paramilitary force, 'Sentinels of the North East'.",
+            "case_studies": "Golden Triangle drug trafficking.",
+            "mnemonics": "P-O-R-O-U-S (Porous borders, Organized crime, Rough terrain, Underground insurgency, Smuggling)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the challenges faced by the Assam Rifles with regard to border management and tackling of insurgency in North-East India? Discuss how these challenges require a reorientation of the force.",
+          "answer": "(3) Lack of proper border infrastructure.\n(4) Proximity to the **Golden triangle** and illegal drug trade.\n(5) Human & drug trafficking.\n(6) Federal issue as Assam rifles are central police force.\n(7) Lack of modern technology.\n\nThese reasons have also fuelled the insurgency in the region along with making border management difficult.\n\n**Border area development Programme**, Government **PM-DeVINE** Initiative, MoU with neighbouring countries to tackle insurgents, **NETRA** - small aerial unmanned vehicle, **IRNSS** - which provides information 1,500 km beyond the border.\n\nThus there is a need for defence modernisation to ease their task.",
+          "fodder_material": {
+            "data_definitions": "Golden Triangle: Region at the confluence of Thailand, Laos, and Myanmar, a major hub for illicit drug production.",
+            "case_studies": "PM-DeVINE (Prime Minister's Development Initiative for North-East Region).",
+            "mnemonics": "M-O-D-E-R-N (Modernization, Operations, Data-sharing, Equipment, Regional-cooperation, Networking)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "The race to put weapons in space may soon pass the point of no return making space the next theatre of arms struggle. What are the possible reasons behind the weaponization of space? Discuss its implications.",
+          "answer": "Arms race has become the new normal in post cold war phase from arctic to Indian Ocean there is race among the countries to establish their hegemony. Another such theatre of geopolitical tension can be the space.\n\n### **Space-arms race:**\nThe space is controlled by the **Outer space treaty** which:\n(1) Allows use of space only for peaceful purpose.\n(2) Avoids military weaponisation of outer space.\n\n### **Reason behind space weaponisation:**",
+          "fodder_material": {
+            "data_definitions": "Outer Space Treaty (1967): Prohibits placing weapons of mass destruction in orbit.",
+            "case_studies": "ASAT (Anti-Satellite) tests by various nations.",
+            "mnemonics": "S-P-A-C-E (Strategic dominance, Power projection, Anti-satellite capabilities, Commercial interests, Escalation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "The race to put weapons in space may soon pass the point of no return making space the next theatre of arms struggle. What are the possible reasons behind the weaponization of space? Discuss its implications.",
+          "answer": "(1) Strategic reasons.\n(2) Geopolitical rivalry, among Superpowers **Example:** USA, Russia, China, etc.\n(3) to have an deterrent effect.\n(4) to ensure its security and have an upperhand over its enemy.\n\n### **Implications:**\n(1) It can lead to disturbance in the outer space.\n(2) Increase in space debris - **Kessler syndrome**.\n(3) It can lead to disastrous war like situation.\n(4) can disturb the peace + international order.\n\nThe weaponisation of space thus must be prevented at any cost.",
+          "fodder_material": {
+            "data_definitions": "Kessler Syndrome: A scenario where the density of objects in LEO is high enough that collisions cause a cascade of debris.",
+            "case_studies": "UN Committee on the Peaceful Uses of Outer Space (COPUOS).",
+            "mnemonics": "D-E-B-R-I-S (Debris, Escalation, Breakdown of treaties, Risk to satellites, International instability, Security threat)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Jawaharlal Nehru Port (JNP) recently became the first 100% Landlord Port of India. What do you understand by the Landlord Port model? What are the different models employed in the management of ports?",
+          "answer": "Recently - Maharashtra based port - i.e **Jawaharlal Nehru Port** became India's 1st 100% Landlord Port.\n\n### **Landlord Port model:**\n(1) This model is based on Landlord and Renter model.\n(2) Here the port authority retains the control of the port as a Landlord.\n(3) Other private sectors or any other stakeholders can carry out their operations here but under the regulation of port authority.",
+          "fodder_material": {
+            "data_definitions": "Landlord Port Model: Port authority acts as a regulatory body and landlord, while private companies carry out port operations.",
+            "case_studies": "Jawaharlal Nehru Port (JNP) privatization.",
+            "mnemonics": "L-A-N-D (Landlord authority, Asset management, Non-core outsourcing, Development)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Jawaharlal Nehru Port (JNP) recently became the first 100% Landlord Port of India. What do you understand by the Landlord Port model? What are the different models employed in the management of ports?",
+          "answer": "(4) This leads to increase in private sector participation.\n(5) Sourcing out of the non-core function.\n(6) This will reduce the fiscal burden on the government.\n\n### **Significance of landlord Port model:**\n→ Increase private sector participation.\n→ Lead to better management of ports.\n→ Port modernisation.\n→ increased efficiency.\n\nIn India - there are 12 major and ~ 200 minor ports owing to the long ~ 7,200 km coastline which plays a significant role in trade because - \n↳ Approximately 90% of trade",
+          "fodder_material": {
+            "data_definitions": "Major Ports: Governed by the Major Port Authorities Act, 2021.",
+            "case_studies": "Sagarmala Project.",
+            "mnemonics": "P-O-R-T-S (Private participation, Operational efficiency, Revenue generation, Trade facilitation, Strategic growth)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Jawaharlal Nehru Port (JNP) recently became the first 100% Landlord Port of India. What do you understand by the Landlord Port model? What are the different models employed in the management of ports?",
+          "answer": "by volume & 75% of trade by value uses the maritime route.\n\n### **Different models employed in management of port:**\n(i) **HAM annuity model** - where the risk (financial) is shared between the port authority i.e government and private sector.\n(ii) **Service Port model** - where a single port acts as a service provider while other operations are sourced out to the other authorities.\n\nThus, with India's focus on being a $ 5 trillion economy by 2025 - the participation of private sector is seen be crucial and is also evident in various steps taken by the Government.",
+          "fodder_material": {
+            "data_definitions": "HAM (Hybrid Annuity Model): A mix of EPC (Engineering, Procurement, Construction) and BOT (Build, Operate, Transfer) models.",
+            "case_studies": "Major Port Authorities Act, 2021.",
+            "mnemonics": "M-O-D-E-L (Management, Outsourcing, Development, Efficiency, Long-term sustainability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the performance of the Sub-Mission on Agricultural Mechanization (SMAM) scheme launched to promote farm mechanization in India.",
+          "answer": "India is an agrarian economy with 47% of the population employed either directly or indirectly in agriculture.\n\n### **Sub Mission on Agriculture mechanisation:**\nRecently launched **SMAM** scheme was focussed on increasing mechanisation on farm.\n\n### **Challenges in farm mechanisation:**\n(1) In India 86% of the farmers are small and marginal.\n(2) lack of conclusive ownership rights.\n(3) failure of land reforms.",
+          "fodder_material": {
+            "data_definitions": "SMAM: Sub-Mission on Agricultural Mechanization, aims to increase reach of farm mechanization to small and marginal farmers.",
+            "case_studies": "Dalwai Committee Report.",
+            "mnemonics": "M-E-C-H-A-N-I-Z-E (Mechanization, Efficiency, Cost-reduction, Hiring centers, Awareness, New-technology, Income-boost, Zero-waste, Empowerment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the performance of the Sub-Mission on Agricultural Mechanization (SMAM) scheme launched to promote farm mechanization in India.",
+          "answer": "(4) Lack of land consolidation.\n(5) These issues has led to fragmentation of the land.\n(6) Prevents economies of scale.\n\nThus the government has launched **SMAM**:\n(1) The scheme is in line with **Dalwai committee** recommendation which called for farm mechanisation to improve productivity.\n(2) This has led to setting up of **common service centres**.\n(3) The centre has machines required for agriculture.\n(4) The farmers usually rent the appliances to use on farm.\n(5) It has led to increase in cooperative culture.",
+          "fodder_material": {
+            "data_definitions": "Common Service Centres (CSCs): Act as hubs for renting farm machinery to small farmers.",
+            "case_studies": "Custom Hiring Centres (CHCs).",
+            "mnemonics": "C-H-C (Cooperative, Hiring, Consolidation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the performance of the Sub-Mission on Agricultural Mechanization (SMAM) scheme launched to promote farm mechanization in India.",
+          "answer": "(6) Land pooling is done by farmers to enhance the farm mechanisation.\n(8) This has led to decline in disguised employment.\n(9) Farm mechanisation has led to increase in efficiency at:\n↳ pre-sowing & \n↳ post-harvest stages both.\n\nThus, **SMAM** has increased the use of machines on land by farmers which has led to increase in productivity as well as efficiency and thus is a right step towards doubling of farm income (**Dalwai committee**).",
+          "fodder_material": {
+            "data_definitions": "Disguised Unemployment: A situation where more people are employed than required, common in Indian agriculture.",
+            "case_studies": "Doubling Farmers' Income (DFI) strategy.",
+            "mnemonics": "P-R-O-D-U-C-T (Productivity, Renting, Optimization, Doubling-income, Utilization, Consolidation, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the potential of digitization in harnessing the untapped potential of the food processing sector and resolving the challenges that it faces.",
+          "answer": "Food processing industry is considered to be a sunrise sector because:\nIts potential ability to revolutionise agriculture; It acts as an interface b/w 2 sectors of economy.\n\nDigitization of 1° sector (Agriculture) -> 2° sector (Industry) -> FPI.\n\nWith advent of digital revolution, there has been digitisation of various sectors that has led to enhancement of its efficiency.\n\n(1) The digitisation in **FPI** can be used from forward till the backward linkages.",
+          "fodder_material": {
+            "data_definitions": "Food Processing Industry (FPI): Value addition to agricultural produce, reducing post-harvest losses.",
+            "case_studies": "PM-SAMPADA Yojana.",
+            "mnemonics": "D-I-G-I-T-A-L (Data-driven, Integration, Growth, Innovation, Traceability, Automation, Logistics)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the potential of digitization in harnessing the untapped potential of the food processing sector and resolving the challenges that it faces.",
+          "answer": "Forward linkages -> FPI -> Backward linkages\n↳ Inputs for agriculture -> search of market\n↳ crop monitoring -> branding\n↳ harvest -> marketing\n↳ storage -> etc\n↳ Transportation\n\n(2) Digital application during the sowing of crops:\n↳ It can be used for monitoring of climate crops.\n↳ better information about Soil health - for fertilizer use.\n↳ It can be used to predict weather - monsoon.\n↳ It can help in better record maintenance.\n\n(3) Use of **GPS**, satellites etc:\n↳ for monitoring of crops.\n↳ for tracking the truck carrying food crops.",
+          "fodder_material": {
+            "data_definitions": "Backward Linkages: Connecting farmers to processing units. Forward Linkages: Connecting processed products to markets.",
+            "case_studies": "e-NAM (National Agriculture Market).",
+            "mnemonics": "S-U-P-P-L-Y (Supply chain, Upstream, Processing, Platforms, Yield, Yield-monitoring)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the potential of digitization in harnessing the untapped potential of the food processing sector and resolving the challenges that it faces.",
+          "answer": "(4) Digital Platforms like - **eNAM** can be used for selling & buying of crop.\n(5) It can also be use for better marketing strategy **Example:** use of **AI** to study the population fit & choice.\n(6) It can help in better price realisation.\n(7) Government initiative:\n↳ **MAUSAM** app\n↳ **kisan SMS** app\n↳ **PM-SAMPADA** Yojana\n↳ **eNAM**\n↳ **e-pos** at various outlets etc.\n\nThus digitisation has the ability to revolutionise the entire sector and help in better realisation of its potential.",
+          "fodder_material": {
+            "data_definitions": "e-POS (Electronic Point of Sale): Ensures transparency in PDS and procurement.",
+            "case_studies": "PM-SAMPADA (Scheme for Agro-Marine Processing and Development of Agro-Processing Clusters).",
+            "mnemonics": "T-R-A-C-K (Transparency, Real-time, Analytics, Connectivity, Knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the significance of land record modernization in India? In this light, state the features of the National Generic Document Registration System (NGDRS).",
+          "answer": "Land in India is one of the major component & input in Indian economy and has been a point of concern since Independence and thus focus of the government has been on land reforms - one such important reform is **Land record modernisation**.\n\n### **Significance of land record modernisation:**\n(1) In India there is an issue of lack of conclusive ownership right that has always acted as a deterrent to economic growth.",
+          "fodder_material": {
+            "data_definitions": "Land Record Modernization: Digitization of land records to ensure conclusive titling.",
+            "case_studies": "DILRMP (Digital India Land Records Modernization Programme).",
+            "mnemonics": "L-A-N-D (Legal certainty, Access, Neutrality, Digitization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the significance of land record modernization in India? In this light, state the features of the National Generic Document Registration System (NGDRS).",
+          "answer": "(1) land record modernisation is the process of digitisation of land record.\n(2) It will lead to proper conclusive ownership rights.\n(3) It will help farmers as they can use it for collateral.\n(4) help India in mapping its land record.\n(5) can be used for taxing the agricultural income.\n(6) It will lead to ease of environment clearances in case of infrastructural projects.\n\nIn this regard government has taken several steps, one such effort was:",
+          "fodder_material": {
+            "data_definitions": "Conclusive Titling: A system where the state guarantees the title of the land.",
+            "case_studies": "Bhu-Aadhaar (Unique Land Parcel Identification Number).",
+            "mnemonics": "T-I-T-L-E (Transparency, Investment, Tax-base, Litigation-reduction, Ease-of-doing-business)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the significance of land record modernization in India? In this light, state the features of the National Generic Document Registration System (NGDRS).",
+          "answer": "### **National Generic Document Registration System:**\n(i) Since there is lack of ownership right **NGDRS** aims to ease the registration process.\n(ii) It has decreased the requirement of documents for registration.\n(iii) Aim is to make the land modernisation - user friendly.\n(iv) It has reduced the regulations & compliance burden.\n\nApart from this Government has also taken other initiatives like **Bhu Adhaar**, **DILRMP**, etc.\nThe basic aim is to ease the process of land management in India.",
+          "fodder_material": {
+            "data_definitions": "NGDRS: A software application for registration of documents, aiming for 'One Nation One Registration'.",
+            "case_studies": "DILRMP (Digital India Land Records Modernization Programme).",
+            "mnemonics": "R-E-G-I-S-T-E-R (Registration, Ease, Generic, Integration, Standardization, Transparency, Efficiency, Reliability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "The use of technology has played a key role in the success of the 'Pradhan Mantri Fasal Bima Yojana' since its inception. Discuss. What further changes can be incorporated to make the scheme more farmer-friendly?",
+          "answer": "**Pradhan Mantri Fasal Bima Yojana** - is a crop insurance scheme that was launched:\n(1) to protect the farmers against the pre & post harvest losses.\n(2) farmers are required to pay a small premium of 2%, 1.5% and 5% for Kharif, rabi and horticulture crop.\n(3) This has led to decline in the agrarian distress and has proved to be respite for farmers.\n\n### **Technology & PMFBY:**\nAgriculture in India is",
+          "fodder_material": {
+            "data_definitions": "PMFBY: Crop insurance scheme with low premiums and wide coverage.",
+            "case_studies": "Crop Insurance Portal.",
+            "mnemonics": "P-M-F-B-Y (Premium, Mitigation, Financial-security, Better-yields, Yield-protection)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "The use of technology has played a key role in the success of the 'Pradhan Mantri Fasal Bima Yojana' since its inception. Discuss. What further changes can be incorporated to make the scheme more farmer-friendly?",
+          "answer": "considered to be a uncertain profession - because of its dependence of climate & weather events.\n↳ In India 52% of agriculture is still rainfed.\n↳ Thus to make agriculture more resilient **Dalwai committee** has recommended to use of **ICT** in agriculture.\n↳ Government has made efforts to enhance the use of technology in agriculture:\n(1) Use of nano sensors and soil health card to provide information about soil health & type of crop.\n(2) Application like - **e-samvad**, **Mausam app**, etc for predicting",
+          "fodder_material": {
+            "data_definitions": "ICT (Information and Communication Technology): Used for real-time data, weather forecasting, and market information.",
+            "case_studies": "Soil Health Card Scheme.",
+            "mnemonics": "T-E-C-H (Tracking, Efficiency, Climate-resilience, Health-monitoring)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "The use of technology has played a key role in the success of the 'Pradhan Mantri Fasal Bima Yojana' since its inception. Discuss. What further changes can be incorporated to make the scheme more farmer-friendly?",
+          "answer": "weather events.\n(3) use of electronic trading platform to enhance ease of doing business for farmers **Example:** **eNAM**, **e-choupal**.\n(4) use of **GPS** and **IRNSS** based data for monitoring of the crops.\n(5) there has been use of **nano urea** - which is more efficient than normal urea.\n\n### **Changes that can be incorporated:**\n(1) use of emerging technology **Example:** **AI** & Machine learning to use on field **Example:** robotics in post harvest management.\n(2) use of big data analysis and blockchain to store the data of agriculture for better policy making.\n(3) Digital literacy of farmers.\n(4) Digital infrastructure.\nThus these will make the process more user friendly.",
+          "fodder_material": {
+            "data_definitions": "Nano Urea: Liquid fertilizer with higher nutrient efficiency.",
+            "case_studies": "e-Choupal (ITC initiative).",
+            "mnemonics": "A-I-D-S (AI, IoT, Data-analytics, Smart-farming)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss how the transition towards renewable energy has the potential to transform the lives of women in India and unlock their potential.",
+          "answer": "India has been torchbearer of renewable energy on the Global platform which has led to several initiatives **Example:** International Solar alliance, Global biofuel alliance (GBA) etc.\n\n### **Impact of renewable energy on women life:**\nIndia in its **NDC (COP26)** and **Panchamrit** has highlighted its goal as:\n(i) 50% of energy requirement from renewable by 2030.\n(ii) Net carbon neutral by 2070.\n(iii) 500 GW of energy from renewable by 2030.",
+          "fodder_material": {
+            "data_definitions": "Panchamrit: India's five-point climate action plan announced at COP26.",
+            "case_studies": "International Solar Alliance (ISA).",
+            "mnemonics": "W-O-M-E-N (Work-reduction, Opportunities, Modern-energy, Empowerment, Nutrition)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss how the transition towards renewable energy has the potential to transform the lives of women in India and unlock their potential.",
+          "answer": "(iv) reduce the emission intensity by 45% of GDP by 2030.\n(v) decrease carbon emission by 1 bn tonn/year.\nApart from this various initiatives have been taken at National level like:\n→ **PM-KUSUM**\n→ Biofuel Policy\n→ **SRISTI** Scheme\n→ Solar-wind Hybrid etc.\n\nThe transition to renewable will not just impact the climate but also lead to betterment of women:\n(1) With increasing rural-urban migration we are witnessing feminisation of agriculture - schemes like **PM-KUSUM** will help women to have control over the power generation.",
+          "fodder_material": {
+            "data_definitions": "PM-KUSUM: Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan, promotes solar pumps.",
+            "case_studies": "Feminisation of agriculture.",
+            "mnemonics": "S-O-L-A-R (Solar-pumps, Opportunities, Livelihood, Autonomy, Renewable-energy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss how the transition towards renewable energy has the potential to transform the lives of women in India and unlock their potential.",
+          "answer": "(2) **PM-Ujjwala scheme** - which has led to increase use of gas (LPG) over fuelwood - betterment of health.\n(3) It will decrease the impact on climate -> this will ease the labour of women.\n(4) According to **NITI Aayog** - in rural areas due to climate change - there is increase in water scarcity that has converted women into water wives.\n(5) This will lead to decentralisation of power and thus empower rural areas especially women.\n\nThis can thus help in achieving **SDG-1 (Poverty)**, **SDG-5 (Gender equality)**.",
+          "fodder_material": {
+            "data_definitions": "Water Wives: Term used for women who spend significant time fetching water due to scarcity.",
+            "case_studies": "PM-Ujjwala Yojana.",
+            "mnemonics": "E-M-P-O-W-E-R (Energy, Mitigation, Poverty-reduction, Opportunities, Water-security, Equality, Rural-development)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "How does climate change exacerbate the challenges that India faces in eliminating hunger and malnutrition? Discuss in the context of India's commitment to achieve zero hunger by 2030.",
+          "answer": "Hunger and malnutrition is a curse to human capital. India has ranked 107th in the **Global Hunger Index-2022** which has held that India is suffering from hunger & nutritional poverty.\n\n### **Climate change & hunger:**\n**SDG-2** talks about eliminating hunger by 2030, and so is India's commitment to achieve zero hunger by 2030. However climate change has exacerbated the challenge in following way:\n(1) It has lead to extreme weather events.",
+          "fodder_material": {
+            "data_definitions": "SDG-2: Zero Hunger, aims to end hunger, achieve food security, improve nutrition, and promote sustainable agriculture.",
+            "case_studies": "Global Hunger Index (GHI) 2022.",
+            "mnemonics": "C-L-I-M-A-T-E (Crop-failure, Loss-of-income, Instability, Malnutrition, Adaptation, Temperature-rise, Extreme-events)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "How does climate change exacerbate the challenges that India faces in eliminating hunger and malnutrition? Discuss in the context of India's commitment to achieve zero hunger by 2030.",
+          "answer": "(2) which has impacted several crops.\n(3) Unseasonal rainfalls has led to destruction of crops.\n(4) climate change has also fuelled large scale displacement and thus further enforced poverty.\n(5) climate change has made agriculture an uncertain profession.\n↓\nThis has led to poor rural income.\n↓\nThis in turns has led to issues like:\n→ malnutrition\n↙ ↓ ↘\npoverty hunger gender inequality\n\n### **What initiatives has Govt. taken?**\nIn order to ensure hunger & nutritional security Government",
+          "fodder_material": {
+            "data_definitions": "Nutritional Security: Access to a balanced diet, not just caloric intake.",
+            "case_studies": "Poshan Abhiyaan.",
+            "mnemonics": "H-U-N-G-E-R (Health, Utilization, Nutrition, Growth, Equity, Resilience)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "How does climate change exacerbate the challenges that India faces in eliminating hunger and malnutrition? Discuss in the context of India's commitment to achieve zero hunger by 2030.",
+          "answer": "has taken these measures:\n(i) distribution of food grains under **PDS**.\n(ii) **Mid-day meal scheme**.\n(iii) Fortification of food **Example:** Golden rice.\n(iv) **Poshan Abhiyaan** & **Integrated child development scheme (ICDS)**.\n(v) **PM-Matru Vandana Yojana** as maternal & child health are related.\n\nApart from Government also needs to:\n(1) Increase focus on millets.\n(ii) Awareness among people about various lifestyle changes to ensure healthy living.\n(iii) Genetic modified crops can be also used for better nutrient variety.\n\nThis will help Indian fulfill its commitment towards **SDG-2**.",
+          "fodder_material": {
+            "data_definitions": "Food Fortification: Adding micronutrients to staple foods to improve nutritional quality.",
+            "case_studies": "PM-Matru Vandana Yojana.",
+            "mnemonics": "F-O-O-D (Fortification, Outreach, Optimization, Diversification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by digital twin technology? What are the benefits and challenges in its adoption?",
+          "answer": "With advent of **Industrial revolution 4.0** there has been increase in the adoption of emerging technologies **Example:** Internet of Things, Machine learning, **AI**, and also **Digital twin technology**.\n\n### **Digital twin technology:**\nThis is an example of virtual reality where a real situation or real natural setup is mimicked a technological setup, which acts exactly as it's twin. i.e, these counterparts exhibit similar properties.",
+          "fodder_material": {
+            "data_definitions": "Digital Twin: A virtual representation that serves as the real-time digital counterpart of a physical object or process.",
+            "case_studies": "Industry 4.0 applications.",
+            "mnemonics": "T-W-I-N (Technology, Virtual-representation, Integration, Network)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by digital twin technology? What are the benefits and challenges in its adoption?",
+          "answer": "### **Benefits of Digital-Twin technology:**\n(1) It can be used for simulation.\n(2) provides real-time environment for experiment.\n(3) It can be used in biotechnology for drug manufacturing or vaccine synthesis.\n(4) It can also be used in defense training by simulating on natured threat.\n(5) It can be used in medical science for experiments by the students.\n(6) In agriculture it can help by providing information related to suitability of a particular crop in a region.\n(7) In space technology it can be helpful for training of astronauts **Example:** gaganyaan mission, etc.",
+          "fodder_material": {
+            "data_definitions": "Simulation: Imitation of the operation of a real-world process or system over time.",
+            "case_studies": "Gaganyaan mission training.",
+            "mnemonics": "S-I-M-U-L-A-T-E (Simulation, Innovation, Manufacturing, Upgrading, Learning, Analysis, Testing, Efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by digital twin technology? What are the benefits and challenges in its adoption?",
+          "answer": "### **Challenges:**\n(1) Lack of proper technology.\n(2) Skill gap and digital divide.\n(3) Lack of proper digital infrastructure.\n(4) No matter how similar it's still it has scope of deviation from real environment.\n(5) Lack of proper regulation.\n(6) Deficiency in **R&D**.\n(7) Potential for misuse.\n\n### **Way forward:**\n(1) Increasing budgetary allocation to fund better infrastructure, **R&D**, etc.\n(2) Increased private sector participation.\n(3) Academia-industry linkage to foster the environment of innovation, etc.\n\nThus Digital Twin technology is a double-edged sword, thus must be regulated.",
+          "fodder_material": {
+            "data_definitions": "Digital Divide: Gap between those who have access to modern information and communications technology and those who do not.",
+            "case_studies": "Industry 4.0 policy frameworks.",
+            "mnemonics": "R-I-S-K (Regulation, Infrastructure, Skill-gap, Knowledge-gap)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Terrorism financing continues to remain a major challenge for the international community despite several efforts to curb it. Discuss.",
+          "answer": "According to **UNODC** recent report - the world has lost ~2.5% of Global GDP in 2022 to the act of terror financing & organised crime.\n\n**Terrorism:** There is no universally accepted definition of terrorism, however it can be defined as an act of aggression & violence committed by a particular group on an unarmed innocent civilian with an aim to threaten them.\n\n### **Stages of terrorism:**\n|Recruitment| -> |Training| -> |Planning| -> |Execution|",
+          "fodder_material": {
+            "data_definitions": "Terror Financing: Providing funds or financial support to individual terrorists or non-state actors.",
+            "case_studies": "UNODC report on terror financing.",
+            "mnemonics": "F-U-N-D-S (Funding, Underground-networks, Narcotics, Dirty-money, Security-threat)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Terrorism financing continues to remain a major challenge for the international community despite several efforts to curb it. Discuss.",
+          "answer": "All of the stage requires finance.\n\n### **Source of terror financing:**\nThere are several sources of terror financing, some of them are:\n(I) Illegal wildlife trade.\n(II) Money laundering.\n(III) Organised crime.\n(IV) Drug trafficking, human trafficking.\n(V) Black money.\n(VI) front organisations, etc.\n\n### **Efforts of global community:**\nTerrorism is an international problem that is borderless and thus requires international collaboration:",
+          "fodder_material": {
+            "data_definitions": "Money Laundering: Process of making illegally-gained proceeds appear legal.",
+            "case_studies": "FATF (Financial Action Task Force).",
+            "mnemonics": "S-O-U-R-C-E (Smuggling, Organized-crime, Underground-banking, Remittances, Corruption, Extortion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Terrorism financing continues to remain a major challenge for the international community despite several efforts to curb it. Discuss.",
+          "answer": "(1) **FATF** - 1989 an initiative of G7 nation for money laundering and terror financing.\n(II) **CITES** - that looks into illegal wildlife trade.\n(III) **UNODC** - looks into matter of drug trade, etc.\n\nhowever it has not been much successful because:\n(1) Evolving technologies.\n(II) Emerging technologies like blockchain, crypto, etc has made tracing the crime even difficult.\n(III) Use of darknet, **TOR**, etc makes it more layered.\n\nThus in order to tackle the modern problem world needs to adopt modern solutions. These technologies needs to used for tracking such crimes & prevent act of terrorism.",
+          "fodder_material": {
+            "data_definitions": "FATF: Global money laundering and terrorist financing watchdog.",
+            "case_studies": "Darknet and Cryptocurrency in terror financing.",
+            "mnemonics": "T-R-A-C-K (Technology, Regulation, Accountability, Cooperation, Knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Advances in artificial intelligence (AI) will progressively multiply the opportunities as well as challenges from the national security perspective. Discuss in the context of India.",
+          "answer": "**Artificial Intelligence** is an emerging technology which allows a machine to perform the task that typically requires human intelligence.\n\n[Diagram: Three concentric circles with arrows pointing to them labelled AI, Machine learning, and Deep learning]\n\nSteps:\nMachine reads the data -> recognises the pattern -> makes decision.\n\n[Box: National Security & AI]\n\nNational security is the process of protecting the nation & its people from the act of coercion. It has thus 2 components.",
+          "fodder_material": {
+            "data_definitions": "AI: Simulation of human intelligence processes by machines, especially computer systems.",
+            "case_studies": "National Strategy for Artificial Intelligence (NITI Aayog).",
+            "mnemonics": "A-I-S-E-C (AI, Intelligence, Security, Ethics, Cyber-defense)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Advances in artificial intelligence (AI) will progressively multiply the opportunities as well as challenges from the national security perspective. Discuss in the context of India.",
+          "answer": "[National Security]\nNation (Tangible assets **Example:** Borders etc) | People (Residents, Diaspora, ideologies i.e, democracy)\n\nThus National security is a broad term encompassing a wide stakeholder.\n\n### **Opportunities of use of AI:**\n(1) It can be used for guarding unguarded terrain.\n(2) It can be used for better surveillance.\n(3) It can be used on social media for sentiment analysis & thus check for internal security threat.\n(4) It can be used for storing critical information **Example:** Blockchain technology.",
+          "fodder_material": {
+            "data_definitions": "Sentiment Analysis: Using AI to analyze social media for potential security threats.",
+            "case_studies": "Blockchain in secure data storage.",
+            "mnemonics": "S-U-R-V-E-I-L (Surveillance, Unmanned-systems, Real-time, Verification, Encryption, Intelligence, Logistics)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2024\\Shakti_Dubey_Rank_1_GS3_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Advances in artificial intelligence (AI) will progressively multiply the opportunities as well as challenges from the national security perspective. Discuss in the context of India.",
+          "answer": "(5) Used for guarding India's critical installations, etc.\n\n### **Challenges:**\n(i) Lack of funding.\n(ii) Lack of innovation & Research.\n(iii) Lack of proper infrastructure.\n(iv) Energy intensive process.\n(v) Skill gap & digital divide.\n(vi) Cyberthreat - problem of data breach.\n\n### **Way Forward:**\n(i) Government needs to focus on enhancing research in the emerging technology.\n(ii) Ensure a better infrastructure.\n(iii) Capacity building of youth.\n(iv) Cybersecurity measure via increased regulation.\n\nThus **AI** - has both challenges & opportunities which must be wisely utilised for National security.",
+          "fodder_material": {
+            "data_definitions": "Cybersecurity: Practice of protecting systems, networks, and programs from digital attacks.",
+            "case_studies": "National Cyber Security Policy.",
+            "mnemonics": "C-Y-B-E-R (Capacity-building, Youth, Breach-prevention, Ethics, Regulation)."
+          }
+        }
+      ]
+    }
+  ]
+}

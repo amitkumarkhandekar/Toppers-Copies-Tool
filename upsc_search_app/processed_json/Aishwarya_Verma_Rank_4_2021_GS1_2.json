@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Aishwarya Verma",
+  "candidate_rank": "4",
+  "candidate_year": "2021",
+  "extracted_date": "2026-06-12 11:16:14",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "1. काकतीय राजवंश ने स्थापत्य कला और साहित्य के क्षेत्र में एक अमिट छाप छोड़ी है। उदाहरण सहित विवेचना कीजिए।",
+          "answer": "Kakatiya dynasty flourished during **3rd - 9th century AD** in the central and Southern part of India; left an indelible mark on architecture and literature :\n\n1. Evolved a new type of Architecture which was a blend of **Nagara** and **Dravidian style**.\n2. Reflected in patronage of temples -",
+          "fodder_material": {
+            "data_definitions": "Kakatiya dynasty (3rd-9th century AD) known for unique temple architecture blending Nagara and Dravidian styles.",
+            "case_studies": "Thousand Pillar Temple, Ramappa Temple.",
+            "mnemonics": "K-A-L (Kakatiya, Architecture, Literature)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "2. राष्ट्रीय आंदोलन के दौरान बाल गंगाधर तिलक ने राष्ट्रीय चेतना उत्पन्न करने और जनता को राजनीतिक आवाज प्रदान करने में महत्वपूर्ण भूमिका निभाई थी। विवेचना कीजिए।",
+          "answer": "Bal Gangadhar Tilak was an **extremist** within the congress whose radical thoughts and action transformed the nature of congress.\n\n### **Instrumental in creating national consciousness**\n\n1. **Vociferous writer**: who exposed the British irregularities to people many time.\n**Example:** Wrote about the maladministration during **1897 bubonic plague**.\n2. Organised festivals like **Shivaji** and **Ganesh festival** to unite people.\n3. He fought for change in more aggressive stance against Britishers.",
+          "fodder_material": {
+            "data_definitions": "Tilak was a key leader of the Extremist faction, emphasizing 'Swaraj' as a birthright.",
+            "case_studies": "1897 Bubonic Plague criticism, Shivaji and Ganesh Utsavs.",
+            "mnemonics": "S-G-V (Shivaji, Ganesh, Vociferous writer)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "2. राष्ट्रीय आंदोलन के दौरान बाल गंगाधर तिलक ने राष्ट्रीय चेतना उत्पन्न करने और जनता को राजनीतिक आवाज प्रदान करने में महत्वपूर्ण भूमिका निभाई थी। विवेचना कीजिए।",
+          "answer": "which was earlier rejected later accepted.\n**Example:** He was expelled from congress in **1907 - Surat split**.\n\n4. He became a public figure in the eyes of people.\n**Example:** **Tilak fund** was organised during **Non-cooperation movement**.\n5. He advocated for internal reforms in the religion.\n**Example:** Wrote about superstitions prevailing in **Kesari & Maratha**.\n\nHowever he was often criticised for his biasness towards a particular religion which couldn't made him popular in other sections.\n**Example:** formation of **Muslim league in 1906** as a result.\n\nDespite this Bal Gangadhar Tilak was a pioneer that shaped the vision of independence lot before.",
+          "fodder_material": {
+            "data_definitions": "Tilak's newspapers Kesari and Maratha were pivotal in mass mobilization.",
+            "case_studies": "Surat Split 1907, Tilak Swaraj Fund.",
+            "mnemonics": "T-S-K (Tilak, Surat, Kesari)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "3. 1929 के कांग्रेस के लाहौर अधिवेशन ने अनेक महत्वपूर्ण तरीकों से स्वतंत्र भारत के विज़न को आकार प्रदान किया। व्याख्या कीजिए",
+          "answer": "1929 Lahore session was presided by **Jawaharlal Nehru** and it was instrumental in many ways.\n\n### **Instrumental in vision of independent India:**\n\n1. **Purna Swaraj** - for the first time the demand for complete independence became an agenda for congress.\n**26th Jan 1930** - was celebrated as 1st independence day.\n2. Rise of leaders like **J.L Nehru**, **S.C Bose** came at the forefront of congress giving new vision of independent India.",
+          "fodder_material": {
+            "data_definitions": "Lahore Session 1929: Declared Purna Swaraj as the goal of the Indian National Congress.",
+            "case_studies": "Jawaharlal Nehru's presidency, 26th Jan 1930 Independence Day.",
+            "mnemonics": "P-R-L (Purna Swaraj, Rise of leaders, Lahore)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "3. 1929 के कांग्रेस के लाहौर अधिवेशन ने अनेक महत्वपूर्ण तरीकों से स्वतंत्र भारत के विज़न को आकार प्रदान किया। व्याख्या कीजिए",
+          "answer": "3. Rise of **Socialistic principles** within the congress.\n↳ Became the foundation of India as welfare state after independence.\n4. Change in nature of revolt to a more aggressive stance.\n**Example:** shift from (Non-cooperation) → (Civil disobedience)\n5. Instrumental in **Govt. of India Act 1935**.\n(Nehru report) → (Indian's demand) → (Round table conferences) → (GoI act 1935).\n- one of the major bedrocks of Indian constitution.\n\nLahore session brought a paradigm shift in National movement both in terms of ideology and action.",
+          "fodder_material": {
+            "data_definitions": "Shift from dominion status to complete independence (Purna Swaraj).",
+            "case_studies": "Government of India Act 1935, Civil Disobedience Movement.",
+            "mnemonics": "S-A-G (Socialism, Aggressive stance, GoI Act)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "4. व्याख्या कीजिए कि किस प्रकार विभिन्न ऐतिहासिक अनुभवों ने चीन और जापान जैसे देशों को स्वतंत्र और आधुनिक राष्ट्रों के रूप में विकास हेतु व्यापक रूप से भिन्न पथों पर अग्रसर किया।",
+          "answer": "After the **World War II** when the allied powers won, the condition of china and Japan was very poor.\n\n### **Differences**\n\n| West | Ching & Japan |\n| :--- | :--- |\n| Affluence | Shattered economy |\n| Huge wealth | Poverty |\n| Exploiters of colonies | Huge population to cater |\n\n-> This made the follow a rugged path towards the industrialisation and achieving self sufficiency.",
+          "fodder_material": {
+            "data_definitions": "Post-WWII divergence: Japan's rapid industrialization vs China's revolutionary path.",
+            "case_studies": "Meiji Restoration (Japan), Communist Revolution (China).",
+            "mnemonics": "W-I-P (War, Industrialization, Path)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "4. व्याख्या कीजिए कि किस प्रकार विभिन्न ऐतिहासिक अनुभवों ने चीन और जापान जैसे देशों को स्वतंत्र और आधुनिक राष्ट्रों के रूप में विकास हेतु व्यापक रूप से भिन्न पथों पर अग्रसर किया।",
+          "answer": "This is seen in:\n1. Modern technology.\n2. Availability of huge labour.\n3. Industrial development.\n4. Increasing influence of the Asia.\n\nEven India is guided by the values and experience of colonialism that made it emerge as welfare state.",
+          "fodder_material": {
+            "data_definitions": "Post-colonial development models in Asia.",
+            "case_studies": "Asian Tigers, India's welfare state model.",
+            "mnemonics": "T-L-I (Technology, Labour, Industrialization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "5. मैडेन-जूलियन ऑसिलेशन क्या है? यह अल-नीनो से किस प्रकार भिन्न है? भारतीय मानसून पर इसके प्रभाव की विवेचना कीजिए।",
+          "answer": "Madden Julian Oscillation is a system of atmospheric interaction circulating the equator (or nearby regions) that affects the atmospheric system across the globe.\n\n[Diagram: A schematic sketch showing a world map with arrows and boxes indicating the MJO circulation]\n\nMJO - Madden Julian Oscillation, it completes one circulation in about 60 days.\n\n### **Differences with El-nino :-**\n\n| MJO | El-nino |\n| :--- | :--- |\n| Happens regularly | Happens in 5-7 years cycle |",
+          "fodder_material": {
+            "data_definitions": "MJO: An eastward-moving pulse of clouds, rainfall, winds, and pressure on global scale.",
+            "case_studies": "Impact on Indian Monsoon onset.",
+            "mnemonics": "M-E-C (Madden, El-Nino, Circulation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "5. मैडेन-जूलियन ऑसिलेशन क्या है? यह अल-नीनो से किस प्रकार भिन्न है? भारतीय मानसून पर इसके प्रभाव की विवेचना कीजिए।",
+          "answer": "| MJO | El-nino |\n| :--- | :--- |\n| Moves quickly | Remains for at least an year |\n| Affect small area at a time | Affects global phenomenon |\n| Affect not that strong | Affect is very strong |\n\n### **Impact on Indian monsoon:-**\nIf Madden Julian oscillation coincide with the indian monsoon, it can give a push to the cycle resulting in better monsoon for the south Asia.\n\nApart from MJO other phenomenon like jetstreams, indian ocean dipole also affects the monsoon making it complex phenomenon.",
+          "fodder_material": {
+            "data_definitions": "MJO vs El-Nino: Temporal and spatial scale differences.",
+            "case_studies": "Indian Ocean Dipole (IOD) interaction.",
+            "mnemonics": "S-T-A (Scale, Time, Area)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "6. अंतरजनित बल क्या हैं? उनके प्रकारों पर प्रकाश डालिए और पृथ्वी पर विभिन्न स्थलाकृतियों के निर्माण में उनके द्वारा निभाई जाने वाली भूमिका की विवेचना कीजिए।",
+          "answer": "Formation of landforms on the earth surface is a result of interplay between 2 forces - endogenic and exogenic.\n\nEndogenic forces are those that are responsible for formation of landforms due to internal energy of earth.\n\nPlates interaction:\n- O-O\n- O-C\n- C-C\n\n[Diagram: A central cloud-like shape containing text \"Various types of endogenic forces\". Arrows point outwards to \"Earthquakes\", \"Volcanic eruption\", and \"Hotspot formation\". To the left of the cloud, \"Plates interaction\" with sub-points \"O-O\", \"O-C\", \"C-C\" are listed.]\n\n### **Role played by them:**\n1. Plates interaction:- Interaction of plates leads to formation of fold",
+          "fodder_material": {
+            "data_definitions": "Endogenic forces: Internal forces originating from within the Earth (e.g., tectonic movements).",
+            "case_studies": "Himalayas (C-C collision), Mid-Atlantic Ridge.",
+            "mnemonics": "P-V-H (Plates, Volcanism, Hotspots)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "6. अंतरजनित बल क्या हैं? उनके प्रकारों पर प्रकाश डालिए और पृथ्वी पर विभिन्न स्थलाकृतियों के निर्माण में उनके द्वारा निभाई जाने वाली भूमिका की विवेचना कीजिए।",
+          "answer": "mountains like **Himalayas** (Eurasian & Indian plate)\n- Mid oceanic ridge - Atlantic ocean.\n- islands such as **Andaman & Nicobar**\n2. **Volcanic eruption**- formation of Islands, Guyots etc.\n3. **Hot spot** :- Intra plate features like island chain.\n**Example:** Hawaiian Island chain, Reunion island chain.\n\n[Diagram showing maps of continents with labels: Himalayas, Hawaiian, Atlas, Rockies, Reunion]\n\nFig showing landforms due to endogenic force.\nThe formation and modification of these landforms is further done by result of exogenic forces.",
+          "fodder_material": {
+            "data_definitions": "Tectonic plate boundaries and their geomorphic expressions.",
+            "case_studies": "Hawaiian Hotspot, Andaman-Nicobar Arc.",
+            "mnemonics": "H-A-R (Himalayas, Andaman, Ridge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "7. दक्षिण एशिया के लिए हिमालय पर्वत प्रणाली के महत्व के संदर्भ में, हिमनदों के पिघलने के लिए उत्तरदायी कारकों और क्षेत्र पर इसके प्रभाव की व्याख्या कीजिए।",
+          "answer": "Himalayan mountain system is formed around 66mnya as a result of interaction between Eurasian and Indian plate.\n\nThe massive chain separates South Asia from rest of Asia.\n\n[Diagram: Outline of the Asian continent with the Himalayas highlighted and the text \"South Asian identity\" written below it.]\n\n### **Significance of Himalayas**\n1. Responsible for monsoon - Tibetan plateau is responsible for formation whereas himalayas blocks those winds for rainfall.\n2. Important biodiversity area.\n[box] one of 4 biodiversity hotspot in eastern himalayas.\n3. Source of many river important for South Asia.\n**Example:** Indus, Ganga, Brahmaputra.",
+          "fodder_material": {
+            "data_definitions": "Himalayas: Young fold mountains, critical for South Asian climate and hydrology.",
+            "case_studies": "Indus, Ganga, Brahmaputra river systems.",
+            "mnemonics": "M-B-R (Monsoon, Biodiversity, Rivers)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "7. दक्षिण एशिया के लिए हिमालय पर्वत प्रणाली के महत्व के संदर्भ में, हिमनदों के पिघलने के लिए उत्तरदायी कारकों और क्षेत्र पर इसके प्रभाव की व्याख्या कीजिए।",
+          "answer": "4. Blocks cold winds from north for a suitable environment.\n5. Strategically important: prevents agression from northern nations.\n\n### **Factors responsible for melting of glaciers**\n- Climate change\n- Decrease in albedo - more absorption of heat.\n- Over exploitation of resources\n- Over construction\n↓\nResponsible for ↓ in geomorphic capacity.\n↓\nAvalanches\n\n### **Impact:**\n- Threat of disaster increases (e.g.) Avalanches\n- Can result into flash floods and overflow in water.\n- Depletion of water resources in the long run.\n\nAn ecocentric approach in development should be followed with himalayas.",
+          "fodder_material": {
+            "data_definitions": "Glacial retreat due to anthropogenic and climatic factors.",
+            "case_studies": "Flash floods in Himalayas, Albedo effect.",
+            "mnemonics": "C-O-A (Climate, Over-construction, Albedo)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "8. कोविड-19 महामारी ने वैश्वीकरण को न केवल अत्यधिक सुभेद्य और कमजोर व्यवस्था के रूप में उजागर किया है, बल्कि इसके गुणों पर पुनर्विचार करने के लिए भी बाध्य किया है। चर्चा कीजिए।",
+          "answer": "Globalisation is the interconnectedness of nations with each other in terms of trade, culture, politics etc.\n\nThis interconnectedness was one of the main factor in COVID-19 becoming a pandemic.\n\n### **COVID-19 exposed globalisation vulnerable and fragile :-**\n\n1. **Economic shocks**:- Almost every nation suffered an economic loss and slowness in growth rate.\n-> Trade connected -> restricted\n-> Services are global.\n2. **Spread of pandemic** led to rapid spread due to exchange of people\n**Example:** China -> Italy -> european nations -> Asia -> US -> Africa",
+          "fodder_material": {
+            "data_definitions": "Globalization: Increased integration of economies and societies.",
+            "case_studies": "COVID-19 pandemic spread, Economic slowdown.",
+            "mnemonics": "T-S-E (Trade, Spread, Economic shocks)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "8. कोविड-19 महामारी ने वैश्वीकरण को न केवल अत्यधिक सुभेद्य और कमजोर व्यवस्था के रूप में उजागर किया है, बल्कि इसके गुणों पर पुनर्विचार करने के लिए भी बाध्य किया है। चर्चा कीजिए।",
+          "answer": "3. **Social cleavages**: Hunger and poverty exacerbated through out the world\n**Example:** world bank shared prosperity report - 88 - 110mn people on the threat of pushing into poverty.\n\n### **Need to think on its merits:**\n→ Need a strong indigenous industrial environment to deal with such shocks in future.\n→ Dependence on external nations should be based on merits.\n**Example:** India still has not done complete Capital account convertability.\n→ However it was globalisation only that helped nations help each other to minimise impact.\n**Example:** external aid to LDCs, Vaccine sharing.\n\nThe india's notion of **AtmaNirbhar Bharat** can help the world fulfill the shortcomings of globalisation.",
+          "fodder_material": {
+            "data_definitions": "AtmaNirbhar Bharat: Self-reliance in the era of globalization.",
+            "case_studies": "World Bank Shared Prosperity Report, Vaccine Maitri.",
+            "mnemonics": "A-S-I (AtmaNirbhar, Social cleavages, Indigenous industry)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "9. शहरी भारत में अभी भी जाति आधारित असमानताएँ किन तरीकों से प्रकट होती हैं? उदाहरण सहित विवेचना कीजिए।",
+          "answer": "Caste system is a system of hierarchy determined by Birth that determines your social, economic and political status in India.\nIt is a strict endogamous group which was traditionally associated with rural india but is also seen in urban India.\n\n### **Caste inequalities in Urban areas:**\n1. **Asset holding**: Still the number of assets held by SC & ST are very less compared to their population.\n**Example:** ~24% population -------> 2-3% assets.\n2. Works like manual scavenging are still performed by lower",
+          "fodder_material": {
+            "data_definitions": "Caste: A system of social stratification based on birth.",
+            "case_studies": "M. Nagraj vs UOI case.",
+            "mnemonics": "A-W-D (Assets, Work, Discrimination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "9. शहरी भारत में अभी भी जाति आधारित असमानताएँ किन तरीकों से प्रकट होती हैं? उदाहरण सहित विवेचना कीजिए।",
+          "answer": "castes in urban areas as well.\n3. **Discrimination within organisations**: Though many of lower caste people are able to get jobs they are still discriminated in promotions.\n**Example:** SC in **M. Nagraj vs UOI** highlighted this issue.\n4. **Issue of intercaste marriages** still leads to conflicts.\n**Example:** Census 2011 -> only 4.3% marriages are intercaste\n5. **Identity**: still the suffix of a name carries a weightage in the societal status.\n6. **politicisation of caste**: politics is actively driven by politicians targetting a particular caste.\n\nThe inequalities not only hamper social development but also effects economically and perpetrates it.",
+          "fodder_material": {
+            "data_definitions": "Caste-based discrimination in urban labor markets.",
+            "case_studies": "Census 2011 data on intercaste marriages.",
+            "mnemonics": "I-P-D (Identity, Politicisation, Discrimination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "10. मासिक धर्म सदैव वर्जनाओं और मिथकों से घिरा रहा है, जो महिलाओं को सामाजिक-सांस्कृतिक जीवन के अनेक पहलुओं से दूर कर देता है। भारत के संदर्भ में चर्चा कीजिए। साथ ही, इन वर्जनाओं और मिथकों से निपटने के लिए कुछ उपायों का सुझाव दीजिए।",
+          "answer": "Menstruation is natural biological process in women that happens every month however it has been made an issue of social discrimination in India seen in many ways.\n\n### **Issues surrounding menstruation:-**\n\n1. Discrimination during cultural programmes religious gatherings for women during menstruation.\n**Example:** Not allowed in temples.\n2. Notion of impurity: Many a times girls are even treated as untouchables during menstruation.\n3. create a feeling of inferiority complex in women.",
+          "fodder_material": {
+            "data_definitions": "Menstrual hygiene: A public health and social issue.",
+            "case_studies": "Sabarimala temple issue (contextual), Zomato menstrual leave policy.",
+            "mnemonics": "D-I-I (Discrimination, Impurity, Inferiority)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "10. मासिक धर्म सदैव वर्जनाओं और मिथकों से घिरा रहा है, जो महिलाओं को सामाजिक-सांस्कृतिक जीवन के अनेक पहलुओं से दूर कर देता है। भारत के संदर्भ में चर्चा कीजिए। साथ ही, इन वर्जनाओं और मिथकों से निपटने के लिए कुछ उपायों का सुझाव दीजिए।",
+          "answer": "4. Affects menstrual hygiene. Making such issues as taboos, they are not discussed on open forum led to their neglect\n\n### **Steps to combat**\n\n1. Inclusion of menstruation topics in education curriculum.\n2. policies like menstrual leaves should be made common.\n**Example:** Zomato recently introduced it\n3. Gender sensitisation from across the sectors.\n**Example:** Saheli project of Amazon.\n4. Active promotion of Sanitary product\n5. Women role models should come out to motivate women\n**Example:** Vidya Balan actively seen in such campaigns.\n\nBy making menstrual health an active topic, the productivity of women can be increased.",
+          "fodder_material": {
+            "data_definitions": "Menstrual health management (MHM).",
+            "case_studies": "Amazon Saheli project, Vidya Balan campaigns.",
+            "mnemonics": "E-P-G (Education, Policies, Gender sensitization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "11. दक्षिण भारत में धार्मिक भक्ति की उत्पत्ति और प्रसार का विवरण प्रस्तुत कीजिए और चर्चा कीजिए कि किस प्रकार इस लोकप्रिय आंदोलन ने दक्षिण के स्थानीय साहित्य में स्वयं को अभिव्यक्त किया।",
+          "answer": "Bhakti movement started as an outcome of reforms in the orthodox religious society which was based on devotion.\n\n### **Origin and spread in South India:**\n\n[Diagram of India with arrows showing movement from South to North]\n\nPropagated to the northern parts.\n- Tukaram\n- Tulsidas\n-> Adi Shankracharya (origin).\n\nPrinciples -> Based on devotion & dedication",
+          "fodder_material": {
+            "data_definitions": "Bhakti Movement: A socio-religious movement emphasizing personal devotion to God.",
+            "case_studies": "Adi Shankracharya, Tukaram, Tulsidas.",
+            "mnemonics": "D-D-R (Devotion, Dedication, Reforms)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "11. दक्षिण भारत में धार्मिक भक्ति की उत्पत्ति और प्रसार का विवरण प्रस्तुत कीजिए और चर्चा कीजिए कि किस प्रकार इस लोकप्रिय आंदोलन ने दक्षिण के स्थानीय साहित्य में स्वयं को अभिव्यक्त किया।",
+          "answer": "- propagated the reforms,\n- against caste orthodoxy\n- Simplified Nature,\n\nDue to these nature it had gained acceptance very quickly.\n\n### **Expression in vernacular literature of south:**\n\n- One peculiar feature of Bhakti movement was the use of local languages for propagation.\n\nDue to this it was reflected in the literature of south\n**Example:** works of Thiruvalluvar,\n- Silapaddikaran\n- Ramcharitmanas of Tulsidas\n- \"Hare Ram Hare krishna\" - Chaitanya Mahaprabhu",
+          "fodder_material": {
+            "data_definitions": "Vernacular literature: Use of local languages to democratize religious knowledge.",
+            "case_studies": "Thiruvalluvar, Silappadikaram.",
+            "mnemonics": "L-L-R (Local language, Literature, Reforms)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "11. दक्षिण भारत में धार्मिक भक्ति की उत्पत्ति और प्रसार का विवरण प्रस्तुत कीजिए और चर्चा कीजिए कि किस प्रकार इस लोकप्रिय आंदोलन ने दक्षिण के स्थानीय साहित्य में स्वयं को अभिव्यक्त किया।",
+          "answer": "Bhakti movement was instrument in freeing the people from the shackles of religious orthodoxy.",
+          "fodder_material": {
+            "data_definitions": "Bhakti movement's role in social liberation.",
+            "case_studies": "Bhakti saints' impact on social structure.",
+            "mnemonics": "F-R-O (Freedom, Religious orthodoxy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "12. आरंभिक मध्यकाल में भारत में शहरों के पतन का विचार कुछ लोगों द्वारा प्रतिपादित किया गया है, परंतु देश के विभिन्न भागों से प्राप्त साक्ष्य भिन्न संकेत प्रदान करते हैं। चर्चा कीजिए।",
+          "answer": "Medieval period is characterised from the advent of Delhi Sultanate till the arrival of Britishers in India.\n\n### **Urban perspective in medieval times:-**\n\n1. **Idea of urban decay**:- Some scholars advocate this idea due to following reasons:-\n(i) The centres of learning like Nalanda, Vikramshila were destroyed\n(ii) The policy of conversion specially in urban areas pushed the people towards the rural fringes.\n(iii) The aggressive taxation policy",
+          "fodder_material": {
+            "data_definitions": "Urban decay theory in early medieval India.",
+            "case_studies": "Destruction of Nalanda, Vikramshila.",
+            "mnemonics": "D-C-T (Decay, Conversion, Taxation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "12. आरंभिक मध्यकाल में भारत में शहरों के पतन का विचार कुछ लोगों द्वारा प्रतिपादित किया गया है, परंतु देश के विभिन्न भागों से प्राप्त साक्ष्य भिन्न संकेत प्रदान करते हैं। चर्चा कीजिए।",
+          "answer": "like of Jaziya further pushed people away from cities.\n(iv) Cities were based around the centre of cultural significance\n**Example:** Temples destroyed -> leads to decay in urban life\n**Example:** loot of Somnath temple multiple times\n\n2. **Idea of urban development**:- \n(i) Development of forts and monuments in various cities\nNew Delhi - Red fort, Humanyu's tomb\nAgra - Taj Mahal, Agra fort\n(ii) Development of a market economies\n**Example:** Market reforms by Allaodin khilji.",
+          "fodder_material": {
+            "data_definitions": "Urban development in medieval India: Forts, markets, and trade.",
+            "case_studies": "Alauddin Khilji's market reforms, Mughal architecture.",
+            "mnemonics": "F-M-D (Forts, Markets, Development)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "12. आरंभिक मध्यकाल में भारत में शहरों के पतन का विचार कुछ लोगों द्वारा प्रतिपादित किया गया है, परंतु देश के विभिन्न भागों से प्राप्त साक्ष्य भिन्न संकेत प्रदान करते हैं। चर्चा कीजिए।",
+          "answer": "(iii) fortification of cities:\n(iv) Development of transport for trade\n**Example:** Grand trunk road by sher shah suri.\n\nThe urban life overall got modified in medival times as per the polices of different rulers which is reflected even today in towns like Agra, Bareilly, Gwalior etc,",
+          "fodder_material": {
+            "data_definitions": "Infrastructure development in medieval India.",
+            "case_studies": "Grand Trunk Road (Sher Shah Suri).",
+            "mnemonics": "T-F-U (Transport, Fortification, Urban life)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "13. गांधीजी के रचनात्मक कार्यक्रमों का सार, साम्राज्यवाद विरोधी राष्ट्रवादी संघर्ष से कहीं अधिक था। टिप्पणी कीजिए",
+          "answer": "Gandhian era began in 1915, that transformed the India national struggle and made it a pan-India movement.\n\n[Diagram/Flowchart]\nBoosting morale of people → Hunger strikes.\nAnti imperialistic nature in Gandhis struggle → Mobilisation of masses. → leading National movements\n\nMeeting with Britishers for Indian Demands.\n**Example:** 2nd RTC -Irwin pact.\n\nHowever his constructive programme was well beyond this:\n1. focus on self governance through rural economy.",
+          "fodder_material": {
+            "data_definitions": "Gandhian Constructive Programme: Socio-economic reform agenda.",
+            "case_studies": "2nd Round Table Conference, Gandhi-Irwin Pact.",
+            "mnemonics": "S-M-A (Self-governance, Mobilization, Anti-imperialism)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "13. गांधीजी के रचनात्मक कार्यक्रमों का सार, साम्राज्यवाद विरोधी राष्ट्रवादी संघर्ष से कहीं अधिक था। टिप्पणी कीजिए",
+          "answer": "**Example:** His concept of 'Sarvodaya' guided this philosophy > Panchayati Raj.\n2. **Economic structure**: The corporates should act as \"trustees\" of the wealth for poor.\n-> This was to target the inequalities.\n3. **focus on Sanitation**.\n* His motto- \"Cleanliness is next to godliness\" justifies this\n- became foundation for swacch Bharat Abhiyan in India.\n4. **Education**: His notion of \"Nai Talim\" tends to promote skill building and apprenticeship in people.\n**Example:** This can be applied to academic-industrial linkage we are missing now.",
+          "fodder_material": {
+            "data_definitions": "Trusteeship, Nai Talim, Sarvodaya.",
+            "case_studies": "Swachh Bharat Abhiyan (linkage).",
+            "mnemonics": "T-S-E (Trusteeship, Sanitation, Education)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "13. गांधीजी के रचनात्मक कार्यक्रमों का सार, साम्राज्यवाद विरोधी राष्ट्रवादी संघर्ष से कहीं अधिक था। टिप्पणी कीजिए",
+          "answer": "5. **Compassion towards creatures**: advocated protection of animals, cow etc.\n-> included in DPSP -\n6. **focus on character Building** through the conception of \"truth and Non-violence\"\n7. His notion of 7 sins forbids the unethical sections in various domains\n- politics without principles\n- wealth without work\n- Knowledge without character\n- Science without humanity\n- Religion without Sacrifice\n- Commerce without morality -\n\nHis principles were much wider than anti-imperialist character and can be used today to fight the radicalism in the society.",
+          "fodder_material": {
+            "data_definitions": "Gandhi's 7 Social Sins.",
+            "case_studies": "DPSP (Directive Principles of State Policy).",
+            "mnemonics": "C-C-S (Compassion, Character, Sins)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "14. हालांकि, भारतीय उपमहाद्वीप की सामाजिक-राजनीतिक जटिलताओं ने विभाजन को अपरिहार्य बना दिया था, परंतु यह ब्रिटिश नेतृत्व की विफलता थी जिसके कारण रक्तरंजित घटनाएँ घटित हुईं। चर्चा कीजिए।",
+          "answer": "Indian partition is known as one of the bloodiest event in the human history led to mass genocide and migration.\n\n### **Socio-political complexities leading to partition:**\n\n1. **Social cleavages** were amplified during national struggle.\n→ huge riots were preceded before the partition whose only viable solution that time was partition to stop genocide.\n2. **political bifurcation**: with Muslim league actively propagating the same",
+          "fodder_material": {
+            "data_definitions": "Partition: Socio-political complexities and British failure.",
+            "case_studies": "Mass migration, communal riots.",
+            "mnemonics": "S-P-G (Social cleavages, Political bifurcation, Geographical factors)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "14. हालांकि, भारतीय उपमहाद्वीप की सामाजिक-राजनीतिक जटिलताओं ने विभाजन को अपरिहार्य बना दिया था, परंतु यह ब्रिटिश नेतृत्व की विफलता थी जिसके कारण रक्तरंजित घटनाएँ घटित हुईं। चर्चा कीजिए।",
+          "answer": "**Example:** It bagged 87% muslim vote during constituent assembly election.\n3. **Geographical factors**: The presence of Muslim dominated areas at the edges of indian continent made this further aggressive.\n\nBoth at edge resulted into aggressive demand.\n\n4. **Psychological situation**: fear in the minds of people → further accelerated the process.\n\n### **Failure of British leadership leading to Bloodbath.**\n\n1. **Sudden exit**: Britishers announced their sudden exit (1948-earlier), which made Muslim league skeptical and",
+          "fodder_material": {
+            "data_definitions": "British policy of 'Divide and Rule' and hasty withdrawal.",
+            "case_studies": "Muslim League's electoral performance.",
+            "mnemonics": "G-P-S (Geographical, Psychological, Sudden exit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "14. हालांकि, भारतीय उपमहाद्वीप की सामाजिक-राजनीतिक जटिलताओं ने विभाजन को अपरिहार्य बना दिया था, परंतु यह ब्रिटिश नेतृत्व की विफलता थी जिसके कारण रक्तरंजित घटनाएँ घटित हुईं। चर्चा कीजिए।",
+          "answer": "it started agressively advocating the partition\n**Example:** \"Islam in danger\" propaganda.\n2. **Hasty implementation of partition commission**:- led by Radcliffe:-\n- He was no expert in geography and demography which led to an immature demarcation of line.\n3. **Attempts to evade responsibility**\nThe provision of nations joining either India or Pakistan could have led to \"Balkanisation of India\".\n- It was the prowess of Sardar Patel that led to unity of India.\n4. **Failure in controlling riots**\nHad Britishers been more compassionate, the trauma of partition would have been less and millions of lives would have been saved.",
+          "fodder_material": {
+            "data_definitions": "Radcliffe Line, Balkanization of India.",
+            "case_studies": "Sardar Patel's role in integration.",
+            "mnemonics": "R-A-P (Radcliffe, Attempts to evade, Patel)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "15. अर्धचालक और इलेक्ट्रॉनिक चिप निर्माण उद्योग की अवस्थिति को प्रभावित करने वाले कारकों की पहचान करते हुए, इनकी वर्तमान वैश्विक कमी हेतु उत्तरदायी कारणों की विवेचना कीजिए। भारत द्वारा अपने इलेक्ट्रॉनिक विनिर्माण परिवेश का समर्थन करने के लिए हाल के दिनों में क्या कदम उठाए गए हैं?",
+          "answer": "The location of factory is a complex interplay of raw material, labour, agglomeration and government policy.\n\n### **factors affecting semiconductors & chip industry:**\n\n1. Presence of cheap labour.\n2. Raw materials such as semiconductors, rare earth metals etc. Si ↳ Germanium availability.\n3. Economies of scale. Large scale manufacturing reducing the costs.\n4. Government support such as tariff exemption, less import duty.",
+          "fodder_material": {
+            "data_definitions": "Semiconductor industry: Capital and technology-intensive.",
+            "case_studies": "China's dominance in rare earth metals.",
+            "mnemonics": "L-R-E (Labour, Raw materials, Economies of scale)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "15. अर्धचालक और इलेक्ट्रॉनिक चिप निर्माण उद्योग की अवस्थिति को प्रभावित करने वाले कारकों की पहचान करते हुए, इनकी वर्तमान वैश्विक कमी हेतु उत्तरदायी कारणों की विवेचना कीजिए। भारत द्वारा अपने इलेक्ट्रॉनिक विनिर्माण परिवेश का समर्थन करने के लिए हाल के दिनों में क्या कदम उठाए गए हैं?",
+          "answer": "**Example:** India had a reverse import duty structure that affected the industry.\n5. Presence of ancillary industries: Other industries that can support them.\n**Example:** Toys, electronics - TV, Mobiles support chip making.\n\nCase study: China as leading producer of electronics due to:\n- largest source of rare earth metal\n- Huge SEZs\n- less export duty\n- cheap labour\n\n### **Reasons for global shortage:**\n1. Viability of extraction of rare earth metals.\n2. WTO disputes regarding semi-conductor\n3. protectionism especially against china\n4. Lack of proper Intellectual property",
+          "fodder_material": {
+            "data_definitions": "Global semiconductor shortage factors.",
+            "case_studies": "China's SEZs, WTO disputes.",
+            "mnemonics": "S-P-L (Shortage, Protectionism, Lack of IP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "15. अर्धचालक और इलेक्ट्रॉनिक चिप निर्माण उद्योग की अवस्थिति को प्रभावित करने वाले कारकों की पहचान करते हुए, इनकी वर्तमान वैश्विक कमी हेतु उत्तरदायी कारणों की विवेचना कीजिए। भारत द्वारा अपने इलेक्ट्रॉनिक विनिर्माण परिवेश का समर्थन करने के लिए हाल के दिनों में क्या कदम उठाए गए हैं?",
+          "answer": "regime.\n5. Issue of cheap labour and skilled labour.\n\n### **Steps taken by India**\n\n1. Zero defect scheme for MSMEs.\n2. production linked incentive scheme includes electronics sector.\n3. creation of special economic zones.\n4. National policy on electronics 2019\n5. Increased exploration of rare earth metals in Indian ocean.\n**Example:** New rights from ISA.\n6. Import duty structure now rationalised.\n\nWith active support to electronics industry, import dependence can be reduced.",
+          "fodder_material": {
+            "data_definitions": "India's initiatives: PLI, National Policy on Electronics.",
+            "case_studies": "ISA (International Seabed Authority) rights.",
+            "mnemonics": "P-Z-S (PLI, Zero defect, SEZs)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "16. मृदा निर्माण या मृदाजनन को प्रभावित करने वाले सक्रिय और निष्क्रिय कारकों को चिन्हित करते हुए, मृदा निर्माण में शामिल प्रक्रियाओं की व्याख्या कीजिए।",
+          "answer": "Pedogenesis is the process of formation of soil as a result of interplay between the active and passive factors:\n\nPedogensis\nActive factors | Passive factors\n-> parent material | -> vegetation\n-> weathering | -> climate\n-> Time |\n\n### **Process involved in soil formation:**\n1. Weathering: The parent material gets crushed into formation of soil.",
+          "fodder_material": {
+            "data_definitions": "Pedogenesis: Soil formation process.",
+            "case_studies": "Factors: Active (Climate, Vegetation) vs Passive (Parent material, Time).",
+            "mnemonics": "C-V-P-T (Climate, Vegetation, Parent material, Time)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "16. मृदा निर्माण या मृदाजनन को प्रभावित करने वाले सक्रिय और निष्क्रिय कारकों को चिन्हित करते हुए, मृदा निर्माण में शामिल प्रक्रियाओं की व्याख्या कीजिए।",
+          "answer": "through weathering\nTypes\n- physical: physical disintegration\n- chemical: solution\n- Biological: through plants\n\n2. Climate: decides the agent of erosion\n**Example:** Glacier, wind, water/River, waves\n\n3. Time:- The extent of the length of weathering leads to formation of various soil layers.\n**Example:** longer time frame -> Better demarcation of soil layers.\n-> more time: Zonal soil :- particular to a zone.",
+          "fodder_material": {
+            "data_definitions": "Weathering types: Physical, Chemical, Biological.",
+            "case_studies": "Zonal vs Azonal soils.",
+            "mnemonics": "W-C-T (Weathering, Climate, Time)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "16. मृदा निर्माण या मृदाजनन को प्रभावित करने वाले सक्रिय और निष्क्रिय कारकों को चिन्हित करते हुए, मृदा निर्माण में शामिल प्रक्रियाओं की व्याख्या कीजिए।",
+          "answer": "less time: Azonal soil: not able to blend as per climate.\n4. other processes like:\n→ illuviation\n→ eluviation\n→ podzolisation\n} leads to leaching of nutrients and give characteristics to soil such as: PH, Colour, Nutrient Component\n**Example:** formation of lateritic soil.\n5. parent material: due to different processes on earth\n**Example:** Hotspot activities - leads to formation of Black soil.\n• sediment deposition - Alluvial soil.\n\nThe formation of soil helps in the economic development of a region through agricultural support.",
+          "fodder_material": {
+            "data_definitions": "Soil processes: Illuviation, Eluviation, Podzolization.",
+            "case_studies": "Lateritic soil, Black soil, Alluvial soil.",
+            "mnemonics": "I-E-P (Illuviation, Eluviation, Podzolization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "17. तड़ितझंझा, बिजली का चमकना (लाइटनिंग) और ऐसी कई घटनाएं भारत में मानसून-पूर्व ऋतु की विशेषताएं हैं। इस संदर्भ में स्पष्ट कीजिए कि तड़ितझंझा की उत्पत्ति कैसे होती है और भारत के विभिन्न क्षेत्रों पर मानसून पूर्व वर्षा के प्रभाव की विवेचना कीजिए।",
+          "answer": "The thunderstorms, lightening before the monsoon season is known as pre-monsoon showers that affects many activities in India.\n\n### **Mechanism of formation:**\n\n1. formation of depression: pre-monsoon period is characterised by intense heating of the surface leading to formation of of low pressure.\n2. presence of wind sheer for rotation of winds.\n3. Enough moisture presence in the atmosphere for latent heat.",
+          "fodder_material": {
+            "data_definitions": "Pre-monsoon thunderstorms: Convective activity due to intense heating.",
+            "case_studies": "Kaalbaisakh (West Bengal).",
+            "mnemonics": "H-W-M (Heating, Wind shear, Moisture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "17. तड़ितझंझा, बिजली का चमकना (लाइटनिंग) और ऐसी कई घटनाएं भारत में मानसून-पूर्व ऋतु की विशेषताएं हैं। इस संदर्भ में स्पष्ट कीजिए कि तड़ितझंझा की उत्पत्ति कैसे होती है और भारत के विभिन्न क्षेत्रों पर मानसून पूर्व वर्षा के प्रभाव की विवेचना कीजिए।",
+          "answer": "[Diagrams showing cloud formations]\nBegins from top low pressure formation Thunderstorm\n\nIt is characterised by huge rainfall, strong winds for a short period of time.\n\n### **Impact on various regions of India:**\n\n[Positive]\n1. Blossom showers\nleads to blooming of blossoms \"Blossom festival\"\n2. Helps in harvesting season of wheat.\n3. Mango showers\nHelps in horticulture -> specially mangoes",
+          "fodder_material": {
+            "data_definitions": "Regional names: Blossom showers, Mango showers.",
+            "case_studies": "Horticulture benefits.",
+            "mnemonics": "B-M-H (Blossom, Mango, Harvesting)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "17. तड़ितझंझा, बिजली का चमकना (लाइटनिंग) और ऐसी कई घटनाएं भारत में मानसून-पूर्व ऋतु की विशेषताएं हैं। इस संदर्भ में स्पष्ट कीजिए कि तड़ितझंझा की उत्पत्ति कैसे होती है और भारत के विभिन्न क्षेत्रों पर मानसून पूर्व वर्षा के प्रभाव की विवेचना कीजिए।",
+          "answer": "Negative impact:\n→ causes disaster events like floods, destruction of properties,\n**Example:** called \"Kaalbaisakh\" in west Bengal\n→ intense events are not conducive for crops about to harvest\n• increases moisture content\n• disrupts sowing cycle.\n\nSince, these are abrupt system devising Early warning system is difficult. An adequate strategy is to build resilience against such events",
+          "fodder_material": {
+            "data_definitions": "Negative impacts: Floods, crop damage.",
+            "case_studies": "Kaalbaisakh (Nor'westers).",
+            "mnemonics": "D-C-R (Disaster, Crop damage, Resilience)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "18. एनर्जी बास्केट का विविधीकरण अब भारत के लिए एक विकल्प नहीं, अपितु एक आवश्यकता बन गया है। स्पष्ट कीजिए।",
+          "answer": "Recently India has committed to \"net zero emissions\" by 2070 in the COP 26 UNFCCC, Glasgow summit.\nThis would require a paradigm shift in the use of energy basket given the present scenario.\n\n### **India's present energy basket:**\n\n- Coal: 57%\n- Oil: 12-13%\n- Natural gas: 6%\n- Renewables: 24%\n- Nuclear: 2%\n\nFig. India's energy mix\n- The above data shows how we are excessively dependent on coal and oil.",
+          "fodder_material": {
+            "data_definitions": "Energy basket: Current mix dominated by fossil fuels.",
+            "case_studies": "COP 26 Glasgow Summit, Net Zero 2070.",
+            "mnemonics": "C-O-R (Coal, Oil, Renewables)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "18. एनर्जी बास्केट का विविधीकरण अब भारत के लिए एक विकल्प नहीं, अपितु एक आवश्यकता बन गया है। स्पष्ट कीजिए।",
+          "answer": "This calls for an energy diversification. No longer a choice.\n\n1. **Rising import of oil**:\n→ around 85% imported\n→ This makes us vulnerable towards the external supply shocks.\n2. **Environment commitments**:\n→ COP 26\n→ 450 GW of renewable by 2030\n→ \"Net zero\" by 2070\n→ Rising climate change\n- Affects Agriculture\n- Increases climatic extremes.\n3. **Depleting coal reserves** which can lead to energy crisis in future\n**Example:** Recent rumours of coal shortages in power plants (2-3 days stock left).",
+          "fodder_material": {
+            "data_definitions": "Energy security and import dependency.",
+            "case_studies": "Coal shortage crisis.",
+            "mnemonics": "I-E-D (Import, Environment, Depletion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "18. एनर्जी बास्केट का विविधीकरण अब भारत के लिए एक विकल्प नहीं, अपितु एक आवश्यकता बन गया है। स्पष्ट कीजिए।",
+          "answer": "4. **pollution aspects**:\nAs per WEF around 14/15 most polluted cities (PM 2.5) are in India.\n→ This affects health and calls for cleaner alternatives.\n\n### **India's initiatives**\n[Solar]\n→ National solar mission\n→ International solar alliance\n→ KUSUM scheme\n\n- Increase the gas share in energy mix to 15% by 2030\n- 3 staged nuclear power project\n- hybrid parks\n- Exploring new sources: shale gas, methane hydrates\n\nWith diversification of the energy sources, the growth can be made sustainable as well as more inclusive.",
+          "fodder_material": {
+            "data_definitions": "India's initiatives: ISA, KUSUM, National Solar Mission.",
+            "case_studies": "WEF pollution data.",
+            "mnemonics": "S-N-G (Solar, Nuclear, Gas)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "19. समकालीन भारतीय समाज, स्वयं को पश्चिम की नकल करने की एक बढ़ती आकांक्षा और रूढ़िवादी पारंपरिक विचारों के पुनरुद्धार के बीच दुविधापूर्ण स्थिति में पाता है। टिप्पणी कीजिए।",
+          "answer": "Globalisation has led to increased connectedness to the west which has increased both the acceptance and conservative approach.\n\n### **Various changes witnessed in Indian society :-**\n\n1. **Homogenisation** :- with increased acceptance of the west :-\n(i) Cuisines :- standard cuisines like Burger, pizza, through outlets increasing in diets.\n(ii) Clothing :- introduction of various attires -> **Example:** Jeans, T-shirts.\n(iii) increased weightage to secularisation -> complete dissociation.",
+          "fodder_material": {
+            "data_definitions": "Homogenization: Cultural convergence due to globalization.",
+            "case_studies": "Western food and clothing trends.",
+            "mnemonics": "C-C-S (Cuisines, Clothing, Secularization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "19. समकालीन भारतीय समाज, स्वयं को पश्चिम की नकल करने की एक बढ़ती आकांक्षा और रूढ़िवादी पारंपरिक विचारों के पुनरुद्धार के बीच दुविधापूर्ण स्थिति में पाता है। टिप्पणी कीजिए।",
+          "answer": "(iv) increasing influence of English as lingua franca.\n**Example:** for greater opportunities.\n\n2. **Heterogenisation**: with people becoming conservative in traditional outlook..\n(i) politicisation of the issues\n**Example:** Banning of beef, nonveg in religious places.\n(ii) increased advocation of traditional outlooks in society -\n**Example:** Girls not allowed to wear jeans in villages in haryana.\n(iii) Issue of honour killings in love marriages.\n(iv) Mob violence for violation of \"societal standards\"\n\nHowever in majority of issues there is a third aspect which is also witnessed..",
+          "fodder_material": {
+            "data_definitions": "Heterogenization: Cultural divergence and revivalism.",
+            "case_studies": "Honour killings, politicization of food habits.",
+            "mnemonics": "P-T-H (Politicization, Traditional outlook, Honour killings)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "19. समकालीन भारतीय समाज, स्वयं को पश्चिम की नकल करने की एक बढ़ती आकांक्षा और रूढ़िवादी पारंपरिक विचारों के पुनरुद्धार के बीच दुविधापूर्ण स्थिति में पाता है। टिप्पणी कीजिए।",
+          "answer": "3. **Hybridisation** :-\n(i) introduction of modern education as well as propagation of the indigenous culture.\n(ii) propagating the values through out.\n**Example:** Tripura dance seen in UAE festival.\n(iii) Different ways to follow the traditional outlook\n**Example:** \"Online Aartis\" becoming common.\n(iv) propagation of traditional knowledge in pharmaceutical research\n**Example:** AYUSH ministry formed.\n\nTo bring Harmony in society, it is essential that we accumulate best practices from every knock and corner of the world rather than narrow in our approach.",
+          "fodder_material": {
+            "data_definitions": "Hybridization: Synthesis of modern and traditional elements.",
+            "case_studies": "AYUSH ministry, Online Aartis.",
+            "mnemonics": "E-T-A (Education, Traditional knowledge, AYUSH)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "20. भारत के शहरीकरण में दिखाई देने वाली प्रवृत्तियों को ध्यान में रखते हुए, एक स्थायी तरीके से शहरों की योजना और प्रबंधन का मार्गदर्शन करने हेतु एक नई शहरीकरण नीति के लिए महत्वपूर्ण विचारों पर चर्चा कीजिए।",
+          "answer": "As per Global urbanisation prospects report 2018 (UNDESA), India's urban population will increase to 50% by 2050.\n\n[Diagram: A bar graph showing an upward trend]\n[Left bar: 2011, 31.16%]\n[Right bar: 2050, 50%]\n\nThis would put considerable strain on policy paradigms which needs to be considered:\n\n### **Key consideration for New urbanisation Policy:**\n\n1. **Nature of spread of cities**:\nVertical spread: US based model (presence of skyscrapers)\nEuropean cities (sprawling of cities)",
+          "fodder_material": {
+            "data_definitions": "Urbanization: Shift from rural to urban areas.",
+            "case_studies": "UNDESA Global Urbanization Prospects Report 2018.",
+            "mnemonics": "S-P-U (Spread, Population, Urbanization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "20. भारत के शहरीकरण में दिखाई देने वाली प्रवृत्तियों को ध्यान में रखते हुए, एक स्थायी तरीके से शहरों की योजना और प्रबंधन का मार्गदर्शन करने हेतु एक नई शहरीकरण नीति के लिए महत्वपूर्ण विचारों पर चर्चा कीजिए।",
+          "answer": "Since land is limited in india, an optimum land use policy would be required for spread of cities\n\n2. **Housing**: 24% urban population lives in slums\n- with increase in population -> spread of slums will increase\nChallenge: prevent the formation of newer ones, rehabilitation of existing ones\n\n3. **Sustainable mobility** will be needed to avoid traffic jams, pollution\n**Example:** Transit oriented development\n\n4. **prevent unsustainable migration**:\npresent pattern: tier 1 -> tier 2 -> tier 3 -> tier 4\neveryone migrating here\nNeed for stepped migration",
+          "fodder_material": {
+            "data_definitions": "Sustainable mobility, Transit-Oriented Development (TOD).",
+            "case_studies": "Slum rehabilitation challenges.",
+            "mnemonics": "H-M-M (Housing, Mobility, Migration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2021\\Aishwarya_Verma_Rank_4_2021_GS1_2.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "20. भारत के शहरीकरण में दिखाई देने वाली प्रवृत्तियों को ध्यान में रखते हुए, एक स्थायी तरीके से शहरों की योजना और प्रबंधन का मार्गदर्शन करने हेतु एक नई शहरीकरण नीति के लिए महत्वपूर्ण विचारों पर चर्चा कीजिए।",
+          "answer": "-> This requires development of counter magnets; and tier 2, tier 3 towns.\n**Example:** Haridwar, Bareilly, Moradabad, Delhi, Gwalior\n-> These towns can be developed to release pressure on these cities.\n5. **Management of civic amenities**:\nEconomic survey 2020-21 calls for bare necessities to be fulfilled.\n6. **Curbing pollution**: To raise the standard of living in cities -\n7. **Efficient waste disposal and effective water utilisation**.\nSDG 11 calls for sustainable cities - for which a new urbanisation policy is the need of the hour",
+          "fodder_material": {
+            "data_definitions": "Counter-magnets, SDG 11 (Sustainable Cities).",
+            "case_studies": "Economic Survey 2020-21 (Bare Necessities).",
+            "mnemonics": "C-W-A (Counter-magnets, Waste, Amenities)."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Uma Harathi",
+  "candidate_rank": "3",
+  "candidate_year": "2022",
+  "extracted_date": "2026-06-12 21:35:06",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Tribal art in India generally reflects the creative energy found in rural areas that acts as an undercurrent to the craftsmanship. Explain with reference to the Worli and Gond paintings.",
+          "answer": "India has rich and diverse tradition of **tribal art**.\nDifferent tribal groups in different parts of the country have evolved unique forms of art.\n\n### **Tribal art reflective of creative energy found in rural areas**\n- Art with minimal inputs.\n- Art that uses locally available material\n**Example:** cloth as canvas, chalk as painting tool.\n- It is generally group art that involves more than one person.\n- Typical of rural life rich in social capital.\n- Represent lively themes as well as local religious practices",
+          "fodder_material": {
+            "data_definitions": "Tribal art is characterized by the use of locally available materials and community-based creation.",
+            "case_studies": "Worli paintings of Maharashtra and Gond paintings of Central India.",
+            "mnemonics": "L-R-C (Local materials, Rural life, Community-based)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Tribal art in India generally reflects the creative energy found in rural areas that acts as an undercurrent to the craftsmanship. Explain with reference to the Worli and Gond paintings.",
+          "answer": "In this is evident in tribal/folk paintings:\n- **Warli paintings** of Maharashtra\n- **Gond paintings** of central India\n\n→ Lively themes - animals, vegetation\n→ Local festivals depicted",
+          "fodder_material": {
+            "data_definitions": "Tribal paintings often depict nature and daily life.",
+            "case_studies": "Warli and Gond art forms.",
+            "mnemonics": "N-L-F (Nature, Lively themes, Festivals)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Though it had its achievements, the exclusion of Indians from the system was a key feature of judicial reforms introduced by Cornwallis. Analyze.",
+          "answer": "**Cornwallis** introduced several administrative reforms during his tenure as Governor of Bengal. The judicial reforms introduced as a part of this had both positive and negative impacts.\n\n### **Achievements of judicial reforms**\n→ Introduction of the concept of **equality before law** (which was absent in Indian judicial system till then).\n→ Codification of laws to remove unnecessary discretion.\n→ Better organisation of courts - separating civil courts and criminal courts.\n→ Importantly separated judiciary from executive, to prevent concentration of power.",
+          "fodder_material": {
+            "data_definitions": "Cornwallis Code (1793) established the separation of powers.",
+            "case_studies": "Establishment of District Courts and Circuit Courts.",
+            "mnemonics": "C-E-S (Codification, Equality, Separation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Though it had its achievements, the exclusion of Indians from the system was a key feature of judicial reforms introduced by Cornwallis. Analyze.",
+          "answer": "However, it had several shortcomings.\n\n→ The new system was not easily understood by the masses.\n→ It was expensive **Example:** hire a lawyer.\n∴ Rich had better access to justice.\n→ The position of judges largely reserved for Europeans.\n→ Equality before law didn't apply equally between Indians and Europeans.\n\n} => Clear exclusion of Indians, especially the poor who came to be most oppressed under colonial administration.\n\nThus although the reforms intended to improve the judicial systems, their implementation was not up to the mark and created hardships for Indians.",
+          "fodder_material": {
+            "data_definitions": "Judicial reforms were exclusionary and elitist.",
+            "case_studies": "European-only judgeships.",
+            "mnemonics": "E-E-E (Expensive, Exclusionary, Elitist)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Outline the course of the revolutionary movement in the Indian freedom struggle during the 1920s and 1930s, paying special attention to the contributions of Bhagat Singh.",
+          "answer": "The Indian national movement in the period 1920s and 1930s witnessed revolutionary activities from different parts of the country.\n\n### **Reasons for revolutionary movements in this period**\n- World War I and resultant socio-economic distress in India.\n- Government instead of concessions, brought **Rowlatt Act**.\n- Withdrawal of **Non-Cooperation Movement** at its peak.\n- Youth disillusioned with non-violent movement under Gandhi.\n\nIn this context there were two main centers of revolutionary movement:\n- Punjab-Delhi region\n- Bengal region",
+          "fodder_material": {
+            "data_definitions": "Revolutionary movement was a response to the failure of constitutional and non-violent methods.",
+            "case_studies": "HRA/HSRA and Anushilan Samiti.",
+            "mnemonics": "W-R-N-Y (War, Rowlatt, Non-cooperation, Youth)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Outline the course of the revolutionary movement in the Indian freedom struggle during the 1920s and 1930s, paying special attention to the contributions of Bhagat Singh.",
+          "answer": "Punjab region\n- **HRA** (Hindustan Revolutionary Association) which later became **HSRA** (Hindustan Socialist Republican Association).\n\nBengal region\n- **Anushilan Samiti**\n- **Suryasen** and Chittagong group.\n\nThe HSRA movement was led by **Bhagat Singh**.\n- It was initially dominated by individual heroic action - targeting unpopular British officials.\n**Example:** killing British official Saunders.\n- However, it soon transformed under influence of socialism.\n- It focused on mobilising masses especially peasants and workers to fight imperialism.\n**Example:** Punjab Naujawan Sabha.\n- Bhagat Singh expanded scope of independence - by including independence from all kinds of oppression.",
+          "fodder_material": {
+            "data_definitions": "Shift from individual heroism to mass mobilization.",
+            "case_studies": "Saunders assassination, Punjab Naujawan Sabha.",
+            "mnemonics": "S-M-I (Socialism, Mass-mobilization, Independence)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "The Marshall Plan was important in the recovery of the European states from the aftermath of the Second World War. However, it also became a crucial factor in the creation of two Europes i.e. East and West. Discuss.",
+          "answer": "The **Marshall Plan** was an economic plan drawn up by USA to help in the reconstruction of Europe in aftermath of Second World War.\n\n### **Implementation of the plan**\n→ The plan was essentially guided by capitalistic principles. It therefore was readily adopted in the Western Europe.\nEastern Europe on the other hand - influence of socialism - not much support for Marshall Plan.\n→ Upon successful implementation of Marshall Plan; the Western Europe",
+          "fodder_material": {
+            "data_definitions": "Marshall Plan (1948) provided over $12 billion to rebuild Western Europe.",
+            "case_studies": "Division of Europe into NATO and Warsaw Pact blocs.",
+            "mnemonics": "C-A-P (Capitalism, Aid, Polarization)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "The Marshall Plan was important in the recovery of the European states from the aftermath of the Second World War. However, it also became a crucial factor in the creation of two Europes i.e. East and West. Discuss.",
+          "answer": "quickly recovered and improved its economic performance.\n\nThus it led to formation of two Europes:\n\n| Western Europe | Eastern Europe |\n|---|---|\n| More industrialised and developed | Less developed relatively |\n| Better relations with USA | Better relations with USSR |\n\nThus the formation of two Europes was clearly evident throughout the **Cold War**. Ultimately the fall of **Berlin Wall** in the post-Cold War period signified the beginning of United Europe.",
+          "fodder_material": {
+            "data_definitions": "The Marshall Plan solidified the Iron Curtain.",
+            "case_studies": "Berlin Wall, Cold War blocs.",
+            "mnemonics": "B-I-P (Blocs, Iron-curtain, Polarization)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the causes behind the existence of bonded labour in contemporary India. Also, discuss the steps that should be taken for its redress.",
+          "answer": "**Bonded labour** refers to labour that is employed using force - economic force (contract) or otherwise. Such forced labour is outlawed in India and yet the practice continues.\n\n### **Reasons behind the prevalence of this practice**\n\n[Extreme poverty] -> people are forced into fraudulent contract that run through generations.\n\n[Lack of awareness] -> Bonded labour unaware of the illegality of practice and ways to reach for help.\n\n[Improper implementation] of laws.\n\n[Lack of employment opportunities] - especially for those who escaped bonded labour, but",
+          "fodder_material": {
+            "data_definitions": "Bonded Labour System (Abolition) Act, 1976.",
+            "case_studies": "Prevalence in brick kilns and agriculture.",
+            "mnemonics": "P-A-I-L (Poverty, Awareness, Implementation, Lack of jobs)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the causes behind the existence of bonded labour in contemporary India. Also, discuss the steps that should be taken for its redress.",
+          "answer": "have no skills to seek jobs.\n\n### **Measures to address**\n\nAwareness must be generated through different channels.\n\nProactive role of government regd. Baseline surveys and regular updation.\n• Search and rescue operation in hotspot regions.\nSkill development is a must to ensure sustainable rehabilitation.\n\nBonded labour is not just an economic but also social problem, given the high share of SC/STs and OBCs in bonded labour.\nTherefore, we must aim at strengthening marginalized groups and implementing social change campaigns.",
+          "fodder_material": {
+            "data_definitions": "Rehabilitation is key to preventing re-enslavement.",
+            "case_studies": "District Vigilance Committees.",
+            "mnemonics": "S-A-R (Survey, Awareness, Rehabilitation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "State the factors that enhance the risk for initiation or continuation of abuse of drugs by the youth. What measures can be taken to address this issue?",
+          "answer": "Drug abuse by youth is becoming a major problem in the country - through the length and breadth - from Kerala to Punjab.\n\n### **Factors that enhance the risk of initiation and continuation:**\n\n→ Peer pressure, adventurous attitude among youth.\n\n→ Lack of employment opportunities and related mental distress.\n\n→ Ease of availability - even in schools and colleges.\n\n→ Inability to detect the abuse at early stage - by parents, friends etc.",
+          "fodder_material": {
+            "data_definitions": "Drug abuse is a multi-dimensional socio-economic issue.",
+            "case_studies": "Punjab drug crisis.",
+            "mnemonics": "P-E-A-I (Peer pressure, Employment, Availability, Inability to detect)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "State the factors that enhance the risk for initiation or continuation of abuse of drugs by the youth. What measures can be taken to address this issue?",
+          "answer": "→ Improper policy/law - For eg: criminalizing possession of drugs - youth refuse to seek rehabilitation in open.\n\n### **Measures to tackle the problem:**\n\n[Awareness]\n- Students/youth about risk of addiction.\n\n[Parents]\n- Train them to detect deviant behaviour at early stage.\n\n→ Better policy/law\n↳ Availability must be restricted\n**Example:** student police volunteers in colleges.\n↳ SOP to deal with case to avoid stigmatization.\n\nKerala government has taken up programs initiatives such as 'Operation Monday' etc. show us the way forward.",
+          "fodder_material": {
+            "data_definitions": "Harm reduction approach is more effective than criminalization.",
+            "case_studies": "Kerala's 'Operation Monday'.",
+            "mnemonics": "A-P-P (Awareness, Parents, Policy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically analyze the impact of globalization on culture in the context of India.",
+          "answer": "**Globalization** refers to the increased interconnections between nations through exchange of ideas, cultures, labour, capital, goods and services. Naturally in this process the culture of India got impacted.\n\n### **Negative impact on different aspects of culture**\n\n-> Food/Cuisine: preference for diverse Indian food decreased. There is phenomena of **McDonaldization**.\n\n-> Clothing: preference similar to that in west: **Example:** jeans, trousers etc.\n\n-> Religion\nGlobalization -> intense competition -> stress -> immediate gratification\n|\n|\n-> rise of sects and cults",
+          "fodder_material": {
+            "data_definitions": "McDonaldization refers to the standardization of eating habits.",
+            "case_studies": "Westernization of Indian youth culture.",
+            "mnemonics": "F-C-R (Food, Clothing, Religion)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically analyze the impact of globalization on culture in the context of India.",
+          "answer": "**Westernization** → Indians, especially youth are seeing Indian culture as inferior compared to that of west.\n\nFamily systems → exposure to western models, change in economic system, increased mobility leading to nuclear families, at the cost of joint families.\n\nHowever, it has had some positive impacts as well:\n→ Assertion of women's rights.\n↳ Exposure to treatment of women in west.\n↳ Increased employment opportunities.\n↳ Nuclear families → women have greater say.\n→ Get rid of other negative aspects of our culture - **Example:** caste based discrimination etc.\n→ Lately, with increasing homogenisation there is tendency to assert our culture - Thus giving rise to hybrid culture.",
+          "fodder_material": {
+            "data_definitions": "Globalization leads to both homogenization and hybridization.",
+            "case_studies": "Rise of nuclear families.",
+            "mnemonics": "W-F-A (Westernization, Family, Assertion of rights)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Giving a brief account of distribution of cotton textile industry in India, identify the factors responsible for localization of this industry in Ahmedabad-Mumbai-Pune region.",
+          "answer": "Cotton is a pure raw material. As a result the location of industry is determined by other factors such as market, climate, transport channels etc. This is evident in the distribution of the industry in India.\n\n[Map of India with annotations]\n- (Tarai belt) Cotton growing, Market\n- Kanpur belt\n- Ahmedabad\n- Mumbai-Pune region\n- Kolkatta belt (Market, Agglomeration benefits with Jute industry)\n- Coimbatore\n- Karnataka (Huge market, Cotton growing regions)\n- [Arrow symbol] arrows indicate decentralisation from earlier location",
+          "fodder_material": {
+            "data_definitions": "Cotton is a weight-losing industry, hence location near raw material is preferred.",
+            "case_studies": "Mumbai-Ahmedabad industrial belt.",
+            "mnemonics": "M-C-T (Market, Climate, Transport)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Giving a brief account of distribution of cotton textile industry in India, identify the factors responsible for localization of this industry in Ahmedabad-Mumbai-Pune region.",
+          "answer": "### **Reasons responsible for localization in Mumbai-Ahmedabad region.**\n\n[Raw material] → These are main availability cotton growing regions of India.\n\n[Market] → Urbanised areas, access to port for export. Ports also for importing high quality cotton.\n\n[Transport network] → This region well connected to peninsular India and northern plains.\n\n[Climate] → Humid climate necessary in cotton processing and handling.\n\n[Labour] → Cheap labour locally and also migrant labour.\n\nHowever, in the recent times, industry delocalizing to other locations, because of congestion and high land prices in the region. (disagglomeration)",
+          "fodder_material": {
+            "data_definitions": "Agglomeration economies led to initial growth, but congestion is causing delocalization.",
+            "case_studies": "Mumbai-Ahmedabad textile decline.",
+            "mnemonics": "R-M-T-C-L (Raw material, Market, Transport, Climate, Labour)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "How do increasing greenhouse gas (GHG) emissions impact coastal and marine ecosystems? Highlight various measures that can be taken for protection and restoration of such vulnerable ecosystems.",
+          "answer": "Increasing GHG has direct as well as indirect impact on the marine ecosystems which are generally fragile, with low range of tolerance.\n\n### **Direct impact on the:**\n\n[GHE (↑)] ⇒ [warming of atmosphere and oceans] ⇒ [temperature and salinity beyond range of tolerance of marine life forms]\n⇓\n[morbidity and mortality]\n⇓\n[Fall in productivity of marine ecosystem]\n\n**Example:** Mass coral bleachings in the central and Northern parts of Great Barrier coral reef systems.\n\n**Example:** Falling fish catch in all the major fishing grounds.",
+          "fodder_material": {
+            "data_definitions": "Ocean acidification and warming are primary threats to marine biodiversity.",
+            "case_studies": "Great Barrier Reef bleaching.",
+            "mnemonics": "W-S-P (Warming, Salinity, Productivity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "How do increasing greenhouse gas (GHG) emissions impact coastal and marine ecosystems? Highlight various measures that can be taken for protection and restoration of such vulnerable ecosystems.",
+          "answer": "→ Warming of oceans ⇒ Dangerous and unpredictable cyclones.\n**Example:** Fani, 2019 that hit Odisha coast ⇓ Destruction of coastal ecosystem.\n\n### **Indirect impact:**\n\nWarming of oceans ⇒ sea level rise ⇓ coastal erosion.\n**Example:** sea level rise at Diamond harbour, Kolkatta = 5mm/yr. ⇓ greatly affects Sunderbans ecosystem.\n\n### **Measures to protect these ecosystems**\n→ Integrated coastal zone management: **Example:** Adhering to coastal zone rules 2011 ⇓ CRZ, 2011 in India.\n→ Prevents stress on corals etc.\n→ Afforestation of Mangroves.\n→ Artificial restoration, where possible.\n**Example:** restoration of corals in Van Island.\nHowever the long term strategy is to adopt a more decentralised and ecocentric approach.",
+          "fodder_material": {
+            "data_definitions": "CRZ (Coastal Regulation Zone) norms are vital for coastal protection.",
+            "case_studies": "Sunderbans erosion, Fani cyclone.",
+            "mnemonics": "C-M-A (Cyclones, Mangroves, Adaptation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the phenomenon of a Polar Vortex. Also, comment on the reasons as to why tropical areas as south as Florida have been witnessing sub-zero temperatures in recent years.",
+          "answer": "**Polar vortex** refers to upper air spinning motion at the poles. Technically it is a stratospheric polar jet stream that traps the very cold air of poles within polar region.\n\nThe movement of cold air has a meandering pattern. The stronger the temperature difference between middle latitudes and poles, the stronger is this polar vortex.\n\n[Diagram]\n\nThus polar vortex is important to contain the cold polar mass from spreading southward.",
+          "fodder_material": {
+            "data_definitions": "Polar Vortex is a large area of low pressure and cold air surrounding both of the Earth's poles.",
+            "case_studies": "2019 US Polar Vortex event.",
+            "mnemonics": "S-P-J (Spinning, Polar, Jet-stream)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the phenomenon of a Polar Vortex. Also, comment on the reasons as to why tropical areas as south as Florida have been witnessing sub-zero temperatures in recent years.",
+          "answer": "In recent years tropical areas such as Florida have experienced very low temperatures.\n↓\nThis is mainly because of disruption and breaking up of polar vortex.\n\n[Cold polar jet pushed towards south, thus decreasing temperature]\n\nAlthough exact reason for this is not known, one probable reason is:\n• [Global warming] ⇒ reduced temperature difference between poles and mid latitude\n↓\n[disruption of vortex]",
+          "fodder_material": {
+            "data_definitions": "Global warming weakens the temperature gradient, destabilizing the jet stream.",
+            "case_studies": "Florida sub-zero temperatures.",
+            "mnemonics": "G-D-V (Global warming, Disruption, Vortex)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "The most powerful trend of medieval Indian literature is devotional poetry which dominates almost all the major languages of the country. Elucidate.",
+          "answer": "An important feature of medieval India is **Bhakti movement** - which influenced several aspects - art, architecture, literature and other aspects of society.\n\n### **Bhakti movement and devotional poetry in Indian languages:**\n\n• The main pillar/concept of Bhakti is devotion - unconditional love towards god.\n⇓\nThis idea was emphasised through composition of devotional poetry and songs.\n\n• Bhakti movement relied on vernacular or local language to increase its appeal and reach a wider audience.",
+          "fodder_material": {
+            "data_definitions": "Bhakti movement democratized religious expression through vernacular literature.",
+            "case_studies": "Alvars and Nayanars.",
+            "mnemonics": "V-D-L (Vernacular, Devotion, Literature)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "The most powerful trend of medieval Indian literature is devotional poetry which dominates almost all the major languages of the country. Elucidate.",
+          "answer": "Thus the devotional poetry was composed in local Indian languages.\n\nTamil\n→ Compositions of **Nayanars** and **Alvars** in Tamil, since the Pallava period in 9th century.\n**Example:** Divyaprabandam by Alvar saints.\n\nKannada\n→ **Vachanas** in Kannada by **Basavanna** - strong bhakti trend in Karnataka region.\n\nTelugu\n→ Compositions of **Annamacharya**, **Tyagaraja** on Lord Venkateshwara.\n\nMarathi\n→ Compositions by **Eknath**, **Tukaram**.",
+          "fodder_material": {
+            "data_definitions": "Regional saints enriched local languages.",
+            "case_studies": "Basavanna's Vachanas.",
+            "mnemonics": "T-K-T-M (Tamil, Kannada, Telugu, Marathi)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "The most powerful trend of medieval Indian literature is devotional poetry which dominates almost all the major languages of the country. Elucidate.",
+          "answer": "North Indian languages\n↳ **Chaitanya Mahaprabhu** in Bengali\n↳ **Mirabai**, Bhajans in Hindi\n↳ **Kabir**, **Nanak** in Hindi\n\nThus the Bhakti movement not only utilised local languages as vehicle of communication, but also greatly enriched the literature of vernaculars.",
+          "fodder_material": {
+            "data_definitions": "Bhakti literature bridged the gap between the divine and the common man.",
+            "case_studies": "Kabir's Dohas.",
+            "mnemonics": "C-M-K-N (Chaitanya, Mirabai, Kabir, Nanak)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the major changes introduced by the Government of India Act, 1919 and its significance as a historical landmark in the Indian freedom struggle.",
+          "answer": "The **Government of India Act, 1919**, popularly known as **Montagu-Chelmsford reforms** had introduced several changes to the constitutional framework.\n\n### **Changes introduced**\n→ Separation of central and provincial lists.\n→ System of **dyarchy** in provinces.\n↳ The provincial subjects were divided into two - reserved and transferred.\nThe transferred subjects were under the control of responsible/popular ministries.\n→ It expanded the separate electorates to Christians, Sikhs and some other classes.\n→ Expansion of executive and legislative councils at both centre and provinces.",
+          "fodder_material": {
+            "data_definitions": "Dyarchy: Dual government system in provinces.",
+            "case_studies": "Montagu-Chelmsford Reforms.",
+            "mnemonics": "D-S-E (Dyarchy, Separation, Electorates)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the major changes introduced by the Government of India Act, 1919 and its significance as a historical landmark in the Indian freedom struggle.",
+          "answer": "↳ The concept of direct elections introduced for 1st time.\n↳ Viceroy's executive council expanded to accommodate more Indians.\n\n### **Historical significance of the act in regard to Indian freedom struggle**\n\n→ Several reform demands accepted.\n↳ For the 1st time British declared self-government as the goal for objective of British policy in India.\n↳ Responsible ministries, at least in the provinces.\n↳ The scope of suffrage increased to great extent (**Example:** women get right to vote).\n↳ Direct elections introduced.",
+          "fodder_material": {
+            "data_definitions": "First step towards responsible government.",
+            "case_studies": "Women's suffrage.",
+            "mnemonics": "S-R-D (Self-government, Responsible, Direct-elections)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the major changes introduced by the Government of India Act, 1919 and its significance as a historical landmark in the Indian freedom struggle.",
+          "answer": "→ On the other hand, it exposed the shallowness of British intentions.\n→ This emboldened the nationalists, especially extremists to go further in their freedom struggle.\n\nFor instance, national leaders remarked that act did not transfer any real power.\n\nThus, the act was not only important in the context of freedom struggle, but also became basis for future constitutional negotiations.",
+          "fodder_material": {
+            "data_definitions": "Act was criticized for lack of real power transfer.",
+            "case_studies": "Nationalist reaction to 1919 Act.",
+            "mnemonics": "S-N-B (Shallowness, Nationalists, Basis)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Multiple factors allowed the British to gain control over India. In this context, highlighting the main developments, trace the course of British conquest of India from 1757 to 1856.",
+          "answer": "British control over India was not a sudden or overnight outcome. It occurred gradually where British took advantage of several weaknesses in Indian polity, and society and economy.\n\n### **Factors that allowed British to gain control**\n\n→ Lack of strong centralised authority after the fall of Mughal empire since 1707.\n\n→ Lack of political unity among the multiple states that came up in 18th century.\n\n→ Economic and military power of British coupled with shrewd diplomacy.\n\n→ Weakness within political units, taken **Example:** court factions and rivalries.",
+          "fodder_material": {
+            "data_definitions": "British conquest was a mix of military force and diplomatic manipulation.",
+            "case_studies": "Fall of Mughal Empire.",
+            "mnemonics": "U-E-D (Unity-lack, Economic-power, Diplomacy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Multiple factors allowed the British to gain control over India. In this context, highlighting the main developments, trace the course of British conquest of India from 1757 to 1856.",
+          "answer": "advantage by British.\nThe role of above factors evident as British set to gain control from 1757.\n\n**Battle of Plassey, 1757** → British managed to defeat Nawab of Bengal. It used the court rivalries to bribe the king's aids against him.\n→ Secured financial gains and put a puppet king on throne.\n\n**Battle of Buxar, 1764** → Defeated combined powers of Mughal emperor, Awadh and Bengal.\n• Total control on the richest province of India - Bengal.\n• Awadh made an ally.\n\n**Anglo Maratha and Anglo Mysore wars**\nHere after, with Bengal financing its initiatives, British defeated Marathas and Mysore, through several wars.",
+          "fodder_material": {
+            "data_definitions": "Plassey and Buxar were foundational battles.",
+            "case_studies": "Battle of Plassey, Battle of Buxar.",
+            "mnemonics": "P-B-M (Plassey, Buxar, Mysore/Maratha)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Multiple factors allowed the British to gain control over India. In this context, highlighting the main developments, trace the course of British conquest of India from 1757 to 1856.",
+          "answer": "• It took advantage of internal rivalries and prevented unity among the Indian state.\n→ Instruments such as **Subsidiary Alliance** of Wellesley slowly took control of Indian states.\n• Awadh\n• Hyderabad\n• Maratha confederacies etc.\n→ Dalhousie's concept of **Doctrine of Lapse** helped secure control of few more states.\n**Example:** Jhansi, Nagpur etc.\n\nThus, through wars, diplomacy, innovative instruments it secured control of vast stretches of India. Some stretches - either friendly or unimportant were left as princely states - although with subdued sovereignty.",
+          "fodder_material": {
+            "data_definitions": "Subsidiary Alliance and Doctrine of Lapse were key expansionist tools.",
+            "case_studies": "Jhansi, Nagpur.",
+            "mnemonics": "S-D-W (Subsidiary, Doctrine, Wars)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Give a brief account of the circumstances under which Indo-Sri Lanka Peace Accord was signed in 1987. Mentioning its important provisions, provide a critical assessment of this accord.",
+          "answer": "Indo-Sri Lanka peace accord was signed in 1987, between Indian and Sri Lankan government as an attempt to end the Sri Lankan civil war that began in 1983.\n\n### **Circumstances in which accord was signed**\n\n→ Civil war in the country - (**LTTE**) Tamilians fighting against Sinhalese domination.\n\n→ LTTE imposing several losses on the government.\n\n→ The impacts of civil war spilling on the southern India - Tamilnadu.",
+          "fodder_material": {
+            "data_definitions": "Indo-Sri Lanka Accord aimed to resolve the ethnic conflict.",
+            "case_studies": "LTTE insurgency.",
+            "mnemonics": "C-L-I (Civil-war, LTTE, Impact)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Give a brief account of the circumstances under which Indo-Sri Lanka Peace Accord was signed in 1987. Mentioning its important provisions, provide a critical assessment of this accord.",
+          "answer": "### **Assessment of the accord**\n→ It involved deployment of Indian peacekeeping force to aid the government effort to end civil war.\n\nHowever,\n→ The peacekeeping force could not curb the war and was ultimately withdrawn after a few years.\n→ The peacekeeping forces were accused of human right violations by the international community.\n→ Embarrassment for Indian on global platform.\n→ Assassination of Indian Prime Minister **Rajiv Gandhi**, linked to LTTE militants.\n\nThe war was however brought to an end in 2009, as the Sri Lankan government",
+          "fodder_material": {
+            "data_definitions": "IPKF (Indian Peace Keeping Force) failure.",
+            "case_studies": "Assassination of Rajiv Gandhi.",
+            "mnemonics": "P-H-E (Peacekeeping, Human-rights, Embarrassment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Give a brief account of the circumstances under which Indo-Sri Lanka Peace Accord was signed in 1987. Mentioning its important provisions, provide a critical assessment of this accord.",
+          "answer": "recaptured all the areas controlled by rebels.",
+          "fodder_material": {
+            "data_definitions": "End of civil war in 2009.",
+            "case_studies": "Sri Lankan military victory.",
+            "mnemonics": "E-V (End, Victory)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "With India becoming increasingly urban and the urban poor increasing in number, it is imperative that the challenges they face be addressed urgently. Discuss.",
+          "answer": "India is rapidly urbanising. It is expected that by 2050 50% of India would be urban.\nHowever, with increasing urbanisation, the incidence of urban poverty is also increasing who are facing several challenges.\n**Example:** 40% of Delhi inhabitants are in slums.\n\n### **Reasons for rising urban poverty:**\n- Lack of affordable housing.\n- Unplanned urbanisation.\n- Urban concentrated in just few metropolitan cities and therefore congestion etc.\n- Distress R-U migration driving our urbanisation.\n\n### **The urban poor face several challenges:**\n- Lack of access to basic services like water, sanitation, ration etc.",
+          "fodder_material": {
+            "data_definitions": "Urban poverty is driven by distress migration.",
+            "case_studies": "Delhi slum population.",
+            "mnemonics": "H-U-C-M (Housing, Unplanned, Congestion, Migration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "With India becoming increasingly urban and the urban poor increasing in number, it is imperative that the challenges they face be addressed urgently. Discuss.",
+          "answer": "→ For instances, governments do not recognize slums. As a result slum dwellers can't access services due to lack of residence proof.\n\n→ Lack of affordable housing - especially for temporary migrant.\n\n→ Most vulnerable to urban disasters - like urban floods etc - due to lack of disaster resilience.\n\n→ Become suspects of crime and other human right violations.\n\nThus it is imperative to address these to ensure urbanisation is:\n• Sustainable\n• Inclusive\n• Improves quality of life to all.\n\nIn this context, certain measures are immediately needed.\n• Rehabilitation of slums, preferably in-situ",
+          "fodder_material": {
+            "data_definitions": "In-situ rehabilitation is preferred over relocation.",
+            "case_studies": "Urban flood vulnerability.",
+            "mnemonics": "S-H-D-C (Services, Housing, Disasters, Crime)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "With India becoming increasingly urban and the urban poor increasing in number, it is imperative that the challenges they face be addressed urgently. Discuss.",
+          "answer": "• Proper urban planning and governance to accommodate migrants and poor.\n• Basic service provision to all - irrespective of residence proof.\n\nIn the long term:\n• Balanced regional development to curb distress R-U migration.\n\nIn this context, certain state government initiatives show us the way forward.\n\nTelangana government → one bedroom houses for migrants and urban poor in Hyderabad.\n\nGujarat → Affordable housing program at Bhuj\n\nThe recently released draft urban governance policy, has addressed the issues of urban governance from various angles. Its quick adoption is necessary for sustainable development of cities (SDG 11).",
+          "fodder_material": {
+            "data_definitions": "SDG 11: Sustainable Cities and Communities.",
+            "case_studies": "Telangana 2BHK housing, Gujarat housing.",
+            "mnemonics": "P-S-R (Planning, Services, Regional-development)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Violations of women's sexual and reproductive health rights are often deeply engrained in societal values and traditions. Comment.",
+          "answer": "Sexual and reproductive health rights are important aspect of woman's agency. However, such rights are often violated in the name of tradition and custom.\n\n### **Sexual and reproductive health rights**\n→ Access to contraception\n→ Access to safe abortion\n→ Reproductive health awareness\n→ Maternal care and care during menstrual age\n\n### **Reasons for violation of such rights**\n\n→ Patriarchal society\n→ Lack of freedom to choose when to marry and when to have children.\n→ Gap between births not decided by women.",
+          "fodder_material": {
+            "data_definitions": "Reproductive rights are human rights.",
+            "case_studies": "Patriarchal control over fertility.",
+            "mnemonics": "C-A-A-M (Contraception, Abortion, Awareness, Maternal-care)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Violations of women's sexual and reproductive health rights are often deeply engrained in societal values and traditions. Comment.",
+          "answer": "→ [Preference for male child]\n↳ Women forced to conceive until they deliver a male child.\n**Example:** Economic survey 2017-18 highlights the issue of meta son preference.\n\n→ [Social stigma]\n↳ The concept of purity and pollution. Menstruation seen as polluting and young girls are burdened with this thinking.\n↳ Stigma attached to abortion - women, especially conceiving out of wedlock end up with unsafe abortions ⇒ risking lives.\n\n→ [Values surrounding contraception]\n↳ Women bear the burden of sterilization. This is mainly due to societal preference against male sterilization.",
+          "fodder_material": {
+            "data_definitions": "Meta son preference leads to skewed sex ratios.",
+            "case_studies": "Economic Survey 2017-18 findings.",
+            "mnemonics": "P-S-C (Preference, Stigma, Contraception-burden)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Violations of women's sexual and reproductive health rights are often deeply engrained in societal values and traditions. Comment.",
+          "answer": "On the other hand, societies that value equality, treat women as individuals first, tend to provide better rights.\n\nEnsuring sexual and reproductive rights is important to bring down TFR in India (JS Mill's argument) and help improve status of women in society, economy and polity.",
+          "fodder_material": {
+            "data_definitions": "TFR (Total Fertility Rate) reduction is linked to women's empowerment.",
+            "case_studies": "JS Mill's argument on population.",
+            "mnemonics": "E-T-S (Equality, TFR, Status)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by the term Land Degradation Neutrality? Highlight its significance and the steps required to achieve it.",
+          "answer": "**Land degradation neutrality** means no net degradation. In other words, any degradation must be compensated by restoration and conservation of land.\n\n### **Significance of Land degradation neutrality**\n\n→ Soil conservation - checks degradation through soil erosion, soil pollution etc.\n→ Improves the overall productivity of land.\n→ Improves the carbon sink capacity of land reduces soil borne Greenhouse emission.\n→ Impetus to activities such as afforestation which are involved in restoration of land activities.",
+          "fodder_material": {
+            "data_definitions": "LDN: A state whereby the amount and quality of land resources necessary to support ecosystem functions remains stable.",
+            "case_studies": "UNCCD goals.",
+            "mnemonics": "C-P-C (Conservation, Productivity, Carbon-sink)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by the term Land Degradation Neutrality? Highlight its significance and the steps required to achieve it.",
+          "answer": "→ Improved incomes of farmers due to better health of agricultural asset - land.\n\n→ Thus, it is an ecocentric approach, which ensures development and conservation happen simultaneously ⇒ and fight impacts of climate change.\n\n### **Steps needed to achieve LDN**\n→ Identifying the sources of degradation and adopting appropriate measure -\n**Example:**\n→ Agriculture - appropriate agricultural practices\n**Example:** Conservation agriculture.\n→ Compensatory afforestation strictly implemented.\n\n→ Better management of urban landscapes\n**Example:** Declaring eco sensitive zone (ESZ) around protected areas to prevent their encroachment by urban area.\n**Example:** Better waste management, rather than land fills.",
+          "fodder_material": {
+            "data_definitions": "Conservation agriculture includes zero-tillage and crop rotation.",
+            "case_studies": "Eco-Sensitive Zones (ESZ).",
+            "mnemonics": "A-C-U (Agriculture, Compensatory-afforestation, Urban-management)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by the term Land Degradation Neutrality? Highlight its significance and the steps required to achieve it.",
+          "answer": "In this context, following the recommendations India has adopted several measures to achieve land degradation neutrality by 2030. Such centralised initiatives (forest restoration programs) should be complemented with localized and decentralized — such as watershed development.",
+          "fodder_material": {
+            "data_definitions": "India's target: LDN by 2030.",
+            "case_studies": "Watershed development programs.",
+            "mnemonics": "C-L-W (Centralized, Localized, Watershed)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "State the geographical and economic importance of Hindukush-Himalayan region. How are the critical geographical features of this region changing and what possible consequences will it have?",
+          "answer": "Hindukush Himalayan system refers to chain of young fold mountain system extending from Afghanistan to Myanmar.\n\n[Diagram: A rough map sketch labeled with \"Afghan\", \"Himalaya\", \"China\", \"Myanmar\" pointing to \"8 countries\" and \"Hindukush Himalayas (HH)\"]\n\n### **Importance of HHR**\n\n**Geographical importance**\n→ Prevents South Asia from cold winds from North.\n→ Heat sink of the region.\n→ It's heating along with Tibet is important for South Asian monsoon (Koteshwaran theory).\n→ Home to largest glaciers outside poles - Third pole of earth.\n→ Biodiversity hotspots.\n→ Source of large rivers - Ganga, Mekong etc.",
+          "fodder_material": {
+            "data_definitions": "Himalayas are the 'Third Pole' of the Earth.",
+            "case_studies": "Koteshwaran theory of monsoon.",
+            "mnemonics": "H-G-B (Heat-sink, Glaciers, Biodiversity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "State the geographical and economic importance of Hindukush-Himalayan region. How are the critical geographical features of this region changing and what possible consequences will it have?",
+          "answer": "**Economic importance**\n→ Population of up to 200 mn - of developing economies.\n→ The rivers - (perennial due to glacier melt) - support aquaculture on this region.\n**Example:** Ganga supporting agriculture in the northern plains.\n→ Glacial lakes → source of drinking water.\n→ Ecosystem services.\n→ Medicinal plants } → pharma industry.\n\nThe recent assessment report by ICIMOD has revealed the following:\n→ Hindukush warming at a greater rate than average (due to elevation dependent warming).\n→ At this rate, the region could lose 1/3rd of its glaciers by 2100.",
+          "fodder_material": {
+            "data_definitions": "ICIMOD report highlights rapid glacial retreat.",
+            "case_studies": "Ganga river basin agriculture.",
+            "mnemonics": "P-R-L-M (Population, Rivers, Lakes, Medicinal-plants)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "State the geographical and economic importance of Hindukush-Himalayan region. How are the critical geographical features of this region changing and what possible consequences will it have?",
+          "answer": "### **The Consequences of above changes:**\n→ Greater warming ⇒ melting of glaciers disaster vulnerability increases.\nGlacial lake outburst floods and Landslides.\n→ Changes in river regime.\n**Example:** Ganga may no longer be perennial.\n→ Initially as more glacial melt come.\n→ After a while, with loss of glaciers.\n→ Poverty in the region.\n↳ The region already houses poor, whose poverty levels might increase.\n→ Erratic monsoon patterns - already visible.\n\nThus it is important to curb the warming of region, by adopting decentralised and ecocentric model of development. Plus, the HHK countries must collaborate for better outcome.",
+          "fodder_material": {
+            "data_definitions": "GLOFs (Glacial Lake Outburst Floods) are a major risk.",
+            "case_studies": "Erratic monsoon patterns.",
+            "mnemonics": "G-R-P-M (Glaciers, River-regime, Poverty, Monsoon)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the most accepted reasoning behind occurrence of earth's magnetism? Discuss the factors behind its variation temporally and spatially.",
+          "answer": "Several theories:\nEarth behaves as a giant magnet, with North pole and south pole and magnetic field of lines connecting them. Several theories have been put forward to explain earth's magnetism.\nThe most accepted theory however, is the **dynamo theory**.\n↳ The internal structure and organisation is such that earth acts as a dynamo or huge electromagnet.\n\n[Diagram: A circle representing the Earth, with an inner core depicted in the center. An arrow indicates the rotation of the inner core. An outer circle represents the outer core, with a label pointing to it: \"outer core in liquid state.\" An arrow pointing to the rotation of the inner core is labeled: \"spinning\"]",
+          "fodder_material": {
+            "data_definitions": "Dynamo theory: Convection currents in the liquid outer core generate the magnetic field.",
+            "case_studies": "Earth's magnetic field.",
+            "mnemonics": "D-S-C (Dynamo, Spinning, Core)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the most accepted reasoning behind occurrence of earth's magnetism? Discuss the factors behind its variation temporally and spatially.",
+          "answer": "The outer core in plasma state - has charged particles. The spinning of earth results in movement of these particles around solid core composed of iron and nickel.\n↓\nThus producing electromagnetism.\n\nEarth's magnetism however is not static. It show spatial as well as temporal variability.\n\n### **Spatial variability**\n-------------------\n→ The value and strength of magnetic field changes from place to place on earth.\n→ The strength reduces as one moves away from earth.\n→ Magnetosphere.\n\n[Diagram: A circular representation of Earth with dashed lines indicating a magnetic field. \"Poles\" is written at the top and \"Equt\" at the middle-right.]",
+          "fodder_material": {
+            "data_definitions": "Magnetic field strength varies with latitude and altitude.",
+            "case_studies": "Magnetosphere.",
+            "mnemonics": "S-V-M (Spatial, Variability, Magnetosphere)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain Walker Circulation. Discuss how it influences Indian Monsoon.",
+          "answer": "**Walker circulation** is one of important atmospheric phenomena, especially in the tropical belt.\n\n### **Walker cells and circulation**\n\n[Diagram]\nWalker cell branch in Indian ocean, Pacific ocean branch.\n(H.P) Mascarine high.\nS.W monsoon winds\nL.P\nWarm\nCold\nH.P\n[Box]: Source of walker cell (due to piling up of warm water by equatorial current)\n\nThus walker cells are essentially latitudinal cells, which help in latitudinal heat balance in the tropics.",
+          "fodder_material": {
+            "data_definitions": "Walker Circulation: An atmospheric circulation pattern in the tropics.",
+            "case_studies": "Pacific-Indian Ocean interaction.",
+            "mnemonics": "L-H-B (Latitudinal, Heat-balance, Branch)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain Walker Circulation. Discuss how it influences Indian Monsoon.",
+          "answer": "### **Impact of walker cell on Indian Monsoon**\n\nThe phenomena of **El Nino**:\nThe strength of the walker cell dependants on the strength of high pressure off the coast of Peru, in South America. This high pressure is due to presence of cold current - **Humboldt current**.\n\nHowever, in some years, the cold current is replaced by warm **El Nino** current - which therefore weakens the walker circulation.\n\nThe descending limb of Indian ocean branch of walker cell is crucial for strengthening and pushing South west monsoon over India.\n\nThus weak walker cells => weak Indian monsoon.",
+          "fodder_material": {
+            "data_definitions": "El Nino weakens the Walker Circulation, leading to poor monsoons.",
+            "case_studies": "Humboldt current.",
+            "mnemonics": "E-W-M (El-Nino, Weak-walker, Monsoon)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2022\\Uma_Harathi_Rank_3_2022_GS1_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain Walker Circulation. Discuss how it influences Indian Monsoon.",
+          "answer": "However, in years of **La Nina**, the Walker cell is unusually strong.\n⇓\nThus effectively strengthening Indian monsoon.\n\n| El Nino year | La Nina |\n|---|---|\n| Dry & drought | Good monsoon |\n| Rains and floods | Dry |\n\nThus walker cell is one of the several factors which add to the complexity of Indian monsoons and difficulty in prediction.",
+          "fodder_material": {
+            "data_definitions": "La Nina strengthens the Walker Circulation, leading to good monsoons.",
+            "case_studies": "El Nino vs La Nina impacts.",
+            "mnemonics": "L-S-M (La-Nina, Strong-walker, Monsoon)"
+          }
+        }
+      ]
+    }
+  ]
+}

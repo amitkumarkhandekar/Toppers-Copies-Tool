@@ -2,14 +2,14 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { BrowserRouter as Router, Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
-import { 
-  Play, 
-  Search, 
-  Database, 
-  BookOpen, 
-  Trash2, 
-  ChevronDown, 
-  ChevronUp, 
+import {
+  Play,
+  Search,
+  Database,
+  BookOpen,
+  Trash2,
+  ChevronDown,
+  ChevronUp,
   ExternalLink,
   Loader,
   Image as ImageIcon,
@@ -72,7 +72,7 @@ function cleanObject(obj) {
 
 // Intercept all JSON responses to automatically strip Hindi text from the entire app
 const originalJson = Response.prototype.json;
-Response.prototype.json = async function() {
+Response.prototype.json = async function () {
   const data = await originalJson.call(this);
   return cleanObject(data);
 };
@@ -116,7 +116,7 @@ function AppInner() {
   const toggleQuestionRead = async (questionText, subject, docId = null) => {
     const isRead = !!readQuestions[questionText];
     const endpoint = isRead ? '/api/progress/mark-unread' : '/api/progress/mark-read';
-    const payload = isRead 
+    const payload = isRead
       ? { username: currentUser, question_text: questionText }
       : { username: currentUser, subject, question_text: questionText, document_id: docId };
 
@@ -137,7 +137,7 @@ function AppInner() {
           }
           return next;
         });
-        
+
         // Broadcast the update to other tabs (like CopyViewer)
         const channel = new BroadcastChannel('upsc_progress_channel');
         channel.postMessage('update');
@@ -230,8 +230,8 @@ function AppInner() {
     <div className="app-layout">
       {/* Left Sidebar Panel */}
       <aside className={`sidebar ${sidebarCollapsed ? 'collapsed' : ''}`}>
-        <button 
-          className="sidebar-toggle" 
+        <button
+          className="sidebar-toggle"
           onClick={() => setSidebarCollapsed(!sidebarCollapsed)}
           title={sidebarCollapsed ? "Expand Sidebar" : "Collapse Sidebar"}
         >
@@ -309,7 +309,7 @@ function AppInner() {
               <button className="theme-btn" title="Light Theme"><Sun size={15} /></button>
               <button className="theme-btn active" title="Dark Theme"><Moon size={15} /></button>
             </div>
-            
+
             <button className="icon-action-btn" title="Notifications" style={{ background: 'transparent', border: 'none', color: 'var(--text)', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <Bell size={18} />
             </button>
@@ -318,13 +318,13 @@ function AppInner() {
             <div style={{ height: '24px', width: '1px', background: 'var(--glass-border)' }} />
 
             {/* Profile Section */}
-            <div 
+            <div
               className="header-profile"
               onClick={() => setProfileOpen(!profileOpen)}
-              style={{ 
-                display: 'flex', 
-                alignItems: 'center', 
-                gap: '0.75rem', 
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '0.75rem',
                 cursor: 'pointer',
                 userSelect: 'none',
                 padding: '0.25rem 0.5rem',
@@ -333,14 +333,14 @@ function AppInner() {
               }}
             >
               {/* Avatar circle */}
-              <div style={{ 
-                width: '36px', 
-                height: '36px', 
-                borderRadius: '50%', 
-                background: 'linear-gradient(135deg, var(--primary), var(--secondary))', 
-                color: '#fff', 
-                display: 'flex', 
-                alignItems: 'center', 
+              <div style={{
+                width: '36px',
+                height: '36px',
+                borderRadius: '50%',
+                background: 'linear-gradient(135deg, var(--primary), var(--secondary))',
+                color: '#fff',
+                display: 'flex',
+                alignItems: 'center',
                 justifyContent: 'center',
                 fontWeight: 700,
                 fontSize: '1rem',
@@ -384,7 +384,7 @@ function AppInner() {
                 <div style={{ padding: '0.5rem 0.75rem', fontSize: '0.78rem', color: 'var(--text-muted)', borderBottom: '1px solid rgba(255,255,255,0.05)', marginBottom: '0.25rem' }}>
                   Logged in as <b>{currentUser}</b>
                 </div>
-                <button 
+                <button
                   onClick={() => {
                     localStorage.removeItem("upsc_current_user");
                     setCurrentUser("");
@@ -419,37 +419,37 @@ function AppInner() {
         {/* Content Portal */}
         <div className="content-portal">
           <Routes>
-            <Route 
-              path="/" 
+            <Route
+              path="/"
               element={
-                <PYQDashboard 
-                  selectedSubject={selectedSubject} 
-                  setSelectedSubject={setSelectedSubject} 
-                  subjects={subjects} 
-                  setSubjects={setSubjects} 
+                <PYQDashboard
+                  selectedSubject={selectedSubject}
+                  setSelectedSubject={setSelectedSubject}
+                  subjects={subjects}
+                  setSubjects={setSubjects}
                   readQuestions={readQuestions}
                   toggleQuestionRead={toggleQuestionRead}
                 />
-              } 
+              }
             />
-            <Route 
-              path="/search" 
+            <Route
+              path="/search"
               element={
-                <SearchPortal 
-                  readQuestions={readQuestions} 
-                  toggleQuestionRead={toggleQuestionRead} 
+                <SearchPortal
+                  readQuestions={readQuestions}
+                  toggleQuestionRead={toggleQuestionRead}
                 />
-              } 
+              }
             />
-            <Route 
-              path="/progress" 
+            <Route
+              path="/progress"
               element={
-                <ProgressDashboard 
-                  currentUser={currentUser} 
-                  readQuestions={readQuestions} 
-                  fetchProgressStatus={fetchProgressStatus} 
+                <ProgressDashboard
+                  currentUser={currentUser}
+                  readQuestions={readQuestions}
+                  fetchProgressStatus={fetchProgressStatus}
                 />
-              } 
+              }
             />
             <Route path="/dataprocessing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
             <Route path="/processing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
@@ -533,7 +533,7 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                 {section.points.map((pt, pIdx) => {
                   const key = `${sIdx}-${pIdx}`;
                   const isExpanded = expandedPoints[key];
-                  
+
                   // Compute coverage: count read questions under this point
                   const allQuestionsInPoint = [];
                   if (pt.questions_by_year) {
@@ -550,14 +550,14 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                   return (
                     <div key={pIdx} className="point-accordion-item" style={{ background: isCovered ? 'rgba(16, 185, 129, 0.04)' : 'rgba(7, 8, 12, 0.4)', borderRadius: '8px', border: isCovered ? '1px solid rgba(16, 185, 129, 0.3)' : '1px solid var(--border)', overflow: 'hidden', transition: 'all 0.3s ease' }}>
                       {/* Accordion Header (Clickable point row) */}
-                      <div 
+                      <div
                         onClick={() => togglePoint(key)}
-                        style={{ 
-                          padding: '1rem 1.25rem', 
-                          display: 'flex', 
-                          alignItems: 'center', 
-                          justifyContent: 'space-between', 
-                          gap: '1.5rem', 
+                        style={{
+                          padding: '1rem 1.25rem',
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between',
+                          gap: '1.5rem',
                           cursor: 'pointer',
                           background: isExpanded ? 'rgba(157, 78, 221, 0.08)' : 'transparent',
                           transition: 'background 0.2s ease'
@@ -567,7 +567,7 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                           {isCovered && <span style={{ marginRight: '0.5rem' }}>✅</span>}
                           {pt.point}
                         </div>
-                        
+
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexShrink: 0 }}>
                           {totalQs > 0 && (
                             <span style={{
@@ -606,13 +606,13 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
 
                                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
                                     {questions.map((q, qIdx) => (
-                                      <div 
-                                        key={qIdx} 
-                                        className="pyq-card" 
-                                        style={{ 
-                                          background: readQuestions[q.question] ? 'rgba(16, 185, 129, 0.04)' : 'rgba(7, 8, 12, 0.6)', 
-                                          border: readQuestions[q.question] ? '1px solid rgba(16, 185, 129, 0.4)' : '1px solid rgba(157, 78, 221, 0.15)', 
-                                          borderRadius: '8px', 
+                                      <div
+                                        key={qIdx}
+                                        className="pyq-card"
+                                        style={{
+                                          background: readQuestions[q.question] ? 'rgba(16, 185, 129, 0.04)' : 'rgba(7, 8, 12, 0.6)',
+                                          border: readQuestions[q.question] ? '1px solid rgba(16, 185, 129, 0.4)' : '1px solid rgba(157, 78, 221, 0.15)',
+                                          borderRadius: '8px',
                                           padding: '1.25rem',
                                           boxShadow: readQuestions[q.question] ? '0 0 15px rgba(16, 185, 129, 0.08)' : 'none',
                                           transition: 'all 0.2s ease'
@@ -624,9 +624,9 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                                             <Bookmark size={11} />
                                             Question
                                           </div>
-                                          
+
                                           {/* Circular checkbox toggle */}
-                                          <button 
+                                          <button
                                             onClick={() => toggleQuestionRead(q.question, selectedSubject)}
                                             style={{
                                               background: readQuestions[q.question] ? 'var(--success)' : 'transparent',
@@ -658,7 +658,7 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                                         <div className="pyq-card-meta" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginTop: '0.75rem', flexWrap: 'wrap' }}>
                                           <span className="pyq-meta-tag">📄 Page {q.page_number}</span>
                                           <span className="pyq-meta-tag">{q.topper_answers?.length || 0} Topper Answer{(q.topper_answers?.length || 0) !== 1 ? 's' : ''}</span>
-                                          
+
                                           {q.topper_answers && q.topper_answers.length > 0 && (
                                             <a
                                               href={`/answers?subject=${encodeURIComponent(selectedSubject)}&question=${encodeURIComponent(q.question)}`}
@@ -704,12 +704,12 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                                                         </div>
                                                       </div>
                                                     </div>
-                                                    
+
                                                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                                                       <div className="viewer-header-meta" style={{ fontSize: '0.8rem' }}>
                                                         Page {topper.page_number}
                                                       </div>
-                                                      <a 
+                                                      <a
                                                         href={`/viewer?docId=${topper.document_id}&page=${topper.first_page_number || topper.page_number}&topper=${encodeURIComponent(topper.candidate_name)}&rank=${encodeURIComponent(topper.candidate_rank)}&year=${encodeURIComponent(topper.candidate_year || '')}&question=${encodeURIComponent(q.question)}`}
                                                         target="_blank"
                                                         rel="noopener noreferrer"
@@ -892,7 +892,7 @@ function ProcessingPortal({ onProcessComplete }) {
 
     eventSource.onmessage = (event) => {
       const data = event.data;
-      
+
       if (data === "[DONE]") {
         eventSource.close();
         setIsProcessing(false);
@@ -1004,7 +1004,7 @@ function ProcessingPortal({ onProcessComplete }) {
         const idx = data.indexOf(prefix);
         if (idx !== -1) {
           const filename = data.substring(idx + prefix.length).trim();
-          setBatchCopies(prev => prev.map(c => 
+          setBatchCopies(prev => prev.map(c =>
             c.filename === filename ? { ...c, status: 'Processing' } : c
           ));
         }
@@ -1013,7 +1013,7 @@ function ProcessingPortal({ onProcessComplete }) {
         const idx = data.indexOf(prefix);
         if (idx !== -1) {
           const filename = data.substring(idx + prefix.length).trim();
-          setBatchCopies(prev => prev.map(c => 
+          setBatchCopies(prev => prev.map(c =>
             c.filename === filename ? { ...c, is_indexed: true, status: 'Indexed' } : c
           ));
         }
@@ -1023,7 +1023,7 @@ function ProcessingPortal({ onProcessComplete }) {
         const idx = data.indexOf(prefix);
         if (idx !== -1) {
           const filename = data.substring(idx + prefix.length).trim();
-          setBatchCopies(prev => prev.map(c => 
+          setBatchCopies(prev => prev.map(c =>
             c.filename === filename ? { ...c, status: 'Failed' } : c
           ));
         }
@@ -1048,15 +1048,15 @@ function ProcessingPortal({ onProcessComplete }) {
       eventSourceRef.current = null;
     }
     setIsProcessingBatch(false);
-    
+
     setBatchLogs(prev => [...prev, "🛑 Stop processing requested by user. Aborting..."]);
-    
+
     try {
       await fetch(`${API_BASE}/api/batch-process/cancel`, { method: 'POST' });
     } catch (err) {
       console.error("Failed to send cancel signal to backend:", err);
     }
-    
+
     // Refresh states after cancellation
     fetchKeyStatus();
     handleBatchScan();
@@ -1070,13 +1070,13 @@ function ProcessingPortal({ onProcessComplete }) {
     <div className="panel">
       <h2 className="portal-title">⚙️ Indexing & Syllabus Mapping Portal</h2>
       <p className="portal-subtitle">Process handwriting copies, transcribing pages and mapping answers to specific UPSC syllabus points.</p>
-      
+
       {/* API Key Status Panel */}
-      <div style={{ 
-        background: 'rgba(0, 0, 0, 0.35)', 
-        border: '1px solid var(--glass-border)', 
-        borderRadius: '12px', 
-        padding: '1rem', 
+      <div style={{
+        background: 'rgba(0, 0, 0, 0.35)',
+        border: '1px solid var(--glass-border)',
+        borderRadius: '12px',
+        padding: '1rem',
         marginBottom: '2rem'
       }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
@@ -1084,8 +1084,8 @@ function ProcessingPortal({ onProcessComplete }) {
             <Key size={16} color="var(--primary)" />
             <span>Gemini API Key Rotation Status ({keyStatuses.available_keys}/{keyStatuses.total_keys} Available)</span>
           </div>
-          <button 
-            className="viewer-btn" 
+          <button
+            className="viewer-btn"
             onClick={fetchKeyStatus}
             style={{ padding: '0.25rem 0.5rem', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.75rem' }}
           >
@@ -1096,42 +1096,41 @@ function ProcessingPortal({ onProcessComplete }) {
         {keyStatuses.keys && keyStatuses.keys.length > 0 ? (
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
             {keyStatuses.keys.map((keyInfo, index) => (
-              <div 
-                key={index} 
-                style={{ 
-                  background: keyInfo.disabled 
-                    ? 'rgba(255, 255, 255, 0.03)' 
-                    : keyInfo.status === 'active' 
-                      ? 'rgba(16, 185, 129, 0.08)' 
+              <div
+                key={index}
+                style={{
+                  background: keyInfo.disabled
+                    ? 'rgba(255, 255, 255, 0.03)'
+                    : keyInfo.status === 'active'
+                      ? 'rgba(16, 185, 129, 0.08)'
                       : 'rgba(239, 68, 68, 0.08)',
-                  border: `1px solid ${
-                    keyInfo.disabled 
-                      ? 'rgba(255, 255, 255, 0.1)' 
-                      : keyInfo.status === 'active' 
-                        ? 'rgba(16, 185, 129, 0.2)' 
+                  border: `1px solid ${keyInfo.disabled
+                      ? 'rgba(255, 255, 255, 0.1)'
+                      : keyInfo.status === 'active'
+                        ? 'rgba(16, 185, 129, 0.2)'
                         : 'rgba(239, 68, 68, 0.2)'
-                  }`,
-                  padding: '0.5rem 0.75rem', 
+                    }`,
+                  padding: '0.5rem 0.75rem',
                   borderRadius: '8px',
-                  display: 'flex', 
-                  alignItems: 'center', 
+                  display: 'flex',
+                  alignItems: 'center',
                   gap: '0.75rem',
                   fontSize: '0.82rem',
                   opacity: keyInfo.disabled ? 0.6 : 1,
                   transition: 'all 0.2s ease'
                 }}
               >
-                <span style={{ 
-                  width: '6px', 
-                  height: '6px', 
-                  borderRadius: '50%', 
-                  background: keyInfo.disabled 
-                    ? '#888' 
-                    : keyInfo.status === 'active' 
-                      ? 'var(--success)' 
-                      : 'var(--danger)' 
+                <span style={{
+                  width: '6px',
+                  height: '6px',
+                  borderRadius: '50%',
+                  background: keyInfo.disabled
+                    ? '#888'
+                    : keyInfo.status === 'active'
+                      ? 'var(--success)'
+                      : 'var(--danger)'
                 }} />
-                
+
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.1rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                     <span style={{ fontWeight: 600, color: '#fff' }}>Key #{keyInfo.index + 1}</span>
@@ -1151,15 +1150,15 @@ function ProcessingPortal({ onProcessComplete }) {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginLeft: '0.5rem' }}>
                   {/* Cooldown Clear Button */}
                   {!keyInfo.disabled && keyInfo.status === 'exhausted' && (
-                    <button 
+                    <button
                       onClick={() => handleEnableKey(keyInfo.index)}
                       className="viewer-btn"
                       title="Clear Cooldown"
-                      style={{ 
-                        padding: '0.2rem 0.4rem', 
-                        fontSize: '0.7rem', 
-                        background: 'rgba(16, 185, 129, 0.15)', 
-                        border: '1px solid rgba(16, 185, 129, 0.3)', 
+                      style={{
+                        padding: '0.2rem 0.4rem',
+                        fontSize: '0.7rem',
+                        background: 'rgba(16, 185, 129, 0.15)',
+                        border: '1px solid rgba(16, 185, 129, 0.3)',
                         color: 'var(--success)',
                         borderRadius: '4px',
                         cursor: 'pointer',
@@ -1169,16 +1168,16 @@ function ProcessingPortal({ onProcessComplete }) {
                       Clear Cooldown
                     </button>
                   )}
-                  
+
                   {/* Enable/Disable Toggle Button */}
-                  <button 
+                  <button
                     onClick={() => handleToggleDisableKey(keyInfo.index)}
                     className="viewer-btn"
-                    style={{ 
-                      padding: '0.2rem 0.4rem', 
-                      fontSize: '0.7rem', 
-                      background: keyInfo.disabled ? 'rgba(59, 130, 246, 0.15)' : 'rgba(239, 68, 68, 0.15)', 
-                      border: `1px solid ${keyInfo.disabled ? 'rgba(59, 130, 246, 0.3)' : 'rgba(239, 68, 68, 0.3)'}`, 
+                    style={{
+                      padding: '0.2rem 0.4rem',
+                      fontSize: '0.7rem',
+                      background: keyInfo.disabled ? 'rgba(59, 130, 246, 0.15)' : 'rgba(239, 68, 68, 0.15)',
+                      border: `1px solid ${keyInfo.disabled ? 'rgba(59, 130, 246, 0.3)' : 'rgba(239, 68, 68, 0.3)'}`,
                       color: keyInfo.disabled ? 'var(--primary)' : 'var(--danger)',
                       borderRadius: '4px',
                       cursor: 'pointer',
@@ -1199,11 +1198,11 @@ function ProcessingPortal({ onProcessComplete }) {
       </div>
 
       {/* Model Selection Panel */}
-      <div style={{ 
-        background: 'rgba(255, 255, 255, 0.02)', 
-        border: '1px solid var(--glass-border)', 
-        borderRadius: '12px', 
-        padding: '1.25rem', 
+      <div style={{
+        background: 'rgba(255, 255, 255, 0.02)',
+        border: '1px solid var(--glass-border)',
+        borderRadius: '12px',
+        padding: '1.25rem',
         marginBottom: '2rem',
         display: 'flex',
         alignItems: 'center',
@@ -1220,7 +1219,7 @@ function ProcessingPortal({ onProcessComplete }) {
           </p>
         </div>
         <div style={{ minWidth: '280px' }}>
-          <select 
+          <select
             className="select-input"
             value={selectedModel}
             onChange={(e) => setSelectedModel(e.target.value)}
@@ -1249,7 +1248,7 @@ function ProcessingPortal({ onProcessComplete }) {
 
       {/* Tabs Row */}
       <div style={{ display: 'flex', borderBottom: '1px solid var(--glass-border)', gap: '1.5rem', marginBottom: '2rem' }}>
-        <button 
+        <button
           className={`viewer-tab-btn ${activePortalTab === 'single' ? 'active' : ''}`}
           onClick={() => setActivePortalTab('single')}
           style={{ fontSize: '1rem', paddingBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
@@ -1257,7 +1256,7 @@ function ProcessingPortal({ onProcessComplete }) {
           <FileText size={18} />
           Single PDF Processor
         </button>
-        <button 
+        <button
           className={`viewer-tab-btn ${activePortalTab === 'batch' ? 'active' : ''}`}
           onClick={() => setActivePortalTab('batch')}
           style={{ fontSize: '1rem', paddingBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
@@ -1265,7 +1264,7 @@ function ProcessingPortal({ onProcessComplete }) {
           <Folder size={18} />
           Batch Folder Processor
         </button>
-        <button 
+        <button
           className={`viewer-tab-btn ${activePortalTab === 'gemini-page' ? 'active' : ''}`}
           onClick={() => setActivePortalTab('gemini-page')}
           style={{ fontSize: '1rem', paddingBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
@@ -1281,9 +1280,9 @@ function ProcessingPortal({ onProcessComplete }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div className="input-group">
               <label className="input-label">Local PDF File Path</label>
-              <input 
-                type="text" 
-                className="text-input" 
+              <input
+                type="text"
+                className="text-input"
                 placeholder="e.g. d:/UPSC 2026/Toppers Copies/GS 4 - Ethics/diksha-joshi_rank19 GS 4.pdf"
                 value={filePath}
                 onChange={(e) => setFilePath(e.target.value)}
@@ -1293,9 +1292,9 @@ function ProcessingPortal({ onProcessComplete }) {
 
             <div className="input-group">
               <label className="input-label">Candidate Name</label>
-              <input 
-                type="text" 
-                className="text-input" 
+              <input
+                type="text"
+                className="text-input"
                 placeholder="e.g. Anjali Sharma"
                 value={candidateName}
                 onChange={(e) => setCandidateName(e.target.value)}
@@ -1305,9 +1304,9 @@ function ProcessingPortal({ onProcessComplete }) {
 
             <div className="input-group">
               <label className="input-label">Candidate Rank</label>
-              <input 
-                type="text" 
-                className="text-input" 
+              <input
+                type="text"
+                className="text-input"
                 placeholder="e.g. 10 (or Rank 10)"
                 value={candidateRank}
                 onChange={(e) => setCandidateRank(e.target.value)}
@@ -1317,9 +1316,9 @@ function ProcessingPortal({ onProcessComplete }) {
 
             <div className="input-group">
               <label className="input-label">Candidate Year</label>
-              <input 
-                type="text" 
-                className="text-input" 
+              <input
+                type="text"
+                className="text-input"
                 placeholder="e.g. 2025"
                 value={candidateYear}
                 onChange={(e) => setCandidateYear(e.target.value)}
@@ -1329,7 +1328,7 @@ function ProcessingPortal({ onProcessComplete }) {
 
             <div className="input-group">
               <label className="input-label">Syllabus Subject Model</label>
-              <select 
+              <select
                 className="select-input"
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
@@ -1341,7 +1340,7 @@ function ProcessingPortal({ onProcessComplete }) {
               </select>
             </div>
 
-            <button 
+            <button
               className="btn-primary"
               onClick={handleStartProcessing}
               disabled={isProcessing}
@@ -1406,10 +1405,10 @@ function ProcessingPortal({ onProcessComplete }) {
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
           {/* Batch Scan Input */}
-          <div style={{ 
-            background: 'rgba(255,255,255,0.01)', 
-            border: '1px solid var(--glass-border)', 
-            borderRadius: '12px', 
+          <div style={{
+            background: 'rgba(255,255,255,0.01)',
+            border: '1px solid var(--glass-border)',
+            borderRadius: '12px',
             padding: '1.25rem',
             display: 'flex',
             gap: '1rem',
@@ -1417,17 +1416,17 @@ function ProcessingPortal({ onProcessComplete }) {
           }}>
             <div className="input-group" style={{ flex: 1, marginBottom: 0 }}>
               <label className="input-label">Main Topper Copies Root Folder Path</label>
-              <input 
-                type="text" 
-                className="text-input" 
+              <input
+                type="text"
+                className="text-input"
                 placeholder="e.g. d:/UPSC 2026/Toppers Copies/Topper Copies"
                 value={batchRootPath}
                 onChange={(e) => setBatchRootPath(e.target.value)}
                 disabled={isProcessingBatch}
               />
             </div>
-            <button 
-              className="btn-primary" 
+            <button
+              className="btn-primary"
               onClick={handleBatchScan}
               disabled={isScanningBatch || isProcessingBatch}
               style={{ marginTop: 0, height: '46px', padding: '0 1.5rem', borderRadius: '10px' }}
@@ -1471,7 +1470,7 @@ function ProcessingPortal({ onProcessComplete }) {
           {/* Batch Progress and Controls */}
           {batchCopies.length > 0 && (
             <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr', gap: '2rem' }}>
-              
+
               {/* Discovered Copies list */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -1480,23 +1479,23 @@ function ProcessingPortal({ onProcessComplete }) {
                     <div style={{ display: 'flex', gap: '0.5rem' }}>
                       {isProcessingBatch ? (
                         <>
-                          <button 
-                            className="btn-primary" 
+                          <button
+                            className="btn-primary"
                             disabled={true}
                             style={{ marginTop: 0, padding: '0.5rem 1.25rem', fontSize: '0.9rem' }}
                           >
                             <Loader size={16} className="animate-spin" />
                             Processing Batch...
                           </button>
-                          <button 
-                            className="btn-primary" 
+                          <button
+                            className="btn-primary"
                             onClick={handleStopBatchProcessing}
-                            style={{ 
-                              marginTop: 0, 
-                              padding: '0.5rem 1.25rem', 
+                            style={{
+                              marginTop: 0,
+                              padding: '0.5rem 1.25rem',
                               fontSize: '0.9rem',
-                              background: 'rgba(239, 68, 68, 0.2)', 
-                              border: '1px solid rgba(239, 68, 68, 0.4)', 
+                              background: 'rgba(239, 68, 68, 0.2)',
+                              border: '1px solid rgba(239, 68, 68, 0.4)',
                               color: '#ef4444',
                               cursor: 'pointer'
                             }}
@@ -1513,8 +1512,8 @@ function ProcessingPortal({ onProcessComplete }) {
                           </button>
                         </>
                       ) : (
-                        <button 
-                          className="btn-primary" 
+                        <button
+                          className="btn-primary"
                           onClick={handleStartBatchProcessing}
                           style={{ marginTop: 0, padding: '0.5rem 1.25rem', fontSize: '0.9rem' }}
                         >
@@ -1526,12 +1525,12 @@ function ProcessingPortal({ onProcessComplete }) {
                   )}
                 </div>
 
-                <div style={{ 
-                  maxHeight: '400px', 
-                  overflowY: 'auto', 
-                  border: '1px solid var(--glass-border)', 
+                <div style={{
+                  maxHeight: '400px',
+                  overflowY: 'auto',
+                  border: '1px solid var(--glass-border)',
                   borderRadius: '12px',
-                  background: 'rgba(0, 0, 0, 0.2)' 
+                  background: 'rgba(0, 0, 0, 0.2)'
                 }}>
                   <table className="db-table" style={{ fontSize: '0.85rem' }}>
                     <thead>
@@ -1555,10 +1554,10 @@ function ProcessingPortal({ onProcessComplete }) {
                           <td>{copy.year}</td>
                           <td style={{ textAlign: 'right' }}>
                             {copy.status === 'Indexed' || copy.is_indexed ? (
-                              <span style={{ 
-                                color: 'var(--success)', 
-                                background: 'rgba(16, 185, 129, 0.08)', 
-                                padding: '0.2rem 0.5rem', 
+                              <span style={{
+                                color: 'var(--success)',
+                                background: 'rgba(16, 185, 129, 0.08)',
+                                padding: '0.2rem 0.5rem',
                                 borderRadius: '6px',
                                 fontSize: '0.78rem',
                                 fontWeight: 600,
@@ -1569,10 +1568,10 @@ function ProcessingPortal({ onProcessComplete }) {
                                 <CheckCircle size={12} /> Indexed
                               </span>
                             ) : copy.status === 'Processing' ? (
-                              <span style={{ 
-                                color: 'var(--accent)', 
-                                background: 'rgba(76, 201, 240, 0.08)', 
-                                padding: '0.2rem 0.5rem', 
+                              <span style={{
+                                color: 'var(--accent)',
+                                background: 'rgba(76, 201, 240, 0.08)',
+                                padding: '0.2rem 0.5rem',
                                 borderRadius: '6px',
                                 fontSize: '0.78rem',
                                 fontWeight: 600,
@@ -1583,10 +1582,10 @@ function ProcessingPortal({ onProcessComplete }) {
                                 <Loader size={12} className="animate-spin" /> Processing
                               </span>
                             ) : copy.status === 'Failed' ? (
-                              <span style={{ 
-                                color: 'var(--danger)', 
-                                background: 'rgba(239, 68, 68, 0.08)', 
-                                padding: '0.2rem 0.5rem', 
+                              <span style={{
+                                color: 'var(--danger)',
+                                background: 'rgba(239, 68, 68, 0.08)',
+                                padding: '0.2rem 0.5rem',
                                 borderRadius: '6px',
                                 fontSize: '0.78rem',
                                 fontWeight: 600,
@@ -1597,10 +1596,10 @@ function ProcessingPortal({ onProcessComplete }) {
                                 <AlertCircle size={12} /> Failed
                               </span>
                             ) : (
-                              <span style={{ 
-                                color: 'var(--text-muted)', 
-                                background: 'rgba(255, 255, 255, 0.04)', 
-                                padding: '0.2rem 0.5rem', 
+                              <span style={{
+                                color: 'var(--text-muted)',
+                                background: 'rgba(255, 255, 255, 0.04)',
+                                padding: '0.2rem 0.5rem',
                                 borderRadius: '6px',
                                 fontSize: '0.78rem',
                                 fontWeight: 600,
@@ -1630,8 +1629,8 @@ function ProcessingPortal({ onProcessComplete }) {
                       </span>
                     </div>
                     <div className="progress-bar-container" style={{ marginBottom: '0.5rem' }}>
-                      <div 
-                        className="progress-bar" 
+                      <div
+                        className="progress-bar"
                         style={{ width: `${((batchProgress.processed + batchProgress.failed) / (batchProgress.total - batchProgress.skipped)) * 100 || 0}%` }}
                       ></div>
                     </div>
@@ -2085,13 +2084,13 @@ function DatabasePortal() {
           <h2 className="portal-title">📊 Database Portal</h2>
           <p className="portal-subtitle">Manage raw indexed copies and user preparation progress logs.</p>
         </div>
-        
+
         {dbTab === 'copies' && selectedDocIds.length > 0 && (
           <button className="btn-icon-danger" onClick={handleBatchDelete} style={{ width: 'auto', height: 'auto', padding: '0.6rem 1.2rem', display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', fontWeight: '600', marginTop: 0 }}>
             <Trash2 size={16} /> Delete Selected ({selectedDocIds.length})
           </button>
         )}
-        
+
         {dbTab === 'progress' && (
           <button className="btn-primary" onClick={() => setIsCreatingProgress(true)} style={{ width: 'auto', height: 'auto', padding: '0.6rem 1.2rem', display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', fontWeight: '600', marginTop: 0 }}>
             Log Manual Progress
@@ -2101,7 +2100,7 @@ function DatabasePortal() {
 
       {/* Sub tabs row */}
       <div style={{ display: 'flex', gap: '1.5rem', borderBottom: '1px solid var(--glass-border)', paddingBottom: '0.75rem', marginBottom: '1.5rem' }}>
-        <button 
+        <button
           className={`viewer-tab-btn ${dbTab === 'copies' ? 'active' : ''}`}
           onClick={() => setDbTab('copies')}
           style={{ fontSize: '0.96rem', paddingBottom: '0.5rem', cursor: 'pointer' }}
@@ -2109,7 +2108,7 @@ function DatabasePortal() {
           📚 Indexed Topper Copies ({documents.length})
         </button>
 
-        <button 
+        <button
           className={`viewer-tab-btn ${dbTab === 'questions' ? 'active' : ''}`}
           onClick={() => setDbTab('questions')}
           style={{ fontSize: '0.96rem', paddingBottom: '0.5rem', cursor: 'pointer' }}
@@ -2247,13 +2246,13 @@ function DatabasePortal() {
             <div className="filter-bar" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap', background: 'rgba(255, 255, 255, 0.02)', padding: '1rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
               <div className="input-group" style={{ flex: '1 1 100%', marginBottom: 0 }}>
                 <label className="input-label" style={{ fontSize: '0.75rem', marginBottom: '0.35rem' }}>Search Keywords</label>
-                <input 
-                  type="text" 
-                  className="text-input" 
-                  placeholder="Enter keywords to search questions..." 
-                  value={questionSearchQuery} 
-                  onChange={(e) => setQuestionSearchQuery(e.target.value)} 
-                  style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }} 
+                <input
+                  type="text"
+                  className="text-input"
+                  placeholder="Enter keywords to search questions..."
+                  value={questionSearchQuery}
+                  onChange={(e) => setQuestionSearchQuery(e.target.value)}
+                  style={{ padding: '0.55rem 0.75rem', fontSize: '0.85rem' }}
                 />
               </div>
             </div>
@@ -2282,14 +2281,14 @@ function DatabasePortal() {
                           <td style={{ fontSize: '0.85rem', padding: '1rem 0.5rem 1rem 1.25rem' }}>
                             <div style={{ fontWeight: 600, color: '#fff', marginBottom: '0.25rem', lineHeight: '1.4' }}>{qa.question_snippet ? parseBold(qa.question_snippet) : parseBold(qa.question)}</div>
                             <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-                              📍 {qa.syllabus_section} — {qa.syllabus_point} 
+                              📍 {qa.syllabus_section} — {qa.syllabus_point}
                               {qa.pages.length > 1 && ` (Pages: ${qa.pages.join(', ')})`}
                             </div>
                           </td>
                           <td><span className="subject-badge">{qa.subject}</span></td>
                           <td><b>👤 {qa.candidate_name}</b> {qa.candidate_rank && `(Rank ${qa.candidate_rank})`}</td>
                           <td style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', borderBottom: 'none', padding: '0.75rem 1.25rem' }}>
-                            <a 
+                            <a
                               href={`/viewer?docId=${qa.document_id}&page=${qa.pages[0]}&topper=${encodeURIComponent(qa.candidate_name)}&rank=${encodeURIComponent(qa.candidate_rank || '')}&question=${encodeURIComponent(qa.question)}`}
                               target="_blank"
                               rel="noopener noreferrer"
@@ -2432,13 +2431,13 @@ function parseBold(text) {
 
   // Clean up unbalanced stars like *Word** or **Word* to be **Word**
   let cleaned = normalized.replace(/\*+([^*]+?)\*+/g, '**$1**');
-  
+
   const regex = /(<primary>|<\/primary>|<accent>|<\/accent>|<warning>|<\/warning>|<success>|<\/success>|\*\*)/g;
   const parts = cleaned.split(regex);
-  
+
   let currentColor = null;
   let isBold = false;
-  
+
   return parts.map((part, index) => {
     if (part === '<primary>') {
       currentColor = 'var(--primary)';
@@ -2468,9 +2467,9 @@ function parseBold(text) {
       isBold = !isBold;
       return null;
     }
-    
+
     if (!part) return null;
-    
+
     const style = {};
     if (currentColor) {
       style.color = currentColor;
@@ -2482,14 +2481,14 @@ function parseBold(text) {
         style.color = '#fff';
       }
     }
-    
+
     return <span key={index} style={style}>{part}</span>;
   });
 }
 
 function parseCustomTags(text) {
   if (typeof text !== 'string') return text;
-  
+
   // Normalize LaTeX arrow variations: $\rightarrow$, \rightarrow, $ightarrow$, $ightarrow, ightarrow, etc.
   let cleaned = text
     .replace(/\$\\rightarrow\$/g, '→')
@@ -2500,9 +2499,9 @@ function parseCustomTags(text) {
 
   const regex = /(<primary>|<\/primary>|<accent>|<\/accent>|<warning>|<\/warning>|<success>|<\/success>)/g;
   const parts = cleaned.split(regex);
-  
+
   let currentColor = null;
-  
+
   return parts.map((part, index) => {
     if (part === '<primary>') {
       currentColor = 'var(--primary)';
@@ -2529,9 +2528,9 @@ function parseCustomTags(text) {
       currentColor = null;
       return null;
     }
-    
+
     if (!part) return null;
-    
+
     if (currentColor) {
       return (
         <span key={index} style={{ color: currentColor, fontWeight: '700' }}>
@@ -2539,7 +2538,7 @@ function parseCustomTags(text) {
         </span>
       );
     }
-    
+
     return part;
   }).filter(p => p !== null);
 }
@@ -2560,13 +2559,13 @@ function processChildren(children) {
 
 function splitInlineListItems(text) {
   if (!text) return "";
-  
+
   // Normalize -> to →
   let processed = text.replace(/->/g, '→');
-  
+
   // Match list items / headings inside text and prepend with a newline (using horizontal space only)
   const pattern = /([a-zA-Z0-9\.\?!:;'"\]\)>])[^\S\r\n]+((?:[-*•→][^\S\r\n]+)?(?:###?[^\S\r\n]+|\[[A-Z]\][^\S\r\n]+|\([a-zA-Z0-9]\)\s*|\([ivxIVX]{1,4}\)\s*|\b\d{1,2}[\.\)]\s+|\b[ivxIVX]{1,4}[\.\)]\s+|(?:Ex|Eg|Example)\s*:\s*))/gi;
-  
+
   processed = processed.replace(pattern, (match, before, marker) => {
     const cleanMarker = marker.trim().toLowerCase();
     if (cleanMarker === 'e.g.' || cleanMarker === 'i.e.' || cleanMarker === 'viz.') {
@@ -2574,7 +2573,7 @@ function splitInlineListItems(text) {
     }
     return before + '\n' + marker;
   });
-  
+
   return processed;
 }
 
@@ -2591,7 +2590,7 @@ function FormatAnswer({ text }) {
     p: ({ children }) => {
       // Convert children tree to string to test regex matching
       const rawText = React.Children.toArray(children).map(c => typeof c === 'string' ? c : '').join('').trim();
-      
+
       // Numbered list matcher: starts with (1), 1., 1), (i), i., etc.
       const numMatch = rawText.match(/^(\([a-zA-Z0-9]{1,2}\)|[1-9]\d{0,1}[\.\)]|\([ivxIVX]{1,4}\)|[ivxIVX]{1,4}[\.\)]|[a-zA-Z][\.\)])\s*(.*)/);
       if (numMatch) {
@@ -2607,22 +2606,22 @@ function FormatAnswer({ text }) {
         } else if (typeof children === 'string') {
           remainingChildren = children.replace(/^(\([a-zA-Z0-9]{1,2}\)|[1-9]\d{0,1}[\.\)]|\([ivxIVX]{1,4}\)|[ivxIVX]{1,4}[\.\)]|[a-zA-Z][\.\)])\s*/, '');
         }
-        
+
         return (
-          <div style={{ 
-            margin: '0.35rem 0', 
-            paddingLeft: '1rem', 
-            borderLeft: '2px solid rgba(76, 201, 240, 0.4)', 
-            color: 'var(--text)', 
-            display: 'flex', 
-            gap: '0.5rem' 
+          <div style={{
+            margin: '0.35rem 0',
+            paddingLeft: '1rem',
+            borderLeft: '2px solid rgba(76, 201, 240, 0.4)',
+            color: 'var(--text)',
+            display: 'flex',
+            gap: '0.5rem'
           }}>
-            <b style={{ color: 'var(--primary)', flexShrink: 0, minWidth: '1.8rem', paddingTop: '0.1rem' }}>{marker}</b> 
+            <b style={{ color: 'var(--primary)', flexShrink: 0, minWidth: '1.8rem', paddingTop: '0.1rem' }}>{marker}</b>
             <span style={{ flex: 1, lineHeight: '1.65' }}>{processChildren(remainingChildren)}</span>
           </div>
         );
       }
-      
+
       // Example match: Ex: or Eg: or Example: or starts with └─
       const exMatch = rawText.match(/^(?:[-*•→\s]|└─)*(?:Ex|Eg|Example)\s*:\s*(.*)/i);
       if (exMatch || rawText.startsWith('Example:') || rawText.startsWith('└─')) {
@@ -2638,14 +2637,14 @@ function FormatAnswer({ text }) {
           remainingChildren = children.replace(/^(?:[-*•→\s]|└─)*(?:Ex|Eg|Example)\s*:\s*/i, '').replace(/^(?:Example:|└─\s*)/i, '');
         }
         return (
-          <p style={{ 
-            margin: '0.2rem 0 0.2rem 0.5rem', 
-            color: 'var(--accent)', 
-            opacity: 0.95, 
-            fontSize: '0.88rem', 
-            background: 'rgba(157, 78, 221, 0.05)', 
-            borderLeft: '2px solid rgba(157, 78, 221, 0.3)', 
-            padding: '0.3rem 0.5rem 0.3rem 0.75rem', 
+          <p style={{
+            margin: '0.2rem 0 0.2rem 0.5rem',
+            color: 'var(--accent)',
+            opacity: 0.95,
+            fontSize: '0.88rem',
+            background: 'rgba(157, 78, 221, 0.05)',
+            borderLeft: '2px solid rgba(157, 78, 221, 0.3)',
+            padding: '0.3rem 0.5rem 0.3rem 0.75rem',
             borderRadius: '0 4px 4px 0',
             lineHeight: '1.6'
           }}>
@@ -2653,7 +2652,7 @@ function FormatAnswer({ text }) {
           </p>
         );
       }
-      
+
       // Bullet matches (e.g. starts with - or * or • or →)
       if (rawText.startsWith('-') || rawText.startsWith('*') || rawText.startsWith('•') || rawText.startsWith('→')) {
         let remainingChildren = children;
@@ -2668,20 +2667,20 @@ function FormatAnswer({ text }) {
           remainingChildren = children.replace(/^[-*•→]\s*/, '');
         }
         return (
-          <div style={{ 
-            margin: '0.3rem 0', 
-            paddingLeft: '1rem', 
-            color: 'var(--text)', 
-            display: 'flex', 
-            alignItems: 'flex-start', 
-            gap: '0.5rem' 
+          <div style={{
+            margin: '0.3rem 0',
+            paddingLeft: '1rem',
+            color: 'var(--text)',
+            display: 'flex',
+            alignItems: 'flex-start',
+            gap: '0.5rem'
           }}>
             <span style={{ color: 'var(--accent)', flexShrink: 0, paddingTop: '0.1rem' }}>•</span>
             <span style={{ flex: 1, lineHeight: '1.65' }}>{processChildren(remainingChildren)}</span>
           </div>
         );
       }
-      
+
       // Bold headings ending in :
       if (rawText.endsWith(':') && rawText.length < 60) {
         return (
@@ -2690,7 +2689,7 @@ function FormatAnswer({ text }) {
           </h6>
         );
       }
-      
+
       return (
         <p style={{ margin: 0, color: 'var(--text)', lineHeight: '1.65' }}>
           {processChildren(children)}
@@ -2795,7 +2794,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
       setTopperSuggestions([]);
       return;
     }
-    const filtered = allToppers.filter(t => 
+    const filtered = allToppers.filter(t =>
       t.candidate_name.toLowerCase().includes(val.toLowerCase())
     );
     setTopperSuggestions(filtered.slice(0, 10));
@@ -2887,9 +2886,9 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
         <p className="portal-subtitle">Search for keywords, phrases, or specific topper names across all indexed Q&A mappings and syllabus points.</p>
 
         <form onSubmit={handleSearch} style={{ display: 'flex', gap: '0.75rem', marginBottom: '2rem' }}>
-          <input 
-            type="text" 
-            className="text-input" 
+          <input
+            type="text"
+            className="text-input"
             placeholder="Type search terms (e.g. 'Modernity', 'Srujana Gudelli', 'B.S. Guha')..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -2924,7 +2923,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                       </div>
                     </div>
                   </div>
-                  
+
                   <div className="viewer-header-meta">
                     Page {res.page_number}
                   </div>
@@ -2949,7 +2948,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                 </div>
 
                 <div className="compare-answer-actions" style={{ marginTop: '0.75rem' }}>
-                  <a 
+                  <a
                     href={`/viewer?docId=${res.document_id}&page=${res.page_number}&topper=${encodeURIComponent(res.candidate_name)}&rank=${encodeURIComponent(res.candidate_rank)}&question=${encodeURIComponent(res.question)}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -2984,39 +2983,39 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
 
         <div style={{ position: 'relative', display: 'flex', gap: '0.75rem', marginBottom: '2rem' }}>
           <div style={{ flex: 1, position: 'relative' }}>
-            <input 
-              type="text" 
-              className="text-input" 
+            <input
+              type="text"
+              className="text-input"
               placeholder="Search by topper name (e.g. 'Diksha Joshi', 'Anjali Sharma')..."
               value={topperQuery}
               onChange={(e) => handleTopperQueryChange(e.target.value)}
               style={{ width: '100%', fontSize: '1rem', padding: '0.8rem 1.2rem', boxSizing: 'border-box' }}
             />
             {topperSuggestions.length > 0 && (
-              <div style={{ 
-                position: 'absolute', 
-                top: '100%', 
-                left: 0, 
-                right: 0, 
-                background: 'rgba(15, 16, 25, 0.98)', 
-                border: '1px solid var(--glass-border)', 
-                borderRadius: '8px', 
-                marginTop: '0.25rem', 
+              <div style={{
+                position: 'absolute',
+                top: '100%',
+                left: 0,
+                right: 0,
+                background: 'rgba(15, 16, 25, 0.98)',
+                border: '1px solid var(--glass-border)',
+                borderRadius: '8px',
+                marginTop: '0.25rem',
                 zIndex: 10,
                 boxShadow: '0 8px 32px 0 rgba(0, 0, 0, 0.5)',
                 maxHeight: '200px',
                 overflowY: 'auto'
               }}>
                 {topperSuggestions.map((suggestion, sIdx) => (
-                  <div 
+                  <div
                     key={sIdx}
                     onClick={() => {
                       setTopperQuery(suggestion.candidate_name);
                       handleTopperSearch(suggestion.candidate_name);
                     }}
-                    style={{ 
-                      padding: '0.75rem 1.2rem', 
-                      cursor: 'pointer', 
+                    style={{
+                      padding: '0.75rem 1.2rem',
+                      cursor: 'pointer',
                       borderBottom: '1px solid rgba(255, 255, 255, 0.05)',
                       display: 'flex',
                       justifyContent: 'space-between',
@@ -3034,10 +3033,10 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
               </div>
             )}
           </div>
-          <button 
-            type="button" 
-            className="btn-primary" 
-            style={{ padding: '0 2rem', marginTop: 0 }} 
+          <button
+            type="button"
+            className="btn-primary"
+            style={{ padding: '0 2rem', marginTop: 0 }}
             disabled={isTopperLoading}
             onClick={() => handleTopperSearch()}
           >
@@ -3053,11 +3052,11 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
             {Object.entries(groupedTopperResults).map(([subjectName, docs]) => (
               <div key={subjectName} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                <h3 style={{ 
-                  fontSize: '1.1rem', 
-                  color: 'var(--primary)', 
-                  borderBottom: '2px solid rgba(157, 78, 221, 0.3)', 
-                  paddingBottom: '0.5rem', 
+                <h3 style={{
+                  fontSize: '1.1rem',
+                  color: 'var(--primary)',
+                  borderBottom: '2px solid rgba(157, 78, 221, 0.3)',
+                  paddingBottom: '0.5rem',
                   marginBottom: '0.5rem',
                   display: 'flex',
                   alignItems: 'center',
@@ -3066,17 +3065,17 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                   <GraduationCap size={20} />
                   {subjectName} ({docs.length} copies)
                 </h3>
-                
+
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
                   {docs.map((doc, docIdx) => {
                     const isPaperExpanded = !!expandedPapers[doc.id];
                     return (
-                      <div 
-                        key={docIdx} 
-                        style={{ 
-                          background: 'rgba(255, 255, 255, 0.01)', 
-                          border: '1px solid var(--glass-border)', 
-                          borderRadius: '12px', 
+                      <div
+                        key={docIdx}
+                        style={{
+                          background: 'rgba(255, 255, 255, 0.01)',
+                          border: '1px solid var(--glass-border)',
+                          borderRadius: '12px',
                           padding: '1.25rem',
                           display: 'flex',
                           flexDirection: 'column',
@@ -3085,13 +3084,13 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                         }}
                       >
                         {/* Expandable Paper Header */}
-                        <div 
+                        <div
                           onClick={() => togglePaper(doc.id)}
-                          style={{ 
-                            display: 'flex', 
-                            justifyContent: 'space-between', 
-                            alignItems: 'center', 
-                            flexWrap: 'wrap', 
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            flexWrap: 'wrap',
                             gap: '1rem',
                             cursor: 'pointer'
                           }}
@@ -3118,27 +3117,27 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                             <div style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '0.25rem' }}>
                               Mapped Questions ({doc.qa_mappings.length}):
                             </div>
-                            
+
                             {doc.qa_mappings.map((mapping, mapIdx) => {
                               const isExpanded = !!expandedQuestions[`${doc.id}-${mapping.page_number}-${mapIdx}`];
                               return (
-                                <div 
-                                  key={mapIdx} 
-                                  style={{ 
-                                    background: readQuestions[mapping.question] ? 'rgba(16, 185, 129, 0.02)' : 'rgba(0, 0, 0, 0.2)', 
-                                    border: readQuestions[mapping.question] ? '1px solid rgba(16, 185, 129, 0.25)' : '1px solid rgba(255, 255, 255, 0.03)', 
-                                    borderRadius: '8px', 
-                                    overflow: 'hidden' 
+                                <div
+                                  key={mapIdx}
+                                  style={{
+                                    background: readQuestions[mapping.question] ? 'rgba(16, 185, 129, 0.02)' : 'rgba(0, 0, 0, 0.2)',
+                                    border: readQuestions[mapping.question] ? '1px solid rgba(16, 185, 129, 0.25)' : '1px solid rgba(255, 255, 255, 0.03)',
+                                    borderRadius: '8px',
+                                    overflow: 'hidden'
                                   }}
                                 >
                                   {/* Question Header */}
-                                  <div 
+                                  <div
                                     onClick={() => toggleQuestion(doc.id, mapping.page_number, mapIdx)}
-                                    style={{ 
-                                      padding: '0.75rem 1rem', 
-                                      cursor: 'pointer', 
-                                      display: 'flex', 
-                                      alignItems: 'center', 
+                                    style={{
+                                      padding: '0.75rem 1rem',
+                                      cursor: 'pointer',
+                                      display: 'flex',
+                                      alignItems: 'center',
                                       justifyContent: 'space-between',
                                       gap: '1.5rem',
                                       background: isExpanded ? 'rgba(157, 78, 221, 0.08)' : 'transparent',
@@ -3147,7 +3146,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                                   >
                                     <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem', flex: 1 }}>
                                       {/* Circular checkmark toggle button */}
-                                      <button 
+                                      <button
                                         onClick={(e) => {
                                           e.stopPropagation();
                                           toggleQuestionRead(mapping.question, doc.subject || "GS 1", doc.id);
@@ -3183,11 +3182,11 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                                         </div>
                                       </div>
                                     </div>
-                                    
+
                                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexShrink: 0 }}>
-                                      <span style={{ 
-                                        color: 'var(--accent)', 
-                                        fontWeight: 600, 
+                                      <span style={{
+                                        color: 'var(--accent)',
+                                        fontWeight: 600,
                                         fontSize: '0.75rem',
                                         background: 'rgba(76, 201, 240, 0.1)',
                                         padding: '0.15rem 0.45rem',
@@ -3202,19 +3201,19 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                                   {/* Expanded Answer content */}
                                   {isExpanded && (
                                     <div style={{ padding: '1.25rem', borderTop: '1px solid rgba(255,255,255,0.05)', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-                                      
+
                                       {/* Answer Text */}
                                       <div>
                                         <div style={{ fontWeight: 600, color: '#fff', fontSize: '0.85rem', marginBottom: '0.4rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                                           Answer Transcript:
                                         </div>
-                                        <div 
-                                          className="db-a-text" 
-                                          style={{ 
-                                            fontSize: '0.88rem', 
-                                            padding: '0.85rem', 
-                                            background: 'rgba(0,0,0,0.3)', 
-                                            borderRadius: '6px', 
+                                        <div
+                                          className="db-a-text"
+                                          style={{
+                                            fontSize: '0.88rem',
+                                            padding: '0.85rem',
+                                            background: 'rgba(0,0,0,0.3)',
+                                            borderRadius: '6px',
                                             borderLeft: '3px solid var(--primary)',
                                             whiteSpace: 'pre-wrap'
                                           }}
@@ -3254,7 +3253,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
 
                                       {/* Action Links */}
                                       <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '0.25rem' }}>
-                                        <a 
+                                        <a
                                           href={`/viewer?docId=${doc.id}&page=${mapping.first_page_number || mapping.page_number}&topper=${encodeURIComponent(doc.candidate_name)}&rank=${encodeURIComponent(doc.candidate_rank || '')}&question=${encodeURIComponent(mapping.question)}`}
                                           target="_blank"
                                           rel="noopener noreferrer"
@@ -3272,7 +3271,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
                             })}
                           </div>
                         )}
-                        
+
                         {!isPaperExpanded && doc.qa_mappings && doc.qa_mappings.length > 0 && (
                           <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', fontStyle: 'italic', marginTop: '0.25rem', borderTop: '1px solid rgba(255, 255, 255, 0.03)', paddingTop: '0.5rem' }}>
                             💡 Click card to expand and view {doc.qa_mappings.length} questions.
@@ -3314,7 +3313,7 @@ function SearchPortal({ readQuestions, toggleQuestionRead }) {
    =========================================================================== */
 function TopperAnswersCompare() {
   const location = useLocation();
-  
+
   // Parse query params
   const queryParams = new URLSearchParams(location.search);
   const subject = queryParams.get('subject') || '';
@@ -3336,11 +3335,11 @@ function TopperAnswersCompare() {
       try {
         const res = await fetch(`${API_BASE}/api/pyq-dashboard?subject=${encodeURIComponent(subject)}`);
         const data = await res.json();
-        
+
         // Find matching question
         let foundAnswers = [];
         const normQ = questionText.trim().toLowerCase();
-        
+
         if (data && data.sections) {
           for (const sec of data.sections) {
             for (const pt of sec.points) {
@@ -3429,12 +3428,12 @@ function TopperAnswersCompare() {
                     </div>
                   </div>
                 </div>
-                
+
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <div className="viewer-header-meta">
                     Page {topper.page_number}
                   </div>
-                  <a 
+                  <a
                     href={`/viewer?docId=${topper.document_id}&page=${topper.first_page_number || topper.page_number}&topper=${encodeURIComponent(topper.candidate_name)}&rank=${encodeURIComponent(topper.candidate_rank)}&year=${encodeURIComponent(topper.candidate_year || '')}&question=${encodeURIComponent(questionText)}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -3470,7 +3469,7 @@ function CopyViewer() {
   const [currentPage, setCurrentPage] = useState(initialPage);
   const [qaData, setQaData] = useState([]);
   const [ocrText, setOcrText] = useState('');
-  
+
   const [zoom, setZoom] = useState(1);
   const [isLoadingContent, setIsLoadingContent] = useState(true);
   const [imageError, setImageError] = useState(false);
@@ -3492,7 +3491,7 @@ function CopyViewer() {
     }
     const selection = window.getSelection();
     const text = selection.toString().trim();
-    
+
     if (text) {
       const range = selection.getRangeAt(0);
       const rect = range.getBoundingClientRect();
@@ -3500,7 +3499,7 @@ function CopyViewer() {
       let pointVal = '';
       let node = range.commonAncestorContainer;
       if (node.nodeType === 3) node = node.parentNode;
-      
+
       const qaCard = node.closest('.panel');
       if (qaCard) {
         const questionEl = qaCard.querySelector('h4');
@@ -3589,7 +3588,7 @@ function CopyViewer() {
 
   useEffect(() => {
     checkReadStatus();
-    
+
     const channel = new BroadcastChannel('upsc_progress_channel');
     channel.onmessage = (event) => {
       if (event.data === 'update') {
@@ -3606,11 +3605,11 @@ function CopyViewer() {
     const username = localStorage.getItem("upsc_current_user") || "admin";
     const endpoint = isQuestionRead ? '/api/progress/mark-unread' : '/api/progress/mark-read';
     const subject = docInfo?.subject || 'GS 1';
-    
+
     const payload = isQuestionRead
       ? { username, question_text: urlQuestion }
       : { username, subject, question_text: urlQuestion, document_id: docId ? parseInt(docId, 10) : null };
-      
+
     try {
       const res = await fetch(`${API_BASE}${endpoint}`, {
         method: 'POST',
@@ -3619,7 +3618,7 @@ function CopyViewer() {
       });
       if (res.ok) {
         setIsQuestionRead(!isQuestionRead);
-        
+
         // Broadcast the update to other tabs (like the main tab)
         const channel = new BroadcastChannel('upsc_progress_channel');
         channel.postMessage('update');
@@ -3720,7 +3719,7 @@ function CopyViewer() {
       ...prev,
       [evalKey]: { loading: true, result: null, error: null }
     }));
-    
+
     try {
       const res = await fetch(`${API_BASE}/api/evaluate-structure`, {
         method: 'POST',
@@ -3730,7 +3729,7 @@ function CopyViewer() {
           question: questionText
         })
       });
-      
+
       if (res.ok) {
         const data = await res.json();
         setEvaluations(prev => ({
@@ -3770,7 +3769,7 @@ function CopyViewer() {
   // Fetch QA mappings and raw OCR text on page change
   useEffect(() => {
     if (!docId || !currentPage) return;
-    
+
     const fetchPageContent = async () => {
       setIsLoadingContent(true);
       setImageError(false); // Reset image error when changing pages
@@ -3809,7 +3808,7 @@ function CopyViewer() {
   const handleResetZoom = () => setZoom(1);
 
   const handleCopyText = () => {
-    const textToCopy = activeTab === 'gemini' 
+    const textToCopy = activeTab === 'gemini'
       ? qaData.map(q => `Question: ${q.question}\nAnswer: ${q.answer}\n`).join('\n')
       : ocrText;
     navigator.clipboard.writeText(textToCopy);
@@ -3850,17 +3849,17 @@ function CopyViewer() {
 
         {/* Global Page Navigator in Header */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <button 
-            className="viewer-btn" 
+          <button
+            className="viewer-btn"
             onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
             disabled={currentPage <= 1}
           >
             ← Previous Page
           </button>
-          
-          <select 
-            className="select-input" 
-            value={currentPage} 
+
+          <select
+            className="select-input"
+            value={currentPage}
             onChange={(e) => setCurrentPage(parseInt(e.target.value, 10))}
             style={{ padding: '0.4rem 0.6rem', background: 'rgba(0,0,0,0.5)', fontSize: '0.85rem' }}
           >
@@ -3869,8 +3868,8 @@ function CopyViewer() {
             ))}
           </select>
 
-          <button 
-            className="viewer-btn" 
+          <button
+            className="viewer-btn"
             onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
             disabled={currentPage >= totalPages}
           >
@@ -3928,14 +3927,14 @@ function CopyViewer() {
             </div>
           </div>
 
-          <div 
+          <div
             ref={containerRef}
             className="viewer-content-area"
             onMouseDown={handleMouseDown}
             onMouseLeave={handleMouseLeave}
             onMouseUp={handleMouseUp}
             onMouseMove={handleMouseMove}
-            style={{ 
+            style={{
               cursor: isDragging ? 'grabbing' : 'grab',
               userSelect: 'none'
             }}
@@ -3944,7 +3943,7 @@ function CopyViewer() {
               <div className="viewer-loading-state">
                 <div style={{ fontSize: '2rem' }}>⚠️</div>
                 <div style={{ textAlign: 'center', maxWidth: '300px' }}>
-                  Failed to render page image.<br/>
+                  Failed to render page image.<br />
                   <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
                     (Check if PDF exists at {docInfo?.full_path})
                   </span>
@@ -3952,9 +3951,9 @@ function CopyViewer() {
               </div>
             ) : (
               <div className="viewer-image-wrapper" style={{ transform: `scale(${zoom})` }}>
-                <img 
-                  src={imageSrc} 
-                  alt={`Topper answer sheet page ${currentPage}`} 
+                <img
+                  src={imageSrc}
+                  alt={`Topper answer sheet page ${currentPage}`}
                   className="viewer-pdf-img"
                   draggable={false}
                   onError={() => setImageError(true)}
@@ -3970,7 +3969,7 @@ function CopyViewer() {
           <div className="viewer-pane-header" style={{ padding: '0 0.5rem 0 1.25rem' }}>
             {/* Tab switchers */}
             <div style={{ display: 'flex', gap: '0.25rem' }}>
-              <button 
+              <button
                 className={`viewer-btn ${activeTab === 'gemini' ? 'active' : ''}`}
                 onClick={() => setActiveTab('gemini')}
                 style={{
@@ -3983,7 +3982,7 @@ function CopyViewer() {
               >
                 🤖 Gemini Cleaned Answer {qaData.length > 0 && `(${qaData.length})`}
               </button>
-              <button 
+              <button
                 className={`viewer-btn ${activeTab === 'raw' ? 'active' : ''}`}
                 onClick={() => setActiveTab('raw')}
                 style={{
@@ -4020,18 +4019,18 @@ function CopyViewer() {
                         📍 {qa.syllabus_section}
                         {qa.syllabus_point && ` — ${qa.syllabus_point.substring(0, 100)}${qa.syllabus_point.length > 100 ? '...' : ''}`}
                       </div>
-                      
+
                       <h4 style={{ color: '#fff', fontSize: '1rem', fontWeight: 600, margin: '0 0 0.75rem 0', lineHeight: '1.5' }}>
                         Q. {qa.question}
                       </h4>
 
-                      <div style={{ 
-                        background: 'rgba(0,0,0,0.25)', 
-                        padding: '1.25rem', 
-                        borderRadius: '8px', 
+                      <div style={{
+                        background: 'rgba(0,0,0,0.25)',
+                        padding: '1.25rem',
+                        borderRadius: '8px',
                         borderLeft: '3px solid var(--primary)',
-                        color: 'var(--text)', 
-                        fontSize: '0.94rem', 
+                        color: 'var(--text)',
+                        fontSize: '0.94rem',
                         marginBottom: '1rem'
                       }}>
                         <FormatAnswer text={qa.answer} />
@@ -4158,8 +4157,8 @@ function CopyViewer() {
                   <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', textAlign: 'center', maxWidth: '280px', marginTop: '0.5rem' }}>
                     Gemini did not identify any mains syllabus questions mapped to this page. Showing raw transcript instead.
                   </p>
-                  <button 
-                    className="viewer-btn" 
+                  <button
+                    className="viewer-btn"
                     onClick={() => setActiveTab('raw')}
                     style={{ marginTop: '0.75rem', background: 'var(--primary)' }}
                   >
@@ -4229,7 +4228,7 @@ function CopyViewer() {
           <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--accent)', display: 'flex', alignItems: 'center', gap: '4px' }}>
             <PenTool size={14} /> Add New Note
           </div>
-          
+
           <div>
             <label style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>Note Text</label>
             <textarea
@@ -4243,7 +4242,7 @@ function CopyViewer() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
             <div>
               <label style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>Syllabus Section</label>
-              <input 
+              <input
                 type="text"
                 className="text-input"
                 value={detectedSection}
@@ -4253,7 +4252,7 @@ function CopyViewer() {
             </div>
             <div>
               <label style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>Syllabus Point</label>
-              <textarea 
+              <textarea
                 className="text-input"
                 value={detectedPoint}
                 onChange={(e) => setDetectedPoint(e.target.value)}
@@ -4335,7 +4334,7 @@ function LoginScreen({ onLoginSuccess }) {
           <h2>UPSC Toppers Copies Portal</h2>
           <p>Login to track progress & analyze questions</p>
         </div>
-        
+
         {error && (
           <div className="login-error">
             <AlertCircle size={16} />
@@ -4346,23 +4345,23 @@ function LoginScreen({ onLoginSuccess }) {
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
           <div className="input-group">
             <label className="input-label">Username</label>
-            <input 
-              type="text" 
-              className="text-input" 
-              placeholder="Enter username" 
+            <input
+              type="text"
+              className="text-input"
+              placeholder="Enter username"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               disabled={isLoading}
               required
             />
           </div>
-          
+
           <div className="input-group">
             <label className="input-label">Password</label>
-            <input 
-              type="password" 
-              className="text-input" 
-              placeholder="Enter password" 
+            <input
+              type="password"
+              className="text-input"
+              placeholder="Enter password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               disabled={isLoading}
@@ -4421,7 +4420,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
     const readDates = new Set(dailyStats.map(d => d.date));
     let streak = 0;
     let checkDate = new Date();
-    
+
     // Check today
     let todayStr = checkDate.toISOString().split('T')[0];
     if (readDates.has(todayStr)) {
@@ -4472,7 +4471,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
       const y = height - ((val - min) / range) * (height - 6) - 3;
       return `${x},${y}`;
     });
-    
+
     return (
       <svg width={width} height={height} style={{ overflow: 'visible' }}>
         <polyline
@@ -4559,17 +4558,17 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
     const paddingRight = 15;
     const paddingTop = 15;
     const paddingBottom = 25;
-    
+
     const chartWidth = width - paddingLeft - paddingRight;
     const chartHeight = height - paddingTop - paddingBottom;
-    
+
     const maxCount = Math.max(...counts, 4);
-    
+
     const ticks = [];
     for (let i = 0; i <= 4; i++) {
       ticks.push(Math.round((maxCount / 4) * i));
     }
-    
+
     return (
       <div style={{ position: 'relative', width: '100%', marginTop: '0.5rem' }}>
         <svg viewBox={`0 0 ${width} ${height}`} width="100%" height="180px" style={{ display: 'block', overflow: 'visible' }}>
@@ -4577,20 +4576,20 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
             const y = paddingTop + chartHeight - (tick / maxCount) * chartHeight;
             return (
               <g key={idx}>
-                <line 
-                  x1={paddingLeft} 
-                  y1={y} 
-                  x2={width - paddingRight} 
-                  y2={y} 
-                  stroke="rgba(255, 255, 255, 0.05)" 
-                  strokeWidth="1" 
-                  strokeDasharray="4 4" 
+                <line
+                  x1={paddingLeft}
+                  y1={y}
+                  x2={width - paddingRight}
+                  y2={y}
+                  stroke="rgba(255, 255, 255, 0.05)"
+                  strokeWidth="1"
+                  strokeDasharray="4 4"
                 />
-                <text 
-                  x={paddingLeft - 8} 
-                  y={y + 3} 
-                  fill="var(--text-muted)" 
-                  fontSize="9" 
+                <text
+                  x={paddingLeft - 8}
+                  y={y + 3}
+                  fill="var(--text-muted)"
+                  fontSize="9"
                   textAnchor="end"
                   style={{ fontFamily: 'var(--mono)' }}
                 >
@@ -4599,13 +4598,13 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
               </g>
             );
           })}
-          
+
           {counts.map((val, idx) => {
             const barWidth = 24;
             const x = paddingLeft + (idx / (counts.length - 1)) * (chartWidth - barWidth) + barWidth / 2;
             const barHeight = (val / maxCount) * chartHeight;
             const y = paddingTop + chartHeight - barHeight;
-            
+
             return (
               <g key={idx}>
                 <rect
@@ -4618,11 +4617,11 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
                   opacity={val > 0 ? 0.85 : 0.15}
                   style={{ transition: 'all 0.3s ease' }}
                 />
-                <text 
-                  x={x} 
-                  y={height - 5} 
-                  fill="var(--text-muted)" 
-                  fontSize="9" 
+                <text
+                  x={x}
+                  y={height - 5}
+                  fill="var(--text-muted)"
+                  fontSize="9"
                   textAnchor="middle"
                   style={{ fontFamily: 'var(--sans)' }}
                 >
@@ -4631,7 +4630,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
               </g>
             );
           })}
-          
+
           <defs>
             <linearGradient id="trendBarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
               <stop offset="0%" stopColor="var(--primary)" />
@@ -4665,7 +4664,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
     const s = stats?.subject_stats?.[subKey] || { points_covered: 0, points_total: 0, questions_read: 0, questions_total: 0 };
     const pctCovered = s.points_total > 0 ? Math.round((s.points_covered / s.points_total) * 100) : 0;
     const pyqsPct = s.questions_total > 0 ? Math.round((s.questions_read / s.questions_total) * 100) : 0;
-    
+
     return {
       pctCovered,
       pyqsSolvedText: `${s.questions_read}/${s.questions_total}`,
@@ -4708,12 +4707,12 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
           <h2 className="portal-title">📈 Progress Dashboard</h2>
           <p className="portal-subtitle" style={{ margin: 0 }}>Track your preparation journey and analyze performance.</p>
         </div>
-        
+
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
           {/* Subject Selector */}
           <div style={{ display: 'flex', alignItems: 'center', background: 'rgba(0, 0, 0, 0.4)', border: '1px solid var(--glass-border)', borderRadius: '10px', padding: '0 0.75rem', height: '42px' }}>
             <BookOpen size={16} color="var(--primary)" style={{ marginRight: '0.5rem' }} />
-            <select 
+            <select
               value={subjectFilter}
               onChange={(e) => setSubjectFilter(e.target.value)}
               style={{ background: 'transparent', border: 'none', color: '#fff', fontSize: '0.88rem', fontWeight: 600, outline: 'none', cursor: 'pointer', fontFamily: 'var(--sans)' }}
@@ -4784,7 +4783,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
               <option>Last 30 Days</option>
             </select>
           </div>
-          
+
           <div style={{ display: 'flex', alignItems: 'center', gap: '2rem', marginTop: '0.5rem', flexWrap: 'wrap' }}>
             <div style={{ position: 'relative', width: '130px', height: '130px', flexShrink: 0 }}>
               <svg width="130" height="130" viewBox="0 0 130 130" style={{ transform: 'rotate(-90deg)' }}>
@@ -4843,7 +4842,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
         <div className="panel" style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <h3 style={{ margin: 0, color: '#fff', fontSize: '1.05rem', fontWeight: 700 }}>Progress Trend</h3>
-            <select 
+            <select
               value={trendType}
               onChange={(e) => setTrendType(e.target.value)}
               style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '6px', color: 'var(--text-muted)', fontSize: '0.75rem', padding: '0.2rem 0.5rem', outline: 'none', cursor: 'pointer' }}
@@ -4853,7 +4852,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
               <option value="month">Month-wise</option>
             </select>
           </div>
-          
+
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', fontSize: '0.7rem', color: 'var(--text-muted)', marginBottom: '0.5rem', borderBottom: '1px solid rgba(255,255,255,0.03)', paddingBottom: '0.5rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
               <span style={{ width: '12px', height: '12px', background: 'var(--primary)', borderRadius: '3px' }} />
@@ -5112,11 +5111,11 @@ function NotesDashboard({ subjects }) {
     }
 
     const opt = {
-      margin:       [15, 15, 15, 15],
-      filename:     `${selectedSub.replace(/\s+/g, '_')}_Notes.pdf`,
-      image:        { type: 'jpeg', quality: 0.98 },
-      html2canvas:  { scale: 2, useCORS: true, letterRendering: true },
-      jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+      margin: [15, 15, 15, 15],
+      filename: `${selectedSub.replace(/\s+/g, '_')}_Notes.pdf`,
+      image: { type: 'jpeg', quality: 0.98 },
+      html2canvas: { scale: 2, useCORS: true, letterRendering: true },
+      jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
     };
 
     window.html2pdf().set(opt).from(printEl).save();
@@ -5158,7 +5157,7 @@ function NotesDashboard({ subjects }) {
             Manage study notes captured directly from topper copies organized by syllabus.
           </p>
         </div>
-        
+
         <button
           className="viewer-btn"
           onClick={handleDownloadPDF}
@@ -5215,7 +5214,7 @@ function NotesDashboard({ subjects }) {
         </div>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-          
+
           {/* Syllabus Organized Sections */}
           {syllabus.map((sec, secIdx) => {
             const hasNotes = sectionHasNotes(sec);
@@ -5241,7 +5240,7 @@ function NotesDashboard({ subjects }) {
                         <ul style={{ paddingLeft: '1.25rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                           {ptNotes.map(note => (
                             <li key={note.id} style={{ color: 'var(--text)', fontSize: '0.92rem', lineHeight: '1.5', listStyleType: 'disc' }}>
-                              
+
                               {/* Inline Edit form */}
                               {editingNoteId === note.id ? (
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>
@@ -5299,7 +5298,7 @@ function NotesDashboard({ subjects }) {
                                   </div>
                                 </div>
                               )}
-                              
+
                             </li>
                           ))}
                         </ul>
@@ -5322,7 +5321,7 @@ function NotesDashboard({ subjects }) {
                 <ul style={{ paddingLeft: '1.25rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                   {generalNotesList.map(note => (
                     <li key={note.id} style={{ color: 'var(--text)', fontSize: '0.92rem', lineHeight: '1.5', listStyleType: 'disc' }}>
-                      
+
                       {editingNoteId === note.id ? (
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '0.5rem' }}>
                           <textarea
@@ -5378,14 +5377,14 @@ function NotesDashboard({ subjects }) {
                           </div>
                         </div>
                       )}
-                      
+
                     </li>
                   ))}
                 </ul>
               </div>
             </div>
           )}
-          
+
         </div>
       )}
     </div>
