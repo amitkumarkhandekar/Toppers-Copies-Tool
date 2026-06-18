@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Aditya Hriday Upadhyay",
+  "candidate_rank": "154",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-17 22:43:22",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "In many ways, the Spanish civil war was the opening act of WWII. Comment.",
+          "answer": "### **Spanish Civil War**\n\nSpanish Civil War took place during mid 1930s and was struggle between Right faction led by Franco and left wing led by communists, socialists.\n\n### **How it was start of WWII**\n\n1. **Hitler and Mussolini indulgence**: Armed support of Hitler including bombings to support right led by Franco alarmed allies powers.\n\n2. **Failure of League of Nations**: League of Nations failed to quell Spanish violence and also did not ably act against Hitler for bombings.",
+          "fodder_material": {
+            "data_definitions": "Spanish Civil War (1936-1939) served as a testing ground for new military tactics and weaponry.",
+            "case_studies": "Guernica bombing by the German Condor Legion.",
+            "mnemonics": "H-F-I-A (Hitler, Failure of League, Italy-Germany proximity, Appeasement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "In many ways, the Spanish civil war was the opening act of WWII. Comment.",
+          "answer": "(3) **Italy-Germany**: After Invasion of Abyssinia, Mussolini grew away from west and went closer to Hitler by pledging support to Hitler.\n\n(4) **Appeasement by Allies**: Reluctance by Allies to act against Hitler emboldened him to acquisition of Russia and invasion of Poland.\n\n### **Other Factors that led to WWII**\n\n- Unfair Treaty of Versailles on Germany\n- Japan invasion of Manchuria\n- Anglo-German Naval Agreement and breaking stressa front\n- Archluss of Austria & Poland invasion\n\nSpanish Civil war represented growing worldwide turbulence and signalled the atrocious policy of Hitler and Mussolini.",
+          "fodder_material": {
+            "data_definitions": "Appeasement policy: Diplomatic policy of making political or material concessions to an aggressive power to avoid conflict.",
+            "case_studies": "Stresa Front collapse.",
+            "mnemonics": "I-A-U-J-A-A (Italy, Appeasement, Unfair Treaty, Japan, Anglo-German, Archluss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "How will you explain the different fates of Buddhism and Jainism despite a slew of similarities in the two religions?",
+          "answer": "Buddhism and Jainism represent two religions that grew out of Hinduism as a response to its shortcomings and discriminatory towards disadvantaged.\n\n### **Similarities between Religions**\n\n1. **Origin out of Hinduism** - Both Gautam Buddha, Rishabhdeva were Kshatriya.\n2. **Focus on Truth, Non-violence, Celibacy**, awareness to greed and private property.\n3. **Call to give up materialistic life** and aspire for salvations.\n4. **Do not recognised Vedas** as ultimate authority.\n\n| Buddhism | Jainism |\n| :--- | :--- |\n| -> By Gautam Buddha around 400-500 BC | -> Much earlier by Rishabhdeva |\n| -> Do not believe in soul | -> Belive that each individual has soul even inanimate things |",
+          "fodder_material": {
+            "data_definitions": "Heterodox schools (Shramana tradition) emerged in the 6th century BC.",
+            "case_studies": "Patronage of Ashoka for Buddhism vs. Royal patronage of Kharavela for Jainism.",
+            "mnemonics": "O-F-C-V (Origin, Focus, Call, Vedas)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "How will you explain the different fates of Buddhism and Jainism despite a slew of similarities in the two religions?",
+          "answer": "-> Focus on **'Middle Path'** for salvation\n-> Division Mahayana -> Vajrayana -> Hinayana\n-> Do not believe in God\n-> Consider everyone eligible for salvation - women, Shudra\n\n-> Focus on extreme austerity.\n-> Division -> Swetambhar -> Digambhar\n-> Believe in God but consider them below Jina.\n-> Digambhar do not consider women eligible for salvation.\n\nBuddhism and Jainism enriched Indian Society and Culture and also provided a pathway to population disenchanted with oppressive practices of Hinduism.",
+          "fodder_material": {
+            "data_definitions": "Middle Path (Madhyamaka): The Buddhist path of moderation between self-indulgence and self-mortification.",
+            "case_studies": "Council of Pataliputra (Jainism) vs. Fourth Buddhist Council.",
+            "mnemonics": "M-G-E-A (Middle path, God, Eligibility, Austerity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Non-Cooperation Movement democratized India's freedom struggle but suffered from inherent limitations. Discuss.",
+          "answer": "Non-Cooperation movement started on Aug 1, 1920 as a response to Khilafat wrongs and Rowlatt Act followed by Jallianwala Bagh Massacre.\n\n### **How it democratized India's freedom struggle**\n\n**Religious Harmony**: This saw largest participation of Muslims all over country. They were among highest arrests.\n\n**Women, Children**: Women engaged in peaceful protest, picketting of shops and boycott of foreign cloth. Children left govt schools and colleges and joined Vidyapeeth, Jamia Milia.\n\n**Peasants**: Peasants identified with movement and used it to voice their grievance against landlords and British. Eka Movement, Mappila Revolt took place during movement.",
+          "fodder_material": {
+            "data_definitions": "Non-Cooperation Movement (1920-22): First mass movement under Gandhi's leadership.",
+            "case_studies": "Eka Movement (Awadh), Mappila Revolt (Malabar).",
+            "mnemonics": "R-W-P (Religious harmony, Women/Children, Peasants)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Non-Cooperation Movement democratized India's freedom struggle but suffered from inherent limitations. Discuss.",
+          "answer": "**Workers**: Worker section also became part of movement with strikes in mills led by Subranium Siva, V.O Pillai. Also Strikes in plantations in Assam and Railway Dept.\n\n### **Limitations of Movement**\n\n1. Middle class intelligentsia not enthusiastic and reluctant to give up posts, benefits by government.\n2. Peasants protest often took communal overtones such as in Mappla revolt in Kerala.\n3. Demand was very narrow - \"self government\" and redressal of \"Khilafat and Jallianwala Bagh wrong\". No Purna Swaraj.\n4. Momentum of movement affected with attempt to drive wedge between Gandhi and Ali Brothers.\n\nNon-cooperation Movement despite limitations was critical in thwarting invincibility of British and helping Indians belive in ability to drive out British.",
+          "fodder_material": {
+            "data_definitions": "Khilafat issue: Protest against the treatment of the Ottoman Caliph by the British.",
+            "case_studies": "Chauri Chaura incident leading to withdrawal.",
+            "mnemonics": "M-P-D-M (Middle class, Peasants, Demand, Momentum)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically analyse the efficacy of linguistic reorganization of states in addressing the reasons for linguistic divides in post-independent India.",
+          "answer": "As per States Reorganization Act, 1956 Indian States were divided on linguistic, administrative and above all criteria of National interest.\n\n### **Sucess of linguistic reorganization**\n\n1. **Identity of Dravidian Langs**: It helped in protecting identity of Dravidian language - Tamil, Telugu, Kannada and Malayam and end to intense protest led by Potti Sriramulu.\n\n2. **North-East Autonomy**: Separate States and Sixth schedule are significant in satisfying demands of Naga, Mizo, Assamese and Bodo groups.\n\n3. **Punjab Movement**: Punjab formation in 1966 satisfies religious demand of Sikh and separate state for Punjabi speaker.",
+          "fodder_material": {
+            "data_definitions": "States Reorganization Act, 1956: Based on the Fazl Ali Commission report.",
+            "case_studies": "Potti Sriramulu's fast unto death for Andhra state.",
+            "mnemonics": "D-N-P (Dravidian, North-East, Punjab)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically analyse the efficacy of linguistic reorganization of states in addressing the reasons for linguistic divides in post-independent India.",
+          "answer": "(3) **Telangana**: For long Andhra resident wanted a separate state for Telugu speakers -> Telangana in 2014.\n\n(4) **Marathi-Gujarati Conflict** addressed by division of Bombay into Maharashtra & Gujarat. Also Kannada speaker got separate state.\n\n### **Failure of linguistic reorganization**\n\n(1) No check on demands to impose Hindi as National Language - \"One Nation One Language\"\n\n(2) Naga demands of Greater Nagalim continue including formation of NSCN(K) - terrorist group.\n\n(3) Conflict between Maharashtra - Karnataka over Belgaum region.\n\n(4) Assam violence against Bengali, Hindi speaker and Counter consolidation of Bodo speakers - Bodoland.\n\nApart from linguist reorganization, need of hour is to allow diversity, autonomy and socio-economic development so as to quell issue of linguistic divide.",
+          "fodder_material": {
+            "data_definitions": "Linguistic chauvinism: Excessive or prejudiced support for one's own language.",
+            "case_studies": "Belgaum border dispute.",
+            "mnemonics": "T-M-H-N-C-A (Telangana, Marathi-Gujarati, Hindi, Naga, Conflict, Assam)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly discuss the role of plate tectonics theory in explaining the location of volcanoes. Also, explain the multifarious impacts of volcanoes on the surrounding regions.",
+          "answer": "Plate tectonics theory stipulates Earth composed of 7 major and several minor plates and ocean continent part of those plates. All geographic phenomena are result of movement of those plates.\n\n### **Volcano location**\n\nVolcano are primarily located at zone of ocean-ocean convergence where heavier ocean plate subducts under lighter plate. These areas are primarily located along Circum Pacific Region.",
+          "fodder_material": {
+            "data_definitions": "Plate Tectonics: Scientific theory describing the large-scale motion of the plates making up Earth's lithosphere.",
+            "case_studies": "Ring of Fire (Circum-Pacific Belt).",
+            "mnemonics": "C-P-S (Convergence, Plates, Subduction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly discuss the role of plate tectonics theory in explaining the location of volcanoes. Also, explain the multifarious impacts of volcanoes on the surrounding regions.",
+          "answer": "(2) They are also located at site of formation of new ocean crust along Mid oceanic ridges.\n\n### **Destructive Impact of Volcano**\n\n(1) **Loss of Life** - Humans, Animals such as in Mt Vesuvius and Etna.\n(2) **Destruction of Critical Infra**: Roads, Railways, Health Education, Infra.\n(3) **Loss of agricultural lands**, emission of heat in air.\n\n### **Positive Impact**\n\n- Fertile soil\n- Geothermal spots\n- Longterm cooling\n- Tourist spots\n- Minerals - Diamond, Gold on surface\n\nUnderstanding volcano and reduces closer to life should be the foremost priority.",
+          "fodder_material": {
+            "data_definitions": "Mid-oceanic ridge: Underwater mountain system formed by plate tectonics.",
+            "case_studies": "Mt. Vesuvius (Italy), Mt. Etna (Italy).",
+            "mnemonics": "L-D-L-F (Life, Destruction, Loss of land, Fertile soil)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Taking further the success of Aspirational Districts Programme, Aspirational Blocks can help achieve the twin objectives of balanced growth and checking stress migration. Comment.",
+          "answer": "Aspirational District Programme was flagship programme implemented by NITI Aayog in around 112 most backward district of the country.\n\n### **Success**\n\n-> Improvement in Literacy, Nutrition, Gender progress\n-> Community Development in Left Wing Extremism Region\n-> Raising Political consciousness and Increased democratic participation\n-> Diversification of employment and increase in income.\n\n### **Aspirational Block Development Programme**\n\n1. To be implemented in 500 most disadvantaged blocks of the country.\n2. Regions to be monitored across 15 indicators under various categories.",
+          "fodder_material": {
+            "data_definitions": "Aspirational Districts Programme (ADP): Launched in 2018 to transform districts that have shown relatively lesser progress in key social areas.",
+            "case_studies": "NITI Aayog's Delta Ranking.",
+            "mnemonics": "L-C-P-D (Literacy, Community, Political, Diversification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Taking further the success of Aspirational Districts Programme, Aspirational Blocks can help achieve the twin objectives of balanced growth and checking stress migration. Comment.",
+          "answer": "(3) Work towards Bottom-up approach to Policymaking.\n(4) Implementing International Best Practice from NITI Aayog Think Tank.\n\n### **The objective**\n\n**Balanced Growth**\n(1) Focus on Education, Nutrition Social Justice\n(2) Sustainable Model of Growth\n(3) Focus on both genders\n\n**Migration**\n(1) Viable economic opportunities\n(2) Skill Development for self Employment\n(3) Provision of Credit & Capacity Building\n\nWith transparency, continued monitoring and improvement Aspirational Block Programme holds great promise for the future.",
+          "fodder_material": {
+            "data_definitions": "Bottom-up approach: Policy formulation starting from the grassroots level.",
+            "case_studies": "Skill India Mission integration.",
+            "mnemonics": "B-S-G-M (Balanced growth, Sustainable, Gender, Migration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the critical factors for location of defense industries and suggest measures to overcome the challenges.",
+          "answer": "Defense industries are engaged in production of strategic defense equipment, transport and also specific technologies.\n\n### **Critical Factors**\n\n1. **Government policy**: FDI, PLI, Intrest Subvention benefits provided incentivise defense industries.\n\n2. **Labour**: Requirement of skilled labour is critical to success of defense industry. India lacks in this aspect.\n\n3. **Security**: Defense industry are critical to sovereignty of Nation. They are located in stable region free from naxalites insuyent threats.",
+          "fodder_material": {
+            "data_definitions": "Defense Industrial Corridors: Dedicated zones to promote indigenous defense manufacturing.",
+            "case_studies": "Uttar Pradesh and Tamil Nadu Defense Corridors.",
+            "mnemonics": "G-L-S (Government, Labour, Security)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the critical factors for location of defense industries and suggest measures to overcome the challenges.",
+          "answer": "4. **Purpose**: Industries producing warships / aircraft carriers are located near sea. Eg: INS Vikramaditya Vikrant by Cochin Shipyard ltd.\n\n5. **Raw Material**: Require large amount of capital raw material hence located near mafatory industries. Eg: Recent Defence Corridor in Lucknow, Jhansi.\n\n### **Overcoming Challenges**\n\n1. Bilateral cooperation for tech transfer and capacity building of functionaries.\n2. Government should use PPP to buil flourch defence corridor in coutry.\n3. Defence curriculum - key part of graduate to develop able engineer.\n4. FTA, Pacts to source required raw material.\n\nDefence Indigenisation is key to 'Amrit kaal' and Developed Contry by 2047.",
+          "fodder_material": {
+            "data_definitions": "Indigenization: The process of developing and producing defense equipment within the country.",
+            "case_studies": "Cochin Shipyard Limited.",
+            "mnemonics": "P-R-B-P-D-F (Purpose, Raw material, Bilateral, PPP, Defence curriculum, FTA)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent can Socio-Economic-Caste Census (SECC) address the challenges in achieving equitable resource allocation and targeted welfare?",
+          "answer": "Socio-economic Caste Census refers to enumeration of population on basis of caste and economic status. It was last conducted in 2011 but results not in public.\n\n### **Help in resource allocation and targeted welfare**\n\n1. Schemes like Ayushman Bharat, PM-KISAN, NFSA decide beneficiaries based on Socio-economic caste census.\n\n2. **Targeted Programs**: PMSvanidhi for street vendors, PM-Laghu Vyapar Man Dhan, Targeted PDS better implemented.\n\n3. Complement Affirmative Action based on caste with assistance based on multidimensional poverty.\n\n4. Also inform the grants by Central Government to disadvantaged region eg: Grant to BIMARU STATES.",
+          "fodder_material": {
+            "data_definitions": "SECC 2011: First paperless census of India conducted on a massive scale.",
+            "case_studies": "BIMARU states (Bihar, Madhya Pradesh, Rajasthan, Uttar Pradesh).",
+            "mnemonics": "S-T-C-G (Schemes, Targeted, Complement, Grants)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent can Socio-Economic-Caste Census (SECC) address the challenges in achieving equitable resource allocation and targeted welfare?",
+          "answer": "### **Failure of Socio Economic Caste Census**\n\n(1) Sub-castes excluded which remain averse of benefit of Govt policy as per G Rohini Commission.\n\n(2) Inclusion/exclusion error due to improper record keeping and maintenance practices.\n\n(3) Lack of transparency : Prevent accountability of government efforts.\n\nSocio-economic Caste Census needs to backed by transparency and holistic policy making to achieve objective of welfare state in Constitution.",
+          "fodder_material": {
+            "data_definitions": "G. Rohini Commission: Set up to examine the sub-categorization of OBCs.",
+            "case_studies": "Inclusion/Exclusion errors in PDS.",
+            "mnemonics": "S-I-L (Sub-castes, Inclusion/Exclusion, Lack of transparency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Indian society is premised on some common values that give it a composite texture as well as some diverse practices that deepen its heterogeneity. Elucidate.",
+          "answer": "Indian Society multi-religious, multi-linguistic, and diverse in caste, culture and practice.\n\n### **Common values that give it composite texture**\n\n1. Respect to National Flag, Ideals of Freedom struggle which bind India in single thread.\n\n2. Epics of Ramayana, Mahabharat famous from Kashmir to Kanyakumari to Sattriya Sects of Manipur.\n\n3. Cinema, Sports especially cricket unite country towards a common cause - entertainment and nationalism.\n\n4. Agriculture of entire country linked to monsoon is also source of unity to each other concern, practices.",
+          "fodder_material": {
+            "data_definitions": "Composite Culture (Ganga-Jamuni Tehzeeb): The synthesis of different cultural and religious traditions.",
+            "case_studies": "Sattriya dance (Assam).",
+            "mnemonics": "N-E-C-A (Nationalism, Epics, Cinema/Sports, Agriculture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Indian society is premised on some common values that give it a composite texture as well as some diverse practices that deepen its heterogeneity. Elucidate.",
+          "answer": "### **Heterogenety in India**\n\n(1) 23 Scheduled Languages and 1500 Dialects reflect diversity of India.\n\n(2) Hinduism, Islam, Buddhism, Jainism, Parsi, Jews also live in India & practice religion freely.\n\n(3) Bharatnatyam Vs Kathak, Hindustani Vs Carnatic different music forms each with own specialty.\n\n(4) Same festivals of newyear celebrated as Navroj, Ugadi, Gudi parwa in different regions of country.\n\nIndia's diversity should be contained within common values for unity and progress of nation. Respect to diversity essential.",
+          "fodder_material": {
+            "data_definitions": "Heterogeneity: The quality or state of being diverse in character or content.",
+            "case_studies": "Navroj (Parsi), Ugadi (Telugu/Kannada), Gudi Padwa (Marathi).",
+            "mnemonics": "L-R-M-F (Languages, Religions, Music, Festivals)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Population and associated issues, poverty and developmental issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the factors that influence population growth in the country? In this perspective, examine the relevance and need of raising the minimum marriageable age of women for population development.",
+          "answer": "Recently Indian surpassed China to become most populated country in the world.\n\n### **Factors influencing Population Growth**\n\n(1) **Fertility Rate**: 2.1 is replacement rate. Above that population increases.\n\n(2) **Life Expectancy**: As Medical facility increase, Life Expectancy increase leading to increase in old age population.\n\n(3) **Migration**: Emigration reduces population while immigration increases the population.\n\n(4) **Education level**: As per studies higher education level is linked to low population growth.",
+          "fodder_material": {
+            "data_definitions": "Total Fertility Rate (TFR): The average number of children that would be born to a woman over her lifetime.",
+            "case_studies": "India's TFR reaching replacement level (2.1).",
+            "mnemonics": "F-L-M-E (Fertility, Life expectancy, Migration, Education)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Population and associated issues, poverty and developmental issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the factors that influence population growth in the country? In this perspective, examine the relevance and need of raising the minimum marriageable age of women for population development.",
+          "answer": "⑤ **Government policy**: Family planning policy to reduce population growth of country. Eg: One-child Policy of China\n\n### **Need for raising Minimum Age**\n\n**For**\n1. Education of girls critical to responsible mothers.\n2. Prevent anaemia, general issue in young women\n3. Allow women to work and be independent\n4. Maturity of girl child in sex education.\n\n**Against**\n1. Increased illegal marriage.\n2. May lead to unclaimed children due to irresponsible intercourse\n3. Resistance from social groups in Rajasthan, Haryana.\n\nA responsible, well educated women population is key to balanced population growth. This age modification is a welcome step but needs consensus of all stakeholders.",
+          "fodder_material": {
+            "data_definitions": "Replacement level fertility: The level of fertility at which a population exactly replaces itself from one generation to the next.",
+            "case_studies": "Jaya Jaitly Committee on marriage age.",
+            "mnemonics": "E-A-I-M (Education, Anaemia, Independence, Maturity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Bring out the reasons behind the tribal unrest in British India. Also, analyze the reasons for their limited success.",
+          "answer": "Tribals played a key role in organizing resistance against British Rule and evolving their imperialist policies over course of their rule.\nEx: Birsa Munda Revolt, Santhal, Rampa.\n\n### **Reasons behind Tribal Unrest**\n\n**Acquisition of Land**: British forcefully gained control over tribal land which was basis of their survival. Also they prevented practice of shifting cultivation.\n\n**Moneylenders - Dikus**: Growth of Moneylenders due to British tax led to tribals engaged in Debt Trap from hot indirect role of moneylender. This led to protest by Tribals.",
+          "fodder_material": {
+            "data_definitions": "Dikus: Outsiders/exploiters (moneylenders, landlords) in tribal areas.",
+            "case_studies": "Santhal Rebellion (1855), Birsa Munda's Ulgulan.",
+            "mnemonics": "L-D (Land, Dikus)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Bring out the reasons behind the tribal unrest in British India. Also, analyze the reasons for their limited success.",
+          "answer": "**Unfair Laws**: Rampa Rebellion was in response to the exploitative Decan forest laws. This was led by Alluri Sitaram Raju. eg: Forest Laws, 1897\n\n**Attempts of Conversion**: Also British promoted missionary activities leading to attempt to convert tribals. This was one of reason behind Ulgulan (Birsa Munda) Revolt.\n\n**Forest Resources**: Tribals considered themselves as guardian of forest resources- wood, fruits, leaves. British control of it enraged tribal.\n\n### **Reasons for Limited success of tribals**\n\n(1) **Primitive methods**: Tribals only had primitive tools- bows, axe against cannon, gun and rifles.",
+          "fodder_material": {
+            "data_definitions": "Ulgulan: The 'Great Tumult' or rebellion led by Birsa Munda.",
+            "case_studies": "Rampa Rebellion (Alluri Sitaram Raju).",
+            "mnemonics": "U-A-F (Unfair laws, Attempts of conversion, Forest resources)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Bring out the reasons behind the tribal unrest in British India. Also, analyze the reasons for their limited success.",
+          "answer": "(2) **Leadership**: Apart from Birsa Munda, Alluri Sitaram Raju Tribal Movement lacked great leaders.\n\n(3) **Local support to British**: Local landlords, moneylenders and even rulers supported British in exploitative practices.\n\n(4) **No Clear Vision**: Tribal Movement lacked clear strategy / vision for taking on British and alternative after.\n\n(5) **Cut from Mainstream**: Due to diversion from mainstream politics, they did not find enough support from Congress, Muslim League.\n\nTribals were vital in mounting challenge to British Rule. As a recognition of this government declared birthday of Birsa Munda - \"Jan Jatiya\" Gaurav Diwas.",
+          "fodder_material": {
+            "data_definitions": "Jan Jatiya Gaurav Diwas: Celebrated on 15th November to honor Birsa Munda.",
+            "case_studies": "Birsa Munda's role in Munda Ulgulan.",
+            "mnemonics": "L-L-V-M (Leadership, Local support, Vision, Mainstream)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "The independence of India was not a result of a forced expulsion of the Empire, as desired by the Quit India Movement; it was rather a confluence of domestic politics and global circumstances. Analyze.",
+          "answer": "India got independence on 15th Aug 1947 as per Indian Independence Act formulated by Lord Mountbatten.\n\n### **Quit India Movement**\nLaunched on 8th Aug 1942 after failure of Cripps Mission to drive British out of India. It demanded complete independence and consisted of - violent protest, mass arrests, underground-attacks, parallel govts etc.\n\n### **Result of Domestic Politics**\n\n(1) **Quit India Movement**: Convined British of inability to govern India without cooperation from locals.\n\n(2) **Royal Navy Mutiny**: INS Talwar mutiny against misgovernance and INA Trial were one of the last nails in coffin of British reflecting mass dissent.",
+          "fodder_material": {
+            "data_definitions": "Quit India Movement (1942): 'Do or Die' call by Gandhi.",
+            "case_studies": "Royal Indian Navy Mutiny (1946).",
+            "mnemonics": "Q-R (Quit India, Royal Navy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "The independence of India was not a result of a forced expulsion of the Empire, as desired by the Quit India Movement; it was rather a confluence of domestic politics and global circumstances. Analyze.",
+          "answer": "(3) **Bengal Famine**: Famine of 1943 claiming thousands of lives invited huge British Criticism even on International Forum and led to widespread demands of withdrawal.\n\n(4) **Muslim League Demands**: Growing demands of Muslim league with violent protest - direct action led to fear among British of disaster of communal violence with British being responsible.\n\n### **Global Circumstances**\n\n(1) **WWII consequences**: WWII had placed huge economic debt on Britain which could no longer engage in draining wars & invasion.\n\n(2) **Rise of US and USSR**: US and USSR were against imperialistic ambitions of Europe and pushed for decolonization.",
+          "fodder_material": {
+            "data_definitions": "Bengal Famine (1943): Man-made famine caused by British policies.",
+            "case_studies": "Direct Action Day (1946).",
+            "mnemonics": "B-M-W-U (Bengal Famine, Muslim League, WWII, US/USSR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "The independence of India was not a result of a forced expulsion of the Empire, as desired by the Quit India Movement; it was rather a confluence of domestic politics and global circumstances. Analyze.",
+          "answer": "(3) **United Nations**: Formation of United Nations key to demand of independence of colonized States\n\n(4) **Growing struggle in Africa, South-East Asia** also led British to concede demand of leaving India.\n\nQuit India Movement -> Navy revolt -> Cabinet Mission -> Atlee Declaration -> Mountbatten Plan -> Indian Independent Act\n\nHence India's eventual independence was both a consequence of domestic struggle and global circumstance.",
+          "fodder_material": {
+            "data_definitions": "Decolonization: The process of undoing colonialism.",
+            "case_studies": "Atlee Declaration (1947).",
+            "mnemonics": "U-G (UN, Growing struggles)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain why Sufism, a liberal reform movement in Islam could deepen its roots in the Indian sub-continent, despite Islam being a foreign religion? Also, bring out the impacts of Sufism on Indian society.",
+          "answer": "Sufism movement in Islam believed in method of prayers, music and meditation to achieve salvation. It was led by Chisti, Qadiri Schools etc.\n\n### **Why Sufism deepen roots in India**\n\n(1) Similarity to Bhakti Movement with focus on music such as Qawalli to express devotion to God.\n\n(2) **Led to liberal ruler**: King Akbar deeply influenced by Sufi Philosophy was liberal and took welfare initiatives for all. This resulted in support for Sufism.\n\n(3) **Magnanimous leaders** such as Nizamuddin Chisti, Bakhtiyar Kaki, Nizamuddin Auliya found support among general population helping each section.",
+          "fodder_material": {
+            "data_definitions": "Sufism: Mystical dimension of Islam.",
+            "case_studies": "Nizamuddin Auliya, Moinuddin Chishti.",
+            "mnemonics": "B-L-M (Bhakti similarity, Liberal rulers, Magnanimous leaders)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain why Sufism, a liberal reform movement in Islam could deepen its roots in the Indian sub-continent, despite Islam being a foreign religion? Also, bring out the impacts of Sufism on Indian society.",
+          "answer": "(4) **Universal values of**: Truth, Non-Violence, Kindness, Austerity found in Sufis similar to Buddhism, Jainism.\n\n(5) **No forced conversion**: Sufis did not engage in forced conversion attempts on Indian society.\n\n### **Impacts of Sufism on Indian Society**\n\n(1) **Dargah**: Dargah of Sufi Saints - Christi, Auliya, yalim Christi huge devotional centers in India with porwide popularity.\n\n(2) **Music**: Khayals, Ghazals, Qawalli were all inspired from Sufi Songs. Current Movie also heavily take inspiration from Sufi Songs. Eg: Maulla mer Maulla.\n\n(3) **Dress**: Sufi Dress became popular among general population and represent sense of detachment to the society.",
+          "fodder_material": {
+            "data_definitions": "Dargah: A shrine built over the grave of a revered religious figure.",
+            "case_studies": "Qawwali music tradition.",
+            "mnemonics": "U-N-D-M-D (Universal values, No forced conversion, Dargah, Music, Dress)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain why Sufism, a liberal reform movement in Islam could deepen its roots in the Indian sub-continent, despite Islam being a foreign religion? Also, bring out the impacts of Sufism on Indian society.",
+          "answer": "(4) **Religious Harmony**: Sufis also led to proximity between Hinduism & Islam and greater understanding of both for general people.\n\n(5) **Literature**: Persian Literature, Contemporary Bhakti literature and Saints such as Kabir's Doha and Beejak were inspired from Sufis.\n\nSufis Movement enriched Indian culture and contributed to proximity of religions providing better understanding of either of them.",
+          "fodder_material": {
+            "data_definitions": "Bhakti-Sufi synthesis: The cultural exchange between the two traditions.",
+            "case_studies": "Kabir's poetry.",
+            "mnemonics": "R-L (Religious harmony, Literature)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the reasons behind rising intensity and frequency of cyclones in the Arabian Sea in recent years. Giving special reference to NDMA guidelines, recommend measures to check the adverse impacts of cyclones.",
+          "answer": "Tropical cyclone are low-pressure systems characterized by high speed winds and very high rainfall occuring in 0°-30° N/S region of Earth.\n\n### **Rising intensity and frequency in Arabian Sea**\n\n1. Growing temperature due to Global warming as illustrated by IPCC AR 6.\n\n2. Western disturbances originating in Mediterranean Sea and travelling to Arabian Sea often form cyclones.\n\n3. Impact of Indian Ocean Dipole and Southern Oscillation changes contributing to formation of cyclonic depression.\n\n4. Marine Heat waves in Arabian Sea also lead to increase temperature, evaporation and cyclone.",
+          "fodder_material": {
+            "data_definitions": "Tropical Cyclone: A rapidly rotating storm system characterized by a low-pressure center.",
+            "case_studies": "Cyclone Biparjoy.",
+            "mnemonics": "G-W-I-M (Global warming, Western disturbances, Indian Ocean Dipole, Marine heat waves)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the reasons behind rising intensity and frequency of cyclones in the Arabian Sea in recent years. Giving special reference to NDMA guidelines, recommend measures to check the adverse impacts of cyclones.",
+          "answer": "### **NDMA guidelines on Cyclone**\n\n(1) **Early Warning**: Use of Doppler Radar, Stages: Stochastic models to detect and predict cyclones early.\n\n(2) **Dissemination of Warning**: Use of print / digital media, community radio, PM-10 point programme to ensure timely deliver of info to all affected.\n\n(3) **Structural Measures**: 1) Cyclonic tents away from affected region to place affected. 2) Retrofitting Infra as per IS-875 to prevent damage by Buildings.\n\n(4) **Non-Structural Measures**: 1) Hazard Zonation Mapping to detect the vulnerable areas and ensure relocation of people from religion. 2) Traing and Capacity Building of local population using mockdrill, education and Gram Panchayat Level Development Planes.",
+          "fodder_material": {
+            "data_definitions": "NDMA: National Disaster Management Authority.",
+            "case_studies": "Doppler Weather Radar network.",
+            "mnemonics": "E-D-S-N (Early warning, Dissemination, Structural, Non-structural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the reasons behind rising intensity and frequency of cyclones in the Arabian Sea in recent years. Giving special reference to NDMA guidelines, recommend measures to check the adverse impacts of cyclones.",
+          "answer": "(5) **Climate Change Risk Reducton**: Decreased dependence of fossil fuel, use of green energy to progress towards net zero and limit temperature increase.\n\nCyclones are huge damage to infra, life. They need to be managed so as to minimize destruction and also steps should be taken to reduce their occurrence.",
+          "fodder_material": {
+            "data_definitions": "Net Zero: Achieving a balance between the greenhouse gases put into the atmosphere and those taken out.",
+            "case_studies": "Green energy transition.",
+            "mnemonics": "C-C (Climate Change)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the impacts of climate change on the hydrological cycle and suggest suitable mitigation and adaptation strategies to contain the harmful implications.",
+          "answer": "Climate change is a increase in temperature of earth (1.0°c) leading to alteration of weather, rainfall pattern and increased frequency of disaster.\n\n### **Change in Hydrological cycle**\n\n(1) Increase in temperature has led to increased evaporation and hence altered rainfall.\n\n(2) **Transpiration**: och of plant changes leading to deficiency of water, nutrients leading to loss of biodiversity\n\n(3) **Cloud formation** affected due to increase in overage temperature contribution to droughts in region.",
+          "fodder_material": {
+            "data_definitions": "Hydrological Cycle: The continuous movement of water on, above, and below the surface of the Earth.",
+            "case_studies": "Altered rainfall patterns.",
+            "mnemonics": "E-T-C (Evaporation, Transpiration, Cloud formation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the impacts of climate change on the hydrological cycle and suggest suitable mitigation and adaptation strategies to contain the harmful implications.",
+          "answer": "(4) **Atlantic Meridional Circulation** has weakened leading to change in Ocean Currents and alteration of evaporation, precipitation pattern.\n\n(5) **Increased Low-Pressure**, cyclonic systems in Tropical region - Biparjoy causing storms in sea and rise frequent disasters on India Coast\n\n### **Mitigation Strategies**\n\n(1) **Afforestation** and Social, Farm forestry to decrease GHG concentration and also provide oxygen.\n\n(2) **Rain Water Harvesting Measures** - Rooftop, kul, Community based and storages as groundwater enriching soil\n\n(3) **Disaster mapping** and relocation of people to prevent impact of cylonic, dough related disaster",
+          "fodder_material": {
+            "data_definitions": "AMOC: Atlantic Meridional Overturning Circulation.",
+            "case_studies": "Cyclone Biparjoy.",
+            "mnemonics": "A-I-A-R-D (AMOC, Increased low-pressure, Afforestation, Rainwater, Disaster mapping)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the impacts of climate change on the hydrological cycle and suggest suitable mitigation and adaptation strategies to contain the harmful implications.",
+          "answer": "(4) **Technical Initiatives** such as aerosol spray to combat global warming & Cloud seeding to combat deficient rainfall.\n\n(5) **Renewable Energy**: Solar, Wind Energy to decrease GHG emissions and adopt sustainable energy model.\n\n(6) **International Collaboration**: CDRI, OSOWOG, Solar Alliance, IRIS, IFC to combat Climate Change related impot.\n\nClimate change is most pressly issue facing world which needs coordinated effort and urgent redressal.",
+          "fodder_material": {
+            "data_definitions": "Cloud Seeding: Weather modification technique to improve precipitation.",
+            "case_studies": "CDRI (Coalition for Disaster Resilient Infrastructure).",
+            "mnemonics": "T-R-I (Technical, Renewable, International)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Defining continental shelf, highlight its resource potential and ecological significance.",
+          "answer": "Continental Shelf is transition from continent to oceans with gentle slope and immense economic, geographic and geopolitical significance.\n\n### **Resource Potential**\n\n(1) **Mineral Resource**: North Central Pacific, Peru Basin expected to be rich in Polymetallic Nodules - cobalt, nickel, manganese etc.\n\n(2) **Biotic**: Ideal condition for growth of planktons which help in development of fishes crucial to fishing industry all over the world.\n\n(3) **Continental Shelf** also rich in aquatic plants which are often medically and economically significant.",
+          "fodder_material": {
+            "data_definitions": "Continental Shelf: The area of seabed around a large landmass where the sea is relatively shallow compared with the open ocean.",
+            "case_studies": "Polymetallic nodules in Peru Basin.",
+            "mnemonics": "M-B-A (Mineral, Biotic, Aquatic plants)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Defining continental shelf, highlight its resource potential and ecological significance.",
+          "answer": "(4) often rich in **Rare Earth Mineral** such as Scandium, yttrium, neobyium application in clean energy, transport, industry.\n\n### **Ecological Significance**\n\n(1) **Seat of fisheries** - crucial to stability of ecosystem of oceans. Provide ideal condition for fish rearing.\n\n(2) **Protect Deep Aquatic Forms**: The exotic species of Plants, Animals kept away from coast by division by continental shelf.\n\n(3) **Growth of shelter plants** protects from intrusion of industrial waste & preventing biomagnification, bioaccumulation",
+          "fodder_material": {
+            "data_definitions": "Rare Earth Minerals: A set of seventeen chemical elements in the periodic table.",
+            "case_studies": "Biomagnification prevention.",
+            "mnemonics": "R-F-P-G (Rare earth, Fisheries, Protect, Growth)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Rooted in patriarchal values, gender-based violence, in all its manifestations, is antithetical to societal growth. Explain.",
+          "answer": "India ranks 135th among 146 countries in Global Gender Gap Index with one of main reason being poor record in gender based crime.\n\n[Rooted in Patriarchal values] -> [Violence] -> [Domestic Violence, Bullying in Schools, Rapes, Harassment, Old Age Violence]\n\n(1) Originate from religious belief that women sub-servient to men.\n\n(2) Disregard status of human and treating women as objects meant for enjoyment and labour.\n\n(3) Do not recognise autonomy and bodily integrity of women.\n\n### **How This is antithetical to Societal growth**\n\n(1) **Social**: Social evils of sati, widow exploitation, infanticide push society backwards.",
+          "fodder_material": {
+            "data_definitions": "Patriarchy: A social system in which men hold primary power.",
+            "case_studies": "Global Gender Gap Index.",
+            "mnemonics": "R-D-A (Religious belief, Disregard, Autonomy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Rooted in patriarchal values, gender-based violence, in all its manifestations, is antithetical to societal growth. Explain.",
+          "answer": "(2) A feeling of fear and sadness among women which is detrimental to their growth.\n(3) Youth get wrong values which leads to vicious cycle of patriarchy.\n\n### **Economic**\n(1) Loss of economic value of women's ability in technical, artistic work.\n(2) Rapes, Harassment deter economic investment due to instability.\n(3) Dependence of women on spouse, family due to inability to work freely.\n\n### **Diplomatic/Image**\n(1) Paint picture of backward society - \"Poor Rankings\"\n(2) Deter international Tourism to the country.\n(3) Erosion of soft power in the world loss of diplomatic leverage.",
+          "fodder_material": {
+            "data_definitions": "Soft Power: The ability to attract and co-opt rather than coerce.",
+            "case_studies": "Economic impact of gender-based violence.",
+            "mnemonics": "S-E-D (Social, Economic, Diplomatic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Rooted in patriarchal values, gender-based violence, in all its manifestations, is antithetical to societal growth. Explain.",
+          "answer": "### **How to Rectify Gender Based Violence**\n\n**Government**\n-> Strict implement of harassment, domestic violence laws.\n-> Quick disposal of rape, dowry cases. E.g.: Fast-track Court.\n-> Laws for Socio-economic development E.g.: Mahila Samman\n\n**NGO/SHG**\n-> Taking cause of disadvantaged to govt.\n-> Awareness to speak up against violence.\n-> Delivery of health, education Benefits.\n-> Leadership Position to women\n\n**Community leaders**\n-> Modification of regressive religious practices.\n-> Community Punishment for violence.\n-> Public condemnation of patriarchy.\n\nAchieving SDG-5 and entering Amrit Kaal calls for end to gender violence in all forms.",
+          "fodder_material": {
+            "data_definitions": "SDG-5: Gender Equality.",
+            "case_studies": "Fast-track courts.",
+            "mnemonics": "G-N-C (Government, NGO, Community)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "The caste calculus in the Indian society remains predominant and continues to project its shadow on social, political, and economic domains. Do you agree? Substantiate your answer.",
+          "answer": "Caste refers to endogamous group which decides occupational and social status based on birth. Eg: Brahmin, Thakur, Dalit etc.\n\n### **How Caste Calculus remains Predominant**\n\n### **Social Domain**\n\n(1) Health and education level of lower caste much below higher caste. Foreg: 59% ST women anaemic Vs 51% Avrge. Only 20% GER for ST student.\n\n(2) Religious Rituals continue to deny dalit with restricted entry in many areas.\n\n(3) Inter-caste marriages are not completely accepted with pattern of honour killings observed in NFHS.",
+          "fodder_material": {
+            "data_definitions": "Caste: A system of social stratification.",
+            "case_studies": "NFHS data on caste and health.",
+            "mnemonics": "H-R-I (Health, Rituals, Inter-caste)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "The caste calculus in the Indian society remains predominant and continues to project its shadow on social, political, and economic domains. Do you agree? Substantiate your answer.",
+          "answer": "### **Political Domain**\n(1) Alliances such as Maha gatbandhan based on Caste Calculus\n(2) Asper Axis my India more than 40% voters based on caste preference in Rural Regions.\n(3) Allocation of Ministry done asper Caste demographic of region. Eg: Dalit CM in Punjab during last term.\n\n### **Economic Domain**\n(1) Per Capita Income of SC, ST believed to be lower than General, OBC category.\n(2) Gold-Collar Jobs - Professor, Company Head still dominated by upper caste sections\n(3) Judiciary especially SC: >50% of 34 judes belong to upper caste and affluent class.",
+          "fodder_material": {
+            "data_definitions": "Caste Calculus: The strategic use of caste identity in politics.",
+            "case_studies": "Dalit CM in Punjab.",
+            "mnemonics": "A-V-M-P-G-J (Alliances, Voters, Ministry, Per capita, Gold-collar, Judiciary)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "The caste calculus in the Indian society remains predominant and continues to project its shadow on social, political, and economic domains. Do you agree? Substantiate your answer.",
+          "answer": "### **How Caste Influence has declined**\n\n| Social | Political | Economic |\n| :--- | :--- | :--- |\n| (1) Growing intercaste marriages specially in political leaders. | (1) Last Two President have been Dalit and Tribal | (1) Affirmative Action has raised socio-economic level |\n| (2) Urbanisation leading to proximity and intermixing of Caste | (2) Reservation of 15%, 7% granted to SC, ST. give trans representation | (2) Increase in GER of SC Sections |\n| (3) Globalisation has led to liberal values - oneness, equality | (3) Political Parties have Dalit, OBC factions - better representation | (3) Current crop of Engineers, Doctors Democratic. |\n\nDespite significant progress we need to do better to realized Social and Political Democracy envisaged by BR Ambedkar.",
+          "fodder_material": {
+            "data_definitions": "Affirmative Action: Policies to improve opportunities for historically disadvantaged groups.",
+            "case_studies": "Dalit/Tribal Presidents of India.",
+            "mnemonics": "I-U-G-P-R-E (Intercaste, Urbanisation, Globalisation, Presidents, Reservation, Engineers)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss various factors contributing to the water woes faced by Indian cities. Also, explain complexities in implementing a comprehensive water management plan.",
+          "answer": "As per Composite Water Management Index by NITI Aayog, 2 Lakh people lose their life every year due to water crisis.\n\n### **Factors behind Water Woes**\n\n(1) **Global warming**: This has altered rainfall pattern often leading to drought and excess rainfall - floods.\n\n(2) **Industrialisation**: Canyon Topography & Paved surfaces decreasing infiltration and lowering water table.",
+          "fodder_material": {
+            "data_definitions": "Composite Water Management Index (CWMI): NITI Aayog's tool to assess water management.",
+            "case_studies": "Urban flooding.",
+            "mnemonics": "G-I (Global warming, Industrialisation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss various factors contributing to the water woes faced by Indian cities. Also, explain complexities in implementing a comprehensive water management plan.",
+          "answer": "(3) **Water Subsidy** - Eg: In Delhi leading to indiscriminate use of groundwater without limits.\n\n(4) **Poor Sewerage System**: This leads to floods without proper draining of water away from city.\n\n(5) **Municipal Crisis** of funds, functionaries. Poor Water Treatment facilities. leading to water containing germs, sand, dust etc.\n\n### **Complexity in Water Management problems**\n\n(1) **Unplanned cities**: Prevent uniform policy implementation and monitoring. Dichotomy of slums and towers lead to poor policy making.\n\n(2) **Growing Population**: Rural-Urban Migration hand high fertility lead to pressure on water resoures.",
+          "fodder_material": {
+            "data_definitions": "Urbanization: The process of making an area more urban.",
+            "case_studies": "Delhi water crisis.",
+            "mnemonics": "S-S-M-U-P (Subsidy, Sewerage, Municipal, Unplanned, Population)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss various factors contributing to the water woes faced by Indian cities. Also, explain complexities in implementing a comprehensive water management plan.",
+          "answer": "(3) **Outdated infrastructure**: machinery not equipped with UV, RO to disinfect and purify water\n\n(4) **El-Nino, Dipole** related rainfall variation are outside control and make management difficult\n\n### **Comprehensive Management Plan**\n\n(1) Rain water Harvesting mandatory with strict compliance.\n(2) Sewage/Drainage system to drain out excess water.\n(3) Pre-paid water use system & ban on submersible system.\n(4) Implement RO, UV+ to disinfect water, allocate funds.\n(5) Use of NGO, SHG to implement Watershed Management Plan.\n(6) Learn from best practice of Israel via bilateral cooperation agreement.",
+          "fodder_material": {
+            "data_definitions": "Watershed Management: The process of guiding and organizing land use and water management.",
+            "case_studies": "Israel's water management model.",
+            "mnemonics": "I-E-R-S-P-U (Infrastructure, El-Nino, Rainwater, Sewage, Pre-paid, NGO)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Though important elements of group identity, religion and region also run the risk of deepening communal cleavages. Comment.",
+          "answer": "Religion is inherent to ideology, belief of an individual while region shapes economic, identity and self-interest of individual.\n\n### **Religion runs risk of communal cleavages**\n\n(1) **Clash of Supremacy**: Contrary religion may lead to clash violent/non-violent for supremacy often leading to riots, wars. Ex: Islamic Invasions during Medieval.\n\n(2) **Political Polarization**: Use of religion to polarize votes by planting wedge between religion. Ex: 2001 Riots Gujarat, 2013 Muzaffarnagar.\n\n(3) **Unresolved historical clashes**: Indian subcontinent history of Islamic Rule often is a cause of riots. Ex: Babri Demolition due to alleged temple destruction.",
+          "fodder_material": {
+            "data_definitions": "Communalism: Allegiance to one's own ethnic or religious group rather than to the wider society.",
+            "case_studies": "Babri Demolition, Muzaffarnagar riots.",
+            "mnemonics": "C-P-U (Clash, Polarization, Unresolved history)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Though important elements of group identity, religion and region also run the risk of deepening communal cleavages. Comment.",
+          "answer": "### **Region leading to Communal Cleavages**\n\n(1) **Naxalite Movement**: In Eastern India Naxalite use their regional identity to justify their violence against state.\n\n(2) **NSCN(K) led insurgency** in Nagaland - demand of greater Nagalim and separate flag, Constitution death of numerous people.\n\n(3) **Backward region** of Bundelkhand in U.P., Vidarbha in Maharashtra engage in violent protest against govt.\n\n(4) **In Punjab Khalistan movement** inspired from separatist sentiment in region for a separate identity and greater autonomy.",
+          "fodder_material": {
+            "data_definitions": "Regionalism: The expression of a common sense of identity and purpose by people within a specific geographical region.",
+            "case_studies": "NSCN(K) insurgency.",
+            "mnemonics": "N-N-B-P (Naxalite, NSCN, Backward, Punjab)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aditya_Hriday_Upadhyay_Rank_154_2025_GS1_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Though important elements of group identity, religion and region also run the risk of deepening communal cleavages. Comment.",
+          "answer": "### **Best Course of Action**\n\n(1) Principle Distance from all religion and depoliticisation of religion by steps of ECI and Judiciary.\n\n(2) Building Communal Harmony right from school onwards.\n\n(3) Sachar committee recommendator for upliftment of minority religion.\n\n(4) **Region** -> Development via Ministry of North-East -> Democracy and Limited Autonomy eg: Bodoland council -> Security forces to quell disruptions.\n\nBridging Communal Cleavages of Region and Religion is key to achieving goal of developed India 2047.",
+          "fodder_material": {
+            "data_definitions": "Sachar Committee: Set up to report on the social, economic and educational condition of Muslims in India.",
+            "case_studies": "Bodoland Territorial Council.",
+            "mnemonics": "P-B-S-D (Principle distance, Building harmony, Sachar, Development)."
+          }
+        }
+      ]
+    }
+  ]
+}

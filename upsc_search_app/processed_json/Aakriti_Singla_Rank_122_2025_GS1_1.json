@@ -1,0 +1,328 @@
+{
+  "candidate_name": "Aakriti Singla",
+  "candidate_rank": "122",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-17 20:23:21",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the salient features and regional/dynastic developments of Nagara, Dravida, and Vesara styles of temple architecture in India.",
+          "answer": "### **NAGARA**\n*   It is found in **Northern Region**.\n*   Developed **Regionally**:\n    *   **Solanki** (west)\n    *   **Odisha** (east)\n    *   **Chandela** (center)\n*   **Curvilineal**: **Shikhara** is present over **Garbhagriha**.\n\n### **DRAVIDA**\n*   **Southern part of India**.\n*   Developed **Dynastically**:\n    *   **Pallava**\n    *   **Chola**\n    *   **Nayaka**\n    *   **Pandya**\n*   **Pyramidical Vimana** over main sanctum.\n\n### **VESARA**\n*   **Deccan Region**.\n*   **Hybrid form**, both regionally & dynastically.\n*   **Pyramidical** but smaller height (miniature vimana).",
+          "fodder_material": {
+            "data_definitions": "Nagara style: Temple architecture prevalent in North India, characterized by a curvilinear shikhara. Dravida style: Temple architecture prevalent in South India, characterized by a pyramidal vimana. Vesara style: A hybrid style found in the Deccan, combining elements of both Nagara and Dravida styles. Garbhagriha: The sanctum sanctorum where the main deity is housed. Shikhara: The towering roof over the garbhagriha in Nagara style. Vimana: The pyramidal tower over the garbhagriha in Dravida style.",
+            "case_studies": "Nagara: Solanki temples (Gujarat), Odisha temples (Konark, Puri), Chandela temples (Khajuraho). Dravida: Pallava temples (Mahabalipuram), Chola temples (Brihadeeswarar Temple, Thanjavur).",
+            "mnemonics": "Styles: **NDV** (Nagara, Dravida, Vesara). Nagara features: **NRC** (Northern, Regional, Curvilinear). Dravida features: **SPD** (Southern, Pyramidal, Dynastic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the salient features and regional/dynastic developments of Nagara, Dravida, and Vesara styles of temple architecture in India. [CONTINUATION]",
+          "answer": "| **NAGARA** | **DRAVIDA** | **VESARA** |\n| :---------------------- | :-------------------------------- | :-------------------------- |\n| **Gopurams** are absent | **Gopurams** (Gateways) are present | **Gopurams** may or may not be there |\n| multiple **shikhara's** are there | multiple shrines or subsidiary shrines are there | Shrines of different deities |\n| **Temple tank** is not present (Generally River near) | **Temple Tank** is there | May or may not be there |\n| **compound walls** are absent | **compound walls** present | May or may not be there |\n\nThese three types of temple architecture depicts the **regional diversity & evolution** of the different regions.",
+          "fodder_material": {
+            "data_definitions": "Gopuram: Monumental entrance tower, especially in South Indian temples. Temple Tank: A water reservoir often found within temple complexes, particularly in Dravida style. Compound Walls: Enclosing walls around a temple complex.",
+            "case_studies": "Nagara: Lingaraja Temple (Bhubaneswar). Dravida: Meenakshi Amman Temple (Madurai). Vesara: Hoysaleswara Temple (Halebidu).",
+            "mnemonics": "Comparison points: **GSTM** (Gopurams, Shrines/Shikharas, Temple Tanks, Walls)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the synthesis of indigenous Indian and Islamic architectural styles, leading to the development of Indo-Islamic art and architecture, highlighting key hybrid features.",
+          "answer": "Indigenous art of India since **Harappan period** was focused on specific features which intermingled with Islamic to create **Indo-Islamic art & architecture**.\n\n### **HYBRID ART FORMS CREATED**\n*   **Arches & Minarets** along with **Trabeate Style** (Lintels & Beams).\n*   From **corbelled to true Arches**.\n*   **Charbagh style** of architecture (**Mughal architecture**).\n    *   **Example:** Central square water tank in a four-part garden layout.\n*   Incorporation of **decorative items**.",
+          "fodder_material": {
+            "data_definitions": "Indo-Islamic Architecture: A blend of Indian and Islamic architectural styles. Trabeate Style: Architectural style using horizontal beams or lintels. Arcuate Style: Architectural style using arches and domes. Corbelled Arch: An arch-like construction method that uses architectural technique of corbelling to span a space or void in a structure. True Arch: An arch with a keystone, distributing weight outwards. Charbagh: A Persian-style quadrilateral garden layout, divided into four parts by walkways or flowing water.",
+            "case_studies": "Mughal architecture extensively used the Charbagh style, seen in Humayun's Tomb and Taj Mahal gardens.",
+            "mnemonics": "Hybrid features: **ATCD** (Arches, Trabeate, Charbagh, Decorative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the synthesis of indigenous Indian and Islamic architectural styles, leading to the development of Indo-Islamic art and architecture, highlighting key hybrid features. [CONTINUATION]",
+          "answer": "*   **Sculptures** from Indian style (of animals, trees, plants) along with **Arabesque Pietra Dura**.\n*   Use of **Jharokhas, Jalis**, etc. from Indian style along with Islamic **Double domes**. **Example:** **Taj Mahal**.\n\nIndo-Islamic architecture was created due to **confluence of the two techniques** leading to new unique art form having new features. It was due to use of **architects & Masons from different regions**, **openness to accepting new elements** & **quest for innovation**.",
+          "fodder_material": {
+            "data_definitions": "Arabesque: An ornamental design consisting of intertwined flowing lines, found in Islamic art. Pietra Dura: An inlay technique of using cut and fitted, highly polished colored stones to create images. Jharokha: An overhanging enclosed balcony in Indian architecture. Jalis: Perforated stone or latticed screens. Double Dome: A dome consisting of two layers, an inner and an outer shell, providing structural stability and aesthetic appeal.",
+            "case_studies": "Taj Mahal (Agra) is a prime example of Indo-Islamic architecture, featuring double domes, pietra dura, and jalis. Fatehpur Sikri showcases a blend of Indian and Persian architectural elements.",
+            "mnemonics": "More hybrid features: **SJDD** (Sculptures, Jalis, Double Domes). Reasons for confluence: **AMO** (Architects/Masons, Openness, Innovation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the key features and influences of the Gandhara School of Art, highlighting its Indo-Roman and Greek artistic elements.",
+          "answer": "The **Gandhara school of art** belongs to **200 BCE - 200 AD**, which was patronized by **Kushana ruler Kanishka** in the **Taxila region of Afghanistan**.\n\nThis school has the confluence of **Indo-Roman & Greek art forms**:\n\n### **INDO-ROMAN**\n*   **Buddhist theme** was depicted by the Gandhara school which was prominent in India at that point of time. (**Mahayana Buddhism**).\n*   **Drapery** used is inspired from the **Roman art**.\n\n### **GREEK**\n*   **Buddha's sculptures** resemble the **Greek God Apollo**.\n*   **Anatomical details & accuracy** as seen in **Hellenistic art**.",
+          "fodder_material": {
+            "data_definitions": "Gandhara School of Art: An ancient Indian art school that flourished in the Gandhara region, known for its Greco-Buddhist style. Mahayana Buddhism: A major branch of Buddhism, emphasizing the bodhisattva path. Hellenistic Art: Greek art from the Hellenistic period (323 BCE - 31 CE), characterized by realism and emotional intensity.",
+            "case_studies": "Taxila (modern-day Pakistan) and regions of Afghanistan were centers of Gandhara art. Kanishka, a Kushan emperor, was a significant patron.",
+            "mnemonics": "Gandhara influences: **IGR** (Indo-Roman, Greek, Region). Indo-Roman features: **BDR** (Buddhist theme, Drapery, Roman). Greek features: **BAG** (Buddha-Apollo, Anatomical, Greek)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the key features and influences of the Gandhara School of Art, highlighting its Indo-Roman and Greek artistic elements. [CONTINUATION]",
+          "answer": "was visible in the Gandhara art as well.\n\n*   Use of **Halo & Bun** in Buddhist idols was **Greek incorporation**.\n*   **Curly Hairs & Mustache** was sometimes seen in Gandhara sculptures.\n\nGandhara school of art became a distinguished **Greco-Roman art** which can be seen in **Bamiyan, Hadda, Begara region Buddha's** of the region.",
+          "fodder_material": {
+            "data_definitions": "Halo: A circle of light or glory shown around the head of a holy person. Bun: A knot of hair, often depicted on Buddha's head (ushnisha).",
+            "case_studies": "The colossal Buddhas of Bamiyan (Afghanistan) were prominent examples of Gandhara art, though destroyed. Hadda and Begram are other significant sites.",
+            "mnemonics": "More Greek features: **HBCM** (Halo, Bun, Curly Hairs, Mustache)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Evaluate the significance of rock-cut architecture in ancient India as a source of historical, philosophical, and socio-economic knowledge.",
+          "answer": "**Rock-cut architecture** started in the **Mauryan period** in the form of caves, temples, viharas & chaityas, pillars, etc., which forms an important source of knowledge.\n\n### **ROCK-CUT ARCHITECTURE ⇒ INFORMAL**\n*   **HISTORY**\n*   Information about **Indian philosophy & Religious ideas**:\n    *   **Example:** **Barabar hills** of Ashoka & **Nagarjuni hills** of Dasaratha were dedicated to the **Ajivika sect**.\n*   **Co-existence & trade routes**:\n    *   **Example:** **Ajanta, Ellora, Bagh** on western parts and **Udaygiri & Khandagiri** on important trade Routes.\n*   **Ellora**:\n    *   **Jainism**\n    *   **Buddhism**\n    *   **Hinduism**\n*   **Dynasties & their succession** can also be traced through these.",
+          "fodder_material": {
+            "data_definitions": "Rock-cut architecture: The practice of creating structures, sculptures, and temples by carving directly into natural rock formations. Vihara: A Buddhist monastery. Chaitya: A Buddhist prayer hall. Ajivika sect: An ancient Indian ascetic movement, contemporary with early Buddhism and Jainism.",
+            "case_studies": "Barabar Caves (Bihar) by Ashoka and Nagarjuni Caves by Dasaratha for Ajivikas. Ajanta, Ellora, Bagh Caves (Maharashtra) and Udaygiri-Khandagiri Caves (Odisha) are major rock-cut sites.",
+            "mnemonics": "Significance as a source: **PHCD** (Philosophy, History, Co-existence, Dynasties)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Evaluate the significance of rock-cut architecture in ancient India as a source of historical, philosophical, and socio-economic knowledge. [CONTINUATION]",
+          "answer": "### **INDIAN ART**\n*   **Rock-cut architecture** => **superiority of India's artistic expressions**.\n    *   **Example:** **Mauryan rock-cut pillars** => highly polished, **Dhauli Elephant**.\n*   Depiction of **Narrative art** in Rock-cut caves.\n    *   **Example:** **Ajanta** => **Padampani, Mara Vijaya** and high quality of sculptures.\n\nRock-cut architecture, not only tells about art & history, rather **social & Economic aspects** of Indian during early period.",
+          "fodder_material": {
+            "data_definitions": "Narrative art: Art that tells a story. Padampani: A form of Avalokiteshvara, a bodhisattva, often depicted in Ajanta murals. Mara Vijaya: The victory of Buddha over Mara, the demon of temptation.",
+            "case_studies": "Mauryan rock-cut pillars (e.g., Sarnath Lion Capital, Rampurva Bull Capital). Dhauli Elephant (Odisha). Ajanta Caves (Maharashtra) are famous for their narrative murals and sculptures.",
+            "mnemonics": "Artistic and socio-economic insights: **ANS** (Artistic superiority, Narrative art, Socio-economic aspects)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Elaborate on the architectural components of Buddhist stupas and explain how they symbolize the core ideals and vision of Buddhism.",
+          "answer": "**Stupas** are the only monuments having both the **crematory and religious significance**. Buddhist stupas are important pieces that expound the vision & ideals of the sect.\n\n### **BUDDHIST IDEALS BY STUPA**\n*   **CHATTRA**\n*   **YASTI**\n*   **HAERMIKA** (Harmika)\n*   **Pradakshina path** (circumambulation path)\n*   **ANDA**\n*   **VEDIKA**\n*   **TORONAS**\n\n*   The stupas depict the stages of the **Birth, renunciation, enlightenment and parinirvana** along with sermons of Buddha.",
+          "fodder_material": {
+            "data_definitions": "Stupa: A dome-shaped structure erected as a Buddhist shrine, containing relics. Chattra: An umbrella-like structure at the top of the yasti, symbolizing royalty and protection. Yasti: The mast or pole rising from the harmika, symbolizing the axis mundi. Harmika: A square railing at the top of the anda, representing the abode of the gods. Pradakshina Path: The circumambulatory path around the stupa. Anda: The hemispherical dome, representing the universe. Vedika: The railing enclosing the stupa. Torana: An ornamental gateway to the stupa. Parinirvana: The final nirvana, attained upon the death of the body of someone who has achieved nirvana.",
+            "case_studies": "Sanchi Stupa, Amaravati Stupa, Bharhut Stupa are prominent examples of Buddhist stupas in India.",
+            "mnemonics": "Stupa components: **CYHAPVT** (Chattra, Yasti, Harmika, Anda, Pradakshina, Vedika, Torana). Buddha's life stages: **BRENAP** (Birth, Renunciation, Enlightenment, Parinirvana)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Elaborate on the architectural components of Buddhist stupas and explain how they symbolize the core ideals and vision of Buddhism. [CONTINUATION]",
+          "answer": "*   **Toranas** have depictions of **Jataka stories**.\n    *   **Example:** **Queen Mahamaya's dream** (Elephant entering womb), **deer rescuing Man** (**Ruru Jataka**).\n*   **Anda** → hemispherical dome filled with earth depicts the **universe** and mountains having relics at the top in a casket.\n*   **Yasti** → a shaft on top of Anda depicts **connection of universe & heaven**.\n*   **Chattra** → having 3 parts depicts **3 pillars of Buddhism**:\n    *   **Buddha**\n    *   **Sangha**\n    *   **Dhamma**\n*   **Vedika** → depicts the **seclusion of secular world from the religious world**.\n\nHence stupas are immersed with various symbols as can be seen in **Sanchi, Amaravati, Bharhut stupas**.",
+          "fodder_material": {
+            "data_definitions": "Jataka stories: Tales of the previous lives of the Buddha. Triratna (Three Jewels): Buddha (the teacher), Dhamma (the teachings), Sangha (the community).",
+            "case_studies": "The Great Stupa at Sanchi is renowned for its intricately carved toranas depicting Jataka tales. Amaravati and Bharhut stupas also feature rich sculptural narratives.",
+            "mnemonics": "Symbolism of components: **JURT** (Jataka stories, Universe, Relics, Triratna)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze how medieval Indian temple sculptures serve as a rich source for understanding the social, religious, and cultural life of the period.",
+          "answer": "**Medieval Indian sculptures** at Temples are profusely covered with sculptures as seen in **Chola temples, Khajuraho temples** etc.\n\n### **SOCIAL LIFE DEPICTED BY THESE SCULPTURES**\n*   **Religious narratives & folk lore** is depicted on the temple sculptures.\n    *   **Example:** **Ramayana & Mahabharata scenes** are depicted on the temple sculptures.\n*   **Dances, community life** of that period can be witnessed.\n    *   **Example:** **Chidambaram Temple** in Tamil Nadu ⇒ **Bharatnatyam poses** are depicted.\n    *   **Jagannath Puri** ⇒ **Odissi Dance poses**.",
+          "fodder_material": {
+            "data_definitions": "Religious narratives: Stories from religious texts or folklore depicted in art. Folk lore: Traditional beliefs, customs, and stories of a community. Bharatnatyam: A major form of Indian classical dance originating in Tamil Nadu. Odissi: A major ancient Indian classical dance that originated in the Hindu temples of Odisha.",
+            "case_studies": "Chola temples (e.g., Brihadeeswarar Temple) are known for their bronze sculptures. Khajuraho temples (Madhya Pradesh) are famous for their erotic sculptures. Chidambaram Temple (Tamil Nadu) features carvings of Bharatnatyam karanas. Jagannath Puri Temple (Odisha) has depictions of Odissi dance.",
+            "mnemonics": "Social life aspects: **RDF** (Religious narratives, Dances, Folk lore)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze how medieval Indian temple sculptures serve as a rich source for understanding the social, religious, and cultural life of the period. [CONTINUATION]",
+          "answer": "*   **Belief system & society's unique aspects**.\n    *   **Example:** In **Khajuraho**, exotic sculptures are made on the outside walls that are believed to be made of progressive society & mature society.\n*   The **relationship of Kings with public** or depictions of such relations.\n    *   **Example:** **Vijayanagar Rulers** placed the subsidiary shrines for king & queen thereby confirming their view of them being equivalent to Gods.\n*   Early medieval period sculptures tell about **scientific progress** of the society.\n    *   **Example:** **Konark Temple** having sculptures depicting **12 wheels** and a chariot have **sundials**.",
+          "fodder_material": {
+            "data_definitions": "Sundials: Devices that tell the time of day by the apparent position of the Sun in the sky.",
+            "case_studies": "Khajuraho temples' sculptures reflect societal attitudes towards sensuality and life. Vijayanagar architecture (e.g., Hampi) shows royal patronage and deification. Konark Sun Temple (Odisha) is a monumental example of architectural and scientific prowess, with its chariot wheels serving as sundials.",
+            "mnemonics": "Additional social insights: **BKS** (Beliefs, Kings, Scientific progress)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze how medieval Indian temple sculptures serve as a rich source for understanding the social, religious, and cultural life of the period. [CONTINUATION]",
+          "answer": "Temple sculptures not just depict art, social aspects rather **economic prosperity of region, political & aspects** of the period.",
+          "fodder_material": {
+            "data_definitions": "Economic prosperity: The state of being wealthy or successful, often reflected in the grandeur and resources dedicated to temple construction. Political aspects: The power structures, patronage, and ideologies of ruling dynasties reflected in temple art.",
+            "case_studies": "The grandeur of Chola temples reflects the economic and political power of the Chola empire. The intricate carvings often depict daily life, trade, and courtly scenes.",
+            "mnemonics": "Overall significance: **ASEP** (Art, Social, Economic, Political)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the multifaceted significance of animal figures, particularly the Lion and Bull, in Indian mythology, art, and architecture from ancient to medieval times.",
+          "answer": "**Animal figures** have been a prominent part of India's faith, art & architecture as well as folklore since **Harappan times**.\n\n### **SIGNIFICANCE OF LION**\n\n#### *MYTHOLOGY*\n*   The story of **Narasimha** or the half man & half Lion is popular depiction of religious freedom where **Hiranyakashipu** was killed by his son **Prahlad**.\n*   Depicts vehicle of **Goddess Lakshmi**.\n*   **Buddhist symbolism**.\n\n#### *ART & ARCHITECTURE*\n*   Lion can be seen on the **seals of Harappan Dynasty**.\n*   **Lion capital** (**National Emblem**) depicting 4 lions erected on the **Ashokan pillar** having a spoked wheel.",
+          "fodder_material": {
+            "data_definitions": "Narasimha: The fourth avatar of Vishnu, a half-man, half-lion deity. Lion Capital: The capital of the Ashoka Pillar at Sarnath, featuring four Asiatic lions standing back to back, adopted as the National Emblem of India. Buddhist symbolism: Lion often symbolizes Buddha (Shakyamuni, 'Lion of the Shakyas') and his roar of dharma.",
+            "case_studies": "The Sarnath Lion Capital of Ashoka is the most iconic representation. Harappan seals frequently feature animal motifs, including lions. The story of Narasimha is a key Hindu mythological narrative.",
+            "mnemonics": "Lion significance: **NLAB** (Narasimha, Lakshmi, Art, Buddhist)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the multifaceted significance of animal figures, particularly the Lion and Bull, in Indian mythology, art, and architecture from ancient to medieval times. [CONTINUATION]",
+          "answer": "wheel & 4 animals (of which lion).\n\n### **SIGNIFICANCE OF BULL**\n\n#### *MYTHOLOGY & ART & ARCHITECTURE*\n*   Bull is associated with **fertility**.\n*   A **fearless** animal. **Harappan seals** have a high number of bull figurines & seals depicting **humped bull**.\n*   **Rampurva bull** of Ashokan pillar.\n*   **Bhimbetka paintings** has bull depictions.\n*   **Buddhist philosophy** considers bull as mark of **Bodhisattvas** & **Adinath** is also shown as bull.\n*   **Nandi Bull** ⇒ associated with **Shiva** & is also his vehicle.",
+          "fodder_material": {
+            "data_definitions": "Bodhisattvas: Enlightened beings who postpone their own nirvana to help others achieve enlightenment. Adinath: The first Tirthankara of Jainism, often associated with the bull symbol. Nandi: The sacred bull calf, gatekeeper, and vehicle of the Hindu god Shiva.",
+            "case_studies": "The Rampurva Bull Capital is another famous Ashokan pillar capital. Bhimbetka rock shelters (Madhya Pradesh) contain prehistoric paintings, including those of bulls. Harappan civilization seals frequently depict bulls, especially the humped bull.",
+            "mnemonics": "Bull significance: **FHRBN** (Fertility, Harappan, Rampurva, Buddhist, Nandi)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Aakriti_Singla_Rank_122_2025_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the multifaceted significance of animal figures, particularly the Lion and Bull, in Indian mythology, art, and architecture from ancient to medieval times. [CONTINUATION]",
+          "answer": "Bull & Lion are considered as mark of **Strength, power & fearlessness** thereby the usage of these in narratives, art & folklore & mythology explains their importance.",
+          "fodder_material": {
+            "data_definitions": "Symbolism: The use of objects or images to represent ideas or qualities. Strength, power, fearlessness: Key attributes associated with lions and bulls across various Indian cultural contexts.",
+            "case_studies": "The consistent depiction of these animals across different periods (Harappan, Mauryan, Buddhist, Hindu) underscores their enduring symbolic value in Indian culture.",
+            "mnemonics": "Overall symbolism: **SPF** (Strength, Power, Fearlessness)."
+          }
+        }
+      ]
+    }
+  ]
+}

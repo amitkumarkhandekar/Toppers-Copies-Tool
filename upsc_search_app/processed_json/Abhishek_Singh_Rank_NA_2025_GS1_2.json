@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Abhishek Singh Rank Na 2025",
+  "candidate_rank": "",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-17 21:41:55",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the various factors responsible for the uneven temperature distribution on earth's surface.",
+          "answer": "The distribution of temperature on earth surface is a complex phenomenon driven by multiple factors.\n\n### **Factors**\n1. **Latitude**: Lower latitude high temperature (e.g., equator) & high latitude low temperature (e.g., poles).\n\n2. **Pressure gradient**: Created between various latitude to enables the transfer of heat.\n**Example:** Hadley cell (from tropical to subtropical belt)\n\n3. **Ocean currents**\nWarm ocean currents increase the coastal temperature (similarly for cold currents).",
+          "fodder_material": {
+            "data_definitions": "Temperature distribution is influenced by solar insolation, atmospheric circulation, and surface characteristics.",
+            "case_studies": "Hadley cell circulation as a heat transfer mechanism.",
+            "mnemonics": "L-P-O-L-S (Latitude, Pressure, Ocean, Land, Size)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the various factors responsible for the uneven temperature distribution on earth's surface.",
+          "answer": "for e.g.:\n→ **North Atlantic drift** (warm) → high temperature at Newfoundland.\n→ **Canary Current** (cold) → western Europe.\n\n4. **Distribution of land & sea**\n- Northern hemisphere: more landmass in contact with sea ⇒ higher temperature compared to Southern hemisphere.\n\n5. **Size of Continent & distance from sea**\n→ Interiors of the continent experience huge temperature variation e.g., Siberia.\n\n6. **Nature of Ocean**: more salinity ⇒ more boiling point → high temperature needed for evaporation e.g., Lake Van, Turkey.\n\nUnderstanding temperature distribution is crucial to understand the local weather phenomenon.",
+          "fodder_material": {
+            "data_definitions": "Specific heat capacity of water vs land affects thermal inertia.",
+            "case_studies": "Siberian continental climate vs Lake Van salinity.",
+            "mnemonics": "L-P-O-L-S"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent does seismic investigation contribute to our understanding of the earth's interior structure? Analyze its significance in detail.",
+          "answer": "Earth's interior surface is concentric layered arrangement & could be understood using seismic investigation.\n\n### **Seismic investigation & interior structure**\n\n1. **Shadow zones**: of P and S wave (body waves) reveal properties of inner materials.\n\n2. **Change in velocity**: of waves reveal changing density of interior",
+          "fodder_material": {
+            "data_definitions": "Seismic waves (P-waves, S-waves) are primary tools for probing the Earth's interior.",
+            "case_studies": "Shadow zone analysis confirming liquid outer core.",
+            "mnemonics": "S-R-V-S (Shadow, Refraction, Velocity, S-wave behavior)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent does seismic investigation contribute to our understanding of the earth's interior structure? Analyze its significance in detail.",
+          "answer": "3. **Refraction of wave**: reveal about change of phase i.e., for e.g.: liquid to solid.\n4. **S-wave shadow zone**: S wave can't travel in liquid medium. The shadow zone confirms solid mantle & liquid outer core.\n5. **P-wave shadow zone**: P-wave can travel through all mediums. It reveals solid inner core.\n\n### **Significance**\n1. Understanding magnetic field of earth (dynamo theory)\n2. Mineral exploration\n3. Early warning system development for disasters like volcano.\n4. Understanding other planets of solar system.\n\nSeismic investigation has enhanced our understanding of earth and beyond earth and is very significant.",
+          "fodder_material": {
+            "data_definitions": "Mohorovicic discontinuity and Gutenberg discontinuity.",
+            "case_studies": "Dynamo theory of Earth's magnetic field.",
+            "mnemonics": "S-R-V-S"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "The melting of glaciers due to Climate change has serious implications for the ecosystem and human society. Discuss the effects of melting glaciers on environment & the measures that can be taken to address this issue.",
+          "answer": "According to report by **IPCC**, at current rate half of earth's glacier would melt by 2100.\n\n### **Effect of melting glacier on Environment**\n\n1. **Rising sea level**: It would destroy low lying islands & Coastal areas\n**Example:** Hawaii islands.\n\n2. **Biodiversity**: Changes in ocean level & its temperature would destroy biodiversity\n**Example:** Coral reefs bleaching.\n\n3. **Extreme events**: like flooding, cyclones e.t.c",
+          "fodder_material": {
+            "data_definitions": "Cryosphere degradation and positive feedback loops.",
+            "case_studies": "IPCC projections on glacial melt.",
+            "mnemonics": "R-B-E-U-P (Rising sea, Biodiversity, Extreme events, Unpredictability, Permafrost)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "The melting of glaciers due to Climate change has serious implications for the ecosystem and human society. Discuss the effects of melting glaciers on environment & the measures that can be taken to address this issue.",
+          "answer": "would become more common.\n4. **Unpredictability of weather** would increase e.g., California's snowfall.\n5. **Permafrost thawing**: releases CO2 -> positive feedback mechanism.\n\n### **Measures to address**\n1. **Global Cooperation**: Strict adherence to INDC of each country.\n2. **Local Cooperation**: as highlighted by Agenda 21 document e.g., Life Campaign.\n3. **More funding** from developed countries to developing. (Common but differentiated responsibility)\n4. **Awareness raising**\n5. **Research & development**.\n\nA multipronged, holistic and comprehensive approach involving all stakeholders is needed to act NOW.",
+          "fodder_material": {
+            "data_definitions": "INDC (Intended Nationally Determined Contributions).",
+            "case_studies": "Agenda 21, LiFE Campaign.",
+            "mnemonics": "R-B-E-U-P"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "The white revolution was most successful in the western part of India. Discuss the factors for this regional success of the white revolution.",
+          "answer": "White revolution is the phenomenal growth in dairy sector which has empowered huge section of population and contributes more than 20% of Agricultural GDP.\n\n### **Reasons for success in Western India**\n1. **Presence of Startup ecosystem**: Business community already flourished in this area\n**Example:** Jain merchants\n2. **Cooperative spirit**: People collaborated immensely in making it a success\n**Example:** Amul milk brand",
+          "fodder_material": {
+            "data_definitions": "Operation Flood (White Revolution) led by Verghese Kurien.",
+            "case_studies": "Amul (Anand Milk Union Limited).",
+            "mnemonics": "C-L-A-P-S (Cooperative, Leadership, Availability, Ports, Startup)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "The white revolution was most successful in the western part of India. Discuss the factors for this regional success of the white revolution.",
+          "answer": "3. **Leadership**: with govt. leadership (Lal Bahadur Shastri) Reducing Red tapism. [formed National board for dairy development]\n\n4. **Finance availability**: proper banking infrastructure existed.\n\n5. **Women entrepreneurship & self help group** were encouraged.\n\n6. **Labour availability** from states like Uttarpradesh & Bihar.\n\n7. **Ports**: Ports existed for import and export of machinery, goods/finished products e.g., Kandla port.\n\n8. **Infrastructure & Connectivity** Strong.\n\nDue to white revolution, India is today biggest producer of milk & milk products & exports all over world.",
+          "fodder_material": {
+            "data_definitions": "National Dairy Development Board (NDDB).",
+            "case_studies": "Kandla Port logistics.",
+            "mnemonics": "C-L-A-P-S"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "How will the structural shift from coal based power to renewable energy generation impact human development in coal bearing states?",
+          "answer": "At COP 26 India announced the target of shifting to renewable energy sector with target of 500 GW of energy from renewables by 2030.\n\n### **Structural shift impacting HD in coal bearing states**\n1. **Negative way**:\n(a) Demand for Coal to get reduced affecting income of states.\n**Example:** Jharkhand\n(b) loss of jobs to informal workers from Bihar, UP etc.\n(c) closing of coal dependent power plants & Industries in the region\n(d) Affecting Export potential of",
+          "fodder_material": {
+            "data_definitions": "Just Transition framework for coal-dependent regions.",
+            "case_studies": "Jharkhand's economic reliance on coal.",
+            "mnemonics": "J-O-B-S (Jobs, Opportunities, Benefits, Sustainability)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "How will the structural shift from coal based power to renewable energy generation impact human development in coal bearing states?",
+          "answer": "Coal to neighbouring countries.\n\n2. **Positive impact**\n(a) Skilling & job creation in other sectors of renewable energy\n(b) Reducing carbon footprints -> helps India meet COP-26 targets\n(c) Reducing Ecological destruction\n(d) Tribal communities will not be disturbed due to 'development induced displacement'\n(e) Investment in 'Clean Coal technology'\n(f) More innovation & Startup promotion in other sectors\n\nDistrict mineral funds (DMFs) can be used in mining areas to improve Human development during this structural shift.",
+          "fodder_material": {
+            "data_definitions": "District Mineral Foundation (DMF) utilization.",
+            "case_studies": "COP-26 commitments.",
+            "mnemonics": "J-O-B-S"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent temperature & precipitation are the most important factors that determine soil properties?",
+          "answer": "India has huge diversity of soils due to varied topography, temperature, precipitation etc. acting in a complex way.\n\n### **Effects of Temperature & precipitation**\n1. **Laterite soils**: They are created due to huge rainfall and high temperature\n**Example:** In western ghats.\n\n2. **Red soil**: They are located in Rain shadow areas (Low rainfall)\n**Example:** Tamilnadu, Central highlands.",
+          "fodder_material": {
+            "data_definitions": "Pedogenesis factors: Climate, Organisms, Relief, Parent material, Time.",
+            "case_studies": "Laterite soil formation in Western Ghats.",
+            "mnemonics": "L-R-L-E (Laterite, Red, Leaching, Erosion)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent temperature & precipitation are the most important factors that determine soil properties?",
+          "answer": "3. **Leaching**: huge rainfall will leach the important minerals from soil e.g., Laterite soil poor in potash\n\n4. **Erosion of soil**: Splash, gully, rill erosions destroy level topography\n**Example:** Ravines of chambal.\n\n### **Other factors affecting soil properties**\n1. **Tectonic/volcanic activity**\n**Example:** Deccan trap created due to volcanic fissure → Black soil\n\n2. **Topography**: mountainous region low temperature → soils lack nutrients as decomposition is slow.\n\nSoil properties are important to be understood for better planning of land use & in Agriculture Crop variety.",
+          "fodder_material": {
+            "data_definitions": "Soil leaching process.",
+            "case_studies": "Chambal ravines, Deccan Trap.",
+            "mnemonics": "L-R-L-E"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are severe & intense cyclones becoming a regular phenomenon in Arabian Sea? Substantiate with example.",
+          "answer": "Generally there is [4:1] ratio of cyclones in Bay of Bengal and Arabian Sea. But this ratio is changing due to more severe & frequent storms in Arabian sea\n\n### **Reason for this change:**\n1. **Rising temperature of Arabian sea** due to global warming.\n**Example:** Rise of more than 1°C (pre industrial level Comparison)\n\n2. **Erratic monsoon**: affects the wind shear at sea level\n**Example:** late monsoon means more",
+          "fodder_material": {
+            "data_definitions": "Cyclogenesis factors: Sea Surface Temperature (SST), Coriolis force, Wind shear.",
+            "case_studies": "Cyclone Biparjoy.",
+            "mnemonics": "R-E-E-N-M-M (Rising temp, Erratic monsoon, El-Nino, Negative IOD, Madden-Julian, Melting glaciers)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are severe & intense cyclones becoming a regular phenomenon in Arabian Sea? Substantiate with example.",
+          "answer": "Cyclones in Arabian sea.\n3. **Effect of El-nino**: It increases temperature of Arabian sea by taking moisture away from south west monsoon.\n**Example:** Cyclone Biparjoy.\n4. **Negative Indian Ocean dipole** enhances Arabian sea temperature & decrease BOB temperature.\n5. **Madden julian oscillation**: It his phase over Arabian sea increases cyclonic activity.\n6. **Melting glaciers**: increases stratification of sea layers -> more cyclones.\n\nWith climate change, more unpredictable, severe & intense storms are expected, so Adaptation measures should be strengthened on west coast of India.",
+          "fodder_material": {
+            "data_definitions": "Indian Ocean Dipole (IOD) and Madden-Julian Oscillation (MJO).",
+            "case_studies": "Cyclone Biparjoy.",
+            "mnemonics": "R-E-E-N-M-M"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Numerous foreign travellers have vividly documented their observations of the Vijayanagara empire over time, offering valuable sources for reconstructing its history. Elucidate.",
+          "answer": "Many travellers like Ibn Batuta, Nicolo Conti, Domingo Paes etc. visited Vijayanagara & left a vivid account.\n\n### **Foreign travellers**\n1. **Ibn Batutta**\n→ Visited in reign of Harihara I\n→ Wrote 'Rihala' & 'Travels of Ibn Batuta'\n→ Describes social, political & economic life.\n\n2. **Nicolo Conti**\n→ Visited Devaraya I reign\n→ Mentions about fortification",
+          "fodder_material": {
+            "data_definitions": "Vijayanagara Empire (1336–1646).",
+            "case_studies": "Accounts of Ibn Batuta, Nicolo Conti, Abdul Razzaq, Duarte Barbosa, Domingo Paes.",
+            "mnemonics": "I-N-A-D-D (Ibn, Nicolo, Abdul, Duarte, Domingo)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Heritage and Culture",
+      "syllabus_point": "Indian culture covering salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Numerous foreign travellers have vividly documented their observations of the Vijayanagara empire over time, offering valuable sources for reconstructing its history. Elucidate.",
+          "answer": "of city & also thousands of men in army.\n3. **Abdul Razzaq**\n→ Reign of Devaraya II\n→ mentions seven rings of Ramparts protecting city, Ceremonies of kings.\n4. **Duarte Barbosa**\n→ visited Krishnadevaraya kingdom\n→ vivid account of governance.\n→ Procession of Mahanavami described\n5. **Domingo Paes**\n→ during Krishnadevaraya reign.\n→ Provides information on walls, gates, markets, major temples like Virupaksha, women wrestlers & warriors existed\n\nThough not free from personal biases & over & under estimation, they Provide very valuable accounts of Vijayanagara rule.",
+          "fodder_material": {
+            "data_definitions": "Historical accounts as primary sources.",
+            "case_studies": "Mahanavami festival description.",
+            "mnemonics": "I-N-A-D-D"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you agree that DR. B.R. Ambedkar's views of the caste problem was more political than social? Also, highlight his efforts aimed at social reform.",
+          "answer": "Dr. Ambedkar also called 'Messiah' of oppressed lower caste people has contributed immensely in social reforms & held distinct views on caste problem.\n\n### **Political views**\n1. **Caste system** can be corrected through legal & Constitutional empowerment\n**Example:** Reservation\n2. **Separate electorate**: Demanded Separate electorate before Simon Commission for lower castes.\n3. **Considered lower castes** as politically oppressed.",
+          "fodder_material": {
+            "data_definitions": "Ambedkar's philosophy of Annihilation of Caste.",
+            "case_studies": "Mahad Satyagraha, Bahiskrit Hitkarni Sabha.",
+            "mnemonics": "B-M-I-I (Bahiskrit, Mooknayak, Independent Labour Party, Intercaste marriage)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you agree that DR. B.R. Ambedkar's views of the caste problem was more political than social? Also, highlight his efforts aimed at social reform.",
+          "answer": "### **Social views**\n1. **Varna system & Caste** is created by higher castes to exploit lower castes\n2. **Intercaste marriage** should be promoted to end caste system\n3. **Lower castes** are not hindu minority but have distinct identity & need special treatment.\n\nSo Ambedkars view on caste problem was both political & social to equal degree.\n\n### **Efforts in social reforms**\n1. Started **Bahiskrit Hitkarni Sabha** to deliberate on cause of caste.\n2. Published **'Mooknayak'** educating people.\n3. formed **Independent labour party**.\n4. **Mahad satyagraha** & Burning of manusmriti as a symbol of defiance.\nFor his contribution, he is also called architect of modern India.",
+          "fodder_material": {
+            "data_definitions": "Constitutionalism and social justice.",
+            "case_studies": "Burning of Manusmriti.",
+            "mnemonics": "B-M-I-I"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the mandate of CAT. To what extent the jurisdictional tussle b/w CAT & high courts have been resolved by earlier SC verdicts?",
+          "answer": "CAT was created under Article 323A of Constitution to resolve matters of Central government employees.\n\n### **Mandate of CAT**\n1. **Central government Employees**\n↳ Any civil post under union\n↳ Employees of PSUs\n↳ Civil post in Defence services\n2. **Matters of All India Services**\n3. **Grievance redressal** in exams conducted for recruitment of C.G employees\n4. **To punish for its contempt**",
+          "fodder_material": {
+            "data_definitions": "Article 323A (Administrative Tribunals).",
+            "case_studies": "L. Chandra Kumar case, R. Shivashankar case, R.K Sharma case.",
+            "mnemonics": "L-R-R (L. Chandra, R. Shivashankar, R.K Sharma)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the mandate of CAT. To what extent the jurisdictional tussle b/w CAT & high courts have been resolved by earlier SC verdicts?",
+          "answer": "5. **Passing writs & orders**.\n6. **Not applicable to**: Defence forces, Parliament secretariat employees etc.\n\n### **SC Cases**\n1. **L. Chandra Kumar case**:\n- Appeals against order of CAT lies to HC then SC.\n- CAT limited to C.G employees only & not interpretation of Constitution & laws.\n\n2. **R. Shivashankar case**: CAT has Exclusive jurisdiction related to C.G employees & HC can not hear it in first instance.\n\n3. **R.K Sharma case**: CAT has jurisdiction in case of legal issues related to employers also & not only service condition of employees.\n\nCAT has played a positive role in speeding the justice for C.G employees by providing an alternate route away from regular courts.",
+          "fodder_material": {
+            "data_definitions": "Judicial review vs. Tribunal jurisdiction.",
+            "case_studies": "L. Chandra Kumar (1997).",
+            "mnemonics": "L-R-R"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "The Configuration of Ocean floor provides essential information about the geological processes that have shaped the earth's surface. Discuss the major features of the ocean floor & their significance in the study of oceanography.",
+          "answer": "Ocean floors are Case Study to understand geological processes occurring over ages.\n\n### **Major feature of floor**\n1. **Oceanic ridges**: occurring along divergent boundaries\n- for e.g.: Atlantic ridge.\n\n2. **Trenches**: occurring along convergent boundaries\n**Example:** Mariana trench along pacific plate & North American Plate",
+          "fodder_material": {
+            "data_definitions": "Plate Tectonics, Divergent/Convergent boundaries.",
+            "case_studies": "Mid-Atlantic Ridge, Mariana Trench.",
+            "mnemonics": "R-T-S-G-A-C (Ridges, Trenches, Seamounts, Guyots, Abyssal, Continental)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "The Configuration of Ocean floor provides essential information about the geological processes that have shaped the earth's surface. Discuss the major features of the ocean floor & their significance in the study of oceanography.",
+          "answer": "3. **Seamounts** -> These are underwater volcanic mountains.\n\n4. **Guyots**: These are seamounts with flat top.\n\n5. **Abyssal plains**: featureless plains where light can't reach.\n\n6. **Continental slope**: This connects continental shelf & Abyssal plains.",
+          "fodder_material": {
+            "data_definitions": "Bathymetry of the ocean floor.",
+            "case_studies": "Guyots formation.",
+            "mnemonics": "R-T-S-G-A-C"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "The Configuration of Ocean floor provides essential information about the geological processes that have shaped the earth's surface. Discuss the major features of the ocean floor & their significance in the study of oceanography.",
+          "answer": "### **Significance in oceanography**\n1. **Paleomagnetism**: Rocks away from oceanic ridges & their properties explain geological time scale & magnetism\n2. **Plate tectonic movement** can be inferred & also explains volcanism & earthquake\n**Example:** circum-pacific rim.\n3. **Mineral exploration**: Polymetallic nodules containing copper, manganese etc. e.g., Indian Ocean basin.\n4. **Studying biodiversity underwater** e.g., Coral reef study.\n5. **Predicting location of features & volcanism**.\n\nIndia has launched deep ocean mission to study ocean deep & relief features.",
+          "fodder_material": {
+            "data_definitions": "Polymetallic nodules, Deep Ocean Mission.",
+            "case_studies": "Circum-Pacific Ring of Fire.",
+            "mnemonics": "P-P-M-B-P (Paleomagnetism, Plate tectonics, Minerals, Biodiversity, Prediction)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "The indian monsoon is a 'complex phenomenon' influenced by various 'climatic factors'. Critically 'examine' the role of 'Oceanic & atmospheric factors' in determining the intensity & distribution of monsoon rainfall in India.",
+          "answer": "Indian monsoon is the seasonal reversal of winds over indian subcontinent. It is dependent on multiple factors interplaying together.\n\n### **Role of Oceanic factors**\n1. **Mascarene high**: High pressure near madagascar island act as trigger factor.\nStrong high → more intensity of monsoon.\n\n2. **Role of Somali jet stream**\nIt helps in creating high",
+          "fodder_material": {
+            "data_definitions": "Monsoon dynamics: Mascarene High, Somali Jet, IOD, El-Nino.",
+            "case_studies": "Indian Ocean Dipole (IOD) impact.",
+            "mnemonics": "M-S-E-I (Mascarene, Somali, El-Nino, IOD)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "The indian monsoon is a 'complex phenomenon' influenced by various 'climatic factors'. Critically 'examine' the role of 'Oceanic & atmospheric factors' in determining the intensity & distribution of monsoon rainfall in India.",
+          "answer": "Pressure zone → Aiding in monsoon intensity.\n3. **Role of El-Nino** (Reverse for La-Nina)\n↳ It takes away moisture from South westerly wind => reduces intensity of monsoon => may lead to drought & poor distribution of rainfall.\n\n4. **Indian Ocean dipole**\nPositive → Counters El nino (more rain)\n→ Supports La-Nina (more rain)\nNegative → Adds to El nino (drought)\n→ Counter La-nina (drought)",
+          "fodder_material": {
+            "data_definitions": "El-Nino Southern Oscillation (ENSO).",
+            "case_studies": "Positive vs Negative IOD.",
+            "mnemonics": "M-S-E-I"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "The indian monsoon is a 'complex phenomenon' influenced by various 'climatic factors'. Critically 'examine' the role of 'Oceanic & atmospheric factors' in determining the intensity & distribution of monsoon rainfall in India.",
+          "answer": "### **Role of Atmospheric factors**\n1. **Madden julian oscillation**\nIt is wave of high & low pressure of atmosphere => can both enhance & decrease the rainfall intensity & distribution.\n2. **Westerly jet stream (WJS)**\nwith disappearance of WJS & onsetting of easterly jet stream low pressure over tibet is created => Sudden burst of monsoon.\n\n### **Other factors which impact Intensity & distribution**\n1. **Topography**: orographic rain occurs at western ghats, North east etc. (Also Himalayas divert monsoon wind)\n2. **Western disturbances** brings winter rain in North west areas.\n3. **Climate change**\n\nMonsoon is a Complex phenomenon & is yet to be fully understood so more research is needed.",
+          "fodder_material": {
+            "data_definitions": "Madden-Julian Oscillation (MJO), Westerly Jet Stream.",
+            "case_studies": "Tibetan Plateau heating.",
+            "mnemonics": "M-W-T-W-C (Madden, Westerly, Topography, Western disturbances, Climate)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "How does temperature inversion affect atmospheric conditions & what are its implications for local weather pattern & air pollution levels?",
+          "answer": "Temperature inversion refers to the trend of increase in the temperature of atmosphere as we move away from earth surface.\n\n### **Temperature Inversion & Atmospheric Conditions**\n1. **Stable air**: The movement of air above a particular level is hindered.\n\n2. **Prevents evaporation**\n\n3. **Huge fog & mist created** - Reduces visibility of air",
+          "fodder_material": {
+            "data_definitions": "Temperature Inversion: Lapse rate reversal.",
+            "case_studies": "Bhopal Gas Tragedy (trapping of gases).",
+            "mnemonics": "S-P-F-C (Stable, Prevents, Fog, Cold)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "How does temperature inversion affect atmospheric conditions & what are its implications for local weather pattern & air pollution levels?",
+          "answer": "4. **Very cold local condition**\n→ may affect productivity in working professionals.\n\n### **T.I & local weather pattern**\n1. **Very less rainfall**: as the convection is reduced.\n2. **Chilling cold & Anticyclonic conditions** created.\n3. **Valley inversions in mountains**\n→ drainage of cold air in valley protects the plants from frost damage.",
+          "fodder_material": {
+            "data_definitions": "Valley inversion.",
+            "case_studies": "Mountain valley drainage.",
+            "mnemonics": "S-P-F-C"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "How does temperature inversion affect atmospheric conditions & what are its implications for local weather pattern & air pollution levels?",
+          "answer": "### **Effect on Air pollution**\n1. **Increases air pollution**\n→ As it does not let air partials /pollutants move away (above).\n→ [trapped] by warm air lid\n**Example:** Bhopal gas tragedy\ntoxic gases could not escape & remained on ground => causing death\n2. **Nuclei** → fog & mist huge => Poor visibility => huge pollution.\n\nWith sun rising & temperature increasing T.I vanishes.\nIt is more prominent in higher latitude.",
+          "fodder_material": {
+            "data_definitions": "Atmospheric stability.",
+            "case_studies": "Bhopal Gas Tragedy.",
+            "mnemonics": "S-P-F-C"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "With the growing demand for rare earth elements, their distribution has become a critical aspect of the global economy. Discuss the distribution of rare earth elements across the world, their uses, and the environmental impact of their extraction.",
+          "answer": "Rare earth elements are called 'rare' because they occur less commonly compared to other elements.\nREE are 17 elements consisting of Lanthanide series + Yttrium + Scandium.\n\n### **Distribution of REE**\n1. **India** has 6% of REE (5th largest in the world)\n2. **China**: maximum reserve & production (~80% of production)\n3. **Vietnam** (18%) and **Brazil** (15%) of reserves.",
+          "fodder_material": {
+            "data_definitions": "Rare Earth Elements (REEs).",
+            "case_studies": "Mineral Security Partnership (MSP).",
+            "mnemonics": "I-C-V-B (India, China, Vietnam, Brazil)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "With the growing demand for rare earth elements, their distribution has become a critical aspect of the global economy. Discuss the distribution of rare earth elements across the world, their uses, and the environmental impact of their extraction.",
+          "answer": "4. **Other countries** like Australia, USA etc also possess it in lesser quantity.\n\n### **Uses of REE**\n1. **In Electronics equipment**\n↳ LEDs\n↳ Electric vehicles\n↳ mobile & Laptop etc.\n\n2. **Defense equipment**\n↳ Precision striking missiles.\n↳ Nuclear devices.\n\n3. **Health**\n↳ MRI machine\n↳ Electrocardiography.\n\n4. **Space**\n↳ Satellites e.g.: Chandrayan 3\n↳ International Space Station",
+          "fodder_material": {
+            "data_definitions": "High-tech applications of REEs.",
+            "case_studies": "Chandrayaan-3.",
+            "mnemonics": "E-D-H-S (Electronics, Defense, Health, Space)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "With the growing demand for rare earth elements, their distribution has become a critical aspect of the global economy. Discuss the distribution of rare earth elements across the world, their uses, and the environmental impact of their extraction.",
+          "answer": "5. **Semiconductor industry & Quantum Computing**.\n\n### **Environmental impacts on extraction**\n1. **Radioactivity** of REES can influence local humans & biodiversity.\n2. **Huge water requirement** in some processes e.g.: Yittrium extraction\n3. **Occur in low concentration**: so [huge quantity] has to be dug in ⇒ habitat destruction\n4. **Polluting rivers & water bodies nearby**: Chemicals used in extractions flow into these.\n5. Recently India was included in **mineral securities partnership** led by USA. It is positive step in democratization of extraction of REES.",
+          "fodder_material": {
+            "data_definitions": "Environmental degradation from mining.",
+            "case_studies": "Mineral Security Partnership.",
+            "mnemonics": "R-W-H-P-D (Radioactivity, Water, Habitat, Pollution, Democratization)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Factors responsible for the location of primary, secondary, and tertiary sector industries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the geographical & economic factors that influence the location of the sugar industry, & how do they contribute to the growth of the industry in India & different parts of the world?",
+          "answer": "Sugar industry in India & world depends on various factors ranging from climate, raw materials, transport, labour e.t.c\n\n### **Geographical factors & location**\n1. **Raw materials**: As sugarcane is a weight loosing material so industries are set up in nearby location to raw materials\n**Example:** Uttarpradesh, sugar mills\n2. **Water availability**: should",
+          "fodder_material": {
+            "data_definitions": "Weight-losing industry (Weber's theory).",
+            "case_studies": "Sugar industry in UP and Maharashtra.",
+            "mnemonics": "R-W-F-C (Raw material, Water, Fertile soil, Climate)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Factors responsible for the location of primary, secondary, and tertiary sector industries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the geographical & economic factors that influence the location of the sugar industry, & how do they contribute to the growth of the industry in India & different parts of the world?",
+          "answer": "be there which is used in processing of raw sugar.\n3. **Fertile soil** for growth of sugarcane\n**Example:** maharashtra.\n4. **Climate**: sugarcane is a tropical crop. It needs high temperature & good water.\n\n### **Economic factors & location**\n1. **Labour availability**: Cheap labour is needed for this labour intensive sector.\n**Example:** Bihar workers in maharashtra\n2. **Ports**: should be nearby for export purpose & machinery import purpose.",
+          "fodder_material": {
+            "data_definitions": "Agro-based industry location factors.",
+            "case_studies": "Labour migration patterns.",
+            "mnemonics": "L-P-I-F (Labour, Ports, Infrastructure, Fuel)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Factors responsible for the location of primary, secondary, and tertiary sector industries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the geographical & economic factors that influence the location of the sugar industry, & how do they contribute to the growth of the industry in India & different parts of the world?",
+          "answer": "3. **Infrastructure** like road, warehouses\n4. **Fuel** like coal, Bagasse etc at cheap rate\n\n### **Contribution in growth of industry in India & world**\n1. **Transfer of expertise**: about process of sugarcane processing\n2. **Trade of goods produced**.\n3. **Temperate regions**: Sugarbeet is used instead of sugarcane\n4. **More research & development** through collaboration.\n5. **Labour movement**.\n\nSugar Industry has shifted away from high developed to developing nations because of labour cost & other factors.",
+          "fodder_material": {
+            "data_definitions": "Sugarbeet vs Sugarcane.",
+            "case_studies": "Global shift of sugar industry.",
+            "mnemonics": "L-P-I-F"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Tourism in the hilly States is threatening to exceed the ecological carrying capacity of the region. Analyze the factors contributing to this trend & evaluate the potential environmental impacts of this phenomenon. What measures can be taken to ensure sustainable tourism in these states.",
+          "answer": "Ecological Carrying Capacity can be defined as maximum limit up to which resources of a region can be used without causing significant damages to ecology.\n\n### **Factors Contributing to exceeding of ECC**\n1. **Unsustainable infrastructure development** in ecologically sensitive zones\n2. **Poor land use planning**\n**Example:** Developing houses on Slopes of hills for tourists accommodation.",
+          "fodder_material": {
+            "data_definitions": "Ecological Carrying Capacity (ECC).",
+            "case_studies": "Kedarnath flood, Joshimath sinking.",
+            "mnemonics": "U-P-P-O (Unsustainable, Poor planning, Plastic, Overcrowding)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Tourism in the hilly States is threatening to exceed the ecological carrying capacity of the region. Analyze the factors contributing to this trend & evaluate the potential environmental impacts of this phenomenon. What measures can be taken to ensure sustainable tourism in these states.",
+          "answer": "3. **Plastic pollution** by insensitive tourists e.g.: Vaishno devi area.\n4. **Poor waste management & segregation**\n↳ No standard operating procedure followed.\n5. **Overcrowding of tourists** ⇒ pressure on local community, flora & fauna.\n\n### **Potential environmental impact**\n1. **Flooding**: Infrastructure devt. may trigger outburst of Glacial lakes\n**Example:** 2013 Kedarnath flood.\n2. **Biodiversity destruction**: Habitat destruction changing animals behaviour e.g.: Snow leopard",
+          "fodder_material": {
+            "data_definitions": "Glacial Lake Outburst Flood (GLOF).",
+            "case_studies": "Vaishno Devi plastic pollution.",
+            "mnemonics": "U-P-P-O"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Tourism in the hilly States is threatening to exceed the ecological carrying capacity of the region. Analyze the factors contributing to this trend & evaluate the potential environmental impacts of this phenomenon. What measures can be taken to ensure sustainable tourism in these states.",
+          "answer": "3. **Destroying uniqueness of scenic beautiful landscape**. e.g.: Joshimath Sinking.\n4. **Affecting the route of migratory species** e.g.: Central Asian flyways.\n\n### **Measures that can be taken**\n1. **Exclusive economic Zone (EEZ) declaration** as per Supreme Court order.\n2. **Land use planning & Hazard mapping** using satellites by ISRO.\n3. **Awareness & sensitization of tourists**.\n- Incentivising them with some benefits.\n4. **Forest research institute** should be given more funding\n5. **Local community participation**\n- Madhav Gadgil Committee report regarding maintaining sanctity of hilly areas should be implemented.",
+          "fodder_material": {
+            "data_definitions": "Madhav Gadgil Committee Report.",
+            "case_studies": "Joshimath sinking, Central Asian Flyway.",
+            "mnemonics": "E-L-A-F-L (EEZ, Land use, Awareness, Forest, Local)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the [geographical factors] responsible for mangrove vegetation in India? How does climate change pose a threat to mangrove vegetation in India?",
+          "answer": "Mangroves are salt tolerant plants found in the ecotone areas (boundary between land and water body).\n\n### **Geographical factors & Mangrove vegetation**\n1. **Estuaries on the east western coast** :- [Rich ground] for mangrove plants, as fresh river water [replenishes] nutrients regularly.\n\n2. **Deltas on eastern coast**:\nIdeal ground for mangroves\n**Example:** Sundurban mangroves\n(Ganga & Brahmaputra rivers)",
+          "fodder_material": {
+            "data_definitions": "Ecotone, Mangrove ecology.",
+            "case_studies": "Sundarbans.",
+            "mnemonics": "E-D-S-C-B-T (Estuaries, Deltas, Shape, Coastline, Brackish, Tidal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the [geographical factors] responsible for mangrove vegetation in India? How does climate change pose a threat to mangrove vegetation in India?",
+          "answer": "3. **Shape of Coastlines**: Coast with indentations are more favourable\n**Example:** Eastern coast\n\n4. **Coastline of emergence & submergence** more favourable less.\n\n5. **Brackish water**: Neither pure fresh water nor pure Salty water is needed.\n\n6. **Tidal currents**: regularly intermix the waters & increase fertility of soil.\n\n### **Climate change & threat to mangrove vegetation**\n1. **Severe intensity of Cyclones** destroy the mangroves.\n**Example:** Hudhud cyclone in Vizag",
+          "fodder_material": {
+            "data_definitions": "Tidal influence on mangroves.",
+            "case_studies": "Hudhud cyclone impact.",
+            "mnemonics": "E-D-S-C-B-T"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the [geographical factors] responsible for mangrove vegetation in India? How does climate change pose a threat to mangrove vegetation in India?",
+          "answer": "2. **Temperature of ocean water increasing**\n→ may harm mangroves as readaptation takes time.\n\n3. **Severe rain & flooding**:\nChanges salinity of water bodies\n→ may harm plants.\n\n4. **Variability in river water** draining in coastal areas due to glacial melting.\n\n5. **Steps that can be taken**\n↳ Adaptation measures by community living nearby.\n↳ Global cooperation: Reducing climate warming (e.g.: Paris deal Strict adherence)\n↳ Satellite imagery & planning.\n\nMangroves are unique vegetation & protect coasts from havoc of cyclones. They should be preserved with great priority.",
+          "fodder_material": {
+            "data_definitions": "Climate change impact on coastal ecosystems.",
+            "case_studies": "Paris Agreement.",
+            "mnemonics": "T-S-V-A (Temp, Salinity, Variability, Adaptation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Although desert landscapes across the world reflect many similarities, the process of desertification is influenced by local factors. Elaborate with suitable examples.",
+          "answer": "Desertification refers to spread of desert like situation in Arid and Semi arid & humid areas.\n\n### **Desert landscape similarity across world**\n↳ Sahara desert increasing\n↳ Thar desert \"\n↳ Mohave desert, e.t.c\nAll lie along 35°- 40°N on western coast of continents.\n\n### **Influence of local factors on desertification**\n1. **Deforestation**: It loosens the soil & causes it to convert in sand if adequate",
+          "fodder_material": {
+            "data_definitions": "Desertification: Land degradation in arid/semi-arid areas.",
+            "case_studies": "Sahara, Thar, Mohave deserts.",
+            "mnemonics": "D-O-S-L-F (Deforestation, Over-irrigation, Stagnation, Land-use, Flooding)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Although desert landscapes across the world reflect many similarities, the process of desertification is influenced by local factors. Elaborate with suitable examples.",
+          "answer": "Care is not given. **Example:** Aravali range.\n2. **Over irrigation**: leads to salinity via Capillarity\n**Example:** Haryana & Punjab\n3. **Stagnation of salty water** due to poor drainage ⇒ Salts get deposited on surface as water evaporates.\n4. **Land use change**: Urbanization & destruction of green ecosystem\n**Example:** Banglore city development\n5. **Flooding & drought** due to climate change introduced by Anthropogenic activity.\n**Example:** California drought.\nSouthern Europe drought.",
+          "fodder_material": {
+            "data_definitions": "Capillarity and soil salinity.",
+            "case_studies": "Aravali range, Punjab/Haryana irrigation.",
+            "mnemonics": "D-O-S-L-F"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Salient features of world's physical geography.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Although desert landscapes across the world reflect many similarities, the process of desertification is influenced by local factors. Elaborate with suitable examples.",
+          "answer": "6. **Mining**: over exploitation of green areas & leaving it without rehabilitation\n**Example:** Jharkhand, odisha.\n\n### **Measures to be taken to fight desertification**\n1. **Afforestation**\n2. **Contour farming** on hilly areas\n3. **Reducing irrigation**\n4. **Providing proper drainage channels**\n5. **[gypsum]** to wash a Salty fields\n\nGreat green wall initiative of sahel region in Africa is great step in reversing desertification.",
+          "fodder_material": {
+            "data_definitions": "Great Green Wall Initiative.",
+            "case_studies": "Sahel region.",
+            "mnemonics": "A-C-R-D-G (Afforestation, Contour, Reducing, Drainage, Gypsum)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the 69th CAA led to Delhi's Dual Governance dilemma? Discuss its implication on Cooperative federalism as envisaged in the Constitution.",
+          "answer": "69th CAA added Article 239 AA into Constitution & provided a special status to delhi owing to its strategic importance.\n\n### **Delhi's dual governance dilemma**\n1. **Leutinant Governor (LG)'s domain**:\nPublic order, police and Land to be administered by Central government through LG.\n\n2. **Except above three matters**\nState (UT) government can frame law on any subject mentioned in state list & Concurrent list",
+          "fodder_material": {
+            "data_definitions": "69th Constitutional Amendment Act (1991), Article 239AA.",
+            "case_studies": "Delhi's administrative tussle.",
+            "mnemonics": "L-S-A-D-C (LG, State list, Approval, Day-to-day, SC)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the 69th CAA led to Delhi's Dual Governance dilemma? Discuss its implication on Cooperative federalism as envisaged in the Constitution.",
+          "answer": "3. **However, final approval** on laws and regulations is given by LG (No time limit prescribed) & can also reserve it for president.\n\n4. **Administration on day to day basis**\nLG & democratically elected CM have confusion & differences over who should deal with what matter e.g.: Sending teachers to foreign for training.\n\n5. **Supreme Court in many judgements** have said that LG should act on aid & advice of C.M & Council of minister. But this is not followed in letter & spirit\n(Recent ordinance giving more power to L.G over administrative officers in UT)",
+          "fodder_material": {
+            "data_definitions": "Aid and advice of Council of Ministers.",
+            "case_studies": "Recent Delhi Ordinance.",
+            "mnemonics": "L-S-A-D-C"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the 69th CAA led to Delhi's Dual Governance dilemma? Discuss its implication on Cooperative federalism as envisaged in the Constitution.",
+          "answer": "### **Implications on Cooperative federalism**\n1. **Article 1**: India is a Union of States federal republic\n2. **Undermines representative democracy**\n3. **Sets bad precedent**.\n4. **Citizen's services affected**\n**Example:** water supply.\n5. **Violation of Bommai Case 1994** which said federalism as 'basic feature' of Constitution.\n\n### **Way forward**\n↳ Strict adherence to SC cases\n↳ dialogue, discussion\n↳ Cooperation & leaving behind vested interests.\n↳ Amending Article 239AA to give CM more power\n\n\"Cooperative federalism is the only way for survival of Indian democracy\" → Sarkaria Commission.",
+          "fodder_material": {
+            "data_definitions": "S.R. Bommai Case (1994), Sarkaria Commission.",
+            "case_studies": "Basic Structure Doctrine.",
+            "mnemonics": "L-S-A-D-C"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "How did mahatma gandhi's participation in the Khilafat non cooperation mov. illustrate his ability to connect diverse issues & mobilize different communities towards a common cause? To what extent did the Khilafat mov. achieve its objective?",
+          "answer": "Khilafat - Non Cooperation movement was started in 1920s against the twin objective of reversing khilafat & Punjab wrongs committed by Britishers.\n\n### **Mahatma gandhi & his ability to connect & mobilize ideas & people**\n1. **Leadership Quality**: MG learnt lesson in his South African satyagraha & it reflected in khilafat movement.",
+          "fodder_material": {
+            "data_definitions": "Khilafat and Non-Cooperation Movement (1920-22).",
+            "case_studies": "Punjab Wrongs, Khilafat issue.",
+            "mnemonics": "L-O-D-N-F (Leadership, Opportunity, Diverse, Nationalism, Focus)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "How did mahatma gandhi's participation in the Khilafat non cooperation mov. illustrate his ability to connect diverse issues & mobilize different communities towards a common cause? To what extent did the Khilafat mov. achieve its objective?",
+          "answer": "2. **Opportunist**: MG saw this movement as golden opportunity to bring Hindus & muslims together.\n\n3. **Diverse ideas**: Gandhi mobilized Moderates, extremists, & revolutionaries, e.t.c together in this movement\n\n4. **Feeling of Nationalism** was strengthened with this unity\n\n5. **Brought women, untouchables, peasants** into full focus\n⇒ shows his understanding of mass psychology.",
+          "fodder_material": {
+            "data_definitions": "Mass mobilization techniques.",
+            "case_studies": "Hindu-Muslim unity.",
+            "mnemonics": "L-O-D-N-F"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Abhishek_Singh_Rank_NA_2025_GS1_2.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "How did mahatma gandhi's participation in the Khilafat non cooperation mov. illustrate his ability to connect diverse issues & mobilize different communities towards a common cause? To what extent did the Khilafat mov. achieve its objective?",
+          "answer": "### **Evaluation of Khilafat movt.**\n\n**Positives**\n1. Massive participation of all section of society.\n2. Teaching novel method of Satyagraha through non violence.\n3. women empowerment.\n\n**Negative**\n1. NCM was withdrawn by Gandhi due to Chaura-Chaura incident => irked many nationalist & people doubted method of non violence.\n2. Muslims were united for selfish interests & after khilafat question disappeared muslims also left movement.\n\nDespite limitations NCM- khilafat was significant in awakening masses for future struggle.",
+          "fodder_material": {
+            "data_definitions": "Chauri Chaura incident.",
+            "case_studies": "Withdrawal of NCM.",
+            "mnemonics": "L-O-D-N-F"
+          }
+        }
+      ]
+    }
+  ]
+}
