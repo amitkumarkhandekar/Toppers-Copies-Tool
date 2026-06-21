@@ -1,0 +1,48 @@
+{
+  "candidate_name": "Pankaj Soni",
+  "candidate_rank": "130",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-18 16:08:55",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Pankaj_Soni_Rank_130_2025_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "British colonial rule had a profound impact on Indian agriculture, fundamentally altering the traditional agrarian economy which led to severe peasant resistance. Discuss.",
+          "answer": "The **British colonial rule** had a significant impact on Indian agriculture due to its repressive policies and **Imperial-Colonialism** mindset.\n\n### **Impact on Indian Agriculture**\n- **Ruralisation of Indian Economy** due to marginalisation of Artisan leading to land fragmentation.\n- **Commercialisation of Agriculture** **Example:** Indigo, cotton.\n- Become food sufficient to deficient country to depends on imports.\n- Large scale famine **Example:** famine of 1910 to 1930's.\n\n### **Fundamentally altering the traditional agrarian Economy**\n- **Land settlement** **Example:** Permanent Settlement, Ryotwari.\n- Huge Tax Burden on peasant and zamindars.\n- Leading to land loss due to non payment.\n- No significant land improvement/Agricultural during that period.",
+          "fodder_material": {
+            "data_definitions": "Shift from subsistence farming to commercial crops (Indigo, Cotton) and introduction of land revenue systems (Permanent Settlement, Ryotwari).",
+            "case_studies": "Famines of 1910-1930s, Indigo Revolt, Deccan Revolt.",
+            "mnemonics": "R-C-F (Ruralisation, Commercialisation, Famine)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Pankaj_Soni_Rank_130_2025_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "British colonial rule had a profound impact on Indian agriculture, fundamentally altering the traditional agrarian economy which led to severe peasant resistance. Discuss.",
+          "answer": "- **Deccan Revolt** against money lender due to failure of agricultural output and exploitation of peasant.\n- **Sanyasi revolt** for marginalisation of peasant and traditional zamindar.\n\nAll this lead to severe peasant resistance:\n- **Indigo Revolt**\n- **Champaran Satyagrah**\n- **Kheda & Bardoli in Gujarat Satyagrah**\n- **1857 Revolt** culmination of peasant, zamindar and Sepoy marginalisation.\n\nFocused more towards zamindar and money lender due to non awareness of colonialism & its impact. But they are not able to bring drastic changes.\n\n### **Segmented Revolt & Resistance**\nBut it made a lasting & consistent impact on freedom movement:\n- Bearer part of major movement like non-cooperation and CDM.\n- Made favourable changes in British policy & **Pabna Revolt**.\n\nSo indian peasant resistance signed a continuous and lasting impact on indian independence.",
+          "fodder_material": {
+            "data_definitions": "Peasant movements were localized but provided the foundation for mass mobilization in the 20th century.",
+            "case_studies": "Pabna Revolt, Champaran Satyagraha, Bardoli Satyagraha.",
+            "mnemonics": "D-I-S-C (Deccan, Indigo, Sanyasi, Champaran)."
+          }
+        }
+      ]
+    }
+  ]
+}

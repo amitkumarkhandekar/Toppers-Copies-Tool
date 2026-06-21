@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Snehith Chakka",
+  "candidate_rank": "139",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-20 20:14:28",
+  "processed_documents": [
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Aditya L1 mission is an important milestone as India's first space based solar observatory. Enlist the major scientific objectives and the challenges of the mission.",
+          "answer": "### **Aditya L1** is the solar observatory launched by India in order to enhance our understanding about Sun i.e our closest star.\n\n[launch] -> **PSLV-XL**\n[orbit] -> **Legrange point-1** between Sun & Earth\n\n{Important milestone} -> India one of handful nations that have solar observatory\n-> Capability to launch complex missions\n-> Perfect injution into L-1 Halo orbit\n\n### **Major objectives**\n\n(1) **Solar coronagraph** - Aditya L1 will produce one of the largest solar coronagraph\n\n(2) **Solar spectrum study** - to see the various emissions of Sun",
+          "fodder_material": {
+            "data_definitions": "Aditya-L1 is India's first space-based solar observatory placed in a halo orbit around the Lagrange point 1 (L1) of the Sun-Earth system.",
+            "case_studies": "ISRO's successful insertion of Aditya-L1 into the L1 halo orbit.",
+            "mnemonics": "S-S-S-S (Solar coronagraph, Spectrum, Solar plasma, Sunspots/Solar cycle)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Aditya L1 mission is an important milestone as India's first space based solar observatory. Enlist the major scientific objectives and the challenges of the mission.",
+          "answer": "(3) **Solar plasma study** and observe patterns in plasma emission\n(4) **Sunspots and solar cycle monitoring** by ensuring accurate detection of solar maxima and solar minima\n\n### **Challenges**\n\n(1) Accurate placement of Aditya-L1 into L1 orbit - achieved successfully\n(2) Deepspace working of instruments near the sun and high plasma bombardment\n(3) Accurate readings and sending data in real time.\n\nISRO had overcome all the above challenges and shown that it can undertake complex solar missions like NASA, ESA.",
+          "fodder_material": {
+            "data_definitions": "Lagrange points are positions in space where the gravitational forces of a two-body system like the Sun and the Earth produce enhanced regions of attraction and repulsion.",
+            "case_studies": "Comparison with NASA's Parker Solar Probe and ESA's Solar Orbiter.",
+            "mnemonics": "P-P-D (Placement, Plasma bombardment, Data accuracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Describe briefly what gene therapy is and what advantages it has over other treatments?",
+          "answer": "**Gene therapy** is the emerging treatment that aims to cure genetic disorder by replacing defective gene with a corrected gene.\n**Example:** Sickle cell anemia.\n\n### **Tools used:**\n→ **CRISPR-Cas 9**\n→ **ZFN** (Zinc Finger nucleases)\n→ **TALENS**\n\n### **Advantages**\n\n① Guaranteed cure where cure is not available by traditional methods.\n\n② Ease of treatment - in some cases an injection can be sufficient to cure genetic disease.",
+          "fodder_material": {
+            "data_definitions": "Gene therapy involves the introduction, removal, or change in genetic material—specifically DNA or RNA—into the cells of a patient to treat a disease.",
+            "case_studies": "Use of CRISPR-Cas9 for treating Sickle Cell Disease.",
+            "mnemonics": "C-Z-T (CRISPR, ZFN, TALENS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Describe briefly what gene therapy is and what advantages it has over other treatments?",
+          "answer": "(3) Limited side effects as gene therapy tend to be much more accurate than traditional methods.\n(4) Targetted approach - in various cancers gene therapy can specifically target particular cancer cells and leave healthy cells.\n\n### **Challenges**\n- High cost of treatment\n- Monopoly of private companies\n- Long term impact not studied\n- Not covered under traditional insurance plans\n\nGene therapy is a boon to many people but there is a need to enhance R&D to reduce cost and improve effectiveness.",
+          "fodder_material": {
+            "data_definitions": "Somatic gene therapy vs Germline gene therapy.",
+            "case_studies": "High cost of CAR-T cell therapy in India.",
+            "mnemonics": "C-M-L-N (Cost, Monopoly, Long-term, No insurance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) With recent advances in technology, robots are now equipped to perform more than just conventional and routine tasks, which brings new opportunities as well as risks. In this context, evaluate the future potential of the robotics sector.",
+          "answer": "**Robotics** is rapidly advancing and moving towards autonomous and humanoid robots.\n**Example:** Tesla robot, Boston dynamics robots.\n\n### **Future potential of Robotics sector**\n\n① Performing complex tasks\n**Example:** Spot robot - inspecting buildings, power lines\n\n② Autonomous robots that can perform tasks without any interventions\n**Example:** Warehouse management, Driverless cars\n\n③ Automating manufacturing plants and heavy industry with advanced robots\n\n④ Robots in artistic field",
+          "fodder_material": {
+            "data_definitions": "Robotics is the interdisciplinary branch of engineering and science that includes mechanical engineering, electrical engineering, computer science, and others.",
+            "case_studies": "Use of robots in industrial automation (Industry 4.0).",
+            "mnemonics": "C-A-A-A (Complex, Autonomous, Automating, Artistic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) With recent advances in technology, robots are now equipped to perform more than just conventional and routine tasks, which brings new opportunities as well as risks. In this context, evaluate the future potential of the robotics sector.",
+          "answer": "**Example:** Robotic cameras used for cinema shooting\n\n⑤ Defence and security enhancement\n**Example:** mine detection, ROWS - Remotely operated weapon systems\n\n### **Challenges**\n-> Job loss and displacement of low skilled and semi skilled labour\n-> Threat of misuse of robots for defence - attack on humans\n-> Inherent biases from training, which may lead to incorrect working\n-> Limited number of private players - may lead to oligopolistic market\n-> No comprehensive legal system developed to pin accountability in case of mishap\n\nWhile robotics are advancing the institutions and legal systems need to be advanced in order to ensure just transition.",
+          "fodder_material": {
+            "data_definitions": "Humanoid robots are robots with their body shape built to resemble the human body.",
+            "case_studies": "Boston Dynamics' Atlas and Spot robots.",
+            "mnemonics": "J-T-B-O-L (Job loss, Threat, Bias, Oligopoly, Legal)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Private participation in propelling India's space journey is widely acknowledged but is yet to be fully tapped. In light of the statement, analyse the hurdles faced by the private sector and also recommend measures to unlock greater private participation in the space economy.",
+          "answer": "There is a boost in private participation in space sector as can be seen in success of **Agnikul Cosmos** and others.\n\n### **Importance of private participation:**\n-> Ease pressure on ISRO for tasks like satellite launch\n-> Private assembly of rockets\n-> New applications and market \n   **Example:** Satellite internet (Starlink)\n-> Aid in R&D\n\n### **Hurdles faced by private sector**\n\n(1) Entry barriers as space is considered as a strategic sector\n\n(2) Limited funding and hand holding support from domestic sources",
+          "fodder_material": {
+            "data_definitions": "NewSpace India Limited (NSIL) and IN-SPACe are key bodies for private sector engagement.",
+            "case_studies": "Agnikul Cosmos's 3D printed rocket engine launch.",
+            "mnemonics": "E-L-F-N-L (Entry, Limited funding, Few players, No market, Long gestation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Private participation in propelling India's space journey is widely acknowledged but is yet to be fully tapped. In light of the statement, analyse the hurdles faced by the private sector and also recommend measures to unlock greater private participation in the space economy.",
+          "answer": "(3) Very few players in domestic market and international market dominated by Space X, Boeing\n\n(4) No immediate market - very few satellite launches from Indian soil and from Indian companies\n\n(5) long gestation period for becoming profitable\n\n### **Measures**\n- Incubation at IITs and ISRO\n- Funding support from government as form of seed capital\n- Commercialization of ISRO technology\n- Tax breaks and investor facilitation\n\nGreater private participation will move India towards a space superpower.",
+          "fodder_material": {
+            "data_definitions": "Space economy includes satellite manufacturing, launch services, and downstream applications.",
+            "case_studies": "Skyroot Aerospace's Vikram-S launch.",
+            "mnemonics": "I-F-C-T (Incubation, Funding, Commercialization, Tax breaks)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Write an explanatory note on the causes and impacts of avalanches. Also, highlight the various strategies to mitigate its impact, with a special emphasis on NDMA guidelines.",
+          "answer": "**Avalanches** are rapid fall of snow and other debris down the hills covered with ice.\n\n### **Causes**\n- Heavy snowfall\n- Earthquakes\n- Infrastructure development (may cause destability)\n\n### **Impacts**\n\n(1) Loss of life, property and economic loss along the path\n(2) Infrastructure damage - like roads, power lines\n(3) Trigger landslides in adjacent areas\n(4) Disrupt economic activities and defence activities like border management",
+          "fodder_material": {
+            "data_definitions": "An avalanche is a rapid flow of snow down a sloping surface.",
+            "case_studies": "Avalanches in the Himalayas affecting border outposts.",
+            "mnemonics": "H-E-I (Heavy snow, Earthquakes, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Write an explanatory note on the causes and impacts of avalanches. Also, highlight the various strategies to mitigate its impact, with a special emphasis on NDMA guidelines.",
+          "answer": "### **Mitigation measures**\n\n#### *NDMA guidelines*\n\n(1) Adopt avalanche fencing in avalanche prone areas\n\n(2) Advanced notification in case of avalanche detection\n\n(3) Evacuation & Rescue by NDRF and SDRF on immediate basis\n\n#### *Other measures*\n\n(1) High altitude avalanche monitoring centers need to be developed\n\n(2) Capacity building & awareness generation of local community regarding avalanche\n\n(3) Avalanche resistant infrastructure to be promoted\n\nWith global warming, avalanches may rise in number and hence there is a need for better preparation.",
+          "fodder_material": {
+            "data_definitions": "NDMA guidelines for avalanche management focus on hazard mapping and early warning systems.",
+            "case_studies": "SASE (Snow and Avalanche Study Establishment) role in India.",
+            "mnemonics": "F-N-E (Fencing, Notification, Evacuation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Technology plays a multidimensional role in augmenting the disaster management apparatus of the country. Discuss. Also, bring out the measures needed to enhance the usage of such technologies in managing disasters.",
+          "answer": "Technology have multidimensional impact on entire disaster management cycle and **Sendai framework** had guided the enhanced use of technology in augmenting disaster management.\n\n### **Multidimensional role of technology**\n\n(1) Early warning enhancement **Example:** Satellite images of cyclone\n(2) Mitigation measures **Example:** Disaster resilient infrastructure\n(3) Communication & fast response during disaster **Example:** Social media to transmit messages, 5G for last mile connectivity\n(4) Vulnerability mapping for any particular area **Example:** iFLOWS app - predict Mumbai flooding\n(5) Effective rehabilitation and resettlement",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework for Disaster Risk Reduction (2015-2030) emphasizes the use of technology for resilience.",
+            "case_studies": "iFLOWS-Mumbai for flood prediction.",
+            "mnemonics": "E-M-C-V-R (Early warning, Mitigation, Communication, Vulnerability, Rehabilitation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Technology plays a multidimensional role in augmenting the disaster management apparatus of the country. Discuss. Also, bring out the measures needed to enhance the usage of such technologies in managing disasters.",
+          "answer": "**Example:** GIS and GPS can be used to identify safe places\n\n### **Measures to enhance usage**\n\n(1) Training of bureaucracy to be able to use advanced technology\n\n(2) Adoption of latest technology by NDRF and SDRF\n\n(3) Subsidized availability of latest technology\n\n(4) last mile coverage of all the available technologies\n\n(5) skill development of Apada Mitros to be able to use needed latest technology.\n\nPenetration of technology to all stages of disaster management is necessary in order to effectively use them.",
+          "fodder_material": {
+            "data_definitions": "Apada Mitros are community volunteers trained in disaster response.",
+            "case_studies": "Use of drones in disaster assessment.",
+            "mnemonics": "T-A-S-L-S (Training, Adoption, Subsidized, Last-mile, Skill)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Discuss the natural and anthropogenic factors behind incidents of land subsidence. Suggest counter-measures to contain such incidents.",
+          "answer": "**Land Subsidence** is the phenomenon where the ground underneath sinks due to various reasons causing damages to overground infrastructure.\n**Example:** Land subsidence in Joshimath.\n\n### **Factors behind land Subsidence**\n\n(A) Natural factors\na) Unsustainable ground - as ground may be formed on unconsolidated sediments\nb) Unstability caused due to seismic events\n\n(B) Anthropogenic factors\na) Ground water extraction beyond limit\nb) Underground mining extensively may also cause subsidence\nc) Rapid infrastructure building on unstable",
+          "fodder_material": {
+            "data_definitions": "Land subsidence is the gradual settling or sudden sinking of the Earth's surface.",
+            "case_studies": "Joshimath land subsidence incident.",
+            "mnemonics": "G-M-I (Groundwater, Mining, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Discuss the natural and anthropogenic factors behind incidents of land subsidence. Suggest counter-measures to contain such incidents.",
+          "answer": "ground\n*) Human induced unstability - constructing roads\n\n### **Counter measures needed**\n① Vulnerability mapping of land subsidence prone areas - can use historical satellite data\n② Stabilization measures\na) Injecting ground water\nb) structural stability via cement structures\n③ Reduce infrastructure development in and around the suspected area\n④ Landslide walls to prevent any large scale landslides.\n\nCoupling RfD and institutional measures in dealing subsidence is needed to effectively deal with the problem.",
+          "fodder_material": {
+            "data_definitions": "Vulnerability mapping uses GIS to identify high-risk zones.",
+            "case_studies": "Use of satellite data (InSAR) for monitoring subsidence.",
+            "mnemonics": "V-S-R-L (Vulnerability, Stabilization, Reduce infrastructure, Landslide walls)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Explain Glacial Lake Outburst Flood (GLOF). Also, discuss GLOF mitigation strategy with special reference to National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "**Glacial lake outburst flood (GLOF)** is a phenomenon in which glacial dammed by terminal moraines is breached by lake water causing instant flash flood.\n\n### **GLOF phenomenon**\n\nAs glaciers retreat, due to natural causes and global warming, pressure on moraines increases and they break causing GLOF.\n\n### **Mitigation strategies**\n\n(A) NDMA guidelines\n(1) Monitoring of glacial lakes via satellite",
+          "fodder_material": {
+            "data_definitions": "GLOF occurs when a natural dam containing a glacial lake fails.",
+            "case_studies": "South Lhonak Lake GLOF in Sikkim.",
+            "mnemonics": "M-P-B (Monitoring, Pressure, Breach)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Explain Glacial Lake Outburst Flood (GLOF). Also, discuss GLOF mitigation strategy with special reference to National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "(2) Early warning in case of GLOF\n(3) Collecting real time data on Glacial lakes\n\n### **Other measures**\n\n(1) Reducing green house gas emissions and brown carbon emissions which are causing rapid glacial retreat\n(2) Stabilizing moraines artificially\n(3) Diverting glacial lake water in case of rapid expansion of glacial lake **Example:** Artificial Stupa in Ladakh\n\nUsing radars and real time satellite monitoring is key to face GLOF effectively.",
+          "fodder_material": {
+            "data_definitions": "Moraines are accumulations of dirt and rocks that have been pushed along by a glacier.",
+            "case_studies": "Artificial ice stupas in Ladakh for water management.",
+            "mnemonics": "R-S-D (Reducing emissions, Stabilizing moraines, Diverting water)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) National security challenges require sufficiently addressing the concerns of human security. Explain and suggest reforms for the same.",
+          "answer": "**Human security** is ensuring security of an individual and protecting from all the external threats. It is an important component of national security.\n\n### **Addressing concerns of human security**\n\n(1) Protecting from external agressions - War, terror attacks\n(2) Threats from internal domain - theft, crimes etc\n(3) Individual cyber security - is component of larger cyber security landscape\n(4) Non traditional threats elimination\n**Example:** Bioterrorism (Anthrax)",
+          "fodder_material": {
+            "data_definitions": "Human security focuses on the individual rather than the state, covering economic, food, health, environmental, personal, community, and political security.",
+            "case_studies": "UN Development Programme (UNDP) definition of human security.",
+            "mnemonics": "E-I-C-N (External, Internal, Cyber, Non-traditional)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) National security challenges require sufficiently addressing the concerns of human security. Explain and suggest reforms for the same.",
+          "answer": "### **Reforms needed**\n\n(1) Police transformation\n- from \"Rulers police to peoples police\"\n- Capacity building - advanced technology, ethical training\n- Filling of vacancies\n\n(2) Institutional changes\n- Reforming IB, CBI for enhancing intelligence and effective investigation\n- Enhancing cyber security capability\n\n(3) Domestic R&D on advanced technology like quantum computing.\n\nKeeping individual centre of national security framework can boost the outcomes of our approach.",
+          "fodder_material": {
+            "data_definitions": "Police reforms are essential for shifting from a colonial-era force to a service-oriented force.",
+            "case_studies": "Prakash Singh vs Union of India case on police reforms.",
+            "mnemonics": "P-I-R (Police, Institutional, R&D)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Outlining the various cyber threats faced by India, assess the state of the country's preparedness to deal with the same.",
+          "answer": "**Cybersecurity** is the emerging domain of warfare and crime for any nation.\n\n### **Cyber threats faced by India**\n\n① Attacts on critical infrastructure \n**Example:** Kudankulam power plant - cyber attack\n\n② Cyber Terrorism - attack on sensitive cyber data of army\n\n③ Financial frauds using cyber domain is harming economic integrity of nation.\n\n④ Personal & sensitive data stolen and being sold on darknet **Example:** zomato data leak\n\n⑤ Spamming, spoofing, coordinated attacks -denial of services",
+          "fodder_material": {
+            "data_definitions": "Cybersecurity involves protecting systems, networks, and programs from digital attacks.",
+            "case_studies": "Kudankulam Nuclear Power Plant cyber attack.",
+            "mnemonics": "C-C-F-P-S (Critical infrastructure, Cyber terrorism, Financial fraud, Personal data, Spamming)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Salient features of Indian Society, Diversity of India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Outlining the various cyber threats faced by India, assess the state of the country's preparedness to deal with the same.",
+          "answer": "### **Country's preparedness**\n\n① National cyber security strategy\n③ Institutional structures\n    a) **CERT-In** - Computer Emergency Response team\n    b) **NCIIPC** - National critical information infrastructure protection centre\n    c) **I4C** - Indian cyber crime coordination centre\n④ Apps and programs\n    - m-Kavach app\n    - Cyber Swachatta Kendra\n\n### **Challenges**\n- Non utilization of standard software\n- lack of periodic cyber audit\n- limited workforce\n- Ever evolving Technology\n- Limited digital literacy\n\nThere is a need to enhance digital literacy & cyber hygiene along with boost in cyber security spending to mitigate the challenges.",
+          "fodder_material": {
+            "data_definitions": "CERT-In is the national nodal agency for responding to computer security incidents.",
+            "case_studies": "I4C's role in combating cybercrime.",
+            "mnemonics": "C-N-I-A (CERT-In, NCIIPC, I4C, Apps)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Explain how the geographical location of India makes it extremely vulnerable to the menace of drug trafficking. What are the various internal security threats posed by drug trafficking?",
+          "answer": "**Drug trafficking** is a menace that not only causes law and order problem but also endangers many lives by means of addiction.\n\n### **Geographic location - vulnerability**\n\n① India is a sandwiched between **golden triangle** and **golden crescent**\n\n② Manipur becoming extended golden triangle\na) Cultivation of drugs\nb) Moreh in Manipur is acting as smuggling centre\n\n③ Jammu & Kashmir and Punjab are becoming hubs of trafficking",
+          "fodder_material": {
+            "data_definitions": "Golden Triangle (Myanmar, Thailand, Laos) and Golden Crescent (Afghanistan, Iran, Pakistan) are the world's major opium-producing regions.",
+            "case_studies": "Moreh in Manipur as a transit point for drug trafficking.",
+            "mnemonics": "T-C-M (Triangle, Crescent, Manipur)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Explain how the geographical location of India makes it extremely vulnerable to the menace of drug trafficking. What are the various internal security threats posed by drug trafficking?",
+          "answer": "because of illegal export and use of technology like UAVs for transporting drugs\n\n④ Coastal vulnerability - India's West coast had become more vulnerable to drug smuggling\n- Import from Iran\n- Recent seizure of drugs in Mundra port\n\n### **Internal security threats**\n\n① Conducive channel for organised crime groups as drugs act as medium of exchange for arms and ammunition\n\n② Funding and money laundering - drug trafficking is a source of money laundering for terrorists\n\n③ Illegal activities like stone pelting are being funded by drugs revenue",
+          "fodder_material": {
+            "data_definitions": "Narco-terrorism is the nexus between drug trafficking and terrorism.",
+            "case_studies": "Mundra port drug seizure.",
+            "mnemonics": "O-F-I (Organised crime, Funding, Illegal activities)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Social empowerment, communalism, regionalism & secularism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Explain how the geographical location of India makes it extremely vulnerable to the menace of drug trafficking. What are the various internal security threats posed by drug trafficking?",
+          "answer": "(4) law and Order issues due to the persons creating nexus on roads and other public places\n(5) Increase in crime rates with increase in drug consumption\n\n### **Government measures**\n- NDPS act\n- NCB - Narcotics crime Bureau\n- Nasha Mukh Bharat plan\n- e-SIMS - Seizure Information management system\n- Operation Samudragupta - To seize ships transporting drugs\n\nComprehensive and Coordinated action among government, civil society and youth is required to remove drug menace.",
+          "fodder_material": {
+            "data_definitions": "NDPS Act (Narcotic Drugs and Psychotropic Substances Act, 1985).",
+            "case_studies": "Operation Samudragupta by NCB.",
+            "mnemonics": "N-N-N-E-O (NDPS, NCB, Nasha Mukh, e-SIMS, Operation Samudragupta)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Discuss the socio-economic impact of new developments in science and technology in India since independence.",
+          "answer": "Technology has been a driver of development for India since independence. India had been promoting science and technology from independence as can be seen in establishing IITs, ISRO, BARC etc.\n\n### **Socio economic impact**\n\n① Biotechnology\na) Advancements in seeds and fertilizers - High yielding varieties development by **MS Swaminathan**, had led to Green revolution\n- Ensured food security & reduce poverty\n- Increase income for farmers\n\nb) Pharma sector development - India became one of largest manufactures of vaccines and medicines",
+          "fodder_material": {
+            "data_definitions": "Green Revolution transformed India from a food-deficient country to a food-surplus one.",
+            "case_studies": "Role of MS Swaminathan in Green Revolution.",
+            "mnemonics": "B-P (Biotech, Pharma)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Discuss the socio-economic impact of new developments in science and technology in India since independence.",
+          "answer": "- Accessibility to health enhanced\n- Elimination of various diseases **Example:** Polio\n\n(2) Telecommunication\n- Revolution in telecommunication had led to creation of numerous jobs\n- Paved way for service sector rise in India\n- eGovernance development - had helped ease of living & last mile delivery of services\n**Example:** JAM (JanDhan Aadhar Mobile)\n\n(3) Industrial technology\n- Development of heavy industry and self-reliance in capital goods\n- Power security - development of large hydro power plants and Thermal plants\n- Access to electricity had reduced poverty and paved way for new industries",
+          "fodder_material": {
+            "data_definitions": "JAM Trinity (Jan Dhan, Aadhaar, Mobile) for direct benefit transfer.",
+            "case_studies": "India's success in polio eradication.",
+            "mnemonics": "T-I (Telecommunication, Industrial)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Discuss the socio-economic impact of new developments in science and technology in India since independence.",
+          "answer": "(5) Space technology\n- India today is one of pioneer in space technology\n- Contributed to disaster management\n- Remote sensing - had contributed to agriculture\n- Communication development - NaVIC\n- Boost to domestic industry and ease of living\n\n(6) Infrastructure\n- Building mega dams - enhanced irrigation and thus boost to livelihoods\n- Highspeed trains, expressways - contributed to business development and thus enhanced GDP\n\nToday there is a need to enhance spending on R&D from 0.6-0.7% GDP to around 2.5% GDP which can further drive the nations growth towards **Viksit Bharat**.",
+          "fodder_material": {
+            "data_definitions": "NaVIC (Navigation with Indian Constellation).",
+            "case_studies": "Role of space tech in disaster management (e.g., cyclones).",
+            "mnemonics": "S-I (Space, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) 5G technology is a breakthrough that finds applications across diverse sectors. Elaborate. How is 5G technology different from its predecessor? Also, list the various challenges associated with its effective rollout.",
+          "answer": "**5G** is the new generation of communication technology that has high bandwith and lower latency compared to 4G.\n\nThe homecoming of 5G is now finding applications in various sectors\n\n### **Applications**\n\n(1) Real time communication will be made possible and this have application in Health & Disaster management\n**Example:** Doctor performing Robotic surgery from far away.\n\n(2) Industrial application - 5G can act as blanket network than can communicate with all sensors\n- Bring down time & enhance resilience",
+          "fodder_material": {
+            "data_definitions": "5G offers higher data speeds, lower latency, and greater capacity than 4G.",
+            "case_studies": "Remote robotic surgery using 5G.",
+            "mnemonics": "H-I (Health, Industrial)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) 5G technology is a breakthrough that finds applications across diverse sectors. Elaborate. How is 5G technology different from its predecessor? Also, list the various challenges associated with its effective rollout.",
+          "answer": "(3) IoT application - 5G can pave to IoT (Internet of Things) into daily lives and homes.\n\n(4) AR and VR - Artificial & Virtual reality can be much more immersive and reachable due to low latency nature.\n\n(5) Governance - 5G can aid in improving eGovernance services in hinterlands and faraway areas.\n\n### **Different from 4G**\n\n| 4G | 5G |\n| :--- | :--- |\n| (1) Speed around 10mbps | (1) Speeds can reach around 1GBPS |\n| (2) latency around 100ms | (2) latency around 10ms |\n| (3) Coverage is less per tower | (3) High coverage under single tower |\n| (4) Low bandwidth | (4) High frequency bandwidth |",
+          "fodder_material": {
+            "data_definitions": "Latency is the time taken for data to travel from source to destination.",
+            "case_studies": "IoT integration in smart cities.",
+            "mnemonics": "I-A-G (IoT, AR/VR, Governance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Indian Society",
+      "syllabus_point": "Effects of globalization on Indian society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) 5G technology is a breakthrough that finds applications across diverse sectors. Elaborate. How is 5G technology different from its predecessor? Also, list the various challenges associated with its effective rollout.",
+          "answer": "### **Challenges associated**\n\n(1) High capital investment from private companies had now led to increase in prices\n\n(2) Unreliability due to lack of coverage\n**Example:** Switching from 5G to 4G\n\n(3) Availability in rural and tribal areas is limited\n\n(4) Cybersecurity fears as chinese equipment can come with embedded softwares\n\n(5) High frequency waves can cause health impacts in long run.\n\nIEEE and WHO had certified that 5G is not harmful but advancement from 5G to 6G is necessary for making India a global leader in telecommunication.",
+          "fodder_material": {
+            "data_definitions": "5G uses higher frequency bands (mmWave) which have shorter range.",
+            "case_studies": "Security concerns regarding Chinese telecom equipment.",
+            "mnemonics": "C-U-A-C-H (Capital, Unreliability, Availability, Cybersecurity, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Discuss the repercussions on marine ecosystem and economy resulting from the combined effects of ocean acidification, ocean warming, and oxygen loss.",
+          "answer": "The accelerated nature of climate change and global warming had led to alarming levels of ocean acidification, warming and oxygen loss.\n\n[Diagram]\nGreen house gas emissions -> Increase in global temperature -> Ocean warming -> Reduction in dissolved oxygen\nGreen house gas emissions -> Increased CO2 absorption by ocean -> Ocean acidification (H+ increases) -> H2O + CO2 -> H2CO3, H2CO3 -> H+ + HCO3-\n\nThis phenomenon will impact marine ecosystem and the economy that is dependent on them.",
+          "fodder_material": {
+            "data_definitions": "Ocean acidification is the ongoing decrease in the pH of the Earth's oceans, caused by the uptake of carbon dioxide from the atmosphere.",
+            "case_studies": "Impact of ocean warming on coral reefs.",
+            "mnemonics": "W-A-O (Warming, Acidification, Oxygen loss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Discuss the repercussions on marine ecosystem and economy resulting from the combined effects of ocean acidification, ocean warming, and oxygen loss.",
+          "answer": "### **Repercussions on marine ecosystem**\n\n① Coral bleaching and mass death due to rise in temperature\n- Rainforests of oceans death will enhance extinction rates\n\n② Ocean currents pattern change, which may impact migration patterns\n**Example:** Instability in Atlantic meridonian ocean circulation (AMOC)\n\n③ Benthic ecosystems become unstable due to rise in acidification and warm water influx\n\n④ Phytoplankton ecosystem and sea grasses will be not able to survive heat\n\n⑤ Increasing frequency of Marine Heat waves\n**Example:** Recently in California Coast\n\n### **Blue economy repercussions**\n\n① Fishing will be impacted as the number",
+          "fodder_material": {
+            "data_definitions": "AMOC (Atlantic Meridional Overturning Circulation) is a system of ocean currents.",
+            "case_studies": "Marine heatwaves in California.",
+            "mnemonics": "C-O-B-P-M (Corals, Ocean currents, Benthic, Phytoplankton, Marine heatwaves)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Discuss the repercussions on marine ecosystem and economy resulting from the combined effects of ocean acidification, ocean warming, and oxygen loss.",
+          "answer": "of fish will be reduced\n(2) Tourism decline as death of corals can uninterest tourists\n(3) Decay of coastal ecosystems like mangroves will impact the people dependent on them\n(4) Coastal aquaculture and sea weed cultivation will be facing losses **Example:** Gulf of Mannar region.\n\n### **Measures needed:**\n- 30x30 target - securing 30% ocean ecosystem by 2030\n- Reducing green house gas (GHGs) emission by enhancing NDCs (Nationally determined contribution)\n- Rehabilitation of corals **Example:** Biorock Technology\n\nMarine ecosystems are sensitive and hence any small changes can have exponential impact.",
+          "fodder_material": {
+            "data_definitions": "30x30 target is a global initiative to protect 30% of Earth's land and ocean by 2030.",
+            "case_studies": "Biorock technology for coral restoration.",
+            "mnemonics": "F-T-D-A (Fishing, Tourism, Decay, Aquaculture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) The invisible nature of groundwater is a major obstacle in the path towards achieving the twin objectives of building climate resilience and meeting the Sustainable Development Goals (SDGs). Elucidate.",
+          "answer": "India is the largest user of ground water in the world with ~25% of global extraction.\n\n### **[Invisible nature]**\n\n(A) Obstacle towards climate resilience\n\na) Agriculture uses 97% of groundwater in India.\n- Tube wells. Higher dependency on ever declining groundwater will not be making crops resilient in future.\n\nb) Supply demand mismatch\n- ever increasing demand for groundwater and limited supply.\n- Over dependence will hamper humans endeavour to look for other sources and hence not become resilient.",
+          "fodder_material": {
+            "data_definitions": "Groundwater is water held underground in the soil or in pores and crevices in rock.",
+            "case_studies": "India's high groundwater extraction rates.",
+            "mnemonics": "A-S (Agriculture, Supply-demand)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) The invisible nature of groundwater is a major obstacle in the path towards achieving the twin objectives of building climate resilience and meeting the Sustainable Development Goals (SDGs). Elucidate.",
+          "answer": "(B) Obstacle towards sustainable development\na) Using ground water without evaluating the decline - leading to unsustainable usage\nb) Interconnected nature of groundwater exhaustion of ground water in one region may lead to chain reaction of exhaustion in other area.\n\n### **Measures needed**\n- Rainwater harvesting to recharge ground water **Example:** BungHroo model\n- Integrated watershed development\n- Tube well expansion\n- Sustainable agriculture practices\n**Example:** Direct seeding of rice in place of flood irrigation\n\nSustainability of ground water is crucial for a sustainable future.",
+          "fodder_material": {
+            "data_definitions": "BungHroo model is a low-cost rainwater harvesting technique.",
+            "case_studies": "Direct Seeding of Rice (DSR) as a water-saving technique.",
+            "mnemonics": "R-I-T-S (Rainwater, Integrated watershed, Tube well, Sustainable agriculture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Describe the concept of loss and damage and evaluate its relevance in ensuring climate equity.",
+          "answer": "**Loss and Damage** is the concept that had been in discussion from long time but recently materialized by establishing loss and Damage fund in COP 28.\n\n### **Loss and Damage**\n\n- Historically high GHG emitters and polluters\n- High damage compared to LDC\n- Developed countries contribute to L&D fund\n- Fund used to mitigate loss & damages in vulnerable nations",
+          "fodder_material": {
+            "data_definitions": "Loss and Damage refers to the negative impacts of climate change that occur despite mitigation and adaptation efforts.",
+            "case_studies": "Loss and Damage Fund established at COP28.",
+            "mnemonics": "H-H-D-F (Historical emitters, High damage, Developed contribution, Fund)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Describe the concept of loss and damage and evaluate its relevance in ensuring climate equity.",
+          "answer": "### **Relevance**\n\n① Climate justice by way of penalising the historical polluters\n\n② Climate mitigation in least developed and small island states\n\n③ Equity principle and adherence to **CBDR-RC** (Common but differentiated responsibilities - respective capabilities)\n\n④ Balanced approach that balanced the need of LDCs and developed world\n\n### **Challenges present**\n\n① Limited funding from Western nations\n\n② L&D fund no match to the commitment of $100bn per year by 2020 by",
+          "fodder_material": {
+            "data_definitions": "CBDR-RC (Common But Differentiated Responsibilities and Respective Capabilities) is a principle in international environmental law.",
+            "case_studies": "Small Island Developing States (SIDS) vulnerability.",
+            "mnemonics": "C-C-E-B (Climate justice, Climate mitigation, Equity, Balanced approach)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "World History",
+      "syllabus_point": "History of the world including events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Describe the concept of loss and damage and evaluate its relevance in ensuring climate equity.",
+          "answer": "developed world.\n\n(3) Equitable distribution of L&D funds among all vulnerable nations.\n\n(4) Governance of L&D fund by World Bank which is controlled by the west.\n\nDespite these challenges L&D is step in right direction, but commitments towards L&D must be enhanced along time to ensure true climate equity.",
+          "fodder_material": {
+            "data_definitions": "LDCs (Least Developed Countries) are the most vulnerable to climate change.",
+            "case_studies": "World Bank's role in managing climate funds.",
+            "mnemonics": "L-L-E-G (Limited funding, L&D commitment, Equitable distribution, Governance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) What role does wetland play in expanding the framework of sustainable development? What are the challenges faced by wetland ecosystem? Discuss the corrective steps required for their effective conservation.",
+          "answer": "**Wetland ecosystems** are ecotone systems that play a major role in ensuring stability of biosphere.\n\n### **Role of wetland in sustainable development**\n\n(1) Ecosystem conservation by way of protecting vulnerable fish and tree species\n\n(2) Sustainable resource usage\n**Example:** Ground water recharge, water purification\n\n(3) Moderating impacting of global warming\n**Example:** Reduction in temperatures around wetland\n\n(4) Resilience of ecosystem and surrounding is enhanced\n**Example:** Mitigating floods",
+          "fodder_material": {
+            "data_definitions": "Wetlands are areas where water covers the soil, or is present either at or near the surface of the soil all year or for varying periods of time.",
+            "case_studies": "Wetlands as natural flood buffers.",
+            "mnemonics": "E-S-M-R (Ecosystem, Sustainable resource, Moderating warming, Resilience)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) What role does wetland play in expanding the framework of sustainable development? What are the challenges faced by wetland ecosystem? Discuss the corrective steps required for their effective conservation.",
+          "answer": "(5) Carbon sequestration - directly and indirectly by supporting trees around.\n\n### **Challenges faced by wetlands**\n\n(1) Encroachment due to rise in urbanisation and population explosion\n**Example:** Bangalore losing lakes for realestate\n\n(2) sewage dumping and industrial effluents dumping into wetlands\n**Example:** Ulsoor lake frothing, Thermal pollution - dumping hot water\n\n-> Eutrophication - from agriculture runoff\n\n(3) Unsustainable water pumping out of wetland had led to decrease in water level\n\n(4) Blocking of channels that flow into the wetland\n\n(5) Invasive alien species (IAS) in and around wetlands **Example:** African catfish",
+          "fodder_material": {
+            "data_definitions": "Eutrophication is the process by which a body of water becomes overly enriched with minerals and nutrients.",
+            "case_studies": "Ulsoor lake frothing in Bangalore.",
+            "mnemonics": "E-S-U-B-I (Encroachment, Sewage, Unsustainable pumping, Blocking channels, Invasive species)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Geography",
+      "syllabus_point": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) What role does wetland play in expanding the framework of sustainable development? What are the challenges faced by wetland ecosystem? Discuss the corrective steps required for their effective conservation.",
+          "answer": "### **Corrective steps**\n\n① Data Collection on the number of wetlands and status. This will be 1st step towards any conservation efforts\n**Example:** Wetland Census 2023\n\n② Constructing artificial wetlands that can act as natural habitat\n\n③ Removing illegal encroachments and rehabilitating channels that flow into wetland\n\n④ Sewage treatment plants and effluent treatment plants to be constructed\n**Amrit Darohar Scheme** can be a step towards making wetlands resilient and centre of our approach towards SDGs.",
+          "fodder_material": {
+            "data_definitions": "Amrit Darohar Scheme is a government initiative for the conservation of wetlands.",
+            "case_studies": "Wetland Census 2023.",
+            "mnemonics": "D-A-R-S (Data, Artificial wetlands, Removing encroachments, Sewage treatment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Despite various efforts, a lasting solution to the insurgency in the north-eastern region of India remains elusive. Analyse the reasons behind the continuation of insurgency in the region. Also, suggest effective measures to tackle it.",
+          "answer": "The insurgency in the Northeast region had reduced when compared to 2-3 decades ago due to various efforts like:\n\n### **Various efforts:**\n- Agreements with insurgents\n  **Example:** Bodo accord, Naga accord, Bru-Reang agreement\n- AFSPA - special powers to forces\n- Development of North East\n  **Example:** PM-DevINE scheme\n- Enhancing connectivity\n  **Example:** Transit agreement via Bangladesh, Maitri setu - Tripura - Bangladesh\n- Security related expenditure scheme\n- Special category status\n- Enhanced autonomy (Autonomous council)",
+          "fodder_material": {
+            "data_definitions": "AFSPA (Armed Forces Special Powers Act) provides special powers to the armed forces in disturbed areas.",
+            "case_studies": "Bodo and Naga peace accords.",
+            "mnemonics": "A-A-D-C (Agreements, AFSPA, Development, Connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Despite various efforts, a lasting solution to the insurgency in the north-eastern region of India remains elusive. Analyse the reasons behind the continuation of insurgency in the region. Also, suggest effective measures to tackle it.",
+          "answer": "Even after such wideranging efforts there is continuation of insurgency\n**Example:** Manipur violence, ULFA attacks\n\n### **Reasons behind continuation of insurgency**\n\n(1) Ethnic clevoges - various ethnic clashes among tribals had led to insurgency **Example:** Manipur (Maitei - Kuki clash)\n\n(2) External support - in terms of arms & finances had kept the movement alive\n\n(3) Proximity to golden triangle - organised crime groups joined hands with insurgents\n\n(4) Non comprehensive accords - various accords that government had signed had accepted by one faction but not other\n**Example:** NSCN (K) had not accepted Naga accord",
+          "fodder_material": {
+            "data_definitions": "Ethnic cleavages refer to divisions between different ethnic groups.",
+            "case_studies": "Meitei-Kuki conflict in Manipur.",
+            "mnemonics": "E-E-G-N (Ethnic, External support, Golden triangle, Non-comprehensive accords)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Despite various efforts, a lasting solution to the insurgency in the north-eastern region of India remains elusive. Analyse the reasons behind the continuation of insurgency in the region. Also, suggest effective measures to tackle it.",
+          "answer": "(5) Illegal migration that pose challenge to local demography, culture.\n- The increase in migration acting as catalyst to insurgents.\n\n### **Measures to tackle it**\n\n(1) Effective surrender and Rehabilitative policy to pursue armed militants to surrender.\n\n(2) Comprehensive border management to curb illegal migration, arms and financial support.\n\n(3) Hot pursuit attacks -to clean hideouts across the border.\n\n(4) onground intelligence enhancement.\n\n(5) Boost connectivity especially rail and waterways.\nGovernment efforts need to ensure that the message of \"Ballot is the solution, Bullet is not\" must be resonated.",
+          "fodder_material": {
+            "data_definitions": "Hot pursuit is a military tactic of chasing an enemy across a border.",
+            "case_studies": "Border management initiatives in the Northeast.",
+            "mnemonics": "S-B-H-I-C (Surrender, Border management, Hot pursuit, Intelligence, Connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) While developmental initiatives have a significant role to play, they alone cannot root out terrorism/ militancy in Jammu and Kashmir. Comment.",
+          "answer": "The terrorism in Jammu & Kashmir is being dealt with two pronged approach\n-> Development\n-> Hard power (Army)\n\n### **Significant role of developmental initiatives**\n\n(1) Reduce anti-national feelings and thus less chance of radicalization\n\nDevelopment -> Enhance living -> Less scope for radicalisation -> Reduce terrorism in long run\n\n(2) Productive life channels can be boosted by building human capital\n**Example:** Skill development -> Employment and less terrorism",
+          "fodder_material": {
+            "data_definitions": "Two-pronged approach: Development (soft power) and Security (hard power).",
+            "case_studies": "Vibrant Village Development Scheme.",
+            "mnemonics": "R-P (Reduce radicalization, Productive life)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) While developmental initiatives have a significant role to play, they alone cannot root out terrorism/ militancy in Jammu and Kashmir. Comment.",
+          "answer": "(3) Economic development will eliminate poverty and hence terrorism\n\"Poverty is breeding ground of radicalism\"\n**Example:** Industrial development, promoting entrepreneurship\n\n(4) Correcting injustices that had happened historically\n**Example:** Development of border villages, Vibrant Village development scheme\n\nHowever, developmental initiative have certain challenges\n\n(1) Inclusion and exclusion errors had led to some sections being left vulnerable\n\n(2) Overground workers - despite having development they support terror groups\n\n(3) External support in mobilising support to terror groups **Example:** stone pelting on army",
+          "fodder_material": {
+            "data_definitions": "Overground workers (OGWs) are individuals who provide logistical support to militants.",
+            "case_studies": "Stone pelting incidents in J&K.",
+            "mnemonics": "E-C-I-O-E (Economic, Correcting injustices, Inclusion errors, Overground workers, External support)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) While developmental initiatives have a significant role to play, they alone cannot root out terrorism/ militancy in Jammu and Kashmir. Comment.",
+          "answer": "④ long term nature of developmental initiatives. They can give returns only in long run.\n⑤ Current injustices like misuse of power by police, custodian torture etc are driving anti-national narratives despite developmental activities.\n\n### **Way ahead**\n→ Comprehensive border security to reduce infiltration\n→ Monitoring social media to Combat radicalization, fake news **Example:** Cyberdome, Kerala\n→ Hard actions like Surgical strikes\n→ Destroying hideouts and intelligence overground support\n→ Restoring statehood and conducting periodic elections\n\nEradicating militancy is long proven that require balance of development & Hard power.",
+          "fodder_material": {
+            "data_definitions": "Cyberdome is a technological research and development centre of the Kerala Police.",
+            "case_studies": "Surgical strikes as a hard power measure.",
+            "mnemonics": "B-M-H-D-R (Border security, Monitoring social media, Hard actions, Destroying hideouts, Restoring statehood)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) What do you understand by theaterisation of commands? Enumerating the impediments in theaterisation for India's armed forces, discuss the role of Chief of Defence Staff in enhancing the effectiveness of India's external security response.",
+          "answer": "**Theaterisation** is the idea in Which all the 3wings of the armed forces combat together under single command\n- Western Theater (Pakistan border)\n- Air command theatre\n- 5 theaters proposed\n- Eastern theater\n- Coastal theatre\n- Peninsular theater\n\n### **Theaterisation**\n- Single commander\n- Integration of logistics and procurement\n- Joint working\n\n### **Impediments to theaterisation**\n\n① Perception of domination of army - as it may have command of theatre and",
+          "fodder_material": {
+            "data_definitions": "Theaterisation involves integrating the capabilities of the Army, Navy, and Air Force into a single command structure.",
+            "case_studies": "Andaman and Nicobar Command (ANC) as a tri-service command.",
+            "mnemonics": "S-I-J (Single commander, Integration, Joint working)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) What do you understand by theaterisation of commands? Enumerating the impediments in theaterisation for India's armed forces, discuss the role of Chief of Defence Staff in enhancing the effectiveness of India's external security response.",
+          "answer": "Command over logistics and procurement\n(2) Limited experience for India\n**Example:** Only Andaman have joint tri-service command\n(3) Compatability among various groups of armed forces need to be seen\n(4) Funding issues for enhanced procurement requirements for armed forces\n\nInorder to tackle these challenges **Chief of Defence Staff (CDS)** commisioning is seen as major step.\n\n### **CDS -> enhancing effectiveness**\n\n(1) Foster decision making as CDS is head of chief of armed forces\n\n(2) Quality procurement as CDS is member of defence acquisition council",
+          "fodder_material": {
+            "data_definitions": "CDS (Chief of Defence Staff) is the permanent Chairman of the Chiefs of Staff Committee.",
+            "case_studies": "Defence Acquisition Council (DAC) role in procurement.",
+            "mnemonics": "D-L-C-F (Domination, Limited experience, Compatibility, Funding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 1",
+      "syllabus_section": "Modern Indian History",
+      "syllabus_point": "Post-independence consolidation and reorganization within the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 1\\2025\\Snehith_Chakka_Rank_139_2025_GS1_1.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) What do you understand by theaterisation of commands? Enumerating the impediments in theaterisation for India's armed forces, discuss the role of Chief of Defence Staff in enhancing the effectiveness of India's external security response.",
+          "answer": "(3) Framing national security doctrine and implementing it\n\n(4) Integrated vision for nation's armed forces.\n\n### **Challenges regarding CDS**\n- Enhancing cooperation among 3 forces\n- Limited capital expenditure\n- Boosting defence budget is limited due to fiscal deficit constraints\n\nCDS as an institution is needed as it is followed in many other nations. But India must tweak the institution to suit its need and boost our defence capabilities.",
+          "fodder_material": {
+            "data_definitions": "National Security Doctrine outlines the strategic objectives of the nation.",
+            "case_studies": "Global models of CDS (e.g., USA, UK).",
+            "mnemonics": "F-I-E-B (Framing doctrine, Integrated vision, Enhancing cooperation, Boosting budget)."
+          }
+        }
+      ]
+    }
+  ]
+}
