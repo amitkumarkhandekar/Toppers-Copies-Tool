@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Aayushi Bansal",
+  "candidate_rank": "7",
+  "candidate_year": "2024",
+  "extracted_date": "2026-06-21 16:19:51",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by 'constitutionalism'? Highlight various ways in which the Indian Constitution underscores this principle.",
+          "answer": "### **Constitutionalism**\n\n**Constitutionalism** refers to the ideology of **Constitutional supremacy** where all the three organs of the Government are subordinate to it.\n\nWays in which Constitution holds:\n\n(1) **Principle of Judicial Review** (Art 32, 226)\n-> Ensures legislative Acts & Executive decisions are in accordance with the Constitution.\n\n(2) **Fundamental Rights** (Part III, Art 12-35)\n-> Restricts the Government from usurping authority.\n\n(3) **Written Constitution** -> providing for the creation of all 3 organs unlike the unwritten constitution in Britain.",
+          "fodder_material": {
+            "data_definitions": "Constitutionalism: A system of governance where the power of the government is limited by law and the constitution.",
+            "case_studies": "Kesavananda Bharati v. State of Kerala (1973) established the Basic Structure doctrine.",
+            "mnemonics": "J-F-W (Judicial Review, Fundamental Rights, Written Constitution)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by 'constitutionalism'? Highlight various ways in which the Indian Constitution underscores this principle.",
+          "answer": "④ **Difference between amending & law making powers of Parliament** (Art 368) → Special majority & consent of States\n\n⑤ **Checks & Balances with separation of Powers** → ensures all organs act as per Constitution\n→ Judicial appointment by Executive\n→ Collective responsibility of Executive to Lok Sabha (A75)\n\n⑥ **No Parliamentary supremacy like Britain or Judicial Supremacy like USA** → Parliament can't amend basic structure\n→ limited judicial review (e.g. no jurisdiction in inter-State water disputes)\n\nIndian Constitution is a living, organic, dynamic document.",
+          "fodder_material": {
+            "data_definitions": "Basic Structure Doctrine: Certain features of the Constitution are beyond the amending power of Parliament.",
+            "case_studies": "Minerva Mills case (1980) for the balance between FRs and DPSPs.",
+            "mnemonics": "S-C-A-L-E (Separation of powers, Checks and balances, Amending power, Limited review, Evolution)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "The Competition Commission of India (CCI) effectively reflects a shift from the era of Licence Raj to a conducive regulatory ambience for enhancing consumer welfare by encouraging competition in the market. Discuss.",
+          "answer": "CCI is a statutory body created by an Act of Parliament to maintain a competitive environment.\n\nConducive regulatory ambience & consumer welfare:\n\n(1) Prohibits anti-competitive trade & business practices.\n(2) Ensures legal mergers & acquisitions, discouraging hostile acquisitions.\n(3) Earlier rules of restrictions on sectors of operations, quantity & quality of production and",
+          "fodder_material": {
+            "data_definitions": "CCI: Established under the Competition Act, 2002 to prevent practices having an appreciable adverse effect on competition.",
+            "case_studies": "CCI vs. Google (2022) regarding abuse of dominant position.",
+            "mnemonics": "P-M-E (Prohibits anti-competitive, Mergers, Elimination of restrictions)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "The Competition Commission of India (CCI) effectively reflects a shift from the era of Licence Raj to a conducive regulatory ambience for enhancing consumer welfare by encouraging competition in the market. Discuss.",
+          "answer": "areas of operation are effectively eliminated barring few exceptions.\n\n(4) Prevents formation of monopolies in market → lowers prices for consumers.\n\nCCI has emerged as conducive to a liberalised economy post 1991.",
+          "fodder_material": {
+            "data_definitions": "Monopoly: A market structure characterized by a single seller, selling a unique product in the market.",
+            "case_studies": "CCI's role in the cement cartel investigation.",
+            "mnemonics": "C-O-M-P (Competition, Open market, Monopoly prevention, Price control)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Mention various initiatives taken for online delivery of judicial services in India. Also, discuss the challenges faced in their implementation.",
+          "answer": "Indian judiciary faces high pendency (~4.5 cr cases) which necessitated speedy online delivery.\n\n### **Initiatives taken**\n\n(1) **FASTER** -> for safe, secured quick transfer of bail orders from Courts to prison.\n\n(2) **Virtual hearings** -> During Covid, SC, HC & subordinate judiciary used video conferencing.\n\n(3) **Upgradation of infrastructure** like digital facilities, e-conferencing etc via Central Sponsored Scheme for Judicial infrastructure.\n\n(4) **SUPACE** for document digitisation.\n\n(5) **e-Courts project**",
+          "fodder_material": {
+            "data_definitions": "e-Courts Project: A mission mode project to provide ICT-enabled courts.",
+            "case_studies": "Use of e-filing during the COVID-19 pandemic.",
+            "mnemonics": "F-V-U-S-E (FASTER, Virtual hearings, Upgradation, SUPACE, e-Courts)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Mention various initiatives taken for online delivery of judicial services in India. Also, discuss the challenges faced in their implementation.",
+          "answer": "### **Challenges faced**\n\n(1) Lack of supporting infrastructure: ~ 73% of courts have no video conferencing.\n\n(2) Operational issues due to difficulty for judges to transition.\n\n(3) ~ 90% of funds under CSS for Judicial infra unutilised.\n\n(4) Lack of supporting ecosystem across prisons & criminal justice system.\n\n### **Way forward**\n\n- eCommittee of SC recommends e-filing of petitions.\n- Algorithm based allocation & adjournment.\n- Hybrid hearings.\n- Creation of National Judicial Infrastructure Authority (NJAC).\n\n'Ease of Justice' is the need of the hour.",
+          "fodder_material": {
+            "data_definitions": "NJIAI: Proposed body to streamline judicial infrastructure.",
+            "case_studies": "E-Committee of the Supreme Court's digital initiatives.",
+            "mnemonics": "I-O-F-E (Infrastructure, Operational, Funds, Ecosystem)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Bring out the similarities and differences in the Bill of Rights in the Constitution of the United States and Fundamental Rights in the Constitution of India.",
+          "answer": "Indian Constitution adopted Fundamental Rights from US Bill of Rights but enlarged its scope much more than US.\n\n### **Similarities**\n\n① **Equal protection of laws** (Article 14) to ensure people in same situation are treated alike & in different circumstances treated differently. (**Example:** positive affirmation)\n\n② **Right to freedom of speech & expression**.\n\n③ **Judicial review** to protect enforcement of FR.",
+          "fodder_material": {
+            "data_definitions": "Bill of Rights: The first ten amendments to the US Constitution.",
+            "case_studies": "Maneka Gandhi v. Union of India (1978) for 'Due Process'.",
+            "mnemonics": "E-F-J (Equal protection, Freedom, Judicial review)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Bring out the similarities and differences in the Bill of Rights in the Constitution of the United States and Fundamental Rights in the Constitution of India.",
+          "answer": "### **Differences**\n\n(1) Indian situation specific → Article 17 - Abolishing untouchability.\n\n(2) Presence of Preventive Detention (Article 22).\n\n(3) Due process of law in US vs procedure established by law in Article 21 / However this is effectively due process now after Maneka Case.\n\n(4) Comprehensive religious rights which can allow State's intervention (A 25 - 28).\n\n(5) Protection to minorities in FR itself in India (A 29-30).\n\n(6) Balancy of DPSP & FR → society & individual (Article 31C).\n\nIndian FR have formed the most comprehensive across globe.",
+          "fodder_material": {
+            "data_definitions": "Preventive Detention: Detention of a person without trial to prevent them from committing a crime.",
+            "case_studies": "A.K. Gopalan case (1950) vs Maneka Gandhi case (1978).",
+            "mnemonics": "I-P-D-R-M-B (Indian specific, Preventive detention, Due process, Religious rights, Minorities, Balance)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "It is often argued that the implementation of The Forest Rights Act (FRA), 2006 has so far been tardy and ineffectual. Discuss.",
+          "answer": "FRA 2006, came as a bulwark of protection of tribal rights.\n\n### **Features**\n\n- Individual & Community Rights.\n- ST & Other forest dwellers covered.\n- Gram Sabha identifies beneficiaries.\n- 4 hectares limit of land, inherited not transferred.\n\n### **Tardy & Ineffectual**\n\n1. Lack of proofs & documentation to claim rights.\n2. Bypassing using alternative laws e.g. Coal Bearing Act used in Korba to acquire land.\n3. Implementation issues:\n   - cumbersome process\n   - lack of awareness\n   - Corruption",
+          "fodder_material": {
+            "data_definitions": "FRA 2006: Recognizes the rights of forest-dwelling communities to land and resources.",
+            "case_studies": "Niyamgiri case (Odisha) regarding Gram Sabha's power.",
+            "mnemonics": "I-C-S-G (Individual, Community, ST, Gram Sabha)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "It is often argued that the implementation of The Forest Rights Act (FRA), 2006 has so far been tardy and ineffectual. Discuss.",
+          "answer": "(4) Large scale rejection of claims.\n\n(5) Administration overriding authority of Gram Sabha.\n\n### **Way forward**\n\n(1) Time bound identification of beneficiaries & land allotment (**Example:** Orissa has kept 2024 deadline).\n\n(2) Autonomy to Gram Sabha to initiate & implement the process.\n\n(3) Strict check to filter out bogus claims.\n\n(4) Balancing development, environment with tribal rights & autonomy.\n\nFRA has potential to uphold Nehru's Panchsheel in true spirit.",
+          "fodder_material": {
+            "data_definitions": "Panchsheel: Nehru's policy for tribal development emphasizing autonomy and respect for their culture.",
+            "case_studies": "Implementation of FRA in Odisha.",
+            "mnemonics": "T-A-S-B (Time-bound, Autonomy, Strict check, Balancing)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the rationale behind the creation of a Social Stock Exchange in India. Do you think this move would boost social impact investing in the country?",
+          "answer": "Social Stock Exchange facilitates non-profit voluntary organisations, social entrepreneurs etc. to raise funds via market instruments.\n\n### **Rationale**\n\n1. Increasing source of funds.\n2. Involving private sector in development process.\n3. Ensuring dual benefits ->\n-> increased returns to investors\n-> social impact\n4. Reduced state & CSR funding in Covid.",
+          "fodder_material": {
+            "data_definitions": "Social Stock Exchange: A platform for social enterprises to raise capital.",
+            "case_studies": "SEBI's framework for Social Stock Exchange.",
+            "mnemonics": "I-I-D-R (Increasing funds, Involving private, Dual benefits, Reduced state funding)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the rationale behind the creation of a Social Stock Exchange in India. Do you think this move would boost social impact investing in the country?",
+          "answer": "### **Boost social impact investing**\n\n(1) Increasing focus on welfare, rights & environment among investors across globe.\n\n(2) Raise global reputation → increased investment.\n\n(3) Scopes of significant returns in Education, health have story. **Example:** $1 in nutrition → $35 in impact.\n\n### **Challenges**\n\n(1) Lack of viable models for short term returns.\n\n(2) Lack of on ground poor implementation can deter investors.\n\n### **Way forward**\n\n- multistakeholder & multi finance model project.\n- Roping social entrepreneurs.\n- Support of Niti Aayog for building viable models.",
+          "fodder_material": {
+            "data_definitions": "Social Impact Investing: Investments made with the intention to generate positive, measurable social and environmental impact alongside a financial return.",
+            "case_studies": "Impact of nutrition programs on long-term economic growth.",
+            "mnemonics": "I-R-S (Increasing focus, Reputation, Significant returns)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "The National Digital Health Mission (NDHM) has the potential to bring a new revolution in India's health sector in multiple ways. Explain.",
+          "answer": "NDHM aims to digitalise health sector across record management, service delivery to consultation & drugs information.\n\n### **Potential to bring new revolution**\n\n(1) **Accessibility** :- Reach remote/rural areas (~73% of hospital beds in urban areas).\n\n(2) **Affordability** :- Reduced logistics, travel etc costs due to teleconsultation.\n\n(3) **Maintain registry** of doctors, staff & hospital to mobilise in crisis (e.g. pandemic).\n\n(4) **Reduce out of pocket (OOPE) expenditure** (~48.8%), currently due to large scale privatisation.",
+          "fodder_material": {
+            "data_definitions": "NDHM: A digital health ecosystem providing unique health IDs for citizens.",
+            "case_studies": "Use of e-Sanjeevani during the pandemic.",
+            "mnemonics": "A-A-R-R (Accessibility, Affordability, Registry, Reduce OOPE)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "The National Digital Health Mission (NDHM) has the potential to bring a new revolution in India's health sector in multiple ways. Explain.",
+          "answer": "(5) Easy referral from primary to secondary health sector via integrated ecosystem.\n\n### **Challenges**\n\n- Fragmented health sector reducing economies of scale.\n- Digital penetration & literacy poor digital infrastructure (~50%) especially in PHC.\n- Concerns of privacy & confidentiality of personal data.\n\n### **Way forward**\n\n-> Linking Aadhar to digitise across all integration of systems of medicine.\n-> PM-JAY / Ayushmann Digital Mission.\n-> Jan Aushadhi Kendra linked to e-pharmacies.\n-> increase health investment to 2.5% of GDP (NHP_2017).\nSDG 3 can only be fulfilled with accent health.",
+          "fodder_material": {
+            "data_definitions": "NHP 2017: National Health Policy aiming for universal health coverage.",
+            "case_studies": "Ayushman Bharat Digital Mission implementation.",
+            "mnemonics": "F-D-P (Fragmented, Digital literacy, Privacy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "While participation of private sector in the higher education system of India is a necessity, it creates issues that need careful redressal. Discuss.",
+          "answer": "Quest for quality & employability has called for private sector participation in higher education.\n\n### **Necessity**\n\n① Withdrawal of state from social welfare sector.\n\n② Increasing accessibility & enrollment ratio (~27% currently ~37% global avg).\n\n③ Linkage to industry to create employment opportunities (~45% employability currently).\n\n④ Lack of accredited quality institutions especially at State level (cater to ~80% of students).",
+          "fodder_material": {
+            "data_definitions": "GER (Gross Enrolment Ratio): The number of students enrolled in higher education as a percentage of the population in the 18-23 age group.",
+            "case_studies": "NEP 2020 recommendations for higher education.",
+            "mnemonics": "W-A-L-L (Withdrawal, Accessibility, Linkage, Lack of quality)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "While participation of private sector in the higher education system of India is a necessity, it creates issues that need careful redressal. Discuss.",
+          "answer": "### **Issues**\n\n(1) Exclusion of vulnerable section like girls, SC, ST due to high cost.\n\n(2) Pvt sector operate as 'trust' & engage in money laundering.\n\n(3) Poor regulation (centralised), case of corruption in UGC & AICTE decreases oversight.\n\n(4) Linguistic & cultural barriers, as most education is in English.\n\n### **Redressal**\n\nNEP 2020 provides for → Higher Education Funding Agency → Higher Education Commission.\n\n(1) They must regulate pvt sector.\n\n(2) Building on PPP models than complete privatisation.\n\n(3) Increase public investment to continue supporting women, SC, ST etc. (increase to 5-6% of GDP).\n\n'Higher to hire' must be higher education's goal.",
+          "fodder_material": {
+            "data_definitions": "PPP (Public-Private Partnership): A collaborative arrangement between government and private sector.",
+            "case_studies": "NEP 2020's focus on multidisciplinary education.",
+            "mnemonics": "E-T-R-L (Exclusion, Trust, Regulation, Linguistic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlighting the significance of Central Asia for India, discuss the challenges in strengthening the Indo-Central Asian relationship.",
+          "answer": "Central Asia constitutes Extended neighbourhood for India.\n\n### **Significance of Central Asia**\n\n(1) Huge trade potential which is currently low at 2 Bn $.\n\n(2) Resources -> Uranium in Kazakh, Gas in Tajikistan etc. are important for energy security.\n\n(3) Multilateral forums -> Central Asian countries can support India's bid for permanent seat at UNSC.\n\n(4) Counter Chinese hegemony in Eurasian region.\n\n(5) Critical for connection to entire Eurasia & Russia.\n\n(6) Collaboration in Science, Technology & Climate change.",
+          "fodder_material": {
+            "data_definitions": "Central Asia: Comprises Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan.",
+            "case_studies": "India-Central Asia Summit.",
+            "mnemonics": "T-R-M-C-C-C (Trade, Resources, Multilateral, Counter-China, Connection, Collaboration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Highlighting the significance of Central Asia for India, discuss the challenges in strengthening the Indo-Central Asian relationship.",
+          "answer": "### **Challenges**\n\n① Lack of connectivity → rough terrain, Indo-Pak conflict; ② Spill over security issues.\n\n③ Lack of sustained political engagement.\n\n④ Russian & Chinese dominance in trade & forums (e.g. SCO started by Russia & China).\n\n⑤ Low people to people ties due to regulatory issues & visa policy.\n\n### **Way forward**\n\n① Implement Chabahar Port project & INSTC via Iran.\n\n② Build on cultural & civilisation ties.\n\n③ Support developmental projects under ITEC.\n\n'Central Asia' is the gateway to continental policy of India.",
+          "fodder_material": {
+            "data_definitions": "INSTC: International North-South Transport Corridor.",
+            "case_studies": "Chabahar Port development.",
+            "mnemonics": "C-P-R-L (Connectivity, Political, Russian/Chinese dominance, Low ties)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role that the Indian diaspora can play in the making of \"Aatmanirbhar Bharat\" (self-reliant India). Also, mention the challenges in this regard.",
+          "answer": "Indian diaspora is the largest in the world standing ~18 million strong.\n\n### **Role in Atmanirbhar Bharat**\n\n(1) Transfer of technology, ideas & techniques of organisation to boost 'Make in India'.\n\n(2) Encourage FDI & FPI investments (e.g. govt bonds for NRI).\n\n(3) Display India's soft power due to their skills & expertise. This can enhance investment in India.\n\n(4) Improve bilateral ties → trade improves (e.g. Indo US nuclear deal).",
+          "fodder_material": {
+            "data_definitions": "Diaspora: People who have spread or been dispersed from their homeland.",
+            "case_studies": "Contribution of Indian diaspora in Silicon Valley.",
+            "mnemonics": "T-F-S-B (Technology, FDI, Soft power, Bilateral ties)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role that the Indian diaspora can play in the making of \"Aatmanirbhar Bharat\" (self-reliant India). Also, mention the challenges in this regard.",
+          "answer": "(5) Build leverage for India in other countries → This builds strategic autonomy.\n**Example:** Silicon Valley: contribution of Indians.\n\n### **Challenges**\n\n(1) Low social security → Kafala system, Nitaqat system.\n\n(2) Increasing protectionism (e.g. Kuwait strictly quota on immigrants).\n\n(3) Stricter visa policies (e.g. decreased H1B in US during Trump's rule).\n\n(4) Crisis hampers functioning → e.g. Covid → reduced wages, Oil price reduction → lost jobs.\n\n### **Way forward**\n\n- Labor Agreements.\n- Bilaterally.\n- Insurance policies.\n- Political engagement.\n\nIndian diaspora can be a harbinger of development in 75th year.",
+          "fodder_material": {
+            "data_definitions": "Kafala System: A system used to monitor migrant laborers, working primarily in the construction and domestic sectors in Gulf countries.",
+            "case_studies": "Impact of H1B visa policies on Indian IT professionals.",
+            "mnemonics": "S-P-V-C (Social security, Protectionism, Visa, Crisis)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "A critical appraisal of the outcomes of the 74th Constitutional Amendment Act underlines the need for second-generation reforms to strengthen decentralisation of urban local governance in India. Discuss.",
+          "answer": "74th Constitutional Amendment gave a Constitutional status to urban local bodies.\n\n### **Features**\n\n-> Mandatory elections.\n-> State Election Commission & State Finance Commission.\n-> Reservation for women, SC, ST.\n-> Twelfth Schedule - 18 items.\n-> New Part IXA.\n\n### **Critical appraisal of outcomes**\n\n(1) Poor revenue collection ->\n-> GST subsumed octroi tax.\n-> Lowest property tax (OECD).\n-> dependence on Inter Governmental Transfers (IGTs).",
+          "fodder_material": {
+            "data_definitions": "74th CAA: Constitutionalized Urban Local Bodies (ULBs).",
+            "case_studies": "Kerala's model of decentralized governance.",
+            "mnemonics": "E-S-R-T-P (Elections, SEC/SFC, Reservation, Twelfth Schedule, Part IXA)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "A critical appraisal of the outcomes of the 74th Constitutional Amendment Act underlines the need for second-generation reforms to strengthen decentralisation of urban local governance in India. Discuss.",
+          "answer": "(2) Lack of devolution of funds & functions by state governments.\n\n(3) Inability to handle crisis\n→ RBI report :- pandemic increased expenditure by ~70% reducing revenues by ~71%.\n→ Lack of participation of Mayors in Covid task forces across States.\n\n(4) II ARC remarked on overlapping of functions → dual efforts or no efforts.\n**Example:** similar works of MCD & Delhi govt on roads.\n\n### **Positives**\n\n→ increased representation of women, SC, ST.\n→ local delivery of services (e.g. Kerala - flattening curve).\n→ grievance redressal.\n→ waste management.",
+          "fodder_material": {
+            "data_definitions": "II ARC: Second Administrative Reforms Commission.",
+            "case_studies": "MCD and Delhi government functional overlap.",
+            "mnemonics": "D-I-O-P (Devolution, Inability, Overlap, Positives)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "A critical appraisal of the outcomes of the 74th Constitutional Amendment Act underlines the need for second-generation reforms to strengthen decentralisation of urban local governance in India. Discuss.",
+          "answer": "### **Reforms**\n\n(1) Funds :- Allocate a share of GST to local urban local bodies.\n→ Implement 15th Finance Commission performance linked grants.\n→ Market based instruments e.g. Municipality bonds.\n\n(2) Clear demarcation of roles (e.g. Delhi MCD unification).\n\n(3) Improving infrastructure & digitisation for service delivery. (Digital India & Smart cities).\n\n(4) Raising local taxation avenues.\n\n(5) Revise user fee charges regime.\n\nUrban local bodies can help to Sustainable Development Goal of resilient cities (SDG 11).",
+          "fodder_material": {
+            "data_definitions": "15th Finance Commission: Recommended performance-based grants for local bodies.",
+            "case_studies": "Municipal bonds issued by Pune and Indore.",
+            "mnemonics": "F-D-I-T-R (Funds, Demarcation, Infrastructure, Taxation, Revise fees)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "It is argued that unchecked and rampant exercise of the power to insert laws in the Ninth Schedule results in undermining of Constitutional supremacy and creation of Parliamentary hegemony. Do you agree? Justify your stand with logical arguments.",
+          "answer": "Ninth Schedule is created under Article 31B by First Amendment Act of Constitution.\n\n### **Unchecked insertion of laws**\n\n(1) Insertion of state laws related to Zamindari land reforms etc. to save from Right to Property (before it was removed).\n\n(2) Central laws to uphold DPSP provisions against FR. (Due to judicial cases like Golaknath case, 1967).",
+          "fodder_material": {
+            "data_definitions": "Ninth Schedule: A list of central and state laws which cannot be challenged in courts.",
+            "case_studies": "Golaknath case (1967) regarding the power of Parliament to amend FRs.",
+            "mnemonics": "Z-D (Zamindari, DPSP)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "It is argued that unchecked and rampant exercise of the power to insert laws in the Ninth Schedule results in undermining of Constitutional supremacy and creation of Parliamentary hegemony. Do you agree? Justify your stand with logical arguments.",
+          "answer": "### **Undermining Constitution supremacy**\n\n(1) Saves from Judicial review (Art 32, 226).\n\n(2) Overturns Judicial decisions.\n**Example:** Indira Sawhney case - limit of 50% reservation.\nTamil Nadu Reservation Act -> ~69% reservation.\n\n(3) Parliament can insert the law & rest retrospectively.\n\n(4) Gives primacy to Parliamentary laws, which can even violate Fundamental Rights (Article 13).\n\n(5) Makes Constitution Amendment flexible & save from A.",
+          "fodder_material": {
+            "data_definitions": "Indira Sawhney Case: Established the 50% cap on reservations.",
+            "case_studies": "Tamil Nadu Reservation Act (69% reservation).",
+            "mnemonics": "J-O-R-P-F (Judicial review, Overturns, Retrospective, Primacy, Flexible)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "It is argued that unchecked and rampant exercise of the power to insert laws in the Ninth Schedule results in undermining of Constitutional supremacy and creation of Parliamentary hegemony. Do you agree? Justify your stand with logical arguments.",
+          "answer": "However, Constitution supremacy was restored in IR Coelho case:\n\n(1) Parliament can't violate Articles 14, 15, 19, 21 using Ninth schedule.\n\n(2) All laws are open to Judicial review inserted post 23rd April, 1973 (day of Keshvananda Bharati judgement).\n\n(3) Ninth schedule laws can't violate basic structure of Constitution.\n\n(4) This has limited the insertion of laws post 2007 judgement.\n\nToday, Constitution is governed by principles of Judicial Review as held as basic structure in Keshvanand Bharati Case, 1973.",
+          "fodder_material": {
+            "data_definitions": "I.R. Coelho Case (2007): Held that laws in the Ninth Schedule are subject to judicial review if they violate the basic structure.",
+            "case_studies": "Keshvananda Bharati Case (1973).",
+            "mnemonics": "V-J-B-L (Violation, Judicial review, Basic structure, Limited insertion)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Asymmetry is an important characteristic of federalism in India, which has helped in the accommodation of diverse demands inherent in our democracy. Discuss.",
+          "answer": "Federalism refers to Constitutional division of power between national & set regional Govts creating a dual polity.\nAsymmetric federalism implies dissimilar provisions for different federal units.\n\n### **Asymmetry**\n\n(1) Seats in Rajya Sabha as per population (Fourth schedule).\n**Example:** UP -> 31 seats, Sikkim -> 1 seat.\n\n(2) Special provisions for States.\n(2.1) Art 371 to 371J for special provisions Assam, Manipur, Karnataka etc.",
+          "fodder_material": {
+            "data_definitions": "Asymmetric Federalism: A federal system where different constituent states possess different powers.",
+            "case_studies": "Article 371 series for special status to various states.",
+            "mnemonics": "S-S (Seats, Special provisions)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Asymmetry is an important characteristic of federalism in India, which has helped in the accommodation of diverse demands inherent in our democracy. Discuss.",
+          "answer": "(2.2) Fifth & Sixth schedule (Art 244).\nFifth → Scheduled areas, 10 states, special provision.\nSixth → Assam, Meghalaya, Tripura, Mizoram, creation of Autonomous District Councils.\n\n(3) Creation of Union Territories.\n→ with legislative Assemblies e.g. Delhi, Pondichery.\n→ without Assemblies e.g. Ladakh, Chandigarh.\n\n(4) Special Category status to states.\ne.g. 90% contribution to sponsored schemes for North eastern States.\n\n(5) Inner Line Permit for Arunachal, Nagaland, Manipur, Mizoram. → restricts entry.",
+          "fodder_material": {
+            "data_definitions": "Inner Line Permit (ILP): An official travel document issued by the government to allow inward travel of an Indian citizen into a protected area.",
+            "case_studies": "Autonomous District Councils in the Sixth Schedule.",
+            "mnemonics": "F-S-U-S-I (Fifth, Sixth, UTs, Special category, ILP)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Asymmetry is an important characteristic of federalism in India, which has helped in the accommodation of diverse demands inherent in our democracy. Discuss.",
+          "answer": "### **Accomodation of diverse demands**\n\n(1) Autonomy to tribals -> e.g. 5th, 6th schedules.\n\n(2) Ensuring balanced regional development (e.g. local services reservation provision for Andhra & Telangana).\n\n(3) Safeguard of local cultural customs.\n\n(4) Fulfilling region demands of self determination via UTs with effective Parliamentary control.\n\nIndia diverged from US model of symmetric federalism to accommodate its peculiar socio-economic conditions.",
+          "fodder_material": {
+            "data_definitions": "Symmetric Federalism: A system where all states have equal powers.",
+            "case_studies": "Reservation in local services for Andhra Pradesh and Telangana.",
+            "mnemonics": "A-B-S-F (Autonomy, Balanced development, Safeguard, Fulfilling demands)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "In India, the Finance Commissions are established pursuant to the constitutional mandate. In this context, do you think the State Finance Commissions have been effective in promoting fiscal federalism? Substantiate with arguments.",
+          "answer": "State Finance Commissions were created post 73rd & 74th Constitutional Amendment Acts (Article 243I).\n\n### **Effective in promoting fiscal federalism:**\n\n(1) Advice State Govt in financial devolution and taxation, grants to local Govt.\n\n(2) Determine distribution principles between Panchayats & urban local bodies.\n\n(3) Coordinate with Central Finance Commission to augment State resources for local bodies funding.",
+          "fodder_material": {
+            "data_definitions": "State Finance Commission (SFC): Constitutional body to review the financial position of Panchayats and Municipalities.",
+            "case_studies": "Article 243I and 243Y.",
+            "mnemonics": "A-D-C (Advice, Determine, Coordinate)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "In India, the Finance Commissions are established pursuant to the constitutional mandate. In this context, do you think the State Finance Commissions have been effective in promoting fiscal federalism? Substantiate with arguments.",
+          "answer": "(4) Submit reports to Governor which are presented in State Assemblies ensures accountability.\n\n### **However, their effectiveness is challenged**\n\n(1) Lack of regular & periodic report submissions in several states.\n\n(2) No power to issue binding orders.\n\n(3) Rejection of recommendations by State Govts.\n\n(4) Decreased State finances reducing scope of further devolution.\n\n(5) Unable to create alternate ways of funding local Govts.",
+          "fodder_material": {
+            "data_definitions": "Fiscal Federalism: The division of governmental functions and financial relations among levels of government.",
+            "case_studies": "Non-submission of reports by various states.",
+            "mnemonics": "L-N-R-D-U (Lack of reports, No binding power, Rejection, Decreased finances, Unable to create funding)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "In India, the Finance Commissions are established pursuant to the constitutional mandate. In this context, do you think the State Finance Commissions have been effective in promoting fiscal federalism? Substantiate with arguments.",
+          "answer": "### **Way forward**\n\n(1) Mandatory presentation of reports with Action Taken Report (ATR) -> using Assembly Committee.\n\n(2) Innovative models:- collaborate with Centre & Niti Aayog.\n\n(3) Inclusion of private sector to enhance revenues.\n\n(4) Persuing devolution of taxation on Eleventh & Twelfth schedule items.\n\n(5) Fund allocation following principles of women & vulnerable section empowerment.\n\nState Finance Commissions are the bulwark of financial autonomy of local govt.",
+          "fodder_material": {
+            "data_definitions": "ATR (Action Taken Report): A report detailing the actions taken on recommendations.",
+            "case_studies": "Niti Aayog's role in fiscal federalism.",
+            "mnemonics": "M-I-I-P-F (Mandatory, Innovative, Inclusion, Persuing devolution, Fund allocation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Reduction in the overall size of the bureaucracy has been seen as the underlying idea behind civil services reforms. Is it a good idea to reduce the size of the Indian bureaucracy? Examine in light of the experience of India.",
+          "answer": "Bureaucracy forms the steel frame of Indian administrative structure involved in both policy formulation & policy implementation.\n\n### **Good idea to reduce overall size**\n\n1) Reduces duplication of efforts due to multiple forums.\n\n2) Easier holding of accountability.\nPublic representatives & senior officers can map the person responsible.\n\n3) Saves resource expenditure -> salaries, housing, transport etc.",
+          "fodder_material": {
+            "data_definitions": "Bureaucracy: A system of government in which most of the important decisions are taken by state officials rather than by elected representatives.",
+            "case_studies": "Mission Karmayogi for civil service reform.",
+            "mnemonics": "D-A-S (Duplication, Accountability, Savings)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Reduction in the overall size of the bureaucracy has been seen as the underlying idea behind civil services reforms. Is it a good idea to reduce the size of the Indian bureaucracy? Examine in light of the experience of India.",
+          "answer": "(4) Increases responsibility & discretion on each bureaucrat → fostering innovation & risk taking.\n\n### **Reduction in size - not a good idea**\n\n(1) Increases already overburdened bureaucrats → Neglect of less prioritised areas like emergency preparedness.\n\n(2) Focus on short term reforms neglecting long term perspective due to staff shortage.\n\n(3) Critical services → most affected.\ne.g. police - mainly handled by constabulary.\n\n(4) High amount of discretion can foster 'rent seeking' corruption.",
+          "fodder_material": {
+            "data_definitions": "Rent-seeking: The act of growing one's existing wealth without creating new wealth.",
+            "case_studies": "Police-population ratio in India.",
+            "mnemonics": "I-O-F-C (Innovation, Overburdened, Focus, Critical services)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Reduction in the overall size of the bureaucracy has been seen as the underlying idea behind civil services reforms. Is it a good idea to reduce the size of the Indian bureaucracy? Examine in light of the experience of India.",
+          "answer": "### **Way forward**\n\n① Optimum sizing in different areas based on data based role allocation.\n\n② Maintaining (rather increasing) staff in critical areas e.g. current shortage in police personnel.\n\n③ Partial lateral entry to bring specialist opinion.\n\n④ Periodic training & one to one interactive performance appraisals to increase competency.\n\nIndian civil services must uphold efficiency & effectiveness for good governance.",
+          "fodder_material": {
+            "data_definitions": "Lateral Entry: Recruitment of experts from the private sector into government positions.",
+            "case_studies": "Lateral entry in various ministries.",
+            "mnemonics": "O-M-P-P (Optimum, Maintaining, Partial, Periodic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need to ensure better ethical standards, accountability and management of temples in India. Discuss in the context of issues associated with state intervention in management of temples.",
+          "answer": "Indian model of secularism allows state intervention in secular matters of religion (Article 25(2)).\n\n### **Issues with state intervention in temple management**\n\n1 Reduced autonomy of religious institutions violating Article 26.\n\n2 May violate essential religious practices, integral to religion.\n\n3 Ineffective management can even create law & order issues (**Example:** recent Vaishno Devi stampede).\n\n4 Induction of bureaucracy can hurt religious sentiments due to lack of knowledge etc.",
+          "fodder_material": {
+            "data_definitions": "Secularism: The principle of separation of the state from religious institutions.",
+            "case_studies": "Vaishno Devi stampede (2022).",
+            "mnemonics": "A-V-I-B (Autonomy, Violation, Ineffective, Bureaucracy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need to ensure better ethical standards, accountability and management of temples in India. Discuss in the context of issues associated with state intervention in management of temples.",
+          "answer": "(e.g. - uproar in Uttarakhand on proposed state regulation)\n\nHowever, there is need for regulation:\n\n(1) Possibility of corruption, mismanagement due to huge amount of funds involved.\n\n(2) May carry violations of Fundamental rights in the name of religious freedom (e.g. - earlier denial of women in Sabrimala).\n\n(3) Handling of secular activities related to accomodation, queues, management of crowds (**Example:** high crowd in Tirupati).\n\n(4) Preparation of crisis situations for pilgrims located in seismic zones (e.g. Amarnath).",
+          "fodder_material": {
+            "data_definitions": "Essential Religious Practices: Practices that are fundamental to a religion and protected under Article 25.",
+            "case_studies": "Sabrimala case (2018).",
+            "mnemonics": "C-V-H-P (Corruption, Violations, Handling, Preparation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need to ensure better ethical standards, accountability and management of temples in India. Discuss in the context of issues associated with state intervention in management of temples.",
+          "answer": "### **Way forward**\n\n(1) Engaging community & religious leaders for self regulation.\n\n(2) Encouraging proactive disclosures of funds & usage.\n\n(3) Supporting management of pilgrims, accommodation.\n\n(4) Upholding Constitutional morality to ensure equal rights to all to enter & worship.\n\n(5) Balancing Article 26 with Article 25(2).\n\nIndian temples are both sources of heritage and uphold Indian idea of secularism.",
+          "fodder_material": {
+            "data_definitions": "Constitutional Morality: Adherence to the core principles of the Constitution.",
+            "case_studies": "Tirupati Devasthanam management.",
+            "mnemonics": "E-E-S-U-B (Engaging, Encouraging, Supporting, Upholding, Balancing)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by feminisation of old age? Highlight the issues associated with it in the Indian context. Also, mention the measures taken by the government in this regard.",
+          "answer": "Feminisation of old age refers to disproportionate impact of ageing on women as compared to their male counterparts.\n\n### **Issues associated**\n\n① Lack of financial independence\n-> Less scope for pension\n-> poor digital literacy\n-> 80% unemployed.\n\n② Increasing cases of gender violence (**Example:** rape of ~80 year old in Delhi).\n\n③ & higher life expectancy for women creates widowhood amplifying deprivations.",
+          "fodder_material": {
+            "data_definitions": "Feminisation of Ageing: The phenomenon where the proportion of women in the elderly population is higher than men.",
+            "case_studies": "Gender-based violence against elderly women.",
+            "mnemonics": "F-V-W (Financial, Violence, Widowhood)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by feminisation of old age? Highlight the issues associated with it in the Indian context. Also, mention the measures taken by the government in this regard.",
+          "answer": "④ Health issues\n→ Physical weakening & Chronic diseases & ailments.\n→ Mental health - due to isolation - family torture etc.\n\n### **Measures taken**\n\n① Constitution:- Article 41 of DPSP.\n\n② Legal :- Maintenance & Welfare of Parents & Senior Citizens Act making maintenance justiciable.\n\n③ Policy: → National Policy on Old Persons with focus on women ensuring food & financial security.\n\n④ Institutions :- Govt old age homes.\n\n⑤ Employment → SACRED portal.",
+          "fodder_material": {
+            "data_definitions": "SACRED Portal: Senior Able Citizens for Re-Employment in Dignity.",
+            "case_studies": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007.",
+            "mnemonics": "H-C-L-P-I-E (Health, Constitution, Legal, Policy, Institutions, Employment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by feminisation of old age? Highlight the issues associated with it in the Indian context. Also, mention the measures taken by the government in this regard.",
+          "answer": "### **Way forward**\n\n(1) Executive → sensitising Police to needs of elderly to curb violence against old women.\n\n(2) Targeted policy for widows, with focus on social security.\n\n(3) Maintenance & increased funding for old age homes with focus on geriatric & gerontology care.\n\n(4) Using technology → Health → Telemedicine (e Sanjeevani), Skill upgradation → PM DAKSH.\n\n(5) Convergence of elderly insurance with Ayushman Bharat.\n\nWHO has declared 2020-30 as decade of old people. We must uphold that.",
+          "fodder_material": {
+            "data_definitions": "Gerontology: The study of the social, cultural, psychological, cognitive, and biological aspects of aging.",
+            "case_studies": "PM DAKSH scheme for skill development.",
+            "mnemonics": "E-T-M-T-C (Executive, Targeted, Maintenance, Technology, Convergence)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Given its impact on both individual resilience and the resilience of the economy, is there a case for strong universal social protection in India? Discuss.",
+          "answer": "Universal social protection refers to provision of income, health etc support in times of crisis.\nProvisions -> Code of Social Security, 2020\n-> National Social Assistance Program\n-> Private initiatives like SEWA\n\n### **Impact on individual resilience**\n\n1) Protects from falling into poverty (e.g. Covid -> millions of people reached BPL).\n\n2) Maintains productivity & efficiency.\n\n3) Ensures continued health & education -> ensures",
+          "fodder_material": {
+            "data_definitions": "Universal Social Protection: A set of policies and programs designed to reduce and prevent poverty and vulnerability throughout the life cycle.",
+            "case_studies": "SEWA (Self-Employed Women's Association) initiatives.",
+            "mnemonics": "P-M-E (Protects, Maintains, Ensures)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Given its impact on both individual resilience and the resilience of the economy, is there a case for strong universal social protection in India? Discuss.",
+          "answer": "intergenerational resilient outcomes.\n(**Example:** Ayushmann Bharat - health insurance)\n\n### **Resilience of economy**\n\n① Keeps demand & consumption in economy strong -> enhances production & employment.\n(**Example:** cash transfers to women in Covid in Jan Dhan accounts).\n\n② Increases financial inclusion.\n\n③ Reduces inequality due to differential ability to handle crisis.\n(**Example:** contact based services suffered more than financial sectors in Covid).\n\nHowever, despite a strong case for ensuring social security to all, it is hindered.",
+          "fodder_material": {
+            "data_definitions": "Jan Dhan Yojana: A national mission for financial inclusion.",
+            "case_studies": "Cash transfers during the COVID-19 pandemic.",
+            "mnemonics": "D-F-R (Demand, Financial inclusion, Reduces inequality)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Given its impact on both individual resilience and the resilience of the economy, is there a case for strong universal social protection in India? Discuss.",
+          "answer": "### **Challenges**\n\n① Resource crunch → Competing demands of defence, Covid-reduced incomes.\n\n② May create a dependency culture.\n\n③ May reduce investments in capitol required for long term growth.\n\n### **Way forward**\n\n- Targeted protection to vulnerable section → e.g. migrants, women, specially abled.\n- building capacities via human resource to reduce vulnerability due to crisis.\n- involve private sector, FDI to reduce insurance premiums due to competition.",
+          "fodder_material": {
+            "data_definitions": "Resource Crunch: A situation where there is a shortage of resources.",
+            "case_studies": "Impact of social security on long-term capital investment.",
+            "mnemonics": "R-D-I (Resource, Dependency, Investment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "There have been arguments that with the old global multilateral order failing to manage rising challenges, issue-based coalitions are gaining traction and have become the arenas of functional cooperation. Discuss.",
+          "answer": "A new world order is emerging, transitioning from unipolar to multipolar.\n\n### **Failings of old multilateral order**\n\n1) Poor representation of global south dominated by global North → E.g. WTO.\n\n2) Failure to respond to changing realities → rise of India, emerging economies.\nE.g. → P5 of UNSC.\n\n3) Rising challenges\n3.1 Hegemony of China via BRI, debt trap.",
+          "fodder_material": {
+            "data_definitions": "Multilateralism: Cooperation among several countries.",
+            "case_studies": "WTO's failure to address modern trade issues.",
+            "mnemonics": "R-F-C (Representation, Failure, Challenges)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "There have been arguments that with the old global multilateral order failing to manage rising challenges, issue-based coalitions are gaining traction and have become the arenas of functional cooperation. Discuss.",
+          "answer": "3.2 Climate change.\n\n3.3 Rising maritime security threats (e.g. Chinese aggression in South China Sea, Taiwan Strait).\n\n3.4 Increasing protectionism, threatening free trade (e.g. US-China trade war).\nWTO, UN & other bodies have failing to counter these.\n\n4 Increasing financial vulnerability, reduced investments -> IMF & WB's conditions have been compromising sovereignty.\n\n### **Issue based coalitions**\n\n(1) Economic -> Regional blocs for free trade & reduced barriers e.g. RCEP.",
+          "fodder_material": {
+            "data_definitions": "Protectionism: Economic policy of restricting imports from other countries.",
+            "case_studies": "US-China trade war.",
+            "mnemonics": "C-M-P-F (Climate, Maritime, Protectionism, Financial)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "There have been arguments that with the old global multilateral order failing to manage rising challenges, issue-based coalitions are gaining traction and have become the arenas of functional cooperation. Discuss.",
+          "answer": "(2) Security -> Alliances to counter both china & emerging threat.\ne.g. AUKUS - for nuclear submarine tech, SCO - Central Asia.\n\n(3) Global South -> Emerging economies have formed BRICS, BIMSTEC, ASEAN to assert themselves.\n\n(4) Financial security -> Failure of WB & IMF led to NDB, AIIB & ADB providing cheaper & faster loans.\n\n(5) Political engagement -> High level leadership engagement to resolve sound regional & global issues.\ne.g. QUAD for Indo pacific, I2U2 for West Asia.\n\nIssue based coalitions can help India maintain its strategic autonomy.",
+          "fodder_material": {
+            "data_definitions": "Strategic Autonomy: The ability of a state to pursue its own interests without being dependent on others.",
+            "case_studies": "QUAD and I2U2 groupings.",
+            "mnemonics": "S-G-F-P (Security, Global South, Financial, Political)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "India intends to achieve a balanced and optimal development of energy infrastructure in the South-Asian region through mutual understanding and cooperation. In light of this statement, discuss the need as well as existing gaps in South Asia’s energy cooperation.",
+          "answer": "India's 'Neighbourhood first' policy encompasses robust partnerships across sectors including energy in South Asia.\n\n### **Need for development**\n\n(1) Complementary seasonalities.\ne.g. Coal in summer, India, hydro in monsoon, Nepal, Bhutan.\n\n(2) Better bargaining power against China & energy cartels (OPEC).\n\n(3) Realising untapped potential ->\ne.g. scope of 1 lakh MW in hydro in Bhutan Nepal - only 1% used.",
+          "fodder_material": {
+            "data_definitions": "Energy Cooperation: Collaborative efforts to share energy resources.",
+            "case_studies": "India-Nepal-Bhutan hydro-power cooperation.",
+            "mnemonics": "C-B-U (Complementary, Bargaining, Untapped)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "India intends to achieve a balanced and optimal development of energy infrastructure in the South-Asian region through mutual understanding and cooperation. In light of this statement, discuss the need as well as existing gaps in South Asia’s energy cooperation.",
+          "answer": "(4) Addressing times of crisis -\ne.g. global price rise of coal & gas during 2021.\n\n(5) Spin off effect on regional integration & cooperation increasing overall development.\n\n### **Existing gaps**\n\n(1) Lack of supporting infrastructure to harness transport.\n\n(2) Regulatory barriers inhibiting trading of power. (e.g. Indo - Bangladesh border).\n\n(3) Less focus on renewables.\n\n(4) Border conflicts can impact (e.g. India Pakistan).\n\n(5) Geography -> Difficult terrain, Himalayan seismicity.",
+          "fodder_material": {
+            "data_definitions": "Regulatory Barriers: Rules that hinder the free flow of trade.",
+            "case_studies": "India-Bangladesh power grid connectivity.",
+            "mnemonics": "C-S-I-R-L-B-G (Crisis, Spin-off, Infrastructure, Regulatory, Less renewables, Border, Geography)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2024\\Aayushi_Bansal_Rank_7_2024_GS2_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "India intends to achieve a balanced and optimal development of energy infrastructure in the South-Asian region through mutual understanding and cooperation. In light of this statement, discuss the need as well as existing gaps in South Asia’s energy cooperation.",
+          "answer": "### **Way forward**\n\n1) Engaging Central Electricity Authority for supporting inter-country power exchanges (e.g. BBIN).\n\n2) Hiring of experts for hydrological & seismic study.\n\n3) Liberalising & standardising regulatory barriers.\n\n4) Increasing connectivity -> e.g. BBIN Motor Vehicles Agreement.\n\n5) Including as part of Onesun, One world, One grid (OSOWOG).\n\nSouth Asia holds the key for India's regional geopolitical aspirations of remaining as net security provider.",
+          "fodder_material": {
+            "data_definitions": "OSOWOG: One Sun One World One Grid initiative for global solar energy.",
+            "case_studies": "BBIN (Bangladesh, Bhutan, India, Nepal) connectivity initiatives.",
+            "mnemonics": "E-H-L-C-I (Engaging, Hiring, Liberalising, Connectivity, Including)"
+          }
+        }
+      ]
+    }
+  ]
+}

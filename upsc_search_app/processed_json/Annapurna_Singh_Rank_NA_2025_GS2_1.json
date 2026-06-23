@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Annapurna Singh Rank Na 2025",
+  "candidate_rank": "",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-22 21:07:46",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need to resolve the ambiguity in the disqualification provisions under section 8 of the Representation of People Act 1951. Discuss.",
+          "answer": "### **Section 8 of Representation of People Act-1951**\n\nSection 8 of the **Representation of People Act-1951** deals with the disqualification of MPs & MLAs. [Basics]\n\n**Example:** Recently applied on Rahul Gandhi under RPA 1951-8(h), 8A-corrupt practices.\n\n#### *Ambiguity in provision*\n\n1. **Textual ambiguity** - as it doesn't clearly lay down specific guidelines.\n\n2. Contextually silent on re-election providing dichotomy to ECI.\n2.1. -> Based on appeal of candidate etc.\n2.2 -> Also doesn't specify time limit.\n\n3. **Procedural ambiguity** on subjectivity.\n**Example:** 2 years conviction can lead to disqualification, doesn't fit test of proportionality.\n\n**Example:** ECI can subjectively reduce term, like **Sikkim CM** (6 yrs to 13 months).",
+          "fodder_material": {
+            "data_definitions": "Section 8 of RPA 1951 mandates disqualification upon conviction for certain offenses.",
+            "case_studies": "Lily Thomas case, Sikkim CM disqualification reduction.",
+            "mnemonics": "RPA-8: Disqualification, Ambiguity, Proportionality."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need to resolve the ambiguity in the disqualification provisions under section 8 of the Representation of People Act 1951. Discuss.",
+          "answer": "(4) Immediate disqualification may lead to **[political ambiguity]** (Lily Thomas case).\n\nNeed to resolve:\n\n(1.) To ensure clear guidelines on disqualification with definition of time limits.\n\n(2.) To reduce judicial pressure due to litigations & appeals [Law Com: 254 report].\n\n(3.) To strengthen public judgement as elected MP/MLA are democratically elected. Ambiguous disqualification harms this.\n\n(4.) To prevent misuse of law against opposition (\"Dissent as safety valve of democracy\").\n\nAt the same time, strengthening the act to ensure **[decriminalisation of politics]** by compulsory disqualification [(2nd ARC)] for heinous crimes etc. is the way forward.",
+          "fodder_material": {
+            "data_definitions": "Law Commission 254th Report on Electoral Reforms.",
+            "case_studies": "Lily Thomas v. Union of India.",
+            "mnemonics": "D-R-A-P: Decriminalization, Reform, Accountability, Proportionality."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Constitution is a mere skeleton whereas constitutionalism is the soul of democracy. Discuss.",
+          "answer": "\"Constitution is a living document\" was cited by Justice DY Chandrachud. The life in this document, however, is provided by **Constitutionalism**.\n\n### **Constitution as mere skeleton**\n\n1. **Written nature** - gives rigidity in certain basic framework.\n**Example:** **Basic structure** skeleton as found in Keshavnanda Bharti case.\n\n2. **Foundation base** - over which dynamic interpretation occurs.\n**Example:** Article-21: Right to life as Fundamental right [AK Gopalan case vs Menaka Gandhi case].\n\n3. **Skeleton of ideals** of constitutional forefathers.\n\n4. Borrowed bones from several sources.\n**Example:** \n- **Justice - USSR**\n- **Liberty - France**\n- **Structural aspects - GOI 1935**",
+          "fodder_material": {
+            "data_definitions": "Constitutionalism: Limitation of government power through law.",
+            "case_studies": "Kesavananda Bharati case, AK Gopalan vs Menaka Gandhi.",
+            "mnemonics": "S-O-U-L: Structure, Origin, Universal, Limits."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Constitution is a mere skeleton whereas constitutionalism is the soul of democracy. Discuss.",
+          "answer": "However, **Constitutionalism is the soul of democracy**.\n\n| Democracy | Constitutionalism |\n| :--- | :--- |\n| of the people | (1) Upholds participation by Right to equality to vote (A 325) & to contest |\n| for the people | (2) Allows wider interpretation to serve public (Right to health (Right to life) Menaka Gandhi case) |\n| of the people | (3) Allows basic tenets of trust in democracy by principle of separation of power (Ram Jawaya case) |\n| Principle of colourable legislation (to protect FR > DPSP) | (4) Independence to judiciary |\n\nConstitution too has a soul in itself. As BR Ambedkar stated in Grammar of Anarchy speech - **constitutional morality** with its ideals should be the nation's guiding light.",
+          "fodder_material": {
+            "data_definitions": "Constitutional Morality: Adherence to the core values of the Constitution.",
+            "case_studies": "Ram Jawaya Kapur case.",
+            "mnemonics": "C-O-R-E: Constitutionalism, Order, Rights, Ethics."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Electoral bonds are a double-edged sword, providing anonymity to donors while raising concerns about transparency in political funding. To what extent have electoral bonds further legitimized opacity in electoral funding?",
+          "answer": "Election Commission of India came out with guidelines for political parties to use electoral bonds from SBI Delhi branch within stipulated time.\n\n### **EB as double edged sword**\n\nAnonymity to donors <------> concerns on transparency\n\n1. These can be purchased by any citizen to fund a political party.\n2. Allows reshoing of black money at times.\n3. Crony capitalism also promoted.\n4. Certain parties getting excessive funding can't be tracked.\n5. Whitewashing of money occurs.\n6. Criminalisation promoted.\n**Example:** Parties giving tickets to criminals funding via bonds.",
+          "fodder_material": {
+            "data_definitions": "Electoral Bonds: Bearer instruments for political funding.",
+            "case_studies": "SBI Delhi branch issuance.",
+            "mnemonics": "A-B-C: Anonymity, Bonds, Cronyism."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Electoral bonds are a double-edged sword, providing anonymity to donors while raising concerns about transparency in political funding. To what extent have electoral bonds further legitimized opacity in electoral funding?",
+          "answer": "### **Electoral bonds legitimized opacity**\n\n(of donor)\n1. Need not disclose identity.\n2. Need not worry about opposition harassment.\n**Example:** As happened in Bengal election.\n\n(of parties)\n3. They may siphon funds from organisations in return of favours later.\n4. Parties not in power at great disadvantage due to opacity.\n\n### **Not opaque**\n\n1. The transactions are digitally recorded.\n2. Income tax streamlined the process in record books.\n3. Parties fund received is on record too.\n4. Digital & e-governance, for transparent funding.\n\nAs an idea electoral bonds are noble. It is crucial to ensure right usage & check mechanism for free & fair elections.",
+          "fodder_material": {
+            "data_definitions": "Transparency in political funding.",
+            "case_studies": "West Bengal elections.",
+            "mnemonics": "T-R-A-C-E: Transparency, Record, Accountability, E-governance."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "The question of gender equality is central to the debate on Uniform Civil Code. In this light what are the challenges in reconciling UCC with gender equality as enshrined in the constitution?",
+          "answer": "Article 44 (Part IV) provides for UCC stating that state should strive to provide for uniform civil code.\n\n### **Gender equality at centre to debate**\n\n1. UCC calls for codification of all laws thus ensuring delegatory practices to check.\n**Example:** Talaq-e-bidat (Shayra Bano case).\n\n2. Upholds inter & intra group equality (Rule of law).\n**Example:** Treating Muslim, Hindu, Christian women on similar footing; Tribal women rights.\n\n3. Specially voicing for minority women in every state (Kerala - Hindu minority).\n\n4. Ensure women empowerment by financial & collateral devolution.",
+          "fodder_material": {
+            "data_definitions": "UCC: Uniform set of personal laws for all citizens.",
+            "case_studies": "Shayra Bano case.",
+            "mnemonics": "U-N-I-T-Y: Uniform, Neutral, Inclusive, Transparent, Yielding."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "The question of gender equality is central to the debate on Uniform Civil Code. In this light what are the challenges in reconciling UCC with gender equality as enshrined in the constitution?",
+          "answer": "**Example:** Share in paternal property; divorce laws, inheritance etc.\n\n(5) Gender equality in other fundamental rights -> Right to marry (Shafeen Jahan case); Right to worship (Sabrimala case).\n\nCodification will provide uniformity [lex loci report 1835].\n\n### **However, challenges in reconciling UCC & gender equality:**\n\n(1) Constitutional challenge as DPSP are not enforceable, conflict with (A 25-28) (religion).\n(2) Historical challenge as doesn't voice minds of constitutional makers.\n(3) Administrative challenge in building consensus & implementation.\n(4) Social challenge as rejected by several religious women organisation along an 'intervention'.\n(5) Specially difficult for Tribal women.\n\n\"UCC at this point is neither needed, nor desirable\" was quoted by 2019 Law commission report. But, a multistakeholder based consensus oriented, gradual UCC may also lead to SDG 5 - gender equality.",
+          "fodder_material": {
+            "data_definitions": "DPSP vs Fundamental Rights.",
+            "case_studies": "Shafeen Jahan case, Sabarimala case.",
+            "mnemonics": "C-H-A-R-T: Consensus, Historical, Administrative, Religious, Tribal."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "The Governor's office is neither decorative nor inconsequential, it assumes a constitutional role of profound essence. To what extent does the Governor, actively contribute to the governance of a state and reinforce the principles of federalism in the country?",
+          "answer": "\"The office of governor is not given, it is offered\". - Governor of Kerala.\n\nGovernor is mentioned under article 152 of the constitution.\n\n### **Office neither decorative, nor inconsequential as:**\n\n1. Governor has several duties to perform for governance of state:\n\n① -> Executive head of state, all state transactions in his/her name.\n\n② -> Gives report to President over scheduled regions (Schedule V, VI).\n\n③ -> Reports over imposition of President rule under A356.\n\n④ -> Acts as vice chairperson of Universities.\n\n⑤ -> Legislation under Ordinance making power (A213).",
+          "fodder_material": {
+            "data_definitions": "Governor: Constitutional head of the state.",
+            "case_studies": "Article 356, Article 213.",
+            "mnemonics": "G-O-V-E-R-N: Governance, Ordinance, Veto, Executive, Report, Nominal."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "The Governor's office is neither decorative nor inconsequential, it assumes a constitutional role of profound essence. To what extent does the Governor, actively contribute to the governance of a state and reinforce the principles of federalism in the country?",
+          "answer": "### **Role in reinforcing federalism**\n\n(5) Check on state govt. working in accordance with constitution & central directive.\n(6) Centre's appointment, conventionally a person from outside state appointed.\n\nHowever, this active contribution is limited as:\n\n1. Nominal head & real power with CM.\n2. No security of tenure hence at centres grace.\n3. Often called centre's agent in state.\n**Example:** Bihar assembly floor test case.\n4. Oversteps boundaries affecting separation of power.\n**Example:** TN recent case over disqualification.\n5. Although has situational discretion, he largely is bounded by advice of council (Executive responsible to legislature).\n\nGovernor as a post is thus a co-flag bearer of federalism if combined with other organs.",
+          "fodder_material": {
+            "data_definitions": "Federalism: Division of power between Centre and State.",
+            "case_studies": "Bihar Assembly Floor Test case.",
+            "mnemonics": "F-E-D-E-R-A-L: Federal, Executive, Discretion, Equilibrium, Role, Agent, Limits."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently demand has been rising in a state regarding the enactment of Social Accountability Law. How such a law can lead to good governance and boost citizens' participation in decision-making. Comment.",
+          "answer": "World Bank defines Good Governance as the way power is exercised in development management of a country's economic & social resources. Social Accountability law will strengthen this by legitimising social audit & answerability.\n\n### **Demand for social acc. law for:**\n\n1. Sevottam model of governance by:\n-> Check to citizen charter & monitory.\n-> Upholding Grievance redressal.\n-> Ensuring compulsory service delivery.\n\n2. Virtuous cycle of efficiency:\n- BETTER Public service -> work done.\n- Suggestion to improve -> check on quality <- Social acc. mech.",
+          "fodder_material": {
+            "data_definitions": "Social Accountability: Citizens holding government accountable.",
+            "case_studies": "Sevottam Model.",
+            "mnemonics": "S-A-L: Social, Accountability, Law."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently demand has been rising in a state regarding the enactment of Social Accountability Law. How such a law can lead to good governance and boost citizens' participation in decision-making. Comment.",
+          "answer": "3. Uphold principle of checks & balances:\nCitizen -> governing agents -> service accountably.\n\n### **SAL leading to good governance:**\n\n(1) Improves transparency.\n(2) Hold governance accountable & answerable.\n(3) Reduce distance between govt. & citizen.\n**Example:** Gram sabha as agents of social accountability.\n\n### **SAL boosting citizen participation:**\n\n(4) Information dissemination on lines of Jan Soochna portal.\n(5) Policy formulation stage based on beneficiaries.\n**Example:** Gender budgeting.\n\nA law in this regard surely does provide penal power & tooth to the process; but, such move must not be subjective leading to rise in judicial burdening.",
+          "fodder_material": {
+            "data_definitions": "Jan Soochna Portal, Gender Budgeting.",
+            "case_studies": "Gram Sabha social audits.",
+            "mnemonics": "T-A-P: Transparency, Accountability, Participation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need for convergence of 'nutrition-specific' and 'nutrition-sensitive' interventions to effectively tackle child undernutrition in India. Examine.",
+          "answer": "India faces a triple burden of undernutrition as pointed by UNICEF.\n\n### **Need for convergence of interventions**\n\n• Ensuring a balanced diet approach.\n• Tackling hidden hunger.\n• Expanding from rice, wheat to Shree Anna & eggs etc.\n\n• Ensuring a need based approach.\n**Example:** Greater zinc content for wasted child -> more protein for anaemic & feeding mothers.",
+          "fodder_material": {
+            "data_definitions": "Nutrition-specific: Direct interventions (e.g., supplements). Nutrition-sensitive: Indirect (e.g., sanitation, water).",
+            "case_studies": "NFHS-V data.",
+            "mnemonics": "A-A-A: Affordability, Accessibility, Absorbability."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "There is a need for convergence of 'nutrition-specific' and 'nutrition-sensitive' interventions to effectively tackle child undernutrition in India. Examine.",
+          "answer": "The convergence of above would ensure tackling - [affordability], [accessibility] & [absorbability] of food. Thus tackling child undernutrition [Food security definition of FAO].\n\n### **Limitation to these convergences:**\n\n1. Lack of nutritional awareness.\n2. Leakages & food wastages (FAO : 40% wastage in India).\n3. \"One size fits all\" won't help in regional imbalance.\n4. Government limitation:\n-> Fiscal issue.\n-> Centre vs state issue.\n\n### **Way forward**\n\n• Best practices.\n**Example:** Operation Sampoorna of Bongaigaon successfully implemented this convergence.\n• Raising nutritional literacy.\n\nA piecemeal graded sensitization with policy support is needed for SDG 2.",
+          "fodder_material": {
+            "data_definitions": "SDG 2: Zero Hunger.",
+            "case_studies": "Operation Sampoorna, Bongaigaon.",
+            "mnemonics": "C-O-N-V-E-R-G-E: Convergence, Operation, Nutrition, Value, Education, Regional, Growth, Empowerment."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "\"MGNREGA, the lynchpin of rural poverty alleviation, has become the victim of fiscal apathy.\" Critically analyze the statement in light of recent developments.",
+          "answer": "MGNREGA works on the principle of compulsory employment to rural poor seeking for job within a stipulated time.\n\n### **Lynchpin of rural poverty alleviation:**\n\n1. Employment generation to unskilled worker.\n2. Rural assets development further provides more work (virtuous cycle).\n**Example:** Anganwadis working in Gram Sabha building constructed under MGNREGA.\n3. Provides a source of income to non agricultural poor.\n4. Women empowerment preventing feminisation of rural poverty.\n**Example:** 1/3rd of jobs reserved for women.",
+          "fodder_material": {
+            "data_definitions": "MGNREGA: Right to work, 100 days guaranteed employment.",
+            "case_studies": "Gram Sabha infrastructure projects.",
+            "mnemonics": "L-Y-N-C-H: Lynchpin, Yield, Needs, Community, Health."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "\"MGNREGA, the lynchpin of rural poverty alleviation, has become the victim of fiscal apathy.\" Critically analyze the statement in light of recent developments.",
+          "answer": "### **Victim of fiscal apathy**\n\n5. Poor devolution of funds from centre to states (backlog for Maharashtra, Bihar, MP etc.).\n6. Budget 22-23 saw reduction in fund allocation to this project.\n7. Poor fiscal allocation leads to non payment of workers. Leads to ghost assets.\n8. Corruption in fund devolution at intermediate stages also observed (decentralisation of corruption - Manishankar Aiyar comm).\n\n### **Not a victim:**\n\n\"MGNREGA funds in budget utilized for other 'Rural development' program as major objective of MGNREGA met across many states\" ~ Central govt.\n\nIt is one of the largest social welfare scheme on rights based approach & truly a crusader against rural poverty.",
+          "fodder_material": {
+            "data_definitions": "Fiscal Apathy: Lack of adequate budgetary support.",
+            "case_studies": "Manishankar Aiyar Committee report.",
+            "mnemonics": "F-I-S-C-A-L: Funds, Infrastructure, Social, Corruption, Allocation, Labour."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "“India must leverage, if not manage, the global divides”. How can the current geopolitical churn pave the way for India’s rise to the global high table?",
+          "answer": "\"History has lessons for a rising power: leverage the dominant, converge with convergent, & manage the competition\" ~ S. Jaishankar (M.E.A).\n\n### **Global divides**\n\n-> 1. War & conflicts.\n**Example:** Russia Ukraine, Israel Palestine, Sudan crisis.\n-> 2. Terrorism & organised crime.\n-> 3. Climate change [developed vs developing].\n-> 4. Inflation & supply chain monopolisation.\n\n### **India must leverage:**\n\n• Opportunities out of conflicts.\n**Example:** Cheaper Russian oil.\n• New trade routes due to arctic melting.\n• Supply chain diversification & Reshoring post covid-19.\n\n### **India must manage:**\n\n• Alliances & strategic partnerships.",
+          "fodder_material": {
+            "data_definitions": "Geopolitical Churn: Rapid shifts in global power dynamics.",
+            "case_studies": "Russia-Ukraine conflict, Vaccine Maitri.",
+            "mnemonics": "L-E-V-E-R: Leverage, Energy, Voice, Economy, Resilience."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "“India must leverage, if not manage, the global divides”. How can the current geopolitical churn pave the way for India’s rise to the global high table?",
+          "answer": "**Example:** Balancing Russia & USA trade relation. \"Dehyphenation for strategic autonomy.\"\n\n### **Current Geopolity paving way for India by:**\n\n(1.) As a voice of Global south.\n**Example:** G20 presidency.\n(2.) As voice against terrorism.\n**Example:** \"Blood & water can't flow together\" on Indus water treaty with Pakistan.\n(3.) As voice for reforms in international body.\n**Example:** P5 expansion bid at UNSC.\n(4.) As a Vishwaguru due to role played during covid-19 crisis.\n**Example:** Vaccine Maitri.\n(5.) First responder in crisis.\n**Example:** Operation Dost in Turkiye earthquake.\n(6.) Exposing hypocrisy & following strategic autonomy.\n**Example:** \"Europe needs to come out of its old mindset of its problem being world's problem.\"\n\nThe crisis is when the true test of a leader is checked. India has fared excellently well demanding its rightful place at GLOBAL HIGH TABLE.",
+          "fodder_material": {
+            "data_definitions": "Strategic Autonomy: Independent foreign policy.",
+            "case_studies": "Operation Dost, G20 Presidency.",
+            "mnemonics": "V-I-S-H-W-A: Voice, International, Strategic, Humanitarian, World, Autonomy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Berlin can be India's gateway to the European Union.\" Elaborate with respect to Germany's significance in India's relationship with the EU.",
+          "answer": "Indo-German relationship were a highlight on recent visit of Olaf Scholz (chancellor) during G20 meet.\n\n### **Berlin as India's gateway to EU**\n\n1. Germany as India's largest trade partner in EU post Brexit.\n\n2. Cooperation across sectors:\n> Technology cooperation.\n> Supply chain resilience.\n> Green energy.\n\n3. Over projects in 3rd countries.\n**Example:** Malawi, Burundi etc.",
+          "fodder_material": {
+            "data_definitions": "Indo-German Strategic Partnership.",
+            "case_studies": "Olaf Scholz visit, G20.",
+            "mnemonics": "G-A-T-E: Germany, Alliance, Technology, Economy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Berlin can be India's gateway to the European Union.\" Elaborate with respect to Germany's significance in India's relationship with the EU.",
+          "answer": "4. Inter government council meets held regularly.\n5. Both countries trying for a free trade agreement for better engagement.\n6. Germany reaffirmed India's importance in maintaining a multi polar global order.\n7. Engagements in automobile sector & transfer of tech over clean energy will help achieve SDGs.\n\nHence, following Bismarck & Sardar Patel's commonality thread, India & Germany must try for greater engagements.",
+          "fodder_material": {
+            "data_definitions": "Multi-polar global order.",
+            "case_studies": "Indo-German Inter-Governmental Consultations.",
+            "mnemonics": "T-R-A-D-E: Technology, Resilience, Automobile, Development, Engagement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the Anti-Defection Law impacted the relationship between political parties and individual legislators in India? In light of the recent incidents also discuss the unintended consequences it has on the functioning of democracy in India.",
+          "answer": "Anti-Defection law is mentioned in the 10th schedule added by the 52nd constitutional amendment act 1985.\n\n### **Impact of anti-defection law on relation between:**\n\n-> 1. Binds the legislator on party ideologies via Whip.\n-> 2. Hurts intra party stability by individuals.\n**Example:** Maharashtra defection (Shinde faction).\n-> 3. Speaker who decides may have party tilt.\n4. Loose personal liberty.\n**Example:** Personal opinion of legislator suppressed (19(1)(a) harmed).\n5. Loopholes of law doesn't prevent mass defection.\n6. Not fair to nominated vs independent candidate joining parties.",
+          "fodder_material": {
+            "data_definitions": "10th Schedule: Anti-Defection Law.",
+            "case_studies": "Maharashtra defection (Shinde faction).",
+            "mnemonics": "W-H-I-P: Whip, Harmony, Independence, Party."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the Anti-Defection Law impacted the relationship between political parties and individual legislators in India? In light of the recent incidents also discuss the unintended consequences it has on the functioning of democracy in India.",
+          "answer": "### **Recent incidents**\n\n1. Madhya Pradesh defection 2021.\n2. Maharashtra defection.\n3. Bihar - Nitish Kumar.\n\n### **Unintended consequences**\n\n1. Failure to deliver intended objective due to '2/3rd defection' exemption.\n\n2. Entropy in governance due to subjective issues.\n**Example:** Contesting over who gets to keep original party symbol.\n\n3. Against democratic ideals.\n**Example:** People's choice of legislator & party eroded when defection occurs.\n\n4. Excessive delays in speaker's decision defeats the purpose.\n**Example:** Manipur legislative assembly case.",
+          "fodder_material": {
+            "data_definitions": "Defection: Changing party allegiance.",
+            "case_studies": "Manipur Legislative Assembly case.",
+            "mnemonics": "D-E-M-O: Democracy, Erosion, Manipulation, Opposition."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the Anti-Defection Law impacted the relationship between political parties and individual legislators in India? In light of the recent incidents also discuss the unintended consequences it has on the functioning of democracy in India.",
+          "answer": "5. Continuance of \"aya ram gaya ram culture\".\n-> Further strengthened by exploiting anti defection loopholes.\n-> Hurts sanctity of Parliament.\n-> Hurts international image.\n\nIn this regard:\n- Kihoto Holohan case subscribing Judicial review on speaker/chairman's decision.\n- Keisham Meghchandra case 2020.\n- 2nd ARC suggestion on decision by President/governor instead of speaker.\n\nCan be the way forward to overcome the above stated unintended consequences.",
+          "fodder_material": {
+            "data_definitions": "Judicial Review of Speaker's decision.",
+            "case_studies": "Kihoto Holohan case, Keisham Meghchandra case.",
+            "mnemonics": "R-E-F-O-R-M: Review, Ethics, Fairness, Oversight, Reform, Merit."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Critics assert that limitless judicial authority rests on the structural ambiguity of the basic structure doctrine. Has the elastic nature of the basic structure doctrine made the judiciary more powerful than the executive?",
+          "answer": "Basic Structure Doctrine (BSD) completes 50 yrs since the origin in Kesavananda Bharti case, 1973.\n\n### **Limitless judicial authority rests on structural ambiguity of BSD**\n\n(1) Judicial overreach -> This is because by overstepping BSD doesn't put in other domains a limit on Judicial review.\n\n(2) **Example:** In executive -> Directing UP exec to manage 1000 hospital beds during covid.\n\n(3) **Example:** In legislative -> framing guidelines like Vishakha guides etc.\n\n(4) Power to judiciary -> This is because to interpret there is no definition on what forms Basic structure.",
+          "fodder_material": {
+            "data_definitions": "Basic Structure Doctrine: Core features of the Constitution that cannot be amended.",
+            "case_studies": "Kesavananda Bharati case, Vishakha guidelines.",
+            "mnemonics": "B-A-S-I-C: Basic, Authority, Structure, Interpretation, Constitution."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Critics assert that limitless judicial authority rests on the structural ambiguity of the basic structure doctrine. Has the elastic nature of the basic structure doctrine made the judiciary more powerful than the executive?",
+          "answer": "This however is not always true:\n-> Limitless judicial authority can be enshrined to independence of Judiciary under constitution.\n-> Limitlessness based on structural ambiguity has room for correction using same.\n**Example:** Joseph Shine case.\n\n### **Due to Elasticity of BSD: Judiciary more powerful than executive:**\n\n(1) Judicial activism in executive domain, affecting separation of power (A 50).\n\n(2) Executive can not however reciprocate using same, as power of interpretation only to courts.\n\n(3) Allows Judiciary to shield itself.\n**Example:** NJAC, struck down (99th CAA).",
+          "fodder_material": {
+            "data_definitions": "Judicial Activism: Proactive role of judiciary.",
+            "case_studies": "Joseph Shine case, NJAC case.",
+            "mnemonics": "P-O-W-E-R: Power, Oversight, Weakness, Elasticity, Restraint."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Critics assert that limitless judicial authority rests on the structural ambiguity of the basic structure doctrine. Has the elastic nature of the basic structure doctrine made the judiciary more powerful than the executive?",
+          "answer": "### **Judiciary not more powerful**\n\n(4.) BSD elasticity only as means to ensure Principle of checks & balances.\n(5.) India already doesn't follow strict separation of power.\n(6.) Balance of power.\n- By codification of BSD (Germany model).\n- There is a need for coherence between application of BSD & practice of Judicial restraint whenever necessary.",
+          "fodder_material": {
+            "data_definitions": "Checks and Balances: System to prevent abuse of power.",
+            "case_studies": "German model of constitutionalism.",
+            "mnemonics": "B-A-L-A-N-C-E: Balance, Accountability, Law, Authority, Norms, Checks, Equity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Fundamental rights are not gifts bestowed upon by the state rather an individual possesses them independently of the state. In this context discuss the desirability of reasonable restrictions on various fundamental rights.",
+          "answer": "Part III of the constitution provides for Fundamental rights.\n**Example:** A 12 to A 35 including Right to Equality, Freedom etc.\n\n### **Fundamental rights are not gifts by state:**\n\n(1) Constitutionally bestowed (A 14-38) Right to Equality.\n(2) Derived from best practices by constitutional forefathers.\nI.e - FR from USA's bill of rights.\n(3) States only plays intermediary role of ensuring to FR.\nVia - laws: **Example:** Prevention of child labour Act 2016 for A 24.\n(4) Fundamental RIGHTS are not welfare tools.\nI.e - citizens can seek remedy if ultra vires as JUSTIFIABLE in count of law.",
+          "fodder_material": {
+            "data_definitions": "Fundamental Rights: Inalienable rights of citizens.",
+            "case_studies": "Article 24, Prevention of Child Labour Act.",
+            "mnemonics": "F-R-E-E: Fundamental, Rights, Essential, Enforceable."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Fundamental rights are not gifts bestowed upon by the state rather an individual possesses them independently of the state. In this context discuss the desirability of reasonable restrictions on various fundamental rights.",
+          "answer": "### **Individuals possess them independently of state as:**\n\n⑤ Majority of rights need not be legislated.\n**Example:** Right to life is implicit & explicit (A21).\n⑥ Judiciary as the watchdog via Judicial review.\n⑦ Independence of FR from state visible in ability of state to curb them as per whims such.\n**Example:** Provisions of 42nd CAA 1976 struck down.\n⑧ FR are self enforced in public sphere.\n**Example:** Right to Equality in access to roads etc.\n⑨ Protection of FR occurs even when state fails to.\n**Example:** DK Basu guidelines ensured rights of arrested without state involvement.\n\n### **Desirability of Reasonable restrictions**\n\n1. To limit unlimited expanse of FR for principle of liberty.",
+          "fodder_material": {
+            "data_definitions": "Judicial Review: Power of courts to check constitutionality.",
+            "case_studies": "DK Basu guidelines.",
+            "mnemonics": "L-I-B-E-R-T-Y: Liberty, Independence, Basic, Enforcement, Rights, Trust, Yield."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Fundamental rights are not gifts bestowed upon by the state rather an individual possesses them independently of the state. In this context discuss the desirability of reasonable restrictions on various fundamental rights.",
+          "answer": "2. To protect against misuse.\n**Example:** 19(2) provides public morality, health as reasonable restriction to freedom of speech.\n\n3. To prevent contravention with other Fundamental rights.\n**Example:** Article 25 - Right to practice religion restricted by other FR.\n\n4. To allow state to ensure national security.\n**Example:** Under freedom of profession 19(1)(g).\n\n5. To carry out peaceful international affairs.\n**Example:** Hate speech under reasonable restriction (Nupur Sharma case).\n\nHence, the principle of liberty allowing one to swing their stick but limiting before others nose is the core idea behind reasonable restrictions.",
+          "fodder_material": {
+            "data_definitions": "Reasonable Restrictions: Limitations on rights for public interest.",
+            "case_studies": "Nupur Sharma case.",
+            "mnemonics": "R-E-S-T-R-I-C-T: Reasonable, Ethics, Security, Truth, Rights, Interest, Constitution, Tolerance."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "'S.R. Bommai v. Union of India signified a paradigm shift in the judicial interpretation of the union's authority to assume control of a state's administration.' In this context discuss the significance and impact of the judgement on cementing the federal structure.",
+          "answer": "SR Bommai case, 1994 deals with role of governor, federal balancing & administration.\n\n### **Paradigm shift**\n\n-> Change of stance from earlier judgements.\n-> Strengthened state's stance in case of President rule 1st time.\n\n### **Significance of judgement:**\n\n① Role of governor clarified.\n-> His satisfaction not outside judicial review.\n② President's rule related norms revisited to prevent use to usurp state's power.",
+          "fodder_material": {
+            "data_definitions": "SR Bommai Case: Landmark judgment on federalism and Article 356.",
+            "case_studies": "Article 356, Governor's role.",
+            "mnemonics": "B-O-M-M-A-I: Balance, Oversight, Mandate, Monitoring, Authority, Integrity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "'S.R. Bommai v. Union of India signified a paradigm shift in the judicial interpretation of the union's authority to assume control of a state's administration.' In this context discuss the significance and impact of the judgement on cementing the federal structure.",
+          "answer": "(3) Upheld doctrine of harmonious construction with respect of central & state division of power.\n(4) Upheld India as a quasi but federal polity.\n\n### **Impact +ve**\n\n(1) Inspired further judgements.\n(2) Reliance for central govt. against excessive power encroachment.\n(3) Constitutional supremacy & Basic structure of Federalism upheld.\n(4) Also talked about secularism.",
+          "fodder_material": {
+            "data_definitions": "Harmonious Construction: Interpreting laws to avoid conflict.",
+            "case_studies": "Federalism in India.",
+            "mnemonics": "F-E-D-E-R-A-L: Federal, Equality, Division, Enforcement, Rights, Autonomy, Law."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "'S.R. Bommai v. Union of India signified a paradigm shift in the judicial interpretation of the union's authority to assume control of a state's administration.' In this context discuss the significance and impact of the judgement on cementing the federal structure.",
+          "answer": "### **-ve**\n\n(5) Not been able to curb over centralisation.\n(6) Not properly defined the principles, thus open to subjectivity.\n\nEven so, the SR Bommai case has been a prince among the paupers as far as a guiding light of separation of centre - state relations.",
+          "fodder_material": {
+            "data_definitions": "Centralization vs Decentralization.",
+            "case_studies": "Centre-State relations.",
+            "mnemonics": "C-E-N-T-R-E: Centre, Equality, Norms, Trust, Relations, Equity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "The key to effective decentralization is, 'political decentralization should follow finance and functional decentralization'. Discuss in the context of impediments faced by local governance in India.",
+          "answer": "Local governance echoes with Gandhian ideals of 'Swarajya' in grassroot governance has constitutional backing in India.\n**Example:** Part IX - Panchayats; Part IX A - Municipality.\n\n1. Participative decision making.\n2. Effective power devolution.\n3. Bottom up approach.\n4. Citizens audit for accountability.\n5. Inclusive & efficient (e gov).\n\nFor this, Political decentralisation should follow finance & functional decent, because:\n\n(1) {Pre-requisite}\n[financial decent. ex: Taxing power share] -> leads to -> [Political decentral].\n[functional decent ex: managing land, maltus, disaster management] -> leads to -> [ex- Gram Panchayat].",
+          "fodder_material": {
+            "data_definitions": "Decentralization: Devolution of power to local bodies.",
+            "case_studies": "Part IX, Part IXA.",
+            "mnemonics": "S-W-A-R-A-J: Social, Welfare, Accountability, Representation, Autonomy, Justice."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "The key to effective decentralization is, 'political decentralization should follow finance and functional decentralization'. Discuss in the context of impediments faced by local governance in India.",
+          "answer": "(2.) Financial decentr. leads to fiscal autonomy, functional leads to definition of power.\n-> Allows better decision making.\n\n(3.) **Example:** Political decentralisation in Kerala Kudumbshree model occurred when SHG led financial autonomy functional independence to cater activities during covid (ex).\n\n(4.) Allows performance of duties.\n**Example:** Pune municipality could function in clearing waste dumps, had raised revenue from bonds.\n\n(5.) Prevents interference from top.\n**Example:** PESA'96 model for political decentralisation in tribal areas follows this.\n\n### **Impediments faced by local gov.**\n\n① Funds:\n1.1. Lack of fiscal devolution by state gov [under voluntary provisions].",
+          "fodder_material": {
+            "data_definitions": "Fiscal Autonomy: Power to raise and spend funds.",
+            "case_studies": "Kudumbshree, PESA 1996.",
+            "mnemonics": "F-I-S-C-A-L: Funds, Independence, Sustainability, Capacity, Accountability, Local."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "The key to effective decentralization is, 'political decentralization should follow finance and functional decentralization'. Discuss in the context of impediments faced by local governance in India.",
+          "answer": "1.2 Inability of local gov. to generate own finances.\n(2) Functions:\n2.1 Several functions suffer due to parallel bodies.\n**Example:** [Ward Sabhas], [Tribal council etc.].\n2.2 Functions of Gram Sabha sometime overtaken by states.\n**Example:** [Vedanta] mining lease case.\n(3) Functionaries:\n3.1 Lack of expertise.\n3.2 Pseudo decentralisation.\n**Example:** [Panch Pati] issue.\n\n### **Way forward**\n\n- Regular training, monitoring & evaluation (PEARL framework).\n- E governance in decentralisation.\n**Example:** Pulsari Gram Panchayat (Guj).\n- 15th Finance commission recommendation of compulsory SFC formation by states etc.\n\nThese should ensure actual devolution & decentralisation under A 243.",
+          "fodder_material": {
+            "data_definitions": "SFC: State Finance Commission.",
+            "case_studies": "Vedanta mining lease case.",
+            "mnemonics": "P-E-A-R-L: Participation, E-governance, Accountability, Resources, Local."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Multi-stakeholder partnerships are the key to leveraging collective expertise and networks. How can effective partnership and localized implementation efforts be fostered to accelerate the achievement of Sustainable Development Goals (SDGs) in India?",
+          "answer": "Localisation of SDGs for better implementation was proposed by Ministry of Panchayati Raj charter.\n\n### **Multi stakeholder partnerships key to:**\n\nVertical Stakeholders:\n- Centre\n- State\n- Local\n- PEOPLE\n\n> Leveraging collective expertise:\n1. By upholding principle of community participation.\n**Example:** Involving locals in local solutions.\n\nHorizontal stakeholder:\n- Gov\n- NGOs\n- Others\n- Media\n- People\n\n2. Technical expertise.\n**Example:** Tribal expertise for convincing Jhabua tribe for Rain water harvesting project.\n\n3. Professional expertise.\n**Example:** NGOs, Media ensure better partnerships.",
+          "fodder_material": {
+            "data_definitions": "Multi-stakeholder Partnership: Collaboration between government, private sector, and civil society.",
+            "case_studies": "Jhabua Rainwater Harvesting.",
+            "mnemonics": "S-D-G: Stakeholders, Development, Goals."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Multi-stakeholder partnerships are the key to leveraging collective expertise and networks. How can effective partnership and localized implementation efforts be fostered to accelerate the achievement of Sustainable Development Goals (SDGs) in India?",
+          "answer": "> Leveraging collective networks:\n\n(4) To diffuse extreme situations by multi stakeholder partnership.\n**Example:** Bihar migrant issue in TN over fake news handled by such networks.\n\n(5) For solving law & order issue.\n**Example:** Using local networks of informants.\n\n### **For achieving SDGs:**\n\nFostering effective partnerships by:\n\n• Checks & balances by NGOs, pressure groups -> SDG 16.\n\n• Devolving local environmental solutions (against climate change) -> SDG 13.\n**Example:** Araria solar farm project -> SDG 7 (for clean energy).\n\n(6) In creating responsible institution by citizens participation & governance transparency -> SDG 1, 2, 4, 5 (No hunger, No poverty, Education for all, Gender equality).",
+          "fodder_material": {
+            "data_definitions": "SDG 16: Peace, Justice and Strong Institutions.",
+            "case_studies": "Araria Solar Farm.",
+            "mnemonics": "P-A-R-T-N-E-R: Participation, Accountability, Resources, Transparency, Networks, Engagement, Responsibility."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Multi-stakeholder partnerships are the key to leveraging collective expertise and networks. How can effective partnership and localized implementation efforts be fostered to accelerate the achievement of Sustainable Development Goals (SDGs) in India?",
+          "answer": "### **Case study: Hiware Bazar, Mh.**\n\n-> Local Sarpanch visioned Gram Sabha led watershed programme.\n-> Multi sectoral engagement.\n-> Agri in line with ecology (no sugarcane).\n\nImpact:\n-> Self sufficient Millet production.\n-> Reduced crime.\n-> Outmigration.\n-> Eco. growth.\n-> Social: Women's drive against alcoholism.\n\nHence, a capability based approach with tailored community led solutions for bottom up attainment of SDG can be way out.",
+          "fodder_material": {
+            "data_definitions": "Capability Approach: Focus on what people can do.",
+            "case_studies": "Hiware Bazar.",
+            "mnemonics": "C-A-P-A-B-L-E: Community, Agriculture, Participation, Awareness, Bottom-up, Local, Empowerment."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the implementation of the POSH Act resulted in limited success in raising awareness about sexual harassment, and what factors have hindered its effective outreach to women employed in the unorganized sector? Propose strategies to bridge this gap and ensure comprehensive protection for women in the unorganized sector against workplace harassment.",
+          "answer": "POSH Act, 2013 was enacted to ensure safety of women at workplace, accruing to the supreme court guidelines under Vishakha Judgement.\n\n### **Limited success in raising awareness**\n\n|Yes| |No|\n| :--- | :--- |\n| B. Rise in cases reported shows rising awareness | 1. Unorganized Sector women unaware by local complaints Comm. (Deloi He Study) |\n| 2. SHE-box : anonymity also helps women voice issue | 2. Organisations following rule based training instead of sensitisation |\n| 4. Successful in upholding A 42 of DPSP | 5. HR guidelines & compulsory training in many organisation (ex - iGOT portal, Intel India) |",
+          "fodder_material": {
+            "data_definitions": "POSH Act: Prevention of Sexual Harassment at Workplace.",
+            "case_studies": "Vishakha Guidelines.",
+            "mnemonics": "P-O-S-H: Prevention, Oversight, Safety, Harassment."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the implementation of the POSH Act resulted in limited success in raising awareness about sexual harassment, and what factors have hindered its effective outreach to women employed in the unorganized sector? Propose strategies to bridge this gap and ensure comprehensive protection for women in the unorganized sector against workplace harassment.",
+          "answer": "3. Rising cases in media of non compliance with the laws in sports institution shows limited success.\n\n### **Factors that hindered effective outreach in unorganized sector**\n\n1. Lack of checks mechanism in unorganized sector.\n2. Informal sector not clearly defined.\n3. Greater vulnerability in this sector.\n**Example:** Contract labour, Maids etc. No infra support like toilets etc. by employer.\n4. LCC under District magistrate not very effective in awareness drives. (NCRB data: rise in rape cases in unorg. workplace).\n5. Labour codes benefits not devolved by employers to such employees.\n**Example:** In textile sector, Bidi making factories.",
+          "fodder_material": {
+            "data_definitions": "LCC: Local Complaints Committee.",
+            "case_studies": "NCRB Data.",
+            "mnemonics": "V-U-L-N-E-R-A-B-L-E: Vulnerable, Unorganized, Labour, Non-compliance, Enforcement, Rights, Awareness, Benefits, Lack, Exploitation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the implementation of the POSH Act resulted in limited success in raising awareness about sexual harassment, and what factors have hindered its effective outreach to women employed in the unorganized sector? Propose strategies to bridge this gap and ensure comprehensive protection for women in the unorganized sector against workplace harassment.",
+          "answer": "### **Strategies to bridge gap:**\n\n1. Define -> sexual harassment in such sectors -> organisations to be covered.\n\nIdentify -> most vulnerable groups.\n**Example:** Tribal women & ensure equitable protection.\n\nAware -> using NGOs, technology, ASHA workers.\n\nProtect -> Proper & strict penal measures by LCC.\n-> Social audit of such instances -> convicts punished.\n-> Role modelling of success story of such acts in respective sectors.\n\nSafety at workplace forms crucial part of Right to life (Menaka Gandhi case - procedure process) & state's responsibility for \"dignity of women\".",
+          "fodder_material": {
+            "data_definitions": "Dignity of Women: Constitutional right.",
+            "case_studies": "Menaka Gandhi case.",
+            "mnemonics": "P-R-O-T-E-C-T: Penal, Role-model, Outreach, Training, Enforcement, Compliance, Transparency."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "'Neo-liberal reforms and globalization have deeply transformed the institutions of the welfare state and set the ground for a new type of civil services.' In this context examine the challenges faced in service delivery and suggest adequate reforms.",
+          "answer": "A welfare state or Gandhian Ramrajya is the core objective of DPSPs. Post- LPG reforms 1991, there has been complexities in problems & solutions to this concept.\n\n### **Transformation of institutions by**\n\nI. Neo liberal reforms:\n-> LGBTQ (377) decriminalization under Navtej Singh Johar case for inclusive & just state.\n-> Reformation of inst: Idea of marriage, live in, to come under ambit of domestic violence Act 2005.\n-> E Governance reforms by govt.\n**Example:** CPGRAMS, RailTEL, etc.\n\nII. Globalisation:\n-> Promoting Right to Equality by equal opportunities & no discrimination.\n**Example:** MNCs have no caste columns.\n-> Technology diffusion as a great-leveller.\n**Example:** #Me TOO movement for gender justice & A 42, 51A(e).",
+          "fodder_material": {
+            "data_definitions": "Neo-liberalism: Market-oriented reform policies.",
+            "case_studies": "Navtej Singh Johar case, #MeToo.",
+            "mnemonics": "T-R-A-N-S-F-O-R-M: Technology, Reforms, Accountability, Neo-liberal, Social, Fairness, Openness, Rights, Modernization."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "'Neo-liberal reforms and globalization have deeply transformed the institutions of the welfare state and set the ground for a new type of civil services.' In this context examine the challenges faced in service delivery and suggest adequate reforms.",
+          "answer": "### **Ground for new civil servant**\n\n1. Dealing with non traditional issues.\n**Example:** Hatespeech led communal violence.\n2. Maintaining anonymity in digital age for e governance.\n3. Complex problem requiring complex solutions.\n**Example:** Bastar dist. IAS using AI Bhashini app to converse in local language & hear grievance.\n\n### **Challenges faced in this context by civil servants:**\n\n1. Policy formulation by dynamic problem identification.\n**Example:** City Planning for migrant influx.",
+          "fodder_material": {
+            "data_definitions": "Civil Service: Permanent executive in democracy.",
+            "case_studies": "AI Bhashini app, Bastar.",
+            "mnemonics": "C-I-V-I-L: Complex, Innovation, Values, Integrity, Leadership."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "'Neo-liberal reforms and globalization have deeply transformed the institutions of the welfare state and set the ground for a new type of civil services.' In this context examine the challenges faced in service delivery and suggest adequate reforms.",
+          "answer": "(2) Policy implementation.\n**Example:** Tech: digital divide leads to service delivery exclusions.\n(3) Social variation & adaptability issue.\n**Example:** Globalisation led MNCS encroach on tribal land.\n(4) Uneven growth: Oxfam report 2023 \"Survival of the richest\" -> 1% have 70% of wealth.\n\n### **Suggestions/adequate reforms:**\n\n-> Sevottam model tailored for current complexity.\n-> Citizen charter for clear mission.\n-> Parallel collaboration with SHGs, Cooperatives for service delivery.\n**Example:** Kudumbshree, Kerala (Covid 19).\n-> Technology for dynamic mapping.\n**Example:** Hazard zonation & preemptive service delivery.\n-> Community & local participation [MYSURU DECLARATION].\n\nThese together can call for a local to global orientation in solution to complexities.",
+          "fodder_material": {
+            "data_definitions": "Sevottam Model: Excellence in service delivery.",
+            "case_studies": "Mysuru Declaration, Kudumbshree.",
+            "mnemonics": "R-E-F-O-R-M-S: Reforms, Efficiency, Feedback, Oversight, Resilience, Mapping, Service."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "China views India as its \"Asian Rival\" with an innate ability to counter its hegemonic goals in Asia. Despite these difficulties in India-China relations, there are also many areas of convergence. Discuss.",
+          "answer": "Sino-India relations are the bedrock of the paradigm shift towards a multipolar Asia.\n\n### **India as china's Asian rival - REASONS -**\n\n1. Empathetic diplomacy to counter chinese debt trap diplomacy.\n**Example:** India was 1st to give IMF consent for loans to Srilanka.\n\n2. Military encircling.\nChina's string of pearls countered by India's necklace of diamonds.\n-> India not joined BRI.\n\n3. Encashing on instability trials of china encountered by balanced foreign policy.",
+          "fodder_material": {
+            "data_definitions": "Debt Trap Diplomacy: China's strategy of lending to developing nations.",
+            "case_studies": "String of Pearls vs Necklace of Diamonds.",
+            "mnemonics": "R-I-V-A-L: Rivalry, Infrastructure, Value, Alliance, Leadership."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "China views India as its \"Asian Rival\" with an innate ability to counter its hegemonic goals in Asia. Despite these difficulties in India-China relations, there are also many areas of convergence. Discuss.",
+          "answer": "**Example:** India on Myanmar's Junta gov.\n(4) Salami slicing tactics countered.\n**Example:** In Bhutan trijunction skirmishes.\n(5) India provides an alternate attractive destination to Economic hegemony of china.\n**Example:** Semi conductor companies reshoring from china, attracted by semicon India etc.\n(6) Indian pragmatism in dealing with border instability.\n-> \"No peace in trade economy without peace at border\".\n-> Banning of chinese apps.\n\n### **However (India) (China) CONVERGENCES**\n\n(1) Echoes idea of Multipolar world.\n(2) Not in favour of unilateral sanctions.\n(3) Mediation of peace in region.\n**Example:** India on Russia Ukraine war \"This is not an era of war\".",
+          "fodder_material": {
+            "data_definitions": "Salami Slicing: Incremental territorial encroachment.",
+            "case_studies": "Bhutan trijunction skirmishes.",
+            "mnemonics": "C-O-N-V-E-R-G-E: Cooperation, Order, Neutrality, Voice, Economic, Regional, Global, Engagement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "China views India as its \"Asian Rival\" with an innate ability to counter its hegemonic goals in Asia. Despite these difficulties in India-China relations, there are also many areas of convergence. Discuss.",
+          "answer": "**Example:** China brokered Saudi-Iran peace deal.\n④ Converge on open trade, safe (RATS) environment, anti terror under SCO.\n⑤ Also, china recently removed blockade on Indian bid to declare Abdul Makki as terrorist.\n\n### **Way forwards**\n\nIndia & china:\n-> Must ensure dialogue & diplomacy led peace on border.\n-> Utilise large demography for an ASIAN ERA.\n-> Share tech & markets for supply chain adherence.\n-> Voice the needs & aspirations of Global south.\n-> Put collective fight against climate change & terrorism.\n-> Dehyphenate on Pakistan.\n\nConvergence between these two is indeed crucial for not just a secure Geopolity but handle rising complexities.",
+          "fodder_material": {
+            "data_definitions": "SCO: Shanghai Cooperation Organisation.",
+            "case_studies": "Saudi-Iran peace deal.",
+            "mnemonics": "D-I-P-L-O-M-A-C-Y: Dialogue, Integration, Peace, Leadership, Openness, Multipolarity, Asian-era, Cooperation, Yield."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Indo-Pacific region in recent times has emerged as a zone of diverging interests and priorities. Discuss. Do you think the Global Security Initiative will supersede QUAD in the region?",
+          "answer": "\"Indo Pacific is the region that & where china eyes, India asserts & USA intervenes\".\n\n### **Indo pacific as zone of divergence**\n\nI India:\n-> Interests in Eco -> Resources on sea bed ex: PMN, Fishermen rights.\n-> Geostrategic -> as a rising power, against BRI.\n-> Security -> 7515Km coastline, 26/11 attacks, Neighbourhood first.\n\nIII USA:\n-> To isolate china.\n-> Over Taiwan issue.\n-> Containing chinese expansionist moves.\n-> For asserting USA's exceptionalism.",
+          "fodder_material": {
+            "data_definitions": "Indo-Pacific: Geopolitical region spanning Indian and Pacific Oceans.",
+            "case_studies": "BRI, 26/11 attacks.",
+            "mnemonics": "D-I-V-E-R-G-E: Divergence, Interests, Vision, Economy, Resources, Geopolitics, Expansion."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "Indo-Pacific region in recent times has emerged as a zone of diverging interests and priorities. Discuss. Do you think the Global Security Initiative will supersede QUAD in the region?",
+          "answer": "II China:\n-> Interest in Eco: ports like Hambantota, SLOC to curb Malacca dilemma.\n-> Geostrategic : calls the region Asia pacific.\n-> To ensure hegemony in the region.\n\nIV Others:\nSmall Island state -> against climate change led devastation, cold war led trade distortion, ongoing Inflation (ex - sri lanka), Political stability.\n\n### **However, several converges for Indo pacific can be seen:**\n\n1. -> For safety from terrorism.\n2. -> Ensuring free trade as > 70% of global trade crosses Strait of Malacca.\n3. -> Balanced polarity (Australia).\n4. -> Free & open Indo pacific (India & Japan).\n5. -> To prevent domination, supply chain resilience.\n\nGlobal security Initiative has been led by USA.",
+          "fodder_material": {
+            "data_definitions": "Malacca Dilemma: China's vulnerability in the Strait of Malacca.",
+            "case_studies": "Hambantota Port.",
+            "mnemonics": "C-O-N-V-E-R-G-E: Convergence, Openness, Navigation, Value, Economic, Resilience, Global, Engagement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Annapurna_Singh_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "Indo-Pacific region in recent times has emerged as a zone of diverging interests and priorities. Discuss. Do you think the Global Security Initiative will supersede QUAD in the region?",
+          "answer": "1. Members are Australia, Japan, UK.\n2. It is for ensuring security in the region.\n**Example:** USA shared submarine tech to non NATO country (Australia) for 1st time.\n3. To counter chinese dominance.\n\n### **Superseding Quad:**\n\n• Provides for inclusion of (UK) Europe in Indo pacific grouping -> greater participation.\n• Quad is only a trade bloc, while GSI has wider objectives.\n\nHowever, India not being a part of GSI doesn't make it a replacement of Quad. As Thirukkullar rightly says, \"It's wise to dance to the tune of changing world.\" Indo pacific interests & priorities are changing & it would be wise to cater to the same, in time.",
+          "fodder_material": {
+            "data_definitions": "QUAD: Quadrilateral Security Dialogue.",
+            "case_studies": "AUKUS submarine deal.",
+            "mnemonics": "S-U-P-E-R-S-E-D-E: Security, Unity, Participation, Europe, Regional, Strategy, Engagement, Dialogue, Evolution."
+          }
+        }
+      ]
+    }
+  ]
+}

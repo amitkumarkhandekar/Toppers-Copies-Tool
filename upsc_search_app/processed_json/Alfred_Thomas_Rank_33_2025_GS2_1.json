@@ -1,0 +1,508 @@
+{
+  "candidate_name": "Alfred Thomas",
+  "candidate_rank": "33",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-22 15:42:49",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "The issues of local self-governance are primarily the issues of autonomy, authority, and accountability. Analyze.",
+          "answer": "The **73rd and 74th constitutional Amendments** have sought to bring about **Gram Swaraj** by institutionalising Local Self Government.\n\nHowever, the decentralisation has faced multiple issues.\n\n### **Issues of Local self governance:**\n\n#### *A) Autonomy:*\n→ **financial independence** not established [states don't demarcate enough funds; **internal Revenue Mobilisation** is weak]\n→ **Executive officers** often supersede elected officials\n\n#### *B) Authority:*\n→ Not enough powers devolved",
+          "fodder_material": {
+            "data_definitions": "The 73rd and 74th Constitutional Amendments institutionalized Local Self-Government (Panchayats and Municipalities) in India, aiming for Gram Swaraj. The Eleventh Schedule lists 29 subjects for Panchayats, and the Twelfth Schedule lists 18 subjects for Municipalities.",
+            "case_studies": "Many states face challenges in devolving adequate financial resources and functional powers to local bodies, leading to their dependence on state governments. The 2nd Administrative Reforms Commission (ARC) recommended activity mapping for functional devolution.",
+            "mnemonics": "Issues of Local Self-Governance: **AAA** (Autonomy, Authority, Accountability)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "The issues of local self-governance are primarily the issues of autonomy, authority, and accountability. Analyze. (Contd.)",
+          "answer": "(No state has devolved all **29 powers** under **XIth Schedule**)\n\n#### *C) Accountability:*\n→ Issue of **Sarpanch Patis** [elected women accountable to their male relatives and not people]\n→ Panchayats working on caste/religion basis, avoiding accountability for developmental work\n\n### **Way forward**\n\n→ Demarcate more funds [**Example:** Kerala demarcates **40% of state budget** for LSG]\n→ Conduct **activity mapping** for functional devolution [**2nd ARC**]\n→ Introduce mechanisms like **Citizen Charter** [Implement Model Charters]\n\nInitiatives like **Rashtriya Gram Swaraj Abhiyan** must be built upon.",
+          "fodder_material": {
+            "data_definitions": "The 11th Schedule of the Constitution lists 29 subjects over which Panchayats have jurisdiction. The concept of 'Sarpanch Pati' refers to the practice where male relatives of elected women representatives in Panchayats effectively exercise power, undermining women's autonomy and accountability.",
+            "case_studies": "Kerala's model of decentralization is often cited as a success, with a significant portion of the state budget devolved to Local Self-Governments. The 2nd Administrative Reforms Commission (ARC) recommended 'activity mapping' to clearly define the functions and responsibilities of each tier of government.",
+            "mnemonics": "Way Forward for LSG: **F-A-I** (Funds, Activity mapping, Initiatives)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the legislative powers of the governor. Do you think the dual role of governor is justified in a federal country? Give arguments in support of your view.",
+          "answer": "While the **Governor** is the executive head of the state, he also has some **legislative powers**.\n\n### **Legislative Powers of Governor**\n-> promulgate **ordinances** when Legislature not in session (**Art 213**)\n-> Give **Assent to Bills** passed by legislature\n-> **Reserve Bills for President's Assent** (**Art 200**)\n\nFurther governor has a **dual role** under India's constitutional scheme:\na) Executive Head of State\nb) Agent of Centre\n\n### **Whether it is justified:**\n#### *Arguments in favour:*",
+          "fodder_material": {
+            "data_definitions": "**Article 213** empowers the Governor to promulgate ordinances when the state legislature is not in session. **Article 200** allows the Governor to reserve a Bill for the consideration of the President. The Governor's dual role refers to being both the constitutional head of the state and a representative/agent of the Union government.",
+            "case_studies": "The reservation of bills for the President's assent, as seen in various instances, highlights the Governor's role as an agent of the Centre. The debate around the Governor's dual role often intensifies when state governments and the Centre are led by different political parties.",
+            "mnemonics": "Governor's Legislative Powers: **O-A-R** (Ordinances, Assent, Reserve)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the legislative powers of the governor. Do you think the dual role of governor is justified in a federal country? Give arguments in support of your view. (Contd.)",
+          "answer": "1) Ensures **continuity of governments** when state governments fails [**Example:** taking over administration under **Art 356**]\n2) Helps maintain **unity and integrity of India**\n\n### **Arguments against:**\n1) Undermines democratically elected state govt's mandates [**Example:** **NEET Bill** not signed by Tamil Nadu Governor]\n2) Further increases tussle if biased towards centre\n\nOn a closer look the role assigned by the Constitution is a necessary role given India's specific needs. However there needs to be **safeguards to prevent misuse of powers**\n\n**Recommendations by Sarkaria and Punchhi commission** [such as committee to select governors] must be implemented.",
+          "fodder_material": {
+            "data_definitions": "**Article 356** allows for the imposition of President's Rule in a state if the constitutional machinery fails, often initiated by the Governor's report. The **Sarkaria Commission (1983)** and **Punchhi Commission (2007)** made significant recommendations regarding the Governor's appointment and powers to ensure impartiality and prevent misuse.",
+            "case_studies": "The **NEET Bill** in Tamil Nadu, which was reserved by the Governor for presidential assent, sparked debates about the Governor's role in state legislation. Instances of President's Rule under Article 356 have often been controversial, leading to calls for reforms in the Governor's powers.",
+            "mnemonics": "Arguments for Governor's Dual Role: **C-U** (Continuity, Unity). Arguments Against: **U-T** (Undermines, Tussle)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the process for amending the Constitution of India? Discuss the significance of the Kesavananda Bharati case in relation to the power of Parliament to amend the Constitution.",
+          "answer": "**Art 368** confers **constituent powers** on Parliament which includes power to amend the constitution.\n\n### **Process of amending Constitution**\n\nBill introduced in either house of Parliament\n\nBoth houses have to pass with **Special Majority** of **2/3rds present & Voting + ½ half of total membership** separately\n\nif passed\nwhether federal features changed\n\nYes\n\nNo\n\nRatification by atleast half of all state legislatures\n\nif ratified\n\nPresident has to gives assent\n\nConstitution Amended\n\n**Example:** No provision for joint sitting",
+          "fodder_material": {
+            "data_definitions": "**Article 368** of the Indian Constitution outlines the power of Parliament to amend the Constitution and the procedure thereof. There are three ways to amend the Constitution: by simple majority, by special majority, and by special majority with ratification by half of the state legislatures. The latter two are covered under Article 368.",
+            "case_studies": "The process of constitutional amendment has been utilized over 100 times, reflecting the dynamic nature of the Indian Constitution. Landmark amendments like the 42nd and 44th Amendments illustrate the complexities and political implications of this process.",
+            "mnemonics": "Amendment Process: **B-S-R-P-A** (Bill, Special Majority, Ratification, President's Assent, Amended)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the process for amending the Constitution of India? Discuss the significance of the Kesavananda Bharati case in relation to the power of Parliament to amend the Constitution. (Contd.)",
+          "answer": "### **Significance of Kesavananda Bharati Case : (KB case)**\n→ **Supreme court propounded 'Basic Structure Doctrine'** in this case which states that Parliament's amending powers cannot change certain fundamental features of the constitution.\n→ These features include **Supremacy of constitution** (KB case), **federalism and secularism** (**SR Bommai case**), **Free and Fair Elections** (**Ray Narain case**) etc.\n⇒ **Positives** → Parliament's power isn't absolute\n→ Majoritarianism can be countered\nChecks and Balances ensured\n⇒ **Negatives** → Doctrine is vaguely defined\n→ can lead to tyranny of the unelected\n\nDespite its criticisms, the importance of the Basic Structure Doctrine can be seen by how even **Bangladesh adopted it in 1989**. Hence it must be cherished.",
+          "fodder_material": {
+            "data_definitions": "The **Basic Structure Doctrine**, propounded in the **Kesavananda Bharati case (1973)**, holds that Parliament cannot amend the fundamental features of the Constitution. Key elements of the basic structure include the supremacy of the Constitution, republican and democratic form of government, secular character, federal character, separation of powers, and judicial review.",
+            "case_studies": "The **SR Bommai case (1994)** reinforced federalism and secularism as part of the basic structure. The **Indira Gandhi v. Raj Narain case (1975)** added free and fair elections to the basic structure. Bangladesh's adoption of a similar doctrine in 1989 highlights its international recognition.",
+            "mnemonics": "Basic Structure Doctrine Features: **S-F-S-F-E** (Supremacy, Federalism, Secularism, Free & Fair Elections). Positives: **N-M-C** (Not absolute, Majoritarianism countered, Checks & Balances). Negatives: **V-T** (Vaguely defined, Tyranny of unelected)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the challenges to cooperative federalism and critically examine the efficacy of various constitutional mechanisms for redressal of federal disputes.",
+          "answer": "**Cooperative Federalism** refers to a federal setup, where there is **coordination between centre and states, and among states**, cooperating for the common goal of the larger public interest (eg **Team India wing of NITI Aayog**).\n\n### **Challenges to Cooperative Federalism:**\n\n1) **Power distribution** is inherently biased towards centre (eg. centre can legislate on State List under **Art 249, 250, 252, 253** etc) || **Asymmetrical Federalism** ||\n\n2) Different **political parties** in centre and states tussling (eg. Delhi, Tamil Nadu etc)\n\n3) **competitive federalism** over-riding need for cooperation\n\n4) Multiple **disputes** such as **inter-state water disputes** (eg. **Cauvery Dispute**), dispute over **GST compensation** etc.",
+          "fodder_material": {
+            "data_definitions": "**Cooperative federalism** emphasizes collaboration and shared responsibility between the Centre and states. **Articles 249, 250, 252, and 253** grant Parliament the power to legislate on State List subjects under specific circumstances, highlighting the Centre's legislative dominance. **Asymmetrical federalism** refers to different states having different relationships with the Centre.",
+            "case_studies": "The **Cauvery Water Dispute** between Karnataka and Tamil Nadu is a long-standing inter-state water dispute. Disputes over **GST compensation** have also strained Centre-state relations. The 'Team India' concept of NITI Aayog aims to foster cooperative federalism.",
+            "mnemonics": "Challenges to Cooperative Federalism: **P-P-C-D** (Power distribution, Political parties, Competitive federalism, Disputes)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the challenges to cooperative federalism and critically examine the efficacy of various constitutional mechanisms for redressal of federal disputes. (Contd.)",
+          "answer": "To address these challenges, various **constitutional mechanisms** have been institutionalised:\n1) **Inter State Council** - **Art 163**\n2) **Tribunals for River Water Disputes** - **Art 162**\n3) **GST council** (**Art 279A**)\n\n### **Examining efficacy of these mechanisms:**\n\n#### *Positives*\n• Provide platforms for effective coordination and dialogue\n• Most **GST council decisions** taken by consensus even if not technically necessary [shows cooperation]\n\n#### *Negatives*\n• **ISC not functional**\n• River disputes continue despite final tribunal awards\n• In **Mohit Minerals case**, SC declared GSTC decisions not binding\n\nUltimately what is needed is **political will**. India must learn from best practices of countries like **Australia and Canada** who have sustained cooperative federalism by combining existing mechanisms with political will.",
+          "fodder_material": {
+            "data_definitions": "**Article 263** provides for the establishment of an Inter-State Council (ISC) to investigate and discuss subjects of common interest. **Article 262** empowers Parliament to provide for the adjudication of inter-state river water disputes. The **GST Council (Article 279A)** is a joint forum of the Centre and states for making recommendations on GST.",
+            "case_studies": "The **Mohit Minerals case (2022)** clarified that the GST Council's recommendations are not binding on the Centre and states, highlighting a potential limitation in its efficacy. The long-standing nature of river disputes like the Cauvery dispute, despite tribunal awards, points to the challenges in implementation. Australia and Canada are often cited for their successful models of cooperative federalism.",
+            "mnemonics": "Constitutional Mechanisms for Federal Disputes: **I-T-G** (Inter-State Council, Tribunals, GST Council). Efficacy Negatives: **I-R-M** (ISC not functional, River disputes continue, Mohit Minerals case)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Indian Independence Act 1947 changed the existing constitutional position, root and branch.\" Discuss the changes introduced by the Indian Independence Act 1947 and the immediate challenges that emerged as a result.",
+          "answer": "The **Indian Independence Act 1947** transformed the nature of the state in India.\n\n### **Changes introduced:**\n\n#### *A) Changes in Root of existing constitutional position:*\n1) India transformed from a **colony to a sovereign independent state**, subject to making of a constitution.\n2) **Partition of India** to create Pakistan.\n\n#### *B) Changes in branch of existing constitutional position:*\n1) Earlier schema of **power distribution changed**.\n2) Under **Cabinet Mission Plan**, constituent Assembly formed would decide details of new features of the state.",
+          "fodder_material": {
+            "data_definitions": "The **Indian Independence Act 1947** ended British rule in India, partitioned British India into two independent dominions (India and Pakistan), and granted both dominions the power to frame their own constitutions. It also abolished the office of the Viceroy and the Secretary of State for India.",
+            "case_studies": "The partition of India led to one of the largest mass migrations in human history, accompanied by widespread communal violence and loss of life. The **Cabinet Mission Plan (1946)** had initially proposed a federal structure for an undivided India, but the 1947 Act superseded this with partition.",
+            "mnemonics": "Changes by Indian Independence Act: **S-P-P-C** (Sovereign state, Partition, Power distribution changed, Constituent Assembly)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Indian Independence Act 1947 changed the existing constitutional position, root and branch.\" Discuss the changes introduced by the Indian Independence Act 1947 and the immediate challenges that emerged as a result. (Contd.)",
+          "answer": "### **Immediate challenges that followed:**\n\n1) **Partition** → large humanitarian tragedy as countless lives lost\nworsened → poisoned **India-Pakistan communalism relations**\n\n2) **Re-organisation** → **Integration of 500+ princely state** was a major challenge\nof states\nseeds of regionalism, → demand for **linguistic states** saw widespread protests\ninter-state disputes etc sown\n\nHowever inspite of these challenges, the **Constituent Assembly collaborated powerfully** to help create a constitution that enshrined the ideals of our freedom struggle as well as the principles of our ancient civilisation. This must be recognized and cherished by us all.",
+          "fodder_material": {
+            "data_definitions": "The partition of India resulted in the creation of East and West Pakistan, leading to immense human displacement and communal violence. The integration of over **500 princely states** into the Indian Union was a complex process, largely facilitated by Sardar Vallabhbhai Patel. The demand for **linguistic states** led to the States Reorganisation Act of 1956.",
+            "case_studies": "The communal riots during partition, particularly in Punjab and Bengal, are stark examples of the humanitarian tragedy. The integration of states like Hyderabad, Junagadh, and Kashmir presented unique challenges. The formation of Andhra Pradesh as the first linguistic state followed widespread protests.",
+            "mnemonics": "Immediate Challenges: **P-R** (Partition, Re-organisation of states)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key differences between a federal and a unitary system of government? Can the Indian constitution be considered federal in nature despite its unitary features? Critically examine.",
+          "answer": "A system of government can be **federal or unitary** depending upon the distribution of powers\n\n| **Federal Government** | **Unitary Government** |\n|---|---|\n| 1) Power distributed between Centre and state, each independent in their own sphere | 1) Power centralised with lower levels subordinate to higher levels |\n| 2) constitution is Supreme so as to preserve federal balance | 2) No such necessity eg) Britain, a unitary state has Parliamentary Supremacy |\n| 3) Written constitution so as to clearly demarcate differences and avoid encroachment | 3) No such necessity [Britain, Israel etc have unwritten constitutions] |\n| 4) Rigid constitution so that central Power | 4) Since unwritten, constitutional principles |",
+          "fodder_material": {
+            "data_definitions": "A **federal system** divides powers between a central government and constituent units (states), with both being supreme in their own spheres. A **unitary system** centralizes power in a single national government, with sub-national units subordinate to it. Key features of federalism include a written constitution, supremacy of the constitution, rigid constitution, division of powers, and an independent judiciary.",
+            "case_studies": "The USA is a classic example of a federal system, while the UK and France are examples of unitary systems. India, often described as 'quasi-federal', exhibits characteristics of both.",
+            "mnemonics": "Federal vs. Unitary Differences: **P-C-W-R** (Power distribution, Constitution supremacy, Written constitution, Rigid constitution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key differences between a federal and a unitary system of government? Can the Indian constitution be considered federal in nature despite its unitary features? Critically examine. (Contd.)",
+          "answer": "may not unilaterally are easily amended\nchange status quo\n\n5) Independent judiciary 5) Integrated judiciary\nso that federal with lower level courts\ndisputes resolved subordinate to higher\nfairly level courts\n\nIndian constitution has a mixture of both federal and unitary features\n\n### **Unitary Features**\n#### *A) Legislative :*\n• Parliament can legislate on State List a) in national interest (**Art 249**)\nb) during Emergency (**Art 250**) c) if two or more states request (**Art 252**)\nd) to fulfill international agreements (**Art 253**)\n\n• **Residuary power** is with Parliament (**Art 248**) + In concurrent List Parliament supercedes (**Art 254**)\n\n#### *B) Executive :*\n• Union can impose **President's Rule** (**Art 356**)",
+          "fodder_material": {
+            "data_definitions": "An **independent judiciary** is a hallmark of federalism, ensuring fair resolution of disputes between different levels of government. India's **integrated judiciary** (Supreme Court at the apex, followed by High Courts and subordinate courts) is a unitary feature. **Articles 249, 250, 252, 253, 248, 254, and 356** are key constitutional provisions that grant the Centre significant powers over states, highlighting unitary tendencies.",
+            "case_studies": "The frequent use of **Article 356** (President's Rule) in the past has been a contentious issue, often seen as undermining state autonomy. The Parliament's power to legislate on state subjects under various articles demonstrates the strong centralizing bias.",
+            "mnemonics": "Unitary Legislative Features: **N-E-R-I-R-C** (National interest, Emergency, Request by states, International agreements, Residuary powers, Concurrent list supersedes). Unitary Executive Features: **P-R** (President's Rule)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key differences between a federal and a unitary system of government? Can the Indian constitution be considered federal in nature despite its unitary features? Critically examine. (Contd.)",
+          "answer": "• Appointment of **Governer by centre**\n#### *© Judicial :* → **Integrated Judiciary**\n#### *D) Financial :* → **central Finance Commission** decides allocation of proceeds of tax\n\nGST has subsumed various state taxes\n\nInspite of these unitary features, India still can be called **Quasi Federal (KC Wheare)** because of some federal features:\n→ **separate state governments**\n→ **council of states** with representation to all states\n→ **Ratification of state legislatures** needed to amend federal features of constitution\n→ **Division of subjects** into Union, State and concurrent List\n\nIndia chose to be neither fully federal nor fully unitary - instead choosing a unique blend so as to address its unique challenges.",
+          "fodder_material": {
+            "data_definitions": "The appointment of Governors by the Centre, the integrated judiciary, and the central Finance Commission's role in tax allocation are significant unitary features. **K.C. Wheare** famously described India as 'quasi-federal' or 'federal in form but unitary in spirit'. Federal features include separate state governments, the Rajya Sabha (Council of States), the requirement of state ratification for certain constitutional amendments, and the division of legislative subjects into Union, State, and Concurrent Lists.",
+            "case_studies": "The implementation of **GST** (Goods and Services Tax) subsumed many state taxes, leading to debates about its impact on fiscal federalism. The existence of distinct state governments with their own legislative and executive powers, despite centralizing tendencies, maintains a federal character.",
+            "mnemonics": "Unitary Features: **G-I-F** (Governor appointment, Integrated judiciary, Financial Commission). Federal Features: **S-C-R-D** (Separate state governments, Council of States, Ratification, Division of subjects)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Judicial activism is an effective way to promote democratic values and social justice, especially when the other two branches of the government fail to act.\" Critically examine.",
+          "answer": "**Judicial activism** refers to when the judiciary goes beyond its mandate to pursue some noble goals.\n\n### **Promotes democratic values :**\n\n1) Enables **fair representation** to all classes of citizens (eg) In **NALSA case**, SC advocated for representation to transgenders\n2) Ensures governments are **accountable** to people (eg) for SC pulling up centre delhi gout- for failure to tackle **air pollution**\n3) Ensures principle of **subsidiarity** such that power resides with the people (eg) High courts ruling in favour of **Gram Sabhas**\n\n### **Promotes social justice :**\n\n1) Ensures **rights of minorities** are preserved (eg) **Navtej Johar case** -> • LGBTQ+ ",
+          "fodder_material": {
+            "data_definitions": "**Judicial activism** is a judicial philosophy that holds that the courts can and should go beyond the applicable law to consider broader societal implications of its decisions. **Subsidiarity** is the principle that a matter should be handled by the smallest, lowest, or least centralized competent authority.",
+            "case_studies": "The **NALSA v. Union of India case (2014)** recognized transgender persons as the 'third gender' and affirmed their rights. The Supreme Court's interventions on **air pollution** in Delhi have held both central and state governments accountable. The **Navtej Johar case (2018)** decriminalized consensual homosexual acts, safeguarding LGBTQ+ rights.",
+            "mnemonics": "Judicial Activism promotes Democratic Values: **F-A-S** (Fair representation, Accountability, Subsidiarity). Promotes Social Justice: **M-L-G** (Minority rights, Labourers' rights, Gender equality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Judicial activism is an effective way to promote democratic values and social justice, especially when the other two branches of the government fail to act.\" Critically examine. (Contd.)",
+          "answer": "rights respected / safeguarded\n2) Reduces **exploitation of the vulnerable** eg. **Bandhua Mukti Morcha case** -> labourers rights protected\n3) Brings about **gender equality** (eg.) **Sabarimala case** -> temple entry for women allowed.\n4) Works towards **upliftment of lower castes** eg. **M. Nagaraj case** Reservation upheld for socially / educationally backward classes\n\n### **Role of judicial activism becomes even more crucial when other two branches of government [Executive and Legislature] fail to act for various reasons:**\n\n- 1) Acting on an issue may be **politically infeasible** (eg.) government not repealing **Sec 377** for fear of backlash from orthodox sections ]\n\n2) **Lack of political will** leading to hesitation to act (eg.) Ignoring issues of undertrials",
+          "fodder_material": {
+            "data_definitions": "The **Bandhua Mukti Morcha case (1984)** led to significant reforms in bonded labour laws and rehabilitation efforts. The **Sabarimala case (2018)** challenged traditional restrictions on women's entry to the temple. The **M. Nagaraj case (2006)** upheld the constitutional validity of reservations in promotion for SC/STs, subject to certain conditions.",
+            "case_studies": "The decriminalization of **Section 377** by the Supreme Court (Navtej Johar case) is an example where the judiciary stepped in due to the legislature's reluctance to act on a politically sensitive issue. The issue of undertrials, often neglected by the executive, has seen judicial intervention to protect their rights.",
+            "mnemonics": "Reasons for other branches' failure: **P-L-E** (Politically infeasible, Lack of political will, Lack of expertise)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Judicial activism is an effective way to promote democratic values and social justice, especially when the other two branches of the government fail to act.\" Critically examine. (Contd.)",
+          "answer": "until SC stepped in (**Hussainara Khatoon case**)\n3) **Lack of expertise** in legal matters (eg) SC clarifying matters under **Art 143** after President's request\nJudicial activism bridges the gap in situations like these.\n\n### **However, it has some criticisms as well**\n→ Incentivises elected government to avoid tough decisions and instead pass them on to judiciary\n→ Blurs the line between activism and **over-reach**\n→ Over-burdens judiciary which already has huge **pendency of cases [4.5 Cr cases]**\n\nWhat is needed in a healthy democracy is the performance of their roles faithfully by each organ of the government. Thus we must strive to achieve a state where judicial activism is no longer necessary.",
+          "fodder_material": {
+            "data_definitions": "The **Hussainara Khatoon case (1979)** highlighted the plight of undertrials and led to the recognition of the right to a speedy trial. **Article 143** allows the President to seek the Supreme Court's advisory opinion on questions of law or fact. The Indian judiciary faces a significant backlog, with over **4.5 crore cases** pending across various courts.",
+            "case_studies": "The Supreme Court's advisory opinions under Article 143, such as on the Ayodhya dispute, demonstrate its role in clarifying complex legal matters. Criticisms of judicial activism often point to instances where courts are perceived to be encroaching on the legislative or executive domain, leading to a blurring of separation of powers.",
+            "mnemonics": "Criticisms of Judicial Activism: **I-B-O** (Incentivises avoidance, Blurs lines, Over-burdens judiciary)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Fraternity means a sense of brotherhood of all Indians - a feeling of oneness and commonness - despite the diversities of caste, creed, language or religion.\" Discuss the significance of the concept of fraternity in the Indian Constitution. How do the various constitutional provisions promote fraternity among all citizens?",
+          "answer": "The **Preamble to the Indian Constitution** propounds **fraternity** to be one of the foundational ideals of Indian Constitution.\n\n### **Significance of concept of Fraternity in Indian Constitution:**\n\ni) Promotes feeling of\n#### *A) Promotes dignity of the individual*\n\n1) Ensures everyone is treated with respect as all are equally Indian\n\n2) Respect & Dignity of individual supercedes differences of caste, creed, language, religion\n\n3) Feeling of oneness and commonness leads to higher self esteem => higher self-dignity",
+          "fodder_material": {
+            "data_definitions": "**Fraternity**, as enshrined in the Preamble, signifies a sense of common brotherhood among all Indians, promoting unity and dignity. It is a foundational ideal that aims to overcome societal divisions based on caste, creed, language, or religion.",
+            "case_studies": "The concept of fraternity is crucial in a diverse country like India, helping to foster national integration despite numerous differences. Historical movements for social reform and equality have implicitly or explicitly championed the idea of fraternity.",
+            "mnemonics": "Significance of Fraternity: **D-U-I** (Dignity of individual, Unity & Integrity of the nation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Fraternity means a sense of brotherhood of all Indians - a feeling of oneness and commonness - despite the diversities of caste, creed, language or religion.\" Discuss the significance of the concept of fraternity in the Indian Constitution. How do the various constitutional provisions promote fraternity among all citizens? (Contd.)",
+          "answer": "#### *B) Promotes Unity & Integrity of the nation*\n\n1) Caste, creed, language & religious differences reduce leading to peaceful coexistence\n\n2) Fraternity promotes mutual love & respect => peaceful coexistence feelings of nationhood strengthen\n\n### **How various constitutional provisions promote fraternity among all citizens :**\n\n1) **Art 5-11 : common citizenship** for all => no differences based on region, ethnicity etc\n\n2) **Art 14, 15, 16 : Right to equality** + prevent discrimination\n\n3) **Art 17 : Abolish untouchability** so that traditional differences don't linger + dignity of individual preserved\n\n4) **Art 25-28 : Right to religion** so that everyone feels valued despite differences",
+          "fodder_material": {
+            "data_definitions": "The concept of **single citizenship** (Articles 5-11) ensures that all citizens are treated equally regardless of their state of domicile. **Articles 14, 15, and 16** guarantee equality before law, prohibit discrimination, and ensure equality of opportunity. **Article 17** abolishes untouchability, addressing historical social divisions. **Articles 25-28** guarantee freedom of religion, promoting religious harmony.",
+            "case_studies": "The integration of diverse linguistic and cultural groups into a single national identity is a testament to the constitutional provisions promoting fraternity. The legal battles against discrimination and untouchability have reinforced the spirit of equality and brotherhood.",
+            "mnemonics": "Constitutional Provisions for Fraternity: **C-E-U-R** (Common Citizenship, Equality, Untouchability, Religion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Fraternity means a sense of brotherhood of all Indians - a feeling of oneness and commonness - despite the diversities of caste, creed, language or religion.\" Discuss the significance of the concept of fraternity in the Indian Constitution. How do the various constitutional provisions promote fraternity among all citizens? (Contd.)",
+          "answer": "5) **Art 46: Promotion of interests of weaker sections** ⇒ increases oneness by reducing disparities.\n\n6) **Art 51A: Fundamental duty to promote fraternity**, preserve harmony.\n\nAs **Justice Bhat** said, \"Fraternity is the celebration of peaceful coexistence of differences that constitutes our national anthem.\" Hence, empowered by our Constitution, we must seek to celebrate our differences and promote peaceful coexistence.",
+          "fodder_material": {
+            "data_definitions": "**Article 46** directs the State to promote the educational and economic interests of the weaker sections, especially Scheduled Castes and Scheduled Tribes, and protect them from social injustice and exploitation. **Article 51A(e)** makes it a fundamental duty of every citizen to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities.",
+            "case_studies": "The various welfare schemes and affirmative action policies for weaker sections aim to reduce socio-economic disparities, thereby strengthening fraternity. The emphasis on fundamental duties reminds citizens of their role in fostering national unity. Justice Bhat's quote encapsulates the essence of fraternity in a diverse nation.",
+            "mnemonics": "Constitutional Provisions for Fraternity: **W-F** (Weaker sections, Fundamental Duty)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Indian Constitution is not a mere lawyer's document, it is a vehicle of life, and its spirit is always the spirit of the age.\" How has the constitution of India adapted to changing socio-economic and political circumstances over the decades?",
+          "answer": "Our constitution makers, by incorporating **Act 368**, sought to make the Constitution flexible enough so that it could adapt to changing times.\n__________________________________\n### **Why such flexibility incorporated**\n-> Because constitution is not a mere lawyer's document => not just collection of laws\n\n-> Instead, it's a **vehicle of life** [i.e. impacts and transforms economic, social and political lives of citizens]\n+\nIt's spirit is always the **spirit of the age** => reflects the changing times. through **constitutional morality**.\n\n**Example:** Privacy as a concept not popular at the time of framing constitution but now a **Fundamental Right [Puttuswamy Judgement]**\n___________________________________________________________________________________",
+          "fodder_material": {
+            "data_definitions": "**Article 368** provides for the amendment of the Constitution, allowing it to adapt to changing times. The phrase 'vehicle of life' implies that the Constitution is a living document that evolves with society. **Constitutional morality** refers to adherence to the core principles of the Constitution, even if not explicitly stated.",
+            "case_studies": "The **Puttaswamy Judgement (2017)** declared the right to privacy as a fundamental right, demonstrating the judiciary's role in interpreting and expanding constitutional provisions to reflect contemporary values. This evolution shows the Constitution's adaptability beyond its original text.",
+            "mnemonics": "Reasons for Flexibility: **V-S-C** (Vehicle of life, Spirit of the age, Constitutional morality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Indian Constitution is not a mere lawyer's document, it is a vehicle of life, and its spirit is always the spirit of the age.\" How has the constitution of India adapted to changing socio-economic and political circumstances over the decades? (Contd.)",
+          "answer": "### **How the constitution adapted to changing socio-economic and political circumstances :**\n\n#### *Modes of adaptation:*\n→ **Amendments under Art 368**\n→ **Judicial Review** by judiciary clarifying & moulding provisions\n\n#### *A) Changing socio-economic circumstances & subsequent adaptations :*\n\n→ To address inequalities, many **land reforms** conducted\n• **1st Constitutional Amendment** sought enacted to further this\n• **IXth Schedule** added to protect laws pertaining to land reforms from judicial review\n• **44th Amendment Act** → removed **Right to Property** from list of Fundamental Rights",
+          "fodder_material": {
+            "data_definitions": "The two primary modes of constitutional adaptation are **amendments (Article 368)** and **judicial review**. The **1st Constitutional Amendment Act (1951)** facilitated land reforms. The **9th Schedule** was added to protect certain laws from judicial review. The **44th Amendment Act (1978)** removed the Right to Property from the list of Fundamental Rights, making it a legal right.",
+            "case_studies": "The extensive land reforms undertaken post-independence, supported by constitutional amendments, aimed to address agrarian inequalities. The evolution of the Right to Property from a fundamental right to a legal right reflects changing socio-economic priorities.",
+            "mnemonics": "Modes of Adaptation: **A-J** (Amendments, Judicial Review). Socio-economic Adaptations: **L-R-P** (Land reforms, Right to Property)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Indian Constitution is not a mere lawyer's document, it is a vehicle of life, and its spirit is always the spirit of the age.\" How has the constitution of India adapted to changing socio-economic and political circumstances over the decades? (Contd.)",
+          "answer": "→ **Right to Education (Art 21A)** added via **86th Amendment Act** to promote education\n→ **101st Amendment** => **GST** implemented to address taxation related issues\n\n#### *B). Changing Political circumstances*\n\n→ **Basic structure Doctrine** propounded in **Kesavananda Bharati Case** to reduce probability of totalitarianism\n\n→ **73rd & 74th Amendments** to institutionalise **Local self government**\n\n→ **106th Amendment** to reserve seats for **women in Legislatures** => because of growing empowerment & political importance of women\n\nAs **Justice Chandrachud** said, \"our constitution is a transformative constitution.\"",
+          "fodder_material": {
+            "data_definitions": "The **86th Amendment Act (2002)** inserted **Article 21A**, making the Right to Education a fundamental right. The **101st Amendment Act (2016)** introduced the Goods and Services Tax (GST). The **73rd and 74th Amendments (1992)** institutionalized Panchayati Raj and Municipalities. The **106th Amendment Act (2023)** provides for 33% reservation for women in the Lok Sabha and state legislative assemblies.",
+            "case_studies": "The **Kesavananda Bharati case (1973)** introduced the Basic Structure Doctrine, limiting Parliament's amending power and safeguarding democratic principles. The 73rd and 74th Amendments were a significant step towards democratic decentralization. The recent 106th Amendment reflects the evolving political landscape and the increasing demand for women's representation.",
+            "mnemonics": "Socio-economic Adaptations: **E-G** (Education, GST). Political Adaptations: **B-L-W** (Basic Structure, Local Self-Government, Women's reservation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "In a democratic society, individual rights and freedoms are always balanced against the larger interests of society and the state. To what extent do the constitutional restrictions on fundamental rights strike a balance between individual liberty and societal interests? What factors are considered in evaluating the reasonableness of such restrictions? Refer to the case laws.",
+          "answer": "The constitution both recognizes **Right to Freedom as a Fundamental Right (Art 19)**, as well as placing **reasonable restrictions** on them.\n\n### **To what extent does this strike a balance between individual liberty and societal interests:**\n\n1) Every citizen has **freedom of speech & expression**, but it is reasonably restricted for defamation, contempt of court, maintaining public order etc.\n\n2) Every citizen has **freedom to move across the country, reside anywhere, settle down** etc but it is reasonably restricted on grounds of national security, rights of tribals etc.",
+          "fodder_material": {
+            "data_definitions": "**Article 19** of the Indian Constitution guarantees six fundamental freedoms, including freedom of speech and expression, and freedom of movement. However, these freedoms are not absolute and are subject to 'reasonable restrictions' imposed by the state on specified grounds, such as public order, national security, morality, and the protection of Scheduled Tribes' interests.",
+            "case_studies": "Restrictions on freedom of speech for defamation or contempt of court are common. Similarly, restrictions on movement in tribal areas are aimed at protecting indigenous cultures and land rights. These examples illustrate the balancing act between individual liberty and collective societal interests.",
+            "mnemonics": "Balance between Liberty & Societal Interests: **S-M** (Speech & Expression, Movement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "In a democratic society, individual rights and freedoms are always balanced against the larger interests of society and the state. To what extent do the constitutional restrictions on fundamental rights strike a balance between individual liberty and societal interests? What factors are considered in evaluating the reasonableness of such restrictions? Refer to the case laws. (Contd.)",
+          "answer": "=> Thus there is **reasonable balance** struck individual liberty & societal interests.\n\nHowever, the specificities of what is reasonable, & what is not, is often decided on a case by case basis by the **judiciary [under Art 13]** through **judicial review**.\n\n### **Factors considered in evaluating reasonableness of such restrictions**\n\n**\"Doctrine of Proportionality\"** given by supreme court in **Navtej Johar case** delineates these factors: **Puttaswamy**\n\n1) Does the executive's or legislature's action lie beyond their powers?\n\n[eg in **Minerva Mills case**, SC declared amendment (**42nd**)'s certain provisions which restricted individual rights as violating **Basic structure** -> declared **Art 39 b, c** over all FRs",
+          "fodder_material": {
+            "data_definitions": "**Article 13** empowers the judiciary to declare any law inconsistent with fundamental rights as void, forming the basis of **judicial review**. The **Doctrine of Proportionality** is a legal principle used by courts to assess the validity of restrictions on fundamental rights, ensuring they are necessary and not excessive. It was elaborated in the **Puttaswamy case (2017)** and applied in the **Navtej Johar case (2018)**.",
+            "case_studies": "The **Minerva Mills case (1980)** struck down parts of the 42nd Amendment, reaffirming the Basic Structure Doctrine and limiting Parliament's power to amend fundamental rights. This case highlighted the judiciary's role in ensuring that legislative actions do not overstep constitutional boundaries.",
+            "mnemonics": "Factors for Reasonableness (Doctrine of Proportionality): **P-L-A-D** (Powers, Legitimate state interest, Arbitrary, Disproportionate)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Alfred_Thomas_Rank_33_2025_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "In a democratic society, individual rights and freedoms are always balanced against the larger interests of society and the state. To what extent do the constitutional restrictions on fundamental rights strike a balance between individual liberty and societal interests? What factors are considered in evaluating the reasonableness of such restrictions? Refer to the case laws. (Contd.)",
+          "answer": "2) Is there **legitimate state interest** involved? (eg)\n\n3) Is the restriction **arbitrary**? (eg.) In **Shreya Singhal case**, **sec 66A of IT Act** was deemed too vague and arbitrary\n\n4) Is the restriction **disproportionally strong** compared to the need? (eg.) In **Anuradha Bhasin case**, SC declared the **internet shutdowns** to be too severe.\n\nThus, the judiciary maintained the dynamic balance between individual rights & societal interest.",
+          "fodder_material": {
+            "data_definitions": "A **legitimate state interest** is a necessary condition for imposing restrictions on fundamental rights. Restrictions must not be **arbitrary** or **disproportionate** to the objective they seek to achieve. The **Shreya Singhal case (2015)** struck down Section 66A of the IT Act for being vague and violating freedom of speech. The **Anuradha Bhasin case (2020)** ruled that internet shutdowns must be temporary, necessary, and proportionate.",
+            "case_studies": "The striking down of Section 66A of the IT Act demonstrated the judiciary's role in protecting free speech from arbitrary state action. The Supreme Court's ruling on internet shutdowns in Jammu & Kashmir in the Anuradha Bhasin case set important precedents for balancing national security with fundamental rights.",
+            "mnemonics": "Factors for Reasonableness (Doctrine of Proportionality): **L-A-D** (Legitimate state interest, Arbitrary, Disproportionate)."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Divya",
+  "candidate_rank": "182",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-23 21:18:55",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent, in your opinion, have the ideals of the Preamble been realised in the country's 75-year constitutional journey?",
+          "answer": "The **Objective Resolution** of **JL Nehru** inspired the Indian Preamble and is described as key to the hearts of our constitution makers.\n\n### **Ideas of Preamble**\n- Democracy, Socialist, Secular, Liberty, Equality, Fraternity, Justice.\n\n### **Realised Ideals**\n- **Secular India:** As seen through **Art 25-28** (Right to religion).\n- **Equality:**\n  - **Art 14, 15, 16**.\n  - **Sabrimala verdict** (women equality).\n\n### **Not Realised Ideals**\n- **Mob lynchings, Riots, Communalism:**\n  - **Example:** Delhi riots (2020), Godhra violence.\n- **Socio-economic:** Pay parity issues, double burden on women (unpaid care work).",
+          "fodder_material": {
+            "data_definitions": "Preamble is the soul of the Constitution; 75 years of constitutional journey.",
+            "case_studies": "Sabrimala verdict, Delhi Riots 2020.",
+            "mnemonics": "DSL-LEFJ (Democracy, Socialist, Secular, Liberty, Equality, Fraternity, Justice)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "To what extent, in your opinion, have the ideals of the Preamble been realised in the country's 75-year constitutional journey?",
+          "answer": "### **Rights to Women**\n- **Vishaka Guidelines**.\n- **POSH Act**.\n- **KG Khar case** however reflects instances of sexual harassment.\n\n### **Justice in Preamble**\n- Reflected in **PILs**.\n- Service delivery via schemes like **MGNREGA** (economic justice).\n- However, judicial delays, pendency, and prevalence of poverty (23%) show work in progress.\n\n### **Democracy**\n- Free and fair elections.\n- **Example:** Booth capturing (West Bengal elections), claims of ECI's biasness.\n\n### **Way Ahead**\n- Address poverty.\n- Skill development.\n- Grassroot democracy.\n- Adherence to **Constitutional morality**.\n- Efforts in shattering glass ceiling (Rights for women).\n\nThe 75-year constitutional journey shows work in progress and more inclusive, robust growth is required to promote **Sabka Sath, Sabka Vikas**.",
+          "fodder_material": {
+            "data_definitions": "Poverty rate at 23%.",
+            "case_studies": "Vishaka Guidelines, POSH Act, MGNREGA.",
+            "mnemonics": "P-J-D (Poverty, Justice, Democracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "The evolution of property rights in India reflects an intricate relationship that exists between individual rights and public welfare. Discuss this statement with the help of relevant constitutional provisions and case laws.",
+          "answer": "The right to property evolved from being a **Fundamental Right** under **Art 19(1)(f)** and **Art 31** to being a **Legal Right** under **Art 300A**.\n\n### **Right to Property Evolution**\n- **Art 31** (emphasis on individual rights) ↔ **44th Amendment Act 1978** ↔ Redistributive justice, public welfare, Art 31 deleted.\n\n### **Balance between Individual Right and Public Welfare**\n1. **First Amendment Act, 1951:**\n   - **Art 31A and 31B** to protect agrarian reforms.\n   - For land reforms.\n2. **Use of Ninth Schedule:**\n   - To promote socialistic welfare.\n   - For tenancy reforms and land ceiling acts.",
+          "fodder_material": {
+            "data_definitions": "Art 300A (Legal Right), Art 31 (Repealed Fundamental Right).",
+            "case_studies": "1st Amendment Act 1951, 44th Amendment Act 1978.",
+            "mnemonics": "31-31A-300A (Evolution path)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "The evolution of property rights in India reflects an intricate relationship that exists between individual rights and public welfare. Discuss this statement with the help of relevant constitutional provisions and case laws.",
+          "answer": "(3) **25th Amendment Act**:\n   - **Art 31C** added to implement **Art 39(b) and (c)**.\n   - Laws for 39(b)&(c) could violate Art 14, 19.\n\n(4) **Finally 44th Amendment Act** deleted right to property as fundamental right (now legal right under **Art 300A**).\n\n### **Striking a Balance**\n- **Infrastructure development** (roads, SEZ etc.):\n  - Requires land acquisition.\n  - Provision of \"fair compensation\".\n- **Egalitarian redistribution**:\n  - Through **Land Acquisition Act, 2013**.\n- **Social Impact Assessment and consent** clauses for land reforms and development.\n\nProperty rights in India aim to strike a balance between **socialism and liberalism**.",
+          "fodder_material": {
+            "data_definitions": "Art 39(b) and (c) (Directive Principles).",
+            "case_studies": "Land Acquisition Act 2013.",
+            "mnemonics": "S-L-B (Socialism, Liberalism, Balance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Under what conditions can the ‘National’ Emergency be proclaimed by the President of India? What are the consequences when such a proclamation remains in force? When was it last imposed in the country?",
+          "answer": "**National Emergency** under **Art 352** is proclaimed in case of war, external aggression or armed conflict by the President of India.\n\n### **Conditions for Proclamation of National Emergency**\n- In case of armed conflict in the country.\n- War.\n- External aggression.\n- By President under **Art 352** through written recommendation of cabinet (as per **44th Amendment Act, 1978**).\n\n### **Consequences of Proclamation**\n1. **Unitary nature:**\n   - Country becomes unitary from federal.\n   - Center gains excessive power on states.",
+          "fodder_material": {
+            "data_definitions": "Art 352 (National Emergency).",
+            "case_studies": "44th Amendment Act 1978.",
+            "mnemonics": "W-E-A (War, External Aggression, Armed Conflict)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Under what conditions can the ‘National’ Emergency be proclaimed by the President of India? What are the consequences when such a proclamation remains in force? When was it last imposed in the country?",
+          "answer": "(2) State government under complete central control (not suspended).\n(3) **Parliament** - can make laws on state list.\n(4) President can reduce/cancel transfer of finances from center to state.\n(5) Life of **Lok Sabha** could be extended by one year at a time.\n(6) **Art 358** - suspension of fundamental rights under **Art 19**.\n(7) **Art 359** - FR under **Art 21, 20** cannot be suspended (all other F.R. suspended).\n\nNational Emergency has been imposed in the country 3 times: **1962, 1971, 1975**. It was lifted in 1977.\n\nThe National Emergency remains a \"dark patch\" of the Indian democratic story. The **44th Amendment Act** made safeguards for avoiding its future misuse.",
+          "fodder_material": {
+            "data_definitions": "Art 358 (Art 19 suspension), Art 359 (Art 20, 21 protection).",
+            "case_studies": "1975 Emergency.",
+            "mnemonics": "U-P-S (Unitary, Parliament, Suspension)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "'Lack of a binding framework for pre-legislative consultations in India limits citizen engagement in the lawmaking.' Propose measures to strengthen the role of public consultation in the legislative process.",
+          "answer": "A participatory democracy is characterised by transparent, inclusive and consultative law making involving all stakeholders including people.\n\n### **Limited Citizen Engagement**\n- **Pre-legislative consultations** - lacking (less than 40% bills undergo public consultation).\n- **Opaque lawmaking** - suffer protests.\n  - **Example:** Farm laws - passed with limited consultations.\n- **Curbs diversity**.\n  - **Example:** Marginalised sections, Gender equality - neglected.\n- **Loss of public trust in democracy** (feeling of alienation).\n- **Legislative quality suffers** (ground level implementation hampered).",
+          "fodder_material": {
+            "data_definitions": "Pre-legislative consultation (PLC).",
+            "case_studies": "Farm Laws 2020.",
+            "mnemonics": "T-I-C (Transparent, Inclusive, Consultative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "'Lack of a binding framework for pre-legislative consultations in India limits citizen engagement in the lawmaking.' Propose measures to strengthen the role of public consultation in the legislative process.",
+          "answer": "### **Measures to Strengthen Public Consultations**\n(1) Legal safeguards for pre-legislative consultations.\n(2) Use of digital means.\n  - **Example:** Budget 2023-24 had public opinions taken through **MyGov**.\n(3) Institutional oversight by parliamentary standing committee to monitor compliance and effective feedback mechanisms.\n(4) Refer to parliamentary committee scope of role of NGO's, Civil society in legislative scrutiny.\n(5) Social and environmental impact assessment of draft laws.\n\nIndia could adopt the UK's feedback legislative processes in democratising the pre-legislative system.",
+          "fodder_material": {
+            "data_definitions": "MyGov platform.",
+            "case_studies": "UK legislative feedback model.",
+            "mnemonics": "L-D-I-S (Legal, Digital, Institutional, Social)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "‘The recommendations of the 15th Finance Commission have enabled the States to improve their fiscal conditions.’ Comment.",
+          "answer": "The **15th Finance Commission** under **Art 280** recommended devolution of finances from central to state for upholding fiscal federalism.\n\n### **Recommendations of 15th F.C.**\n(1) 41% devolution from central pool of taxes to states.\n(2) Performance based grants:\n  - Rewarding outcomes.\n  - Promotes competitiveness among states.\n(3) Outcome based allocations:\n  - Under sector specific grants.\n  - **Example:** Health outcomes evaluated for further devolution.\n(4) Ecological assessment based metric:\n  - Provide for environmental justice (as forest cover - one of the criteria).",
+          "fodder_material": {
+            "data_definitions": "Art 280 (Finance Commission), 41% Devolution.",
+            "case_studies": "15th Finance Commission.",
+            "mnemonics": "D-P-O-E (Devolution, Performance, Outcome, Ecological)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "‘The recommendations of the 15th Finance Commission have enabled the States to improve their fiscal conditions.’ Comment.",
+          "answer": "### **Enabled States Improvement of Fiscal Conditions**\n- **Yes!**\n  - The grants (41%) horizontal devolution to states strengthened fiscal conditions.\n  - Performance based grants incentivised states for better performance.\n    - **Example:** Improved ease of business in Gujarat.\n  - Population based grants allowed states like Bihar, UP to invest more.\n\n- **No!**\n  - The devolutions to local bodies meagre (Actual grassroot devolution unachieved).\n  - Laggard states reinforced (because of lack of fund could not invest).\n  - Demographic discipline punished (e.g., Kerala, Tamil Nadu).\n\n15th FC did deliver on promises to a large extent setting ground for 16th Finance Commission.",
+          "fodder_material": {
+            "data_definitions": "Fiscal Federalism.",
+            "case_studies": "Gujarat (Ease of Business), Bihar/UP (Population grants).",
+            "mnemonics": "P-I-D (Performance, Incentives, Devolution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "In what ways do industry and business associations contribute to socio-economic development in the country? Explain with suitable examples.",
+          "answer": "The industry and business association acts as a link between public, government and contribute to socio-economic development.\n\n### **Industry and Business Associations**\n- NASSCOM, CII, FICCI, ASSOCHAM, Other private business (e.g., Tata).\n\n### **Contribution in Socio-Economic Development**\n(1) **In policy formulation:**\n  - Provides inputs, expertise.\n  - **Example:** Role of FICCI in drafting certain provision of GST law.\n(2) **In inclusive development:**\n  - Partner with SHGs for women empowerment.",
+          "fodder_material": {
+            "data_definitions": "Pressure groups/Associations.",
+            "case_studies": "FICCI (GST), CII (SHGs).",
+            "mnemonics": "P-I-D-E (Policy, Inclusive, Disaster, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "In what ways do industry and business associations contribute to socio-economic development in the country? Explain with suitable examples.",
+          "answer": "- **Example:** CII - association with SHGs in Jharkhand → entrepreneurship.\n(3) **In disaster resilience:**\n  - **Example:** ASSOCHAM - Goonj collaboration during Odisha cyclone.\n(4) **Employment and skill development:**\n  - Provides for job opportunity, skill training of youth.\n  - **Example:** NASSCOM - Skill development projects & grants; CII - university linkages for internships.\n(5) **Social inclusion:**\n  - Promote sustainable growth.\n  - **Example:** FICCI's role in promoting women led MSME.\n(6) **Credit growth:**\n  - Provide soft loans, helps in linkages with MUDRA etc.\n\nIndustrial and business association are key for **Sabka Sath and Sabka Vikas**.",
+          "fodder_material": {
+            "data_definitions": "MSME, MUDRA.",
+            "case_studies": "Goonj (Odisha Cyclone), NASSCOM (Skill Dev).",
+            "mnemonics": "S-E-D-S (Skill, Employment, Disaster, Social)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "“India’s poverty lies in the eyes of the beholder.” In light of this statement, examine the need for a credible and periodically updated poverty estimation framework in the country.",
+          "answer": "About 23% of the Indian population lies below the poverty line according to **Suresh Tendulkar** poverty line estimates.\n\n### **Poverty - In Eyes of Beholder**\n- Because of multi ways to measure poverty:\n  - **Alagh committee** - calorie based.\n  - **Tendulkar committee** - ₹ 27/day, Mixed recall period.\n  - **Rangarajan committee** - almost similar to Tendulkar.\n  - **World Bank estimates** - $2.15 per day is below poverty line.\n\nThis creates confusion and inclusive exclusion errors.",
+          "fodder_material": {
+            "data_definitions": "Poverty Line, Head Count Ratio.",
+            "case_studies": "Alagh, Tendulkar, Rangarajan Committees.",
+            "mnemonics": "A-T-R (Alagh, Tendulkar, Rangarajan)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "“India’s poverty lies in the eyes of the beholder.” In light of this statement, examine the need for a credible and periodically updated poverty estimation framework in the country.",
+          "answer": "### **Need for Updated Poverty Estimation**\n(1) **To target welfare delivery efficiently:**\n  - Using updated **SECC, 2023** data for estimating head count ratio.\n(2) **Proper budget allocation:**\n  - Credible estimation helps allocate sustainable funds for schemes like **MGNREGA**.\n  - **Example:** Claims of inefficient allocations in West Bengal.\n(3) **Target socio-economic development:**\n  - Poverty is multidimensional.\n  - Proper estimation helps account for health, education, nutrition gaps.\n(4) **Proper resource allocation:**\n  - Helps redistributive justice.\n\n**Amartya Sen's Capability Approach** is a useful guide towards welfare for the poor section.",
+          "fodder_material": {
+            "data_definitions": "Multidimensional Poverty, Capability Approach.",
+            "case_studies": "SECC 2023, MGNREGA.",
+            "mnemonics": "W-B-S-R (Welfare, Budget, Socio-economic, Resource)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "The Protection of Children from Sexual Offences (POCSO) Act, 2012 falls short of achieving its intended objectives. Comment.",
+          "answer": "**POCSO Act, 2012** aimed to prevent child sexual offences by studying justice delivery and upholding child dignity.\n\n### **Objectives of POCSO Act**\n- Child related offences to be speedily inquired.\n- Specialised justice delivery.\n- Children - below age of 18.\n- Sexual offenders below age of 18 to be tried under juveniles.\n- Juvenile offenders of serious heinous crimes (16-18 age) to be tried as adults.\n- Crack down of child pornography, child trafficking.",
+          "fodder_material": {
+            "data_definitions": "POCSO Act 2012.",
+            "case_studies": "Juvenile Justice Act (16-18 age provision).",
+            "mnemonics": "S-J-C (Speedy, Justice, Child-centric)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "The Protection of Children from Sexual Offences (POCSO) Act, 2012 falls short of achieving its intended objectives. Comment.",
+          "answer": "### **POCSO, 2012 - Fall Short of Achieving Intended Objective**\n(1) **Cases pending:**\n  - Thousands of cases pending in spite of provision of \"fast-track courts\".\n(2) **Case reporting:**\n  - Since 96% of child sexual offenders are relatives and known people - reporting case backend.\n(3) **Lack of fund:**\n  - For POCSO Act hampers justice delivery.\n(4) **Lack of staff training in child psychology:**\n  - Hampers rehabilitation of children.\n\nPOCSO Act intended to provide for child rights & dignity did deliver but loopholes exist which must be addressed by holistic reforms.",
+          "fodder_material": {
+            "data_definitions": "Fast-track courts.",
+            "case_studies": "POCSO implementation gaps.",
+            "mnemonics": "P-R-F-T (Pending, Reporting, Funds, Training)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "‘Starved of funds, shackled by geopolitics, WHO is facing a crisis of capacity and credibility.’ Discuss the statement in the light of USA's withdrawal and its accusation of the health body of being ‘biased towards China and mishandling the COVID-19 pandemic’.",
+          "answer": "**WHO** formed in 1948 with aim to provide for global health and disease free globe.\n\n### **Capacity of WHO**\n- To promote robust health infrastructure.\n- Research in new diseases.\n- Control outburst during health emergencies (e.g., COVID).\n- Help in health delivery for countries in need (African nations).\n\n### **Problems with WHO**\n(1) **Crisis because of donor dependency:**\n  - Donations from Europe, USA -> hampered independence.",
+          "fodder_material": {
+            "data_definitions": "WHO (1948).",
+            "case_studies": "COVID-19 Pandemic.",
+            "mnemonics": "C-C-D (Capacity, Credibility, Donor-dependency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "‘Starved of funds, shackled by geopolitics, WHO is facing a crisis of capacity and credibility.’ Discuss the statement in the light of USA's withdrawal and its accusation of the health body of being ‘biased towards China and mishandling the COVID-19 pandemic’.",
+          "answer": "(2) **Trump administration withdrew in 2018**:\n  - This starved WHO of fund.\n(3) **Led to Chinese funding increase**:\n  - Dictated own terms.\n(4) **Shackled by geopolitics**:\n  - Of donor diplomacy by China, Germany, Europe etc.\n\n### **Mishandled**\n- Did not inquire on COVID Wuhan outbreak as source.\n- Could not provide for global vaccine equity.\n- Handling pandemic - WHO's failure.\n\n### **Way Ahead**\n- Fund diversification.\n- Health independence.\n- Diversified administrative staff.\n\nWHO in face of COVID was exposed of its irregularities & thus requires an overhaul.",
+          "fodder_material": {
+            "data_definitions": "Geopolitics of health.",
+            "case_studies": "USA withdrawal 2018.",
+            "mnemonics": "F-I-D (Fund, Independence, Diversification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "The world continues to operate in a ‘my terrorist’ versus ‘your terrorist’ paradigm. Explain. What strategies would you suggest to develop a unified, comprehensive, and rules-based global approach to tackle the menace of terrorism?",
+          "answer": "Terrorism remains a bone of contention with numerous groups like Al Qaeda, LET, ISIS still existing.\n\n### **'My terrorist' versus 'your terrorist' nexus paradigm**\n- Diversified terrorism policy.\n- No universal UN backed definition.\n- World surprisingly divided between good and bad terrorism.\n- UN convention did not vote for terrorist Afzal Guru.\n- Neglect of USA up until 2001 attacks.\n\n### **Strategies for terrorism handling**\n(1) Universal definition of terrorism.",
+          "fodder_material": {
+            "data_definitions": "Terrorism, UN Convention.",
+            "case_studies": "Afzal Guru, 9/11 attacks.",
+            "mnemonics": "U-D-G (Universal, Definition, Global)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "The world continues to operate in a ‘my terrorist’ versus ‘your terrorist’ paradigm. Explain. What strategies would you suggest to develop a unified, comprehensive, and rules-based global approach to tackle the menace of terrorism?",
+          "answer": "(2) **Establish global convention**:\n  - Comprehensive law.\n  - Intelligence sharing.\n(3) **Strength multi-lateral platforms**:\n  - SCO-RATS, G-20 diplomacy.\n(4) **Cut terror funding means**:\n  - Hawala regulation.\n  - Crypto funding (through Monero).\n(5) **Stringent rule based approach**:\n  - Against terror sponsoring nations (e.g., Pakistan).\n\nIndia has always been vocal towards collective approach against terrorism also witnessed during Operation Sindoor.",
+          "fodder_material": {
+            "data_definitions": "SCO-RATS, Hawala, Crypto-funding.",
+            "case_studies": "Operation Sindoor.",
+            "mnemonics": "C-I-F-S (Convention, Intelligence, Funding, Stringent)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly explain the procedure laid down in the Representation of the People Act (RPA), 1951 for the registration of political parties with the Election Commission of India (ECI). What are Registered Unrecognised Political Parties (RUPPs)? What concerns are associated with them? Does the ECI have powers to de-register a political party?",
+          "answer": "**Representation of People's Act, 1951** is the act of parliament that governs the electoral process for parliament and state government.\n\n### **RPA, 1951**\n- Qualification for membership of house.\n- Regulates conduct of elections/by-elections.\n- Disqualification of membership.\n- Registration of political parties.\n- Provision against corrupt practices.\n\n### **Procedure for registration of political party**\n1. Under **Section 29 A** of RPA, 1951.\n2. Any association seeking to be a political party to apply to ECI with bank account, party constitution details etc. within 30 days of its formation.",
+          "fodder_material": {
+            "data_definitions": "RPA 1951, Section 29A.",
+            "case_studies": "ECI registration process.",
+            "mnemonics": "R-Q-D-C (Registration, Qualification, Disqualification, Corrupt practices)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly explain the procedure laid down in the Representation of the People Act (RPA), 1951 for the registration of political parties with the Election Commission of India (ECI). What are Registered Unrecognised Political Parties (RUPPs)? What concerns are associated with them? Does the ECI have powers to de-register a political party?",
+          "answer": "### **Registered Unrecognised Political Parties (RUPP)**\n- They are registered with ECI under **Sec 29 A**.\n- But, do not meet the criteria for being a recognised/national party or state party.\n- Recognition depends on electoral performance.\n\n### **Concerns associated with RUPP**\n(1) **Ghost entities:**\n  - Many RUPP exist merely on paper, not on ground.",
+          "fodder_material": {
+            "data_definitions": "RUPP.",
+            "case_studies": "ECI recognition criteria.",
+            "mnemonics": "G-E-T (Ghost, Electoral, Tax)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly explain the procedure laid down in the Representation of the People Act (RPA), 1951 for the registration of political parties with the Election Commission of India (ECI). What are Registered Unrecognised Political Parties (RUPPs)? What concerns are associated with them? Does the ECI have powers to de-register a political party?",
+          "answer": "(2) **Electoral activity missing:**\n  - Many RUPP do not contest election.\n(3) **Misuse of Tax Exemptions:**\n  - RUPP get tax exemptions under Income Tax Act.\n  - Their donations have been flagged of laundering etc.\n(4) **Misuse during elections:**\n  - To split votes, manipulate electoral roll.\n\n### **ECI's de-registration power**\n- ECI does not have statutory power to de-register a party.\n- Only in case of registration by fraud or court declares party illegal.\n- However, ECI can de-list a party.\n\nA powerful, independent election commission is ground on which free and fair election process of India can stand.",
+          "fodder_material": {
+            "data_definitions": "De-listing vs De-registration.",
+            "case_studies": "Tax laundering via RUPP.",
+            "mnemonics": "M-T-L (Misuse, Tax, Laundering)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the role of NITI Aayog over the past decade in promoting cooperative and competitive federalism.",
+          "answer": "**NITI Aayog** replaced Planning Commission in 2015 as a think-tank and tool for federal, inclusive and bottom up governance.\n\n### **Role in Cooperative Federalism**\n(1) **Promote center-state coordination:**\n  - Its composition comprises of Prime Ministers, Chief Ministers, Governors etc.\n(2) **Decentralised planning:**\n  - Asks for development strategies, ideas for collaborations.\n  - **Example:** In Aspirational block program, NITI request inputs from blocks.",
+          "fodder_material": {
+            "data_definitions": "NITI Aayog (Think Tank).",
+            "case_studies": "Aspirational Block Program.",
+            "mnemonics": "C-D-S-C (Coordination, Decentralised, State-specific, Capacity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the role of NITI Aayog over the past decade in promoting cooperative and competitive federalism.",
+          "answer": "(3) **State-specific strategies:**\n  - Through \"Vision documents\".\n  - **Example:** NEP 2020, Ayushman Bharat.\n(4) **Capacity building:**\n  - In aspirational districts.\n  - **Example:** Target via POSHAN Abhiyan.\n(5) **Facilitates collaborations:**\n  - **Example:** Digital education initiative led by World Bank in Sikkim (with NITI Aayog support).\n\n### **Role in Competitive Federalism**\n(1) **Rankings for state's performance:**\n  - **Example:** Composite water index, School Education Index etc.",
+          "fodder_material": {
+            "data_definitions": "Competitive Federalism.",
+            "case_studies": "NEP 2020, POSHAN Abhiyan.",
+            "mnemonics": "R-A-E-S (Rankings, Aspirational, Ease, Sustainable)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the role of NITI Aayog over the past decade in promoting cooperative and competitive federalism.",
+          "answer": "(2) **Aspirational District program:**\n  - Districts ranked on various KPIs (e.g., health, schooling, agriculture etc).\n(3) **Promotes ease of doing business:**\n  - Rates states on logistic performance, investment environment etc.\n(4) **Sustainable Development:**\n  - By ranking Top performers, Achievers.\n(5) **Boosts start up ecosystem:**\n  - **Example:** Through State startup Ranking.\n\n### **Issues**\n- No statutory backing.\n- Limited funds.\n- Over centralised mediation.\n- Human resource constraints.\n\nNITI Aayog did shift focus from one size fits all approach to a targeted regional development. Its future effectiveness will be boosted by greater decentralisation boosting **Janbhagidari**.",
+          "fodder_material": {
+            "data_definitions": "Janbhagidari.",
+            "case_studies": "Aspirational District Program.",
+            "mnemonics": "S-L-C-H (Statutory, Limited, Centralised, Human)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "The post of Deputy Speaker goes beyond ceremonial significance and is indispensable to Indian parliamentary democracy. Discuss with relevant constitutional provisions and conventions. Also, examine the implications of the prolonged vacancy of the Deputy Speaker’s post.",
+          "answer": "The constitutional post of **Deputy Speaker** in Lok Sabha (**Art 93**) and state assembly helps ensure smooth, impartial functioning of the House.\n\n### **Role and Significance of Deputy Speaker**\n(1) Presides over House proceedings in absence of speaker.\n(2) Not subordinate to speaker, holds independent office of ruling government.\n(3) Conventionally deputy speaker belongs to opposition party.\n(4) Enjoys constitutional autonomy.\n(5) Ensures Bipartisanship, impartiality, Neutrality.",
+          "fodder_material": {
+            "data_definitions": "Art 93 (Deputy Speaker).",
+            "case_studies": "Lok Sabha Deputy Speaker vacancy.",
+            "mnemonics": "B-I-N (Bipartisanship, Impartiality, Neutrality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "The post of Deputy Speaker goes beyond ceremonial significance and is indispensable to Indian parliamentary democracy. Discuss with relevant constitutional provisions and conventions. Also, examine the implications of the prolonged vacancy of the Deputy Speaker’s post.",
+          "answer": "### **Beyond Ceremonial Functions**\n(1) **Ensures checks and balances:**\n  - Ensures all voices are heard.\n(2) **Continuity in functioning:**\n  - Uninterrupted conduct of business of the house (in speaker's absence).\n(3) **Role in ensuring democracy:**\n  - Oversees impartial floor test during hung assemblies.\n(4) **Enforce rules:**\n  - According to Rules of Conduct, can refer matters of Ethics committee.\n\n### **Implication of Prolonged Vacancy**\n(1) Violates constitutional spirit (as Deputy speaker is mandated in constitution).",
+          "fodder_material": {
+            "data_definitions": "Checks and Balances.",
+            "case_studies": "Floor test impartiality.",
+            "mnemonics": "C-C-D-E (Checks, Continuity, Democracy, Enforcement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "The post of Deputy Speaker goes beyond ceremonial significance and is indispensable to Indian parliamentary democracy. Discuss with relevant constitutional provisions and conventions. Also, examine the implications of the prolonged vacancy of the Deputy Speaker’s post.",
+          "answer": "(2) Weakens role of opposition.\n(3) Disrupts parliamentary continuity (in case of speaker's absence).\n(4) Impacts Neutrality of speaker (disrupts checks & balances).\n(5) Sets bad precedent (keeps deputy speaker office as optional exercise).\n  - **Example:** Deputy speaker of Lok Sabha vacant since 2019.\n\n### **Way Ahead**\n- SC emphasised constitutional morality in this matter.\n- Set limit on time in Dy speaker appointment.\n- Institutionalise opposition's claim on Dy speaker.\n\nDeputy speaker is not a ceremonial office but a vital pillar of rule-based democratic function of temple of democracy.",
+          "fodder_material": {
+            "data_definitions": "Constitutional Morality.",
+            "case_studies": "Lok Sabha vacancy 2019.",
+            "mnemonics": "W-D-I-S (Weakens, Disrupts, Impacts, Sets)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Is the growing demand for stricter regulation of online content justified, or does it pose a threat to the right to freedom of speech and expression? Examine in light of recent judicial pronouncements.",
+          "answer": "India has about 720 million internet users, hinting towards us being in age of dataism. This requires a balance between free speech and ethical regulations.\n\n### **Growing Demand of Strict Regulations**\n(1) **Instances of Hate speech:**\n  - Use of social media for propaganda, communalism.\n  - **Example:** Whatsapp used youth radicalisation during Delhi Riots (2020).\n(2) **Misinformation and fake news:**\n  - Leads to polarisation and panic.\n(3) **Misuse of AI:**\n  - **Example:** Instances of deepfakes.",
+          "fodder_material": {
+            "data_definitions": "Dataism, Hate Speech.",
+            "case_studies": "Delhi Riots 2020.",
+            "mnemonics": "H-M-A (Hate, Misinformation, AI)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Is the growing demand for stricter regulation of online content justified, or does it pose a threat to the right to freedom of speech and expression? Examine in light of recent judicial pronouncements.",
+          "answer": "(4) **Rise of online harassment:**\n  - **Example:** Trolling, Revenge porn.\n(5) **Threats from cybercrime:**\n  - **Example:** Skype - used in digital arrest.\n(6) **Concerns of National security:**\n  - **Example:** Use of telegram by ISIS for recruitments (from Kerala).\n(7) **Uncalled foreign influence:**\n  - **Example:** Role during Farm protests (2023).\n\n### **Strict Regulation Threatening Freedom of Speech**\n(1) **Vague, uncodified provisions:**\n  - **Example:** IT Rules 2021 - undefined terms like \"in good taste\".\n(2) **Risk of interpretations:**\n  - Excessive censorship in light of \"moral policing\".",
+          "fodder_material": {
+            "data_definitions": "IT Rules 2021.",
+            "case_studies": "ISIS recruitment, Farm protests.",
+            "mnemonics": "H-M-A-H-C-N-U (Hate, Misinformation, AI, Harassment, Cybercrime, National Security, Uncalled influence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Is the growing demand for stricter regulation of online content justified, or does it pose a threat to the right to freedom of speech and expression? Examine in light of recent judicial pronouncements.",
+          "answer": "(3) **Curbs dissent:**\n  - **Example:** Journalists, comedians booked and jailed.\n(4) **Oversurveillance:**\n  - Conflicts with Right to privacy (**Art 21**).\n(5) **Risk of political control:**\n  - Hampers democracy.\n(6) **Arbitrary takedown of posts, videos** by Ministry of Information Broadcasting.\n\n### **Way Ahead**\n- **Shreya Singhal case** (struck down Section 66A of IT Act).\n- Kerala High Court recognised Right to Internet under **Art 21**.\n- Independent oversight mechanism.\n- Clear, codified laws.\n- Data protection Act 2023 for transparency & grievance redressal.\n\nParticipatory and right based approach must be followed for upholding free speech, privacy and accountability in digital age.",
+          "fodder_material": {
+            "data_definitions": "Art 21 (Privacy/Internet), Shreya Singhal Case.",
+            "case_studies": "Data Protection Act 2023.",
+            "mnemonics": "C-O-P-A (Curbs, Oversurveillance, Political, Arbitrary)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the 'in-house procedure' adopted by the Apex Court to inquire into allegations of misconduct against judges of constitutional courts in India.",
+          "answer": "The independence of judiciary is the basic structure of constitution to be balanced with accountability.\n\nInquiry in case of alleged misconduct -> [in house procedure] -> evidence and fact checking against complaint.\n\nJudges to abide by code of ethics -> Misconduct can lead to impeachment (**Art 124-4**).\n\n### **Issues with In-house Mechanism**\n(1) **Lack of statutory backing:**\n  - Judges do not face binding consequences.\n(2) **Contempt of court provisions:**\n  - Misused.\n  - **Example:** Subramaniyan fined ₹1 over comments on CJI's bike.",
+          "fodder_material": {
+            "data_definitions": "Art 124(4) (Impeachment), In-house procedure.",
+            "case_studies": "Subramaniyan case.",
+            "mnemonics": "S-C-T (Statutory, Contempt, Transparency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the 'in-house procedure' adopted by the Apex Court to inquire into allegations of misconduct against judges of constitutional courts in India.",
+          "answer": "(3) **Lack of transparency in inquiry:**\n  - Alleged partiality.\n(4) **Limited outcome:**\n  - **Example:** CJI Ranjan Gogoi & sexual misconduct allegations - got clean chit.\n(5) **Lack of deterrence:**\n  - Internal inquiry mechanism lack oversight and are opaque.\n(6) **Constitutional impeachment:**\n  - No judge yet impeached!\n(7) **Oversight mechanism - missing:**\n  - Civil society etc debarred in name of contempt.\n\n### **Way forward for judicial accountability**\n(1) Transparent inquiry mechanism by independent body comprising of judges, civil society.",
+          "fodder_material": {
+            "data_definitions": "Judicial Accountability.",
+            "case_studies": "Ranjan Gogoi case.",
+            "mnemonics": "T-L-D-I-O (Transparency, Limited, Deterrence, Impeachment, Oversight)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the 'in-house procedure' adopted by the Apex Court to inquire into allegations of misconduct against judges of constitutional courts in India.",
+          "answer": "(2) **Codify contempt rules:**\n  - To balance dissent, free speech, constructive criticism with Judicial independence.\n(3) **Role of Bar Council of India:**\n  - In maintaining judicial discipline.\n(4) **Media role:**\n  - To promote responsibility.\n(5) **Codify in house mechanisms:**\n  - With statutory \"code\".\n(6) **Judicial Accountability with independent oversight body.**\n\nJudicial integrity must go beyond ensuring independence. It must ensure transparency and responsibility for ensuring [public trust].",
+          "fodder_material": {
+            "data_definitions": "Judicial Integrity.",
+            "case_studies": "Bar Council of India.",
+            "mnemonics": "C-B-M-C-J (Codify, Bar Council, Media, Code, Judicial Accountability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Recent controversies over alleged malpractices in the electoral rolls have renewed demands for the mandatory linkage of Aadhaar with Voter ID. What is your opinion? Give reasons in support of your answer.",
+          "answer": "The oxygen to Indian democracy is provided with its conduct of free and fair elections.\n\n### **Issues in electoral rolls**\n- Vote bank manipulation.\n- Bogus names in voter list.\n- Lack of timely renewal.\n- Duplicate entries.\n- Ghost identities.\n\n### **Linkage of Aadhar and Voter ID**\n### **Advantages**\n(1) **Eliminate bogus voters:**\n  - Reensures \"one person-one vote\".\n  - **Example:** Instances of non existent voters flagged during Telangana elections.",
+          "fodder_material": {
+            "data_definitions": "Aadhaar-Voter ID Linkage.",
+            "case_studies": "Telangana elections.",
+            "mnemonics": "B-V-D-G (Bogus, Vote bank, Duplicate, Ghost)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Recent controversies over alleged malpractices in the electoral rolls have renewed demands for the mandatory linkage of Aadhaar with Voter ID. What is your opinion? Give reasons in support of your answer.",
+          "answer": "(2) **Contain electoral malpractices:**\n  - Reduce ghost voters.\n  - Curb vote bank politics.\n(3) **Enhances accuracy:**\n  - Easy, robust updates of electoral roll possibly.\n(4) **Efficiency in data management:**\n  - By centralised database.\n  - Enhances coordination between ECI and SECs.\n\n### **Risks of linkage**\n(1) **Against Right to privacy:**\n  - Aadhaar is for welfare delivery not surveillance of voters.\n(2) **Risks exclusion:**\n  - About 12% population still without Aadhaar.\n(3) **Against democracy:**\n  - Cannot force linkage.",
+          "fodder_material": {
+            "data_definitions": "Right to Privacy.",
+            "case_studies": "Aadhaar exclusion.",
+            "mnemonics": "A-C-E-D (Accuracy, Contain, Exclusion, Democracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Recent controversies over alleged malpractices in the electoral rolls have renewed demands for the mandatory linkage of Aadhaar with Voter ID. What is your opinion? Give reasons in support of your answer.",
+          "answer": "(4) **Against electoral neutrality:**\n  - Risks of breach of personal data.\n(5) **Risk of misuse:**\n  - To target voters for vote bank.\n\n### **Way Ahead**\n- Voluntary linkage.\n- Stronger framework for data protection.\n- Use of EPIC, authentication means for electoral democracy.\n- Third party oversight to curb misuse (e.g., Judicial oversight).\n- Awareness of masses (digital literacy).\n\nAadhaar - voter ID linkage will help in effective data management and democratic inclusivity but it must be backed by **Puttaswamy judgement**.",
+          "fodder_material": {
+            "data_definitions": "Puttaswamy Judgement.",
+            "case_studies": "Data Protection.",
+            "mnemonics": "V-S-U-T-A (Voluntary, Stronger, Use, Third-party, Awareness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Lateral entry into civil services is seen as a reformative step, yet it continues to attract criticism and controversy. Discuss.",
+          "answer": "**Hota Committee** and the **2nd ARC** recommended for reforms in civil services through lateral entry to strengthen the steel frame of our country.\n\n### **Lateral Entry - A Reformative Step**\n(1) **Fills vacancy:**\n  - There are more than 15000 vacancies at all India service level (Lateral Entry - fills the gap).\n(2) **Provides specialised expertise:**\n  - In age of digital era (AI, new issues like cyber security).\n(3) **Improves governance:**\n  - Role in NITI Aayog 3 year Action Agenda.",
+          "fodder_material": {
+            "data_definitions": "Lateral Entry, Hota Committee, 2nd ARC.",
+            "case_studies": "NITI Aayog Action Agenda.",
+            "mnemonics": "V-E-G (Vacancy, Expertise, Governance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Lateral entry into civil services is seen as a reformative step, yet it continues to attract criticism and controversy. Discuss.",
+          "answer": "(4) **Dealing complex administrative situations:**\n  - Subject specific insights, Technical knowhows.\n(5) **Entry and retention of talent:**\n  - As suggested by 6th pay commission.\n(6) **Lead by example:**\n  - **Example:** Vijay Kelkar, Raghuram Rajan (lateral entrants).\n\n### **How criticisms and controversy exist**\n(1) **Bypasses the merit system:**\n  - Of UPSC CSE exam.\n(2) **Short term tenure:**\n  - Can hinder long term accountability.\n(3) **Coordination with existing bureaucracy:**\n  - May be difficult.\n(4) **Demoralises the service officers:**\n  - Of inequality with lateral entrants.",
+          "fodder_material": {
+            "data_definitions": "Meritocracy.",
+            "case_studies": "Vijay Kelkar, Raghuram Rajan.",
+            "mnemonics": "C-E-L-B-S-C (Complex, Entry, Lead, Bypasses, Short-term, Coordination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Lateral entry into civil services is seen as a reformative step, yet it continues to attract criticism and controversy. Discuss.",
+          "answer": "(5) **Risk of partiality and unfair favouritism:**\n  - In appointments.\n(6) **Political vandanta:**\n  - In appointment to higher posts.\n(7) **Lateral recruits:**\n  - Untrained in ground level administrative know-hows.\n\n### **Suggestions / Way Ahead**\n(1) **Clear guidelines for transparent recruitment:**\n  - As suggested by Surinder Committee.\n(2) **Performance evaluation.**\n(3) **On ground training before induction.**\n(4) **Balanced approach - hybrid model:**\n  - With existing bureaucracy & field domain experts.\n\nTransparency and specialisation have to find a balance to ensure the strength of Indian bureaucracy.",
+          "fodder_material": {
+            "data_definitions": "Surinder Committee.",
+            "case_studies": "Hybrid Model.",
+            "mnemonics": "P-P-U-C-P-O-B (Partiality, Political, Untrained, Clear, Performance, On-ground, Balanced)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "While rankings aim to benchmark the performance of Higher Education Institutions (HEIs), concerns remain about whether current ranking frameworks reflect the broader goals of education. Suggest measures to make the ranking system more objective, inclusive, and aligned with educational and societal outcomes.",
+          "answer": "The **NIRF**, **QS world rankings** for higher educational institutions promote competitiveness, accountability and quality for better outcomes.\n\n### **Concerns with Rankings**\n(1) **Over emphasis on research:**\n  - **Example:** Publications, h-index dominate.\n(2) **Neglects equity:**\n  - Does not emphasis on gender inclusivity, diversity of students.\n(3) **Teaching Quality measurement:**\n  - Unaccounted.\n(4) **Social impact assessment:**\n  - Of educational outcomes not done.",
+          "fodder_material": {
+            "data_definitions": "NIRF, QS Rankings.",
+            "case_studies": "HEI Ranking Frameworks.",
+            "mnemonics": "R-E-T-S (Research, Equity, Teaching, Social)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "While rankings aim to benchmark the performance of Higher Education Institutions (HEIs), concerns remain about whether current ranking frameworks reflect the broader goals of education. Suggest measures to make the ranking system more objective, inclusive, and aligned with educational and societal outcomes.",
+          "answer": "(5) **Urban and elite bias:**\n  - Neglect of rural based institutions.\n(6) **Concerns of independence:**\n  - Third party verification of data rarely conducted.\n\n### **Measures of Outcome Aligned Rankings**\n(1) **Incorporate Quality Teaching along with research:**\n  - NAAC assessments, pedagogical innovations, performance evaluations.\n(2) **Focus on inclusive education:**\n  - Rank enrolments of SC/ST/OBC/women, diversity scholarships, diverse education (STEM, Humanities).\n(3) **Outcome based evaluation:**\n  - Employability rankings, job placement rates.",
+          "fodder_material": {
+            "data_definitions": "NAAC.",
+            "case_studies": "Inclusive Education.",
+            "mnemonics": "U-I-Q-I-O (Urban, Independence, Quality, Inclusive, Outcome)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "While rankings aim to benchmark the performance of Higher Education Institutions (HEIs), concerns remain about whether current ranking frameworks reflect the broader goals of education. Suggest measures to make the ranking system more objective, inclusive, and aligned with educational and societal outcomes.",
+          "answer": "(4) **Reward participatory learnings:**\n  - **Example:** Ranking on industrial linkage, NGO tie ups, collaboration with MSMEs, panchayats etc.\n(5) **Assessment of lifelong learning:**\n  - Through alumni engagement and meets.\n(6) **Categorical rankings:**\n  - Medical colleges, engineering, Humanities (as done by NIRF-India).\n(7) **Blend with good global practices:**\n  - Include parameters from QS world rankings: international admissions, Research labs, Diverse professionalism.\n(8) **Reward innovation:**\n  - **Example:** Through Atal Innovation Mission.\n\nAn educated youth is the future of Indian workforce and writer of Indian growth story thus broad, inclusive, diverse and specialised framework for ranking will help improve.",
+          "fodder_material": {
+            "data_definitions": "Atal Innovation Mission.",
+            "case_studies": "NIRF Categorical Rankings.",
+            "mnemonics": "P-A-C-B-R (Participatory, Assessment, Categorical, Blend, Reward)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the factors behind the growing salience of the Arctic region in international politics. Discuss, in this context, strategies for India to recalibrate its Arctic engagement.",
+          "answer": "The Arctic region known for its rich resources is gaining salience in international geopolitics.\n\n### **Reasons for Growing Salience of Arctic**\n1) **Arctic amplification:**\n  - Melting arctic is acting as opportunity in disguise for economic gains.\n2) **Free up resources:**\n  - Natural gas → contested, Hydrates, Hydrocarbons.\n3) **Trade routes:**\n  - For shipping and short route to connect with Asia.",
+          "fodder_material": {
+            "data_definitions": "Arctic Amplification.",
+            "case_studies": "Arctic Council.",
+            "mnemonics": "A-R-T (Amplification, Resources, Trade)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the factors behind the growing salience of the Arctic region in international politics. Discuss, in this context, strategies for India to recalibrate its Arctic engagement.",
+          "answer": "(4) **Maritime security:**\n  - Aim for Blue economies.\n(5) **NATO and Russia's military engagement in Arctic.**\n(6) **Environmental concerns:**\n  - Melting arctic posing threat to local ecology - polar bear, Biodiversity.\n(7) **Global impacts:**\n  - Weakening of jet streams, polar vortex creating existential issues in USA, Canada, Northern Europe (blizzards etc).\n  - Also has potential to influence monsoons.\n\n### **Strategies of Indian Engagement**\n(1) **Observer status in Arctic Council:**\n  - Partnership in sustainable development in Arctic.",
+          "fodder_material": {
+            "data_definitions": "Blue Economy, Polar Vortex.",
+            "case_studies": "NATO-Russia Arctic engagement.",
+            "mnemonics": "M-N-E-G (Maritime, NATO, Environmental, Global)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the factors behind the growing salience of the Arctic region in international politics. Discuss, in this context, strategies for India to recalibrate its Arctic engagement.",
+          "answer": "(2) **Research base:**\n  - At Himadri (Svalbard, Norway).\n(3) **Engage multilateral partners:**\n  - With Nordic countries, Russia.\n(4) **Safeguard maritime interests:**\n  - Blue economy, MAHASAGAR initiative.\n(5) **Access to North Sea Route:**\n  - To reduce shipping costs.\n(6) **Climate Diplomacy:**\n  - Through UNFCCC COP, G20 platform.\n(7) **Advocate for Global south in Arctic geopolitics:**\n  - For equitable governance.\n(8) **Energy Corporations:**\n  - To access Natural gas, Rare earths for energy security.\n\nIndia and the world must be guided by **Polar Code** in sustainable development of the Arctic.",
+          "fodder_material": {
+            "data_definitions": "Polar Code, Himadri.",
+            "case_studies": "MAHASAGAR initiative.",
+            "mnemonics": "R-E-M-A-C-A-E (Research, Engage, Maritime, Access, Climate, Advocate, Energy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Bangladesh is a key pillar of India's Neighborhood First policy, but recent developments on both sides threaten to disrupt the 'Sonali Adhyay' in bilateral relations. Analyze.",
+          "answer": "India shared the largest length (~ 4000km) border with Bangladesh and has been key to 1971 Bangladesh Liberation war.\n\n### **Significance of Bangladesh**\n- Geostrategic significance (~4000km long border).\n- Vital for connectivity to Northeast.\n  - **Example:** Road/Rail connect established between Kolkata and Agartala.\n- Trade ties.\n- Cultural link (Bengali language).\n- Door to Act East policy of India.",
+          "fodder_material": {
+            "data_definitions": "Neighborhood First Policy, Sonali Adhyay.",
+            "case_studies": "1971 Liberation War.",
+            "mnemonics": "G-C-T-C (Geostrategic, Connectivity, Trade, Cultural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Bangladesh is a key pillar of India's Neighborhood First policy, but recent developments on both sides threaten to disrupt the 'Sonali Adhyay' in bilateral relations. Analyze.",
+          "answer": "### **Bangladesh - Key Pillar for India**\n(1) **Geostrategic significance:**\n  - ~4000km long border.\n(2) **Vital for connectivity to Northeast:**\n  - **Example:** Road/Rail connect established between Kolkata and Agartala.\n(3) **Economic value:**\n  - Trade worth $18 billion in 2023-24.\n  - India offered line of credit.\n(4) **Role in security:**\n  - Of border regions (Intelligence sharing, border security).\n(5) **Connectivity projects:**\n  - BBIN agreement, inland water transport.\n(6) **Cultural links:**\n  - Bangladeshi students, liberation war history, language diplomacy (Bengali).\n\n### **Issues Threatening 'Sonali Adhyay'**\n(1) **Teesta water dispute:**\n  - Bangladesh riparian state, disputes in river sharing agreement (opposition from West Bengal).",
+          "fodder_material": {
+            "data_definitions": "BBIN, Teesta Water Dispute.",
+            "case_studies": "Kolkata-Agartala connectivity.",
+            "mnemonics": "G-C-E-S-C-C (Geostrategic, Connectivity, Economic, Security, Connectivity, Cultural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Divya_Rank_182_2025_GS2_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Bangladesh is a key pillar of India's Neighborhood First policy, but recent developments on both sides threaten to disrupt the 'Sonali Adhyay' in bilateral relations. Analyze.",
+          "answer": "(2) **Issue of illegal migrants:**\n  - To Assam, West Bengal.\n(3) **Illegal activities around border:**\n  - Smuggling drugs, arms trafficking, cattle/human smuggling.\n(4) **Chinese involvement:**\n  - Through BRI, port development.\n(5) **Assam Accord, NRC, CAA, 2019:**\n  - Anxiety in Bangladesh.\n\n### **Preserving Sonali Adhyay - Strategies**\n(1) **Dispute resolution:**\n  - **Example:** As done by 100th amendment Act, need of water sharing (Teesta) Treaty.\n(2) **Border fencing and surveillance.**\n(3) **Enhance cultural exchange.**\n(4) **Secure maritime interests:**\n  - In Bay of Bengal, Military exercises.\n(5) **Counter Chinese nexus:**\n  - Swift infrastructure project, revival of BBIN.\n\nIndia - Bangladesh ties are vital for upholding **Gujaral Doctrine**.",
+          "fodder_material": {
+            "data_definitions": "Gujaral Doctrine, 100th Amendment Act.",
+            "case_studies": "CAA 2019, BRI.",
+            "mnemonics": "D-M-I-A-C (Dispute, Migrants, Illegal, Anxiety, Counter)."
+          }
+        }
+      ]
+    }
+  ]
+}

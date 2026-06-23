@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Aditya Pathak",
+  "candidate_rank": "189",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-22 11:12:07",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) \"Extraordinary powers must be exercised with extraordinary care.\" Discuss in the context of Article 142 of the Indian Constitution.",
+          "answer": "### **Art 142** - empowers the Supreme Court to do complete justice in case of\n- constitutional / legislative vacuum\n- failure of Central / State government to discharge their duties\n- violation of rights - esp of vulnerable groups\n\nEx SC used its extraordinary powers to strike down illegal election of Chandigarh's Mayor\n\n### **Extraordinary Care**\n- Separation of powers - SC's main duty is to interpret laws & not",
+          "fodder_material": {
+            "data_definitions": "Article 142 provides the Supreme Court with the power to pass such decree or make such order as is necessary for doing complete justice in any cause or matter pending before it.",
+            "case_studies": "Chandigarh Mayor Election case, Union Carbide case.",
+            "mnemonics": "V-F-V (Vacuum, Failure, Violation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) \"Extraordinary powers must be exercised with extraordinary care.\" Discuss in the context of Article 142 of the Indian Constitution.",
+          "answer": "make them\n- Accountability - Judges are not elected\n- Credibility - threatened if SC issues unworkable judgements/order or if the Executive ignores them\n- Independence of Judiciary - may be endangered on a quid-pro-quo basis\n- Dilution of Democracy - if important matters are not deliberated but ad-judged by SC\n\nWay forward - the honorable SC has itself outlined the limitations & specified guidelines/principles to guide exercise of power under 142. They must be followed.",
+          "fodder_material": {
+            "data_definitions": "Judicial restraint is the principle that judges should limit the exercise of their own power.",
+            "case_studies": "Supreme Court Bar Association v. Union of India.",
+            "mnemonics": "A-C-I-D (Accountability, Credibility, Independence, Dilution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Why are State Legislative Assemblies involved in the election of the President but excluded from the process of impeachment?",
+          "answer": "President - the Executive Head of State of the Union of India (Centre & States)\n\nElectoral College of Presidential Election\n{\nElected MPs of LS/RS\nElected MLAs of SLAs\n}\n\n### **Involvement of SLAs**\n- in line with Federal Structure of Indian Polity\n- to give representation to people at the state level - although indirectly\n- to broaden the Electoral College",
+          "fodder_material": {
+            "data_definitions": "Article 54 deals with the election of the President; Article 61 deals with the impeachment process.",
+            "case_studies": "Presidential Election 2022.",
+            "mnemonics": "F-R-B (Federal, Representation, Broadening)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Why are State Legislative Assemblies involved in the election of the President but excluded from the process of impeachment?",
+          "answer": "- to prevent regionalism in the election of HOS\n- to ensure representation regardless of geographical proximity/ isolation from the political Capital -> Unity & Integrity of India\n\n### **Exclusion from Impeachment**\n- a quasi-judicial process - requires investigation & trial in a house\n- to simplify the procedure & impart certainty to final decision\n- SLAs may delay the process\n- to prevent politicisation of the process",
+          "fodder_material": {
+            "data_definitions": "Impeachment is a quasi-judicial process initiated only in Parliament.",
+            "case_studies": "None.",
+            "mnemonics": "S-P-P (Simplify, Prevent delay, Prevent politicisation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Private Member's Bills (PMBs) seldom become law in India, yet they are an important aspect of parliamentary democracy. Bring out their significance and suggest steps to strengthen the PMB process.",
+          "answer": "PMBs - Bills introduced by MPs & not ministers are called PMBs. The last time a PMB became a law was in 1970s\n\n### **Features**\n- introduced on alt Fridays,\n- scrutinized by Committee on PMB\n- sole responsibility of MP - MoLaw not involved\n- defeat of PMB => defeat of govt.\n\n### **Significance**\n- allow MPs to initiate legislation on important issues ignored by Govt\n**Example:** Bill on Maximum Work Hours",
+          "fodder_material": {
+            "data_definitions": "Private Member's Bill is a bill introduced by any member of Parliament other than a Minister.",
+            "case_studies": "Rights of Transgender Persons Bill (2014).",
+            "mnemonics": "I-A-A-L (Initiate, Alternative, Attention, Lower burden)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Private Member's Bills (PMBs) seldom become law in India, yet they are an important aspect of parliamentary democracy. Bring out their significance and suggest steps to strengthen the PMB process.",
+          "answer": "- allow MPs from ruling party to take an independent stand\n- attract Parliaments attention to crucial matters\n- lower burden on Govt\n\n### **Steps to Strengthen PMB Process**\n- Time alotted for PMBs must not be used for govt business\n- Sub-Committee within Committee on PMBs - to prioritize PMBs & alot time expeditiously\n- Amendment of Rules of LS/RS - to streamline the procedure\n- Necessary Assistance from MoLaw\n- Strengthen LAMP Fellowship Prog",
+          "fodder_material": {
+            "data_definitions": "LAMP (Legislative Assistant to Member of Parliament) Fellowship.",
+            "case_studies": "None.",
+            "mnemonics": "T-S-A-A-S (Time, Sub-committee, Amendment, Assistance, Strengthen)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Highlight the key points of convergence and divergence between the judicial systems of India and USA.",
+          "answer": "India, the largest democracy, & USA, the oldest democracy, have robust & independent judicial systems.\n\n### **[Points of Convergence]**\n- Power of Judicial Review\n- Independence of Judiciary\n- Protector / Guarantor of Fundamental Rights\n- Original Jurisdiction (+ Exclusive) of SC of India & SCOTUS in Centre-State / Inter-State disputes\n\n### **[Points of Divergence]**\n      India              |         US\n- Integrated Judiciary | - Separate Judiciary",
+          "fodder_material": {
+            "data_definitions": "Judicial Review is the power of courts to examine the actions of the legislative, executive, and administrative arms of the government.",
+            "case_studies": "Marbury v. Madison (USA).",
+            "mnemonics": "J-I-P-O (Judicial Review, Independence, Protector, Original Jurisdiction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Comparison of the Indian constitutional scheme with that of other countries.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Highlight the key points of convergence and divergence between the judicial systems of India and USA.",
+          "answer": "for States & Union/ Federation\n- No role of Executive in appointment of Judges of SC/HC\n- Narrower power of Judicial Review - based on Procedure Estd by Law\n- 34 Judges in SC - sit in benches\n- Parliament can extend Powers & Jurisdiction of SC/HCs\n- Fixed tenure of Judges\n\n- Political appointment of Judges of SCOTUS & Circuit Courts\n- Broader power of JR - based on Due Process of Law\n- All 9 judges of SCOTUS sit together - No benches\n- Congress has no such power - already determined by Constn\n- Lifetime tenure",
+          "fodder_material": {
+            "data_definitions": "Due Process of Law vs Procedure Established by Law.",
+            "case_studies": "Maneka Gandhi case (India).",
+            "mnemonics": "P-A-J-T (Political, All judges, Jurisdiction, Tenure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) The role of Election Commission of India has evolved beyond conducting elections to becoming a guardian of electoral democracy. Critically evaluate.",
+          "answer": "Article 324 empowers ECI to exercise control & jurisdiction over the electoral process in India\n\nECI conducts elections for\n- Lok Sabha & Rajya Sabha\n- Vidhan Sabha & Parishad\n- office of President & VP\n\n### **Role in Conducting Elections**\n- Preparation/update of rolls\n- notification / declaration of Elections / results\n- Punishment for violation of MCC\n- Scrutiny of nomination papers as per RPA, 1951",
+          "fodder_material": {
+            "data_definitions": "Article 324: Superintendence, direction and control of elections to be vested in an Election Commission.",
+            "case_studies": "T.N. Seshan era reforms.",
+            "mnemonics": "P-N-P-S (Preparation, Notification, Punishment, Scrutiny)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) The role of Election Commission of India has evolved beyond conducting elections to becoming a guardian of electoral democracy. Critically evaluate.",
+          "answer": "### **Role as Guardian of Electoral Democracy**\n\n- ensures 'one person one vote' - by issuing EPICs\n- ensures Universal Adult Franchise - by continuous update of electoral rolls\n- Introduction of innovative technology\n  - EVMs - prevents booth capturing\n  - VVPATs - ensures 'right vote'\n  - Totalizer - 'anonymity' of voters\n- Proposal to introduce distant voting\n  - preserves 'right to vote' of migrants -> broadens representation\n- Initiatives\n  - SVEEP - voter Education\n  - App to report MCC violation",
+          "fodder_material": {
+            "data_definitions": "SVEEP: Systematic Voters' Education and Electoral Participation program.",
+            "case_studies": "Introduction of VVPATs.",
+            "mnemonics": "O-U-T-D-S (One person, Universal, Technology, Distant, SVEEP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) What is the rationale behind the ‘three-language formula’ in India’s education policy? Also highlight the challenges associated with its adoption and implementation across the country.",
+          "answer": "The New Education Policy (NEP) of 2020 introduced the 'Three Language Formula' for India's school education system.\n\n### **Features**\n- 2 out of 3 languages should be native to India\n- No compulsion on States to choose a particular language.\n- Education in mother tongue preferably till 5th Grade\n\n### **Rationale**\n- learning multiple languages\n- develops cognitive faculties",
+          "fodder_material": {
+            "data_definitions": "Three-language formula: A policy framework for language learning in schools.",
+            "case_studies": "NEP 2020.",
+            "mnemonics": "C-P-D (Cognitive, Personality, Diversity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) What is the rationale behind the ‘three-language formula’ in India’s education policy? Also highlight the challenges associated with its adoption and implementation across the country.",
+          "answer": "• helps in overall personality development\n• exposes students to diverse literature\n- growth of regional languages in India\n- greater interaction between people from distinct backgrounds -> Unity & Integrity\n\n### **Challenges**\n- poor literacy in just one/two languages\n- Extra resources - teachers, classrooms\n- apprehensions of attack on States' linguistic culture - **Example:** Tamil Nadu\n- Insufficient evidence on impact on cognitive skills\n\n### **Way Forward**\n- focus on FLN in short-term\n- adopt 'Singapore Model' - one local language & English.\n- Greater consultation with stakeholders",
+          "fodder_material": {
+            "data_definitions": "FLN: Foundational Literacy and Numeracy.",
+            "case_studies": "Tamil Nadu language policy.",
+            "mnemonics": "L-E-A-I (Literacy, Extra resources, Apprehensions, Impact)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) 'Emerging environmental concerns and evolving ecosystem perspectives demand a reimagined approach to rural water governance.' Discuss the key interventions needed to recalibrate rural water policies with special emphasis on the role of communities.",
+          "answer": "*(Note: The candidate did not provide an answer for this question on page 15.)*",
+          "fodder_material": {
+            "data_definitions": "Jal Jeevan Mission (JJM) aims to provide safe and adequate drinking water through individual household tap connections.",
+            "case_studies": "Hiware Bazar water conservation model.",
+            "mnemonics": "C-A-R-E (Community, Accountability, Resilience, Efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Identify and discuss the challenges hindering effective implementation of gender-sensitive policies and schemes in the country.",
+          "answer": "The recent Union Budget (2025-26) allocated about Rs 8.5 lakh Crores for gender-specific policies & schemes in the country, highlighting GoI's resolve in this direction.\n\n### **Challenges hindering effective implementation**\n\n- Lack of data - what can't be measured can't be managed\n\n- Lack of gender-specific capacity building among officials\n  $\rightarrow$ normal implementation of gender-specific schemes\n  $\rightarrow$ No sense of urgency",
+          "fodder_material": {
+            "data_definitions": "Gender Budgeting: A tool to ensure that the benefits of development reach women as much as men.",
+            "case_studies": "Beti Bachao Beti Padhao.",
+            "mnemonics": "D-C-F-A-A (Data, Capacity, Feedback, Accountability, Administrative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Identify and discuss the challenges hindering effective implementation of gender-sensitive policies and schemes in the country.",
+          "answer": "- Lack of a feedback mechanism to assess the usefulness of schemes & make corrective actions\n- Lack of accountability & suitable action in case of negligence -> emboldens sub-par behaviour\n- Administrative & Political Causes\n  < 14% MPs in LS are women\n  low level of participation in higher bureaucracy\n\n### **Way Forward**\n- Separate Output-Outcome budget for gender-specific policies/schemes\n- Separate CAG Audit\n- Gender sensitive Training\n- Increasing women's representation",
+          "fodder_material": {
+            "data_definitions": "Output-Outcome Budgeting: Linking financial outlays to physical outcomes.",
+            "case_studies": "None.",
+            "mnemonics": "B-A-T-I (Budget, Audit, Training, Increasing representation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) 'Effective transboundary water management can act as a catalyst for regional peace and cooperation.' In light of this statement, bring out the opportunities and challenges for India in leveraging 'water diplomacy' in its neighbourhood.",
+          "answer": "Recently the IWT between India & Pakistan was suspended by India in the wake of the Pahalgam attacks.\n\n### **Opportunities of Water Diplomacy**\n\n- to improve relations with upper & lower riparian states\n- share hydrological data\n- exchange proposals on Hydro Projects - elicit concerns - build trust & confidence\n- use scarce water resources optimally for > 2 billion people",
+          "fodder_material": {
+            "data_definitions": "Indus Waters Treaty (IWT) 1960.",
+            "case_studies": "Teesta River dispute with Bangladesh.",
+            "mnemonics": "R-D-P-O (Relations, Data, Proposals, Optimal use)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) 'Effective transboundary water management can act as a catalyst for regional peace and cooperation.' In light of this statement, bring out the opportunities and challenges for India in leveraging 'water diplomacy' in its neighbourhood.",
+          "answer": "- prevent all-out war\n\n### **Challenges**\n\n- water diplomacy affected by other factors\n  - terrorism - Pak\n  - border dispute - China\n\n- Insufficient mechanisms for -\n  - sharing hydro-data\n  - negotiating concerns\n\n- Overall lack of trust among countries - Indo-Pak, Indo-China\n\n- India at a relative position of disadvantage vis-a-vis China- lower riparian state\n\n### **Way Forward**\n\n- Use regional forums - BIMSTEC/SAARC\n- Mekong-Ganga Type forum for Indus & Brahmaputra",
+          "fodder_material": {
+            "data_definitions": "Riparian state: A country through which a river flows.",
+            "case_studies": "Brahmaputra river data sharing with China.",
+            "mnemonics": "T-M-T-D (Terrorism, Mechanisms, Trust, Disadvantage)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) What are the key areas of reform if the World Trade Organization (WTO) has to remain relevant in the present context of rising protectionism and trade wars?",
+          "answer": "WTO came into existence as a successor of GATT after multiple rounds of discussions. It established a 'rules-based' trading order to the advantage of developing countries like China & India.\n\n### **Issues with WTO**\n\n- consensus via Unanimity - hurdle to progress on key issues\n- Appelate body not functional\n- No agreement on agriculture, fisheries, PSH\n- preference to RTAs over the Principle of Non-discrimination",
+          "fodder_material": {
+            "data_definitions": "PSH: Public Stockholding for food security purposes.",
+            "case_studies": "Doha Development Agenda.",
+            "mnemonics": "U-A-A-P (Unanimity, Appellate, Agriculture, Preference)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) What are the key areas of reform if the World Trade Organization (WTO) has to remain relevant in the present context of rising protectionism and trade wars?",
+          "answer": "### **Key Areas of Reforms**\n\n- replace unanimity with majority for decision making\n- free appointment of Appelate Court judges from geo-politics\n- New round of talks on agri, PSH\n  L give due voice to Global South - India can act as the 'Voice of Global South'\n- Remove moratorium on Taxn on digital services -> more revenues for developing countries\n- Initiate broader multilateral reforms",
+          "fodder_material": {
+            "data_definitions": "Global South: Developing and emerging economies.",
+            "case_studies": "MC12/MC13 outcomes.",
+            "mnemonics": "M-A-V-T-M (Majority, Appellate, Voice, Tax, Multilateral)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) The basic structure doctrine acts as a constitutional compass in balancing Parliament's legislative authority and constitutional supremacy. Comment.",
+          "answer": "Basic Structure Doctrine - Evolved by the SC in multiple cases after the landmark Keshavanand Bharti Case (1973)\n\n- Raj Narain Case (1975)\n- Menaka Gandhi Case (1976)\n- Minerva Mills Case (1980)\n- Bommai Case (1994)\n- Coelho Case (2007)\n\n### **Features of BS**\n- Parliamentary Democracy\n- Secularism\n- Fundamental Rights\n- Federal Structure\n- Independence of Judiciary",
+          "fodder_material": {
+            "data_definitions": "Basic Structure Doctrine: Certain features of the Constitution are beyond the amending power of Parliament.",
+            "case_studies": "Kesavananda Bharati v. State of Kerala (1973).",
+            "mnemonics": "P-S-F-F-I (Parliamentary, Secularism, Fundamental Rights, Federal, Independence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) The basic structure doctrine acts as a constitutional compass in balancing Parliament's legislative authority and constitutional supremacy. Comment.",
+          "answer": "### **Constitutional Compass in balancing Parliament's legislative Authority & constitutional Supremacy**\n\n- Parliament alone is empowered to make laws at the central level\n{\nensures will of the people.\nHowever, BS doctrine prevents Parliamentary laws from\n• violating FRs\n• being repugnant to constitutional provisions\n• violating Doctrine of Pith & Substance\n\n- Indian Polity - a synthesis between",
+          "fodder_material": {
+            "data_definitions": "Doctrine of Pith and Substance: Used to determine the true nature of a law.",
+            "case_studies": "Minerva Mills case.",
+            "mnemonics": "F-R-P (Fundamental Rights, Repugnancy, Pith and Substance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) The basic structure doctrine acts as a constitutional compass in balancing Parliament's legislative authority and constitutional supremacy. Comment.",
+          "answer": "Judicial Supremacy of the US & Parliamentary sovereignty of UK - BS doctrine ensures this by emphasising the supremacy of Constitution above all\n- Laws / bye-laws can't exceed the constitutional framework\n- Central govt / Parliament cannot encroach the legislative competence of State legislatures\n\n- Power of Judicial Review - empowers SC/HCs to examine the constitutional validity of laws. This leads to\n- confidence in the Parliamentary System\n- credibility/legitimacy of laws",
+          "fodder_material": {
+            "data_definitions": "Judicial Supremacy vs Parliamentary Sovereignty.",
+            "case_studies": "I.R. Coelho case.",
+            "mnemonics": "S-C-L-J (Supremacy, Competence, Legitimacy, Judicial Review)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Discuss the role of 74th Constitutional Amendment Act in strengthening urban governance in India. What are the fiscal constraints faced by Urban Local Bodies (ULBs)?",
+          "answer": "74th CAA (1992) - provided constitutional status to ULBs & obligated state Governments to adopt a system of ULBs which is consistent with the provisions of the Act.\n\n### **Provisions**\n- Part IX A - Municipalities\n- Articles 243P - 243ZG\n- 12th Schedule - 18 Functions\n\n### **Pivotal to Inclusive / Efficient UG**\n- aligned with Principle of Subsidiarity - local issues are addressed best at the local level → Efficiency.\n- Stakeholder approach to Governance - involve representatives at the",
+          "fodder_material": {
+            "data_definitions": "Principle of Subsidiarity: Matters should be handled by the smallest, lowest or least centralized competent authority.",
+            "case_studies": "74th Amendment Act.",
+            "mnemonics": "S-S-A (Subsidiarity, Stakeholder, Accountability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Discuss the role of 74th Constitutional Amendment Act in strengthening urban governance in India. What are the fiscal constraints faced by Urban Local Bodies (ULBs)?",
+          "answer": "local level who are closer to the people -> Inclusivity\n\n- Effect Accountability at the local level\n- allow heterogeniety in policies & approaches -> No 'One Size Fits All'\n\n### **Fiscal Constraint**\n- insufficient devolution of powers to levy, collect and appropriate tolls, taxes, fines & duties (TTFD)\n- Reports of SFC not accepted by many governments -> no sharing of taxes\n- Reluctance of ULBs to leverage fiscal power, if any.",
+          "fodder_material": {
+            "data_definitions": "SFC: State Finance Commission.",
+            "case_studies": "None.",
+            "mnemonics": "T-S-R (TTFD, SFC, Reluctance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Discuss the role of 74th Constitutional Amendment Act in strengthening urban governance in India. What are the fiscal constraints faced by Urban Local Bodies (ULBs)?",
+          "answer": "- thin tax base - heavy reliance on property taxes\n- low share of Non-tax Revenues\n\n### **[Institutionally weak]**\n\n- reluctance of State Govts to devolve Functions & Functionaries\n- Lack of Capacity building among elected representatives\n\n- Weak position of Mayor\n\n- Interference by Bureaucracy\n\n- Tied nature of Funds → lack of autonomy\n\n### **Way Forward**\n- Full & timely devolution of 3Fs\n- Innovative financing < Bonds\n- 2% of GST to ULBs/PRIs - Kelkar",
+          "fodder_material": {
+            "data_definitions": "3Fs: Functions, Funds, Functionaries.",
+            "case_studies": "Kelkar Committee recommendations.",
+            "mnemonics": "F-C-M-B-A (Functions, Capacity, Mayor, Bureaucracy, Autonomy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) \"The judiciary has functioned as an institutional corrective, redefining and refining the contours of the Governor's office to prevent its misuse and uphold constitutional principles.\" Discuss this statement with the help of relevant case laws.",
+          "answer": "The Constitution of India provides a Governor for each state who acts in two capacities:\n- Constitutional Head of State\n- Agent of the Central Govt.\n\n### **Constitutional Provisions:**\n- 153 - all executive authority of State is vested in Governor\n- 163 - Council of Ministers to aid & advice Governor\n- 164 - Power to appoint CM & CoM\n- 200 - Options open to Governor when a bill is presented to him",
+          "fodder_material": {
+            "data_definitions": "Governor: Constitutional head of the state, appointed by the President.",
+            "case_studies": "S.R. Bommai v. Union of India.",
+            "mnemonics": "C-A-A-O (Constitutional head, Agent, Authority, Options)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) \"The judiciary has functioned as an institutional corrective, redefining and refining the contours of the Governor's office to prevent its misuse and uphold constitutional principles.\" Discuss this statement with the help of relevant case laws.",
+          "answer": "- 213 - Power to promulgate Ordinances\n\n### **Judiciary's Role as Institutional Corrective**\n\n- Prevented Governor from delaying assent to bills - **Example:** State of Tamil Nadu case (2025). This ensured\n- basic principle of parliamentary democracy - legitimacy of a law initiated by a popularly elected govt\n- continuance of administration\n- timeline for a future - 1t 3 months in specific cases\n\n- Prevented Governor from dismissing",
+          "fodder_material": {
+            "data_definitions": "Ordinance: Temporary law promulgated by the Governor when the state legislature is not in session.",
+            "case_studies": "Tamil Nadu Governor case (2025).",
+            "mnemonics": "P-L-C-T (Principle, Legitimacy, Continuance, Timeline)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) \"The judiciary has functioned as an institutional corrective, redefining and refining the contours of the Governor's office to prevent its misuse and uphold constitutional principles.\" Discuss this statement with the help of relevant case laws.",
+          "answer": "a govt without providing them reasonable opportunity to prove majority in VS\nL [EX] State of Uttarakhand Case (2016)\nState of Arunachal Pradesh Case\nThis ensured\n{\nRule of Majority\nVertical Separation of Power\n\n- Bommai Case (1994) - laid down guidelines for 'Proper' & 'Improper' Use of Art 356\n\n- Additional Observations of SC\n- Governor must act as a guide & philosopher to State Govts\n- Satisfaction of Governor - based on relevant material not personal biases",
+          "fodder_material": {
+            "data_definitions": "Article 356: President's Rule in states.",
+            "case_studies": "Nabam Rebia case (Arunachal Pradesh).",
+            "mnemonics": "R-V-G-S (Rule of majority, Vertical separation, Guidelines, Satisfaction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) How is the 'vertical' and 'horizontal' devolution of taxes to the states decided? Highlighting the concerns raised by some states regarding the devolution of taxes, suggest corrective measures.",
+          "answer": "Article 280 - empowers President to constitute a Finance Commission every 5 years to determine\n- Vertical devolution of taxes/duties between Centre/States\n- Horizontal devolution among States\n\n### **Vertical Devolution** - decided based on the expenditure needs of centre (Defence, CS, CSS, Railways) & States (Education, health, LG) - 41/59\n\n### **Horizontal Devolution** - decided based on a formula with multiple components",
+          "fodder_material": {
+            "data_definitions": "Finance Commission: Constitutional body for fiscal federalism.",
+            "case_studies": "15th Finance Commission.",
+            "mnemonics": "V-H-E (Vertical, Horizontal, Expenditure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) How is the 'vertical' and 'horizontal' devolution of taxes to the states decided? Highlighting the concerns raised by some states regarding the devolution of taxes, suggest corrective measures.",
+          "answer": "& different weights :\n- Income distance\n- Population < 1971\nDemographic Performance\n- Tax Effort\n- Forest & Ecology\n\n### **[Concerns Raised by States]**\n- rising share of cess & surcharge in Centre's GTR -> reduced divisible pool - increased from 7% in 2000 to 21% in 2020\n\n- Higher weight to Equity Criterions (~ 85%) than to Efficiency Criterions (~15%) < Tax Effort Demographic Performance",
+          "fodder_material": {
+            "data_definitions": "Divisible Pool: Taxes collected by the Centre that are shared with States.",
+            "case_studies": "None.",
+            "mnemonics": "I-P-T-F (Income, Population, Tax, Forest)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) How is the 'vertical' and 'horizontal' devolution of taxes to the states decided? Highlighting the concerns raised by some states regarding the devolution of taxes, suggest corrective measures.",
+          "answer": "- Income distance criterion punishing States with higher PCI\n-> Some states like Bihar get more than they contribute while Southern states get less\n\n### **[Corrective Measures]**\n\n- representation to States in Constitution of FC - in ToR\n- reduction in Cess/Surcharge\n- 50:50 share of Efficiency & Equity criterions\n- making FC a permanent body\n- improving tax base of States -> to reduce reliance on centre\n- Utilize ISC (C263) to sort-out differences",
+          "fodder_material": {
+            "data_definitions": "ISC: Inter-State Council.",
+            "case_studies": "None.",
+            "mnemonics": "R-R-E-P-I-U (Representation, Reduction, Efficiency, Permanent, Improving, Utilize)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) What steps are required for the constitutionalization of a Commission? Do you think granting constitutional status to the Central Information Commission (CIC) would strengthen the RTI regime in India? Give reasons.",
+          "answer": "A Constitutional Commission is a body that derives its mandate & powers directly from the Constitution - EX: NCBC/NCSC/NCST (338B/338/338A)\n\n### **Steps for constitutionalization of a Commission**\n\n- introducing a CAB in either house of Parliament - the CAB must contain\n   - Powers of the Commission\n   - Composition of the Commission\n   - Method of Appointment\n   - Tenure / Conditions of Service",
+          "fodder_material": {
+            "data_definitions": "Constitutional Body: A body created by the Constitution.",
+            "case_studies": "NCBC (338B).",
+            "mnemonics": "P-C-A-T (Powers, Composition, Appointment, Tenure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) What steps are required for the constitutionalization of a Commission? Do you think granting constitutional status to the Central Information Commission (CIC) would strengthen the RTI regime in India? Give reasons.",
+          "answer": "- Passage of the CAB by both the Houses\n- Assent by Prez - compulsory\n- Notification of the Constitutional Commission in the official Gazette\n\n### **[Constitutional Status to CIC]** - presently CIC is a statutory Body constituted under the RTI Act, 2008. Its Constitutionalization would ensure a more robust RTI regime via\n• ensuring 'security of tenure' of the Chief IC & other ICs -> independence from the Executive",
+          "fodder_material": {
+            "data_definitions": "RTI Act, 2005.",
+            "case_studies": "None.",
+            "mnemonics": "P-A-N (Passage, Assent, Notification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) What steps are required for the constitutionalization of a Commission? Do you think granting constitutional status to the Central Information Commission (CIC) would strengthen the RTI regime in India? Give reasons.",
+          "answer": "→ impartial functioning\n\n• give constitutional backing to the RTI → greater accountability\n\n• improve trust in the RTI regime\n  ↳ greater willingness to file RTI → participative governance\n\n• improve the proportion of RTI answered < completely on time\n\n- However, like other CBs (NCSC/ST/BC) it may face challenges\n  • lack of staff\n  • possibility of reappointment of ICs\n  • insufficient financial resources\n\nThus constitutionalization of CIC must be done keepiy in mind these challenges",
+          "fodder_material": {
+            "data_definitions": "Statutory Body: A body created by an Act of Parliament.",
+            "case_studies": "None.",
+            "mnemonics": "I-A-T-I (Independence, Accountability, Trust, Improvement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Even as India experiences consistent economic growth and has achieved self-sufficiency in food production, hunger and food insecurity remain pressing concerns. Examine the factors responsible for this paradox and suggest steps to improve the situation.",
+          "answer": "India has achieved rapid economic growth after the LPG reforms of the early - 1990s & secured self-sufficiency in food production after the multiple successful phases of Green Revolution (1960s onwards).\n\n- However hunger & food insecurity persists\n  - reflected in low rank in Global Hunger Index (~130)\n  - 80 cr Indians rely on PMGKAY\n  - High rates of Stunting (35%)",
+          "fodder_material": {
+            "data_definitions": "Global Hunger Index (GHI).",
+            "case_studies": "PMGKAY (Pradhan Mantri Garib Kalyan Anna Yojana).",
+            "mnemonics": "G-R-P (Growth, Reforms, Production)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Even as India experiences consistent economic growth and has achieved self-sufficiency in food production, hunger and food insecurity remain pressing concerns. Examine the factors responsible for this paradox and suggest steps to improve the situation.",
+          "answer": "Wasting & Underweight in NHFS-5\n\n### **Responsible Factors**\n\n- Low access - due to fragmented food markets\n- Low affordability - due to low incomes / savings - 85% workforce in informal sector\n  weak supply chains - high volatility in food prices\n- Commercialization of Agri - farmers growing for distant markets & not for own-consumption\n- Leakages in PDS\n- High rate of wastage of agri-produce",
+          "fodder_material": {
+            "data_definitions": "PDS: Public Distribution System.",
+            "case_studies": "NFHS-5 data.",
+            "mnemonics": "A-A-C-L-W (Access, Affordability, Commercialization, Leakages, Wastage)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Even as India experiences consistent economic growth and has achieved self-sufficiency in food production, hunger and food insecurity remain pressing concerns. Examine the factors responsible for this paradox and suggest steps to improve the situation.",
+          "answer": "~ 95 thousand crores in value\n- Low rate of processing & fortification\n\n### **Steps to Improve Situation**\n\n- Social & income security to informal workforce -> improved affordability\n- Localisation of agri-production -> improved access\n- Emphasis on millets / pulses\n- Strengthening supply chains of perishables - Cold storages\n- refrigerated vans\n- DBT to replace PDS\n- Boost to processing of perishables & fortifications of grains",
+          "fodder_material": {
+            "data_definitions": "DBT: Direct Benefit Transfer.",
+            "case_studies": "None.",
+            "mnemonics": "S-L-M-S-D-B (Social security, Localisation, Millets, Supply chains, DBT, Boost)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) The Union Government has recently announced that caste enumeration will be part of the upcoming census. Examine the opportunities and challenges associated with conducting a nationwide 'caste census'. Also, propose a framework for its seamless and effective conduct.",
+          "answer": "India will conduct a full-scale Caste Census for the 1st time in after Independence & 1st time after 1931\n\n### **Opportunities**\n\n- Counting of castes will lead to\n- identification of the poorest among the poor\n\n- assessment of the various provisions for welfare & development of poor castes / classes",
+          "fodder_material": {
+            "data_definitions": "Caste Census: Enumeration of population by caste.",
+            "case_studies": "1931 Census.",
+            "mnemonics": "I-A-D (Identification, Assessment, Designing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) The Union Government has recently announced that caste enumeration will be part of the upcoming census. Examine the opportunities and challenges associated with conducting a nationwide 'caste census'. Also, propose a framework for its seamless and effective conduct.",
+          "answer": "- designing of suitable policies for the most backward\n- rationalization of reservation system -> greater representation in jobs & education to the most deprived\n- understanding the true structure of Indian society - its diversity & power structures\n\n### **Challenges**\n- never done in independent India -> lack of expertise & experience\n- lack of an exhaustive list of castes -> may lead to the SECC",
+          "fodder_material": {
+            "data_definitions": "SECC: Socio-Economic and Caste Census.",
+            "case_studies": "None.",
+            "mnemonics": "R-U-L (Rationalization, Understanding, Lack of expertise)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) The Union Government has recently announced that caste enumeration will be part of the upcoming census. Examine the opportunities and challenges associated with conducting a nationwide 'caste census'. Also, propose a framework for its seamless and effective conduct.",
+          "answer": "bungle (~ 46 lakh castes)\n\n- Politicization of Caste - resurgence of 'Mandal-Kamandal Politics'\n- greater demand for reservation by multiple groups -> social tension & unrest\n- Clarity of about relative deprivation among groups -> class/caste conflicts\n\n### **Way Forward**\n- training of census officials - esp about caste names\n- publication of caste list - invite feedback\n- Timely & unaltered publication of caste data - to avoid politics\n- Multi-stake holder consultations",
+          "fodder_material": {
+            "data_definitions": "Mandal-Kamandal Politics: Political discourse around caste and religion.",
+            "case_studies": "None.",
+            "mnemonics": "P-G-C-T-P-M (Politicization, Greater demand, Clarity, Training, Publication, Multi-stakeholder)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) “AI integration in governance is no longer a choice but a necessity.” In light of this statement, discuss how AI can enhance education and healthcare governance.",
+          "answer": "Artificial Intelligence (AI) is poised to transform each & every aspect of individual & social life. As such, integration of AI in governance is a necessity & not a choice.\n\n### **AI can enhance Education Governance**\n\n- Use of AI-ML to study educational outcome patterns at various levels\n- to design evidence-based policy\n- area-specific\n- needs-specific\n- resources-specific",
+          "fodder_material": {
+            "data_definitions": "AI-ML: Artificial Intelligence and Machine Learning.",
+            "case_studies": "NEP 2020.",
+            "mnemonics": "E-D-A-N-R (Evidence-based, Design, Area, Needs, Resources)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) “AI integration in governance is no longer a choice but a necessity.” In light of this statement, discuss how AI can enhance education and healthcare governance.",
+          "answer": "- to design National Curriculum Frameworks (NCFs), under NEP by\n• including multiple data points\n• analysing differences in needs & abilities\n\n- to introduce innovate methods of teaching - learning - **Example:** customised TLM as per needs\n\n- to scrutinise Reports submitted by teachers / Education officials\n\n### **Healthcare Governance**\n\n- Early detection of widespread diseases => pre-emptive action from lab reports / sewer samples",
+          "fodder_material": {
+            "data_definitions": "TLM: Teaching Learning Material.",
+            "case_studies": "None.",
+            "mnemonics": "N-I-S-E (NCFs, Innovate, Scrutinise, Early detection)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) “AI integration in governance is no longer a choice but a necessity.” In light of this statement, discuss how AI can enhance education and healthcare governance.",
+          "answer": "- study ailments across different groups - **Example:** Anaemia among tribals\n- allocate scarce resources for better healthcare outcome\n- Public R&D in Healthcare - use of AI-ML to design customised care/vaccine\n- manage stock of medicines, devices, vaccines effectively/efficiently\n↳ timely allocation in times of public health emergency\n\nThus AI can vastly improve the governance of Education & healthcare & help in achieving SDGs",
+          "fodder_material": {
+            "data_definitions": "SDGs: Sustainable Development Goals.",
+            "case_studies": "None.",
+            "mnemonics": "S-A-R-M (Study, Allocate, R&D, Manage)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Providing a brief overview of the aims and objectives of BIMSTEC, explain its significance for India.",
+          "answer": "BIMSTEC is a collective of South Asian & South East Asian Countries formed in 1997 via the Bangkok Declaration\n\n### **Aims & Objectives**\n- act as bridge between South Asia & South East Asia\n- Enhance collaboration in areas of regional importance\n  - transport & connectivity\n  - tourism\n  - Security - esp maritime\n  - cross-border terrorism/extremism",
+          "fodder_material": {
+            "data_definitions": "BIMSTEC: Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation.",
+            "case_studies": "Bangkok Declaration.",
+            "mnemonics": "B-C-T-S (Bridge, Collaboration, Transport, Security)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Providing a brief overview of the aims and objectives of BIMSTEC, explain its significance for India.",
+          "answer": "• Smuggling of arms/narcotics\n- voice demands of developing countries in international foras - multilateral reforms\n\n- Improve P2P connections & revive ancient contacts\n\n### **Significance for India**\n- rally support of neighbors for permanent membership of UN\n- provide vision for a rules-based regional order in its neighborhood\n- aligned with crucial Indian foreign policies of < Neighborhood First, MAHASAGAR",
+          "fodder_material": {
+            "data_definitions": "MAHASAGAR: Maritime Awareness and Humanitarian Assistance and Disaster Relief.",
+            "case_studies": "None.",
+            "mnemonics": "S-V-A (Support, Vision, Aligned)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Providing a brief overview of the aims and objectives of BIMSTEC, explain its significance for India.",
+          "answer": "- Economic Integration - with markets of South East Asia / ASEAN\n\n- a mechanism to address crucial issues\n  • smuggling of drugs from the Death Triangle\n  • maritime threats in BoB\n  • inter-country water disputes\n\n- counter the aggressive approach of China in Indian Ocean\n\n- act as Net security Provider (NSP) & first responder in disasters\n\nThus, BIMSTEC is significant from both geoeconomic & geopolitical aspects.",
+          "fodder_material": {
+            "data_definitions": "Net Security Provider: A country that ensures security in its region.",
+            "case_studies": "None.",
+            "mnemonics": "E-M-C-A (Economic, Mechanism, Counter, Act)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) India's approach to its relationship with China has evolved into what can be best described as 'competitive coexistence'. Discuss in light of recent developments. What should be the broad contours of India's future China policy?",
+          "answer": "Competitive Coexistence - competition for\n- regional influence in S. Asia\n- access to important waterways\n- access to minerals - esp critical minerals\n- global influence - China's opposition to India's permanent membership\n- alignment - **Example:** recent shift in Bangladesh towards China",
+          "fodder_material": {
+            "data_definitions": "Competitive Coexistence: A state of relations where countries compete while maintaining diplomatic ties.",
+            "case_studies": "Bangladesh-China relations.",
+            "mnemonics": "R-A-M-G-A (Regional, Access, Minerals, Global, Alignment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) India's approach to its relationship with China has evolved into what can be best described as 'competitive coexistence'. Discuss in light of recent developments. What should be the broad contours of India's future China policy?",
+          "answer": "### **Broad Contours of India's China policy**\n\nShould be based on 3 Cs\n\n- Collaborate - in areas of global & regional importance\n    - Climate change\n    - reform of multilateral system\n    - Water governance\n\n- Compete - in areas of significant interest to India\n    - access to critical minerals\n    - leadership in AI / Quantum Tech / Nanotech / space",
+          "fodder_material": {
+            "data_definitions": "3Cs: Collaborate, Compete, Confront.",
+            "case_studies": "None.",
+            "mnemonics": "C-C (Collaborate, Compete)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aditya_Pathak_Rank_189_2025_GS2_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) India's approach to its relationship with China has evolved into what can be best described as 'competitive coexistence'. Discuss in light of recent developments. What should be the broad contours of India's future China policy?",
+          "answer": "- influence among countries of global south\n\n- Confront - in areas that endanger India's sovereignty & security\n\n• border dispute\n• Support to Pakistan\n• Assertive stance in ensuing rules-based maritime order\n• opposing CPEC that passes through PoK\n\nOverall, India's policy should be to ensure that China does not become an obstacle to India's growth story & geopolitical ambitions",
+          "fodder_material": {
+            "data_definitions": "CPEC: China-Pakistan Economic Corridor.",
+            "case_studies": "Border dispute.",
+            "mnemonics": "I-C-B-S-A-O (Influence, Confront, Border, Support, Assertive, Opposing)."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1028 @@
+{
+  "candidate_name": "Aryan Sirsikar",
+  "candidate_rank": "175",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-22 22:31:01",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the evolution of data-driven targeting from service personalization to behavioral prediction created new ethical challenges for society? Discuss with examples.",
+          "answer": "### **Data-Driven Governance**\n\n\"Data is the new oil\". Thus all governments worldwide have shifted to data-driven governance. However it has resulted to be a 'double edged sword'.\n\n### **Ethical Challenges of Data Driven Governance:**\n\n(i) **Increased stereotyping** -> E.g> AI systems are more likely to hold people from particular ethnicities guilty.\n\n(ii) **Violation of Constitutional rights** -> Art 17 ensures right to privacy (**Puttaswamy Judgement**)\n**Example:** Aadhar breach (2023) -> our 81.5cr accounts leaked.",
+          "fodder_material": {
+            "data_definitions": "Data-driven governance refers to the use of data analytics and AI to inform policy-making and service delivery.",
+            "case_studies": "Puttaswamy Judgement (Right to Privacy), Aadhar data breach (2023).",
+            "mnemonics": "S-V-B-R-U (Stereotyping, Violation of rights, Black box, Regulatory loopholes, Unequal benefits)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "How has the evolution of data-driven targeting from service personalization to behavioral prediction created new ethical challenges for society? Discuss with examples.",
+          "answer": "(iii) **Black box syndrome** -> lack of awareness about working of data driven systems\n\n(iv) **Regulatory loopholes** -> e.g. Digital Personal Data Protection Act not applicable to Government agencies\n\n(v) **Unequal benefits** -> Groups like tribes on whom data not available may be at disadvantage.\n\n### **Resolving Challenges**\n\n(i) Comprehensive data privacy laws\n\n(ii) Uphold Niti Aayog's principle of responsible AI\n\n(iii) Consent based data governance\n\nAs digitisation paves way for future governance we must ensure that promise of technology is balanced by ethical responsibility",
+          "fodder_material": {
+            "data_definitions": "Black box syndrome refers to the inability to explain how an AI model reached a specific decision.",
+            "case_studies": "Digital Personal Data Protection Act (DPDP).",
+            "mnemonics": "C-U-C (Comprehensive laws, Uphold Niti Aayog, Consent)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Even with legal safeguards in place, instances of sexual violence against women persist. How can a \"change in attitude\" help address this issue?",
+          "answer": "The **Hema Committee on Sexual Harassment** highlighted the growing cases of sexual violence despite legal safeguards.\n\n[Diagram: A stair-step graph with \"Women Safety\" on the y-axis, showing a progression: \"Violence Against Women\" -> \"Lack of public outcry\" -> \"Banality of Evil\" -> \"Jims\"]\n\nFig: Rationalisation of Sexual Violence\n\n### **Causes of Persistency sexual violence**\n\n(i) **Social**\n(1) **Patriarchal Mindset** -> women as inferiors\n(2) **Dowry & other social evils** -> **Example:** Child Marriage ~2.5% (NCRB)",
+          "fodder_material": {
+            "data_definitions": "Patriarchy is a social system in which men hold primary power and predominate in roles of political leadership, moral authority, social privilege and control of property.",
+            "case_studies": "Hema Committee Report, NCRB data on child marriage.",
+            "mnemonics": "P-D (Patriarchy, Dowry)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Even with legal safeguards in place, instances of sexual violence against women persist. How can a \"change in attitude\" help address this issue?",
+          "answer": "(ii) **Legal**\n(i) Improper enforcement of laws - (e.g.) refusal to file FIR\n(ii) Apathy of government officials\n(iii) Slow trials -> delaying justice\n**Example:** Nirbhaya Case took ~ 10 years\n\n### **Change of Attitude to reduce sexual violence**\n\n(i) Seeing women as equals -> increased autonomy & status of women\n(ii) Negative attitude towards dowry & other evils -> reduce dowry related deaths & domestic violence\n(iii) Better compliance of laws - reduce eve teasing\n(iv) Improved attitude of police -> proactive law & order\n\n\"The measure of progress of a community is made by the degree of progress by its women\" - **Dr Ambedkar**",
+          "fodder_material": {
+            "data_definitions": "Attitudinal change refers to the modification of an individual's outlook, beliefs, or feelings towards a specific social issue.",
+            "case_studies": "Nirbhaya Case.",
+            "mnemonics": "E-A-S-P (Equality, Attitude towards dowry, Strict compliance, Proactive police)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What is meant by 'parliamentary ethics'? Discuss its significance in maintaining democratic values in the context of recent developments in Indian politics.",
+          "answer": "Parliamentary ethics refer to a framework for interpreting right & wrong for parliamentarians to uphold their duty towards citizens & the nation.\n\n[Diagram]\nWisdom\nTransparency -> [Parliamentary Ethics] -> Honesty\nAccountability -> [Integrity] -> Tolerance\nUpholding voter interest\n\n### **Significance in Maintaining Democratic Values**\n\n(1) Ensures parliamentarians stay accountable to voters.\n(2) Recent case of 'cash for query' reduced voter accountability.",
+          "fodder_material": {
+            "data_definitions": "Parliamentary ethics are the moral principles that govern the conduct of members of parliament in their official capacity.",
+            "case_studies": "Cash for Query scandal.",
+            "mnemonics": "T-A-H-I (Transparency, Accountability, Honesty, Integrity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "What is meant by 'parliamentary ethics'? Discuss its significance in maintaining democratic values in the context of recent developments in Indian politics.",
+          "answer": "(ii) Efficient in utilisation of public funds without corruption\n**Example:** Recently expressway washed away due to rains -> corruption\n\n(iii) Benefit all sections of society impartially\n**Example:** increasing communal violence\n\n(iv) Reduce criminalisation of politics which hampers free & fair elections\n**Example:**\nCriminalisation\n46% (15th LS) -> 43% (17th LS) -> 24% (18th LS)\n\n### **Way forward**\n\n(i) Draft code of ethics for MP & MLA's\n(ii) Social Audit of performance of MP & MLA's\n(iii) Strengthen Lokpal & Lokayukta\nGood Governance will be a dream until Parliamentarian ethics become a way of life.",
+          "fodder_material": {
+            "data_definitions": "Criminalisation of politics refers to the entry of individuals with criminal records into the legislative process.",
+            "case_studies": "Lokpal and Lokayukta Act.",
+            "mnemonics": "C-S-S (Code of ethics, Social Audit, Strengthen Lokpal)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "A \"non-absolutist approach\" has been a defining feature of ethical considerations in Indian society and its philosophical traditions. Do you agree? Justify your answer.",
+          "answer": "India has been the land of philosophies with wide ranging philosophical thoughts from Jainism to Hinduism.\n\n### **Non Absolutism In Indian Philosophy**\n\n(i) Jain principle of **Syadvada** => there are multiple truths & each is correct in its own way.\n\n(ii) Buddhist philosophy of moderation & **Madhyamarga** => Avoiding extremes & achieving golden means.\n\n(iii) Multiple contradicting schools in Hinduism => **Advaita** Vs. **Dvaita** (non dualism) (dualism)",
+          "fodder_material": {
+            "data_definitions": "Non-absolutism (Anekantavada) is the philosophical doctrine that truth and reality are perceived differently from diverse points of view.",
+            "case_studies": "Jainism (Syadvada), Buddhism (Madhyamarga).",
+            "mnemonics": "S-M-A (Syadvada, Madhyamarga, Advaita/Dvaita)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "A \"non-absolutist approach\" has been a defining feature of ethical considerations in Indian society and its philosophical traditions. Do you agree? Justify your answer.",
+          "answer": "(iv) Bhakti & Sufi tradition -> Emphasis on personal relation with god not dogmatic\nCounter - views - Absolutism - with Indian Philosophy.\n\n(v) Principle of Non violence in Jainism & Buddhism\n**Example:** ever agriculture banned\n\n(vi) Belief in Karma doctrine & resultant caste system -> belief in fatalistic Karma\n\n(vii) Absolutism in Islam -> **Example:** Monotheism & rejection of other gods\n\nIndia is thus a land of diversity where absolutism & non absolutism coexist and complement each other creating a vibrant belief systems",
+          "fodder_material": {
+            "data_definitions": "Absolutism is the belief in a single, objective truth or authority.",
+            "case_studies": "Bhakti and Sufi movements.",
+            "mnemonics": "B-N-K-A (Bhakti, Non-violence, Karma, Absolutism)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "\"You may never know what results come from your action. But if you do nothing, there will be no result\" Mahatma Gandhi. What does this convey in the present context?",
+          "answer": "Mahatma Gandhi, the father of our nation through this quote inspires us to take action rather than inaction for fear of results.\n\n### **Importance of Taking Action**\n\n(i) Indian philosophy of **Nishkam Karma** asks to perform our duties irrespective of consequences.\n\n(ii) Civil servant reporting corruption instead of doing nothing to save career.\n\n(iii) Kant's duty dictum emphasises on fulfilling one's duty to ensure most ethical outcome.",
+          "fodder_material": {
+            "data_definitions": "Nishkam Karma is the selfless performance of duty without attachment to the results.",
+            "case_studies": "Kantian duty ethics.",
+            "mnemonics": "N-C-K (Nishkam Karma, Civil servant duty, Kantian duty)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "\"You may never know what results come from your action. But if you do nothing, there will be no result\" Mahatma Gandhi. What does this convey in the present context?",
+          "answer": "(iii) The concept of **Dharma** inspires us to do our best and not worry about results.\n\n(iv) Action irrespective of results gives us experience which enables improvement.\n\n[Diagram]\nAction -> Failure -> re-orient action -> Success -> (Action)\n\n(v) Inspires others to take action resulting in collective effort.\n**Example:** IAS Ashok Khemka's honesty inspired other civil servants.\n\n### **Pitfalls of Inaction**\n\n(i) Against Kantian duty dictum\n(ii) Never realise true potential\n(iii) Become poor leader.\nEven our Prime Minister calls for 'action oriented civil servants' to achieve **VIKSIT BHARAT**",
+          "fodder_material": {
+            "data_definitions": "Dharma refers to the moral order or duty that sustains the universe.",
+            "case_studies": "IAS Ashok Khemka.",
+            "mnemonics": "D-A-I (Dharma, Action, Inspires others)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Our lives begin to end the day we become silent about things that matter.\" Martin Luther King Jr. What does this convey in the present context?",
+          "answer": "Martin Luther King, the father of American Anti Apartheid movement, implores us through this quote to raise our voices against prevailing injustice as a matter of duty.\n\n### **Lives Ending when we become silent about Things That Matter**\n\n(i) Promotes Ignorance & lack of empathy\n**Example:** white Americans who failed to raise voice against slavery.\n\n(ii) Perpetuation of injustices -> Against Kantian principle of universality.\n\n(iii) According to Confucius, seeing the right and not doing it is cowardice.",
+          "fodder_material": {
+            "data_definitions": "Moral courage is the ability to act rightly in the face of popular opposition, shame, scandal, or discouragement.",
+            "case_studies": "Martin Luther King Jr., Anti-Apartheid movement.",
+            "mnemonics": "I-P-C (Ignorance, Perpetuation, Cowardice)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Our lives begin to end the day we become silent about things that matter.\" Martin Luther King Jr. What does this convey in the present context?",
+          "answer": "which is the biggest lice according to plato\n(iv) By staying quiet we further empower aggressors to continue injustice\n(v) Emergency of 1975 ended due to public outcry.\n\n[Diagram]\nY-axis: [Unlabeled]\nSteps:\n1. Injustice\n2. Inaction\n3. Moral & systemic Acceptance\n4. Banality of Evil\n\nFig: Banality of Evil Due to Inaction\n\nThus following the examples of IES Satyender Dubey, IAS Ashok Khemka, Martin Luther King Junior we must resolve to raise our voice against injustice as a matter of duty to ensure Kautiliyan **Yogakshema**.",
+          "fodder_material": {
+            "data_definitions": "Yogakshema is the Kautilyan concept of the welfare of the people (well-being and security).",
+            "case_studies": "Emergency of 1975, IES Satyender Dubey.",
+            "mnemonics": "E-B-Y (Empower aggressors, Banality of evil, Yogakshema)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Experience is the only teacher we have. We may talk and reason all our lives, but we shall not understand a word of truth, until we experience it ourselves\". Swami Vivekananda. Discuss.",
+          "answer": "Swami Vivekananda the great modern Hindu philosopher highlights the importance of experience to understand the truth rather than just deliberating about it\n\n### **Experience as the only Teacher**\n\n(i) Improves knowledge about conditions on ground\n**Example:** Civil servant who never visits the field will not understand the problems\n\n(ii) Helps in differentiating [book view] from the field view\n**Example:** According to statistics Caste system is reducing but ground reality different",
+          "fodder_material": {
+            "data_definitions": "Empirical knowledge is knowledge acquired through observation and experience.",
+            "case_studies": "Swami Vivekananda's philosophy.",
+            "mnemonics": "K-D (Knowledge, Differentiating views)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Experience is the only teacher we have. We may talk and reason all our lives, but we shall not understand a word of truth, until we experience it ourselves\". Swami Vivekananda. Discuss.",
+          "answer": "(iii) Failure during experience widens our horizons & enables new methods.\n**Example:** Swacch Bharat Mission had to be re-oriented 6 times before final success (cfm Man ki Baat).\n\n(iv) Builds Empathy → by experiencing reality ourself we can understand others.\n**Example:** IAS Divya Devarajan learnt tribal language to understand their problems.\n\n### **Applications in civil services**\n\n(i) Increase field based training of new recruits.\n(ii) Reduce ivory tower approach of colonial period.\n(iii) Learning from failures & everyday events as \"architects of new India\" (PM mode) civil servants must prioritise action rather than mere deliberation.",
+          "fodder_material": {
+            "data_definitions": "Ivory tower approach refers to a state of privileged seclusion or separation from the practical realities of the world.",
+            "case_studies": "Swacch Bharat Mission, IAS Divya Devarajan.",
+            "mnemonics": "F-E-A (Failure, Empathy, Applications)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "The interplay between laws and conscience is subtle; their synergy encourages ethical conduct, while dissonance can give rise to significant ethical dilemmas. Illustrate with examples.",
+          "answer": "\"Law refers to a minimum enforceable standard of behaviour in society\" - Hobel\n\nConscience refers to the \"Knowledge within oneself\" - It is the cognitive act of mind based on value system of a person.\n\n### **Synergistic Effect of Law & Conscience**\n\n(i) Better compliance of laws\n**Example:** Personal laws based on religious conscience followed closely.\n\n(ii) When law & Conscience are in sync.\nThere is no crisis of conscience.\n**Example:** Stealing -> Against conscience & Against law -> thus stealing creates crisis.",
+          "fodder_material": {
+            "data_definitions": "Conscience is the inner voice or moral sense that guides an individual's actions.",
+            "case_studies": "Personal laws.",
+            "mnemonics": "C-S (Compliance, Sync)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "The interplay between laws and conscience is subtle; their synergy encourages ethical conduct, while dissonance can give rise to significant ethical dilemmas. Illustrate with examples.",
+          "answer": "in Consequence of letters,\n\n[ Law ] ---- ETHICAL CONDUCT ---- [ Conscience ]\n\n### **Dissonance between laws & Conscience**\n\n(i) Creates Crisis of Conscience\n**Example:** At Sec 377 (IPC) criminalised homosexuality -> Against conscience\n-> People filed case Against the Laws\n\n(ii) Reduces Compliance as no moral dissonance in violating laws.\n\n(iii) Leads to Violence & Conflict - **Example:** Colonial laws against conscience -> revolutionary activity.\n\nThus Laws & Conscience should guide each other constantly to ensure ethical living.",
+          "fodder_material": {
+            "data_definitions": "Crisis of conscience is a state of internal conflict when one's actions or the laws one must follow contradict one's moral values.",
+            "case_studies": "Section 377 IPC.",
+            "mnemonics": "C-R-V (Crisis, Reduced compliance, Violence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "\"In post-conflict rehabilitation, the pursuit of justice must be balanced with the need for reconciliation.\" Examine this statement in the context of addressing ethnic violence.",
+          "answer": "With the gradual normalising of Kuki-Meitei violence recently, the need for justice and the reconciliation is widely being debated upon.\n\n### **Pursuit of Justice**\n\n(i) Assigning accountability on leaders involved in inciting violence.\n(ii) Bringing to justice all perpetrators - including security forces alleged to have violated human rights.\n(iii) Ensuring justice to families of victims. **Example:** Compensation, rebuilding houses etc.",
+          "fodder_material": {
+            "data_definitions": "Post-conflict rehabilitation is the process of rebuilding societies after a period of violence.",
+            "case_studies": "Kuki-Meitei violence.",
+            "mnemonics": "A-P-J (Accountability, Perpetrators, Justice)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "\"In post-conflict rehabilitation, the pursuit of justice must be balanced with the need for reconciliation.\" Examine this statement in the context of addressing ethnic violence.",
+          "answer": "### **Need for Reconciliation**\n\n(i) Ensure long term peace & stability -\nExcess pursuit of justice may reignite violence\n**Example:** Hutu - Tutsi violence (For Rwanda)\n\n(ii) Reduce hatred & contempt to increase fraternity\n\n### **Balancing Reconciliation & Justice**\n\n(i) Creation of independent judicial commissions to look into atrocities\n\n(ii) Encouraging elders & leaders of both ethnicities to promote peace\n\n(iii) Social Endosmosis -> increasing attraction between communities to reduce conflict\n\nThus resolving ethnic conflicts requires - high emotional intelligence & empathy for lasting peace",
+          "fodder_material": {
+            "data_definitions": "Social Endosmosis is the process of social integration and mutual understanding between different groups.",
+            "case_studies": "Rwanda (Hutu-Tutsi).",
+            "mnemonics": "P-R-B (Peace, Reconciliation, Balancing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by the term \"Conflict of Interest\"? How does it manifest in the decision making by public servants? In what ways can it be minimized?",
+          "answer": "Conflict of interest refers to the situation (COI) where one's professional interests are impeded by private or financial interests.\n\n[Diagram: Two overlapping circles. The left circle is labeled \"Personal interest\". The right circle is labeled \"Professional interest\". The overlapping shaded area is labeled \"COI\"]\n\n### **Manifestation of COI in public services:**\n\ni) Familial interest -> Contracts to family\n**Example:** Joshi couple -> IAS couple in Madhya Pradesh tendered contracts to relatives.\nii) Lack of Awareness -> about personal interest or familial relations\n**Example:** Giving tender to distant relative",
+          "fodder_material": {
+            "data_definitions": "Conflict of Interest (COI) is a situation where a person's professional judgment is influenced by their personal interests.",
+            "case_studies": "Joshi couple case.",
+            "mnemonics": "F-L (Familial, Lack of awareness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by the term \"Conflict of Interest\"? How does it manifest in the decision making by public servants? In what ways can it be minimized?",
+          "answer": "(iii) Politicisation of bureaucracy\n**Example:** post retirement considerations\n\n(iv) External pressure\n**Example:** On IAS Ashok Khemka in Robert Vadra case.\n\n(v) Role Conflict -> Civil servant in two conflicting roles\n**Example:** highway dept & forest dept\n\n### **Minimising COI**\n\n(i) Re-table Prevention & Management of COI bill, 2012\n\n(ii) Mandatory cooling off period of 5 years (DoPT)\n\n(iii) Sign integrity pacts during contracts (CVC)\n\n(iv) Digitisation - **Example:** GeM portal\n\n\"Civil servants should not just be clean but must appear to be clean\" - **Arthashastra**. Thus minimising COI is sine qua non",
+          "fodder_material": {
+            "data_definitions": "Cooling-off period is a mandatory waiting period before a public servant can take up a private sector job.",
+            "case_studies": "IAS Ashok Khemka, GeM portal.",
+            "mnemonics": "P-C-I-D (Prevention bill, Cooling-off, Integrity pacts, Digitisation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "The utilitarian principle of 'the greatest happiness of the greatest number' should guide decision-making and public policy formulation. What is your opinion in this regard? Discuss.",
+          "answer": "Jeremy Bentham in his quantitative utilitarianism propounded principle of greatest happiness to the greatest number.\n\n### **Utilitarianism in public policy**\n\n### **Importance & Need**\n\n(i) Result oriented -> focuses on end results enabling efficiency.\n(ii) Enables flexibility -> **Example:** clearing out few trees for residence for poor.\n(iii) Reduces ambiguity in decision making\n\nHowever, there are several problems with utilitarianism",
+          "fodder_material": {
+            "data_definitions": "Utilitarianism is an ethical theory that advocates for actions that maximize overall happiness.",
+            "case_studies": "Jeremy Bentham's theory.",
+            "mnemonics": "R-F-R (Result oriented, Flexibility, Reduces ambiguity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "The utilitarian principle of 'the greatest happiness of the greatest number' should guide decision-making and public policy formulation. What is your opinion in this regard? Discuss.",
+          "answer": "### **Problems with utilitarianism**\n\n(i) May ignore Rawlsian Justice -> Since fouses only on overall outcome & not minorities\n**Example:** elimination of tribal forests if it results in large economic benefit\n\n(ii) Justification of using immoral means for desired ends\n**Example:** Torturing generals to determine crime\n\n### **Way forward**\n\n(i) Combine deontology with utilitarianism\ni.e maximum benefit using ethical means\n\n(ii) Rules based utilitarianism\n\n(iii) Use of virtue ethics\n\nThus successful public policy formation requires a happy mix of deontology, virtue ethics & utilitarianism",
+          "fodder_material": {
+            "data_definitions": "Deontology is an ethical theory that uses rules to distinguish right from wrong.",
+            "case_studies": "Rawlsian Justice.",
+            "mnemonics": "C-R-V (Combine deontology, Rules-based, Virtue ethics)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "What ethical principles should guide nations in addressing aviation safety and how can the international community address these risks?",
+          "answer": "The recent scourge of violence & wars has posed a great threat to international aviation highlighting the need for ethical frameworks & international aviation ethics.\n\n### **Ethical principles Required In Aviation Safety**\n\n(i) Transparency -> about flight records & military operations\n**Example:** Pakistan fired missile despite opening air space to commercial flights.\n\n(ii) Integrity -> unwavering & uncompromising adherence to aviation & passenger safety.\n\n(iii) Kantian Ethics of treating Man as an",
+          "fodder_material": {
+            "data_definitions": "Aviation ethics refers to the moral principles governing the safety and security of air travel.",
+            "case_studies": "Pakistan missile incident.",
+            "mnemonics": "T-I-K (Transparency, Integrity, Kantian ethics)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "What ethical principles should guide nations in addressing aviation safety and how can the international community address these risks?",
+          "answer": "end => not using commercial aircrafts as shields\n**Example:** Pakistan during operation indoon\n\n(iv) Utilitarianism -> ensuring benefit of maximum over selfish personal interests\n\n(v) Global justice over Natl interests\n\n(Ethics of Aviation)\n+ve\n|\n|\nIdealism <——————+——————> Rationalism\n|\n|\n-ve\n\n### **Role of International Community**\n\n(i) Strict enforcement of ethical code through sanctions\n\n(ii) Active collaboration & information sharing\n\n(iii) Fixing accountability & collaboration in rescue operations\n\nWith commercial aviation growing rapidly we must ensure safety & well being of passengers in line with Chicago convention",
+          "fodder_material": {
+            "data_definitions": "Chicago Convention is the international treaty governing civil aviation.",
+            "case_studies": "Chicago Convention.",
+            "mnemonics": "S-A-F (Sanctions, Active collaboration, Fixing accountability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Knowing yourself is the beginning of all wisdom.\" Bring out the importance of emotional intelligence (EI) in self-realisation. How can it be developed?",
+          "answer": "\"Emotions can either get in the way or get you on the way\". - Maurice Maskure\n\nPropounded by Mayer & Salovey, Emotional intelligence (EI), refers to the ability to understand one's emotions, control them & regulate them for own benefit.\n\n[Diagram]\nSocial Skill\nSelf Awareness\nEmpathy\nEI (Goleman)\nSelf recognition\nInternal Motivation\n\n### **Importance of EI in self Realisation**\n\n(i) Understanding & Recognising own emotions - first step to self realisation.",
+          "fodder_material": {
+            "data_definitions": "Emotional Intelligence (EI) is the ability to perceive, control, and evaluate emotions.",
+            "case_studies": "Goleman's EI model.",
+            "mnemonics": "S-S-E-E-I (Social skill, Self-awareness, Empathy, EI, Internal motivation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Knowing yourself is the beginning of all wisdom.\" Bring out the importance of emotional intelligence (EI) in self-realisation. How can it be developed?",
+          "answer": "(i) understanding impact of own emotions on others\n(ii) How our anger affects others\n(iii) Recognising how our emotions affect our ourself\n**Example:** Git Pressure may improve performance in some & reduce in others\n(iv) Controlling our response -> in ways most beneficial to self & others\n\n### **Developing EI**\n\nGood\nEducation -> EI <- Experiences\nSocialisation -> EI -> Emotional\nReligion -> Good Quotient\nValues\n\nThus- Goleman has held that developement of EI is the high most important endeavour of human life as it helps us realise our own self",
+          "fodder_material": {
+            "data_definitions": "Self-realization is the fulfillment of one's own potential.",
+            "case_studies": "Goleman's theory.",
+            "mnemonics": "E-S-R-V (Education, Socialisation, Religion, Values)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Prateek, a project manager, discovers substandard material in a highway project. Discuss ethical issues, options, and the best course of action.",
+          "answer": "\"The Reason D'etat of state is to protect the life, liberty & property of its citizens\" - John Locke\n\nHowever in the given case the nexus of official, Contractor & politicians are violating the social contract.\n\n### **Decisional Premise**\n\n(i) Ensure safety of citizens\n(ii) Fulfill project efficiently\n\n### **Ethical Issues**\n\n(i) Violation of Social Contract => officials & Contractors violating safety of citizens.\n(ii) Lack of Character development &",
+          "fodder_material": {
+            "data_definitions": "Social Contract is the theory that individuals consent to surrender some of their freedoms to the state in exchange for protection.",
+            "case_studies": "John Locke's theory.",
+            "mnemonics": "S-C-C (Social contract, Character, Corruption)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Prateek, a project manager, discovers substandard material in a highway project. Discuss ethical issues, options, and the best course of action.",
+          "answer": "wisdom -> of seniors & contractors who suggest continuation of project,\n(iii) politicisation of bureaucracy -> working on political deadlines rather than safety.\n(iv) Existence of corruption -> use of substandard material & offering Prateek bribe.\n(v) Protecting career or upholding Kantian duty dictum\n(vi) Gandhian sin of commerce sans morality.\n\n### **(b) Options Available to Prateek**\n\nOption 1 -> Allow project to be inaugurated without any corrections\nPros | Cons\n(i) Maintain good rapport | (i) Violates social\nwith seniors & politicians | contract\n(ii) Trusting career advance | (ii) Crisis of conscience\n | (iii) Against Kantian",
+          "fodder_material": {
+            "data_definitions": "Kantian duty dictum is the moral obligation to act according to duty, regardless of consequences.",
+            "case_studies": "Gandhian ethics.",
+            "mnemonics": "P-C-K (Politicisation, Corruption, Kantian duty)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Prateek, a project manager, discovers substandard material in a highway project. Discuss ethical issues, options, and the best course of action.",
+          "answer": "duty dictum\n\nOption 2 -> Flag issue of substandard material and document all issues including offering of bribe.\n\nPros\n(i) Fulfills Kantian duty dictum\n(ii) Procedural integrity maintained\n(iii) Documentation enables protection in future inquiries\n\nCons\n(i) May lead to negative career returns\n(ii) Seniors may not allow.\n\nOption 3 -> Whistleblow to Media\n\nPros\n(i) Reduces risk of adverse action\n(ii) Protects public safety\n\nCons\n(i) Against procedure integrity\n(ii) Media may be corrupt",
+          "fodder_material": {
+            "data_definitions": "Whistleblowing is the act of reporting illegal or unethical activities within an organization.",
+            "case_studies": "Procedural integrity.",
+            "mnemonics": "K-P-D (Kantian duty, Procedural integrity, Documentation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Prateek, a project manager, discovers substandard material in a highway project. Discuss ethical issues, options, and the best course of action.",
+          "answer": "(i) Most Appropriate outcome :-\n\nEffective\n\nWhistleblow (Option 3) | Option 2\n-----------------------|-----------------------\n-ve | (Option 1)\n| Ethical\n-ve\n\nThus I would choose option 2 as :-\n(i) Upholds Virtues of courage, fortitude & integrity as shown by IES Satyender Dubey\n(ii) In line with Kantian duty dictum & Nishkam Karma\n(iii) Upholds larger public interests & Utilitarianism\n\nThus the need of the hour's for civil servants to uphold Kantian duty dictum, even in the face of personal adversity",
+          "fodder_material": {
+            "data_definitions": "Fortitude is the courage in pain or adversity.",
+            "case_studies": "IES Satyender Dubey.",
+            "mnemonics": "C-F-I (Courage, Fortitude, Integrity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Ramesh, a student, commits suicide due to academic pressure. Discuss ethical issues with the education system, qualities lacking in parents, and qualities to prevent suicide.",
+          "answer": "A recent report by Ministry of education highlighted that over 180+ students had committed suicide just in the first 6 months of 2024, highlighting the growing pandemic of student suicides.\n\n[Diagram: A line graph with \"Stress\" on the vertical Y-axis and \"Time\" on the horizontal X-axis. An upward sloping line represents \"Suicide\" as time increases. Points on the line are annotated with:\n- Fixed Societal Mindset (Engineer/Doctor)\n- Familial Pressure\n- Academic Underperformance]\n\nFig: Progression of student suicides",
+          "fodder_material": {
+            "data_definitions": "Student suicide is a tragic outcome of extreme academic and social pressure.",
+            "case_studies": "Ministry of Education report on student suicides.",
+            "mnemonics": "S-F-A (Societal mindset, Familial pressure, Academic underperformance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Ramesh, a student, commits suicide due to academic pressure. Discuss ethical issues with the education system, qualities lacking in parents, and qualities to prevent suicide.",
+          "answer": "### **Ethical Issues with Education System**\n\n(i) Performance oriented - Against Nishkam Karma i.e. the effort more important than results.\n\n(ii) Commercialisation of Education => Ramesh's Parents had to mortgage house.\n\n(iii) Lack of Empathy => with students; excessive pressure on teenagers without outlets.\n**Example:** Exam cities - Kota, Rajinder Nagar (Delhi)\n\n(iv) Lack of diversity in Choices -> Arts oriented students have unviable careers.\n\n(v) Excessive focus on mental education but not moral or trial education.",
+          "fodder_material": {
+            "data_definitions": "Commercialisation of education refers to the treatment of education as a commodity for profit.",
+            "case_studies": "Kota coaching hub.",
+            "mnemonics": "P-C-E-D-M (Performance, Commercialisation, Empathy, Diversity, Moral education)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Ramesh, a student, commits suicide due to academic pressure. Discuss ethical issues with the education system, qualities lacking in parents, and qualities to prevent suicide.",
+          "answer": "(b) **Qualities Lacking In Ramesh's Parents**\n(i) Empathy -> failure to realize what Ramesh was going through.\n(ii) Wisdom -> pressuring Ramesh to pursue a career against his will.\n(iii) Objectivity -> non recognition of Ramesh's talents rather forcing societal standards on him.\n(iv) Emotional Intelligence -> understanding & dealing with own wants & Ramesh's desires.\n\n(c) **Qualities that help prevent suicide**\n(i) Fortitude -> facing one's troubles courageously without fear.",
+          "fodder_material": {
+            "data_definitions": "Objectivity is the quality of being unbiased and based on facts.",
+            "case_studies": "Parental pressure.",
+            "mnemonics": "E-W-O-E (Empathy, Wisdom, Objectivity, Emotional Intelligence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Ramesh, a student, commits suicide due to academic pressure. Discuss ethical issues with the education system, qualities lacking in parents, and qualities to prevent suicide.",
+          "answer": "(ii) Temperance -> Balancing extremes and taking middle path.\n\n(iii) Wisdom -> recognising that several other options exists\n\n(iv) Emotional Intelligence -> Controlling Stress & dealing with (EI).\n\nPerformance\n|\n|\n| / \\\n| / \\\n| / \\\n| / Lanity \\____________> Time\n^ \n| EI.\n\nThus there is a need to empathise the educational system along with the building of Stress management & emotional quotient in students to end student suicides",
+          "fodder_material": {
+            "data_definitions": "Temperance is the practice of moderation and self-restraint.",
+            "case_studies": "Emotional Intelligence training.",
+            "mnemonics": "T-W-E (Temperance, Wisdom, Emotional Intelligence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A PIO faces a request for information that might be used for extortion. Discuss options and the best course of action.",
+          "answer": "\"When a society has chosen to accept democracy as its creedal faith it is elementary that citizens ought to know what the government is doing\" - Justice P. N. Bhagwati\n\nThe RTI which was a beacon of transparency has rarely been turned into a \"tool for extortion\" as highlighted by the Madras high Court. The given case presents a similar situation.\n\nPriority\n↑\n| | Verify veracity of RTI\n| |→ Prevent conflict of interest\n| | |→ Protect interest of collegues\n| | | |→ Protect own interest\n|______|__|__|__|____> Action\n\nFig: Priority chart\n\n(a)\noption 1 -> Reject information request\nPros | Cons-\n(i) protect own & collegue's | (i) Against procedural\ninterests | integrity\n(ii) May be a false | (ii) violation of duty\n& frivolous RTI | dictum",
+          "fodder_material": {
+            "data_definitions": "RTI (Right to Information) is a tool for transparency and accountability.",
+            "case_studies": "Madras High Court on RTI extortion.",
+            "mnemonics": "V-P-P-P (Verify, Prevent COI, Protect colleagues, Protect self)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A PIO faces a request for information that might be used for extortion. Discuss options and the best course of action.",
+          "answer": "Option 2 -> Accept information request and make information available.\n\nPros:\n(i) Uphold right of information of citizen\n(ii) Uphold value of transparency\n\nCons:\n(i) May put colleagues/self in harm's way\n(ii) Against procedural integrity of verifying intention of request\n\nOption 3 -> Verifying veracity of claim & Making information available in case genuine\n\nPros:\n(i) Follows Kantian duty dictum\n(ii) Promotes transparency\n\nCons:\n(i) Conflict of interest\n(ii) May promote threat & extortion from frivolous RTI",
+          "fodder_material": {
+            "data_definitions": "Procedural integrity is the adherence to established rules and processes.",
+            "case_studies": "Kantian duty.",
+            "mnemonics": "U-U-V-P (Uphold right, Uphold transparency, Verify veracity, Promote transparency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A PIO faces a request for information that might be used for extortion. Discuss options and the best course of action.",
+          "answer": "Option 4 -> Declare conflict of Interest & request transfer of request to another independent PIO\n\n| Pros | Cons |\n| :--- | :--- |\n| (i) Upholds procedural integrity | (i) Other PIO may be biased against request |\n| (ii) Allows unbiased verification of requests | |\n| (iii) Protects fundamental right to information | |\n\n(b) -\n\n[Diagram: A bar chart showing four descending bars, labeled as follows from highest to lowest]\n- Option 4\n- Option 3\n- Option 2\n- Option 1\n\nFig: Evaluation of options",
+          "fodder_material": {
+            "data_definitions": "PIO (Public Information Officer) is the official responsible for providing information under RTI.",
+            "case_studies": "Conflict of Interest.",
+            "mnemonics": "U-A-P (Uphold integrity, Allow verification, Protect rights)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A PIO faces a request for information that might be used for extortion. Discuss options and the best course of action.",
+          "answer": "Justification\n(i) Avoiding conflict of interest in line with DoPT guidelines & Civil Services Code of Conduct.\n\n(ii) Upholds virtue ethics of transparency, integrity & accountability.\n\n(iii) In line with constitutional morality.\n\nAccording to Dalai Lama - \"Lack of transparency results in distrust & deep sense of insecurity\". Thus the need of the hour is for proactive disclosure and at the same time protecting honest Civil Servants from frivolous complaints.",
+          "fodder_material": {
+            "data_definitions": "Constitutional morality is the adherence to the core values and principles of the Constitution.",
+            "case_studies": "DoPT guidelines.",
+            "mnemonics": "A-U-I (Avoid COI, Uphold virtue ethics, In line with morality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Environmental pollution in tourist areas. Discuss ethical issues, integrating ethical tourism, and balancing environmental responsibility with individual rights.",
+          "answer": "\"Cleanliness is next to godliness\" - Gandhiji. However with 8 Indian cities figuring in the top 20 of the worlds most polluted cities, it feels as if we have paid no heed to Gandhi ji's advise.\n\n[Diagram]\nAnimals\nTourists\nStakeholders\nTour Guides\nLocal Administration\nLocals\nEnvironment\n\n(i) Violation of fundamental duties (A-51(A)) - Protecting the environment & heritage of India.\n(ii) Lack of character development and wisdom among tourists.\n(iii) Lack of environmental ethics → protecting & preserving environment.",
+          "fodder_material": {
+            "data_definitions": "Environmental ethics is the branch of philosophy that considers the ethical relationship between human beings and the natural environment.",
+            "case_studies": "Gandhian ethics.",
+            "mnemonics": "V-L-L (Violation of duties, Lack of character, Lack of ethics)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Environmental pollution in tourist areas. Discuss ethical issues, integrating ethical tourism, and balancing environmental responsibility with individual rights.",
+          "answer": "(iv) Violation of rights of locals - who have to bear brunt of tourist pollution\n\n(v) Violation of virtue ethics → temperance, wisdom and compassion towards local and environment.\n\n(vi) Violation of rule of law → Against laws of land\n\n### **Integrating ethical tourism into policies**\n\n(i) Adoption of code of ethics for tourists\n**Example:** non-littering\n\n(ii) Adhering to 'limited tourism' - in line with regions carrying capacity\n**Example:** Lahaul Spiti administration started pass based tourism",
+          "fodder_material": {
+            "data_definitions": "Carrying capacity is the maximum number of people that can visit a tourist destination without causing damage.",
+            "case_studies": "Lahaul Spiti tourism.",
+            "mnemonics": "V-V-V-A-A (Violation of rights, Virtue ethics, Violation of law, Adoption of code, Adhering to capacity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Environmental pollution in tourist areas. Discuss ethical issues, integrating ethical tourism, and balancing environmental responsibility with individual rights.",
+          "answer": "(iii) Appointment of Independent body under ministry of tourism to draft & revise ethical tourism code\n\n(iv) Promotion of 'green tourism' - **Example:** Religious tourism scheme (PRASHAD combined with electric vehicles - **Example:** Vaishno Devi\n\n### **Course of Action to balance environmental responsibility with individual rights**\n\n(1) Assessment stage :-\n(i) Conduct thorough investigation of main areas where both clash\n\n(ii) Study best practices around world regarding balance of individual & environmental ethics\n\n(2) Action stage.\n(i) Inclusion of new fundamental duty of",
+          "fodder_material": {
+            "data_definitions": "Green tourism is tourism that minimizes the environmental impact.",
+            "case_studies": "PRASHAD scheme.",
+            "mnemonics": "A-P-C-S (Appointment of body, Promotion of green tourism, Conduct investigation, Study best practices)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Environmental pollution in tourist areas. Discuss ethical issues, integrating ethical tourism, and balancing environmental responsibility with individual rights.",
+          "answer": "\"Keeping surrounding clean\" in fundamental duties (Part IV-A)\n(i) Mandatory inclusion of 'Civic Sense & responsibility' classes in schools\n**Example:** In Japan students made to clean classrooms from young age.\n(ii) Encouraging monthly voluntary cleanliness drives\n**Example:** In Rwanda, every 4th saturday all citizens have to mandatorily participate in cleanliness drives\n(iii) Strengthen environmental laws - **Example:** Anti poaching\n(iv) Institute incentives for individuals contributing positively to envi - **Example:** Green Credits for individuals\nAs we head towards Viksit Bharat @ 2047 we must resolve to end the menace of environmental pollution for good",
+          "fodder_material": {
+            "data_definitions": "Civic sense is the awareness of one's responsibilities as a citizen.",
+            "case_studies": "Japan (cleaning classrooms), Rwanda (cleanliness drives).",
+            "mnemonics": "I-M-E-S-I (Inclusion of duty, Mandatory classes, Encouraging drives, Strengthen laws, Institute incentives)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Rohit, an SP, faces a dilemma in a Naxal-affected area where tribal women are demanding the release of insurgents. Discuss options, dilemmas, and the best course of action.",
+          "answer": "\"Naxalism is the greatest threat to India's National Security\" - Manmohan Singh\n\nHowever due to proactive governance measures naxalite deaths & incidents have reduced by more than half in the past decade. However certain bastions still remain.\n\nFig: Naxalite Bastions\n\n[Diagram of Map of India showing marked regions]\nGadchiroli ->\nBastar ->\nSukma ->\n\n(a)\nOption 1 -> Allowing naxalites to go to promote peace & avoid complications",
+          "fodder_material": {
+            "data_definitions": "Naxalism is a form of armed insurgency based on Maoist ideology.",
+            "case_studies": "Gadchiroli, Bastar, Sukma.",
+            "mnemonics": "N-P-B (Naxalism, Proactive governance, Bastions)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Rohit, an SP, faces a dilemma in a Naxal-affected area where tribal women are demanding the release of insurgents. Discuss options, dilemmas, and the best course of action.",
+          "answer": "(ii) option 2 → Firing in the direction of women tribals and opening direct fire if warnings are discarded.\n\n(iii) option 3 → Forming a Cordon around naxals and approaching tribal women to reason with them.\n\n(iv) option 4 → Continue to try to establish contact with hierarchy. If unsuccessful, forming Cordon around naxals and approaching tribal women along with women in team. If efforts fail fire warning shots and beginning emergency extraction.\n\n(b)\n(i) National Security vs Security of Tribal Women",
+          "fodder_material": {
+            "data_definitions": "Cordon and search is a tactical operation to isolate and search an area.",
+            "case_studies": "Tactical operations.",
+            "mnemonics": "F-F-C-C (Firing, Forming cordon, Continue contact, Cordon and approach)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Rohit, an SP, faces a dilemma in a Naxal-affected area where tribal women are demanding the release of insurgents. Discuss options, dilemmas, and the best course of action.",
+          "answer": "(ii) Soft Approach vs Aggressive Approach\n⇒ reason with protestors or opening fire\n\n(iii) Long Term vs Short Term strategy\n⇒ opening fire will attain short term goals but will undo year of hard work\n\n(iv) Protect team or local protesting women\n\n(v) Mobocracy vs Democracy\n\n(C) - Option 4 would be most suitable :-\n\n(i) Using presence of mind & situational awareness extraction routes may be found out\n\n(ii) Continuous try to establish contacts may yield benefit",
+          "fodder_material": {
+            "data_definitions": "Mobocracy is the rule or domination of the masses.",
+            "case_studies": "Soft vs Aggressive approach.",
+            "mnemonics": "S-L-P-M (Soft vs Aggressive, Long vs Short term, Protect team, Mobocracy vs Democracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: Rohit, an SP, faces a dilemma in a Naxal-affected area where tribal women are demanding the release of insurgents. Discuss options, dilemmas, and the best course of action.",
+          "answer": "(i) Approaching tribal women without weapons and with women representatives may pacify them.\n(ii) In line with doctrine of proportionality.\n(d)\n(i) Create Code of Conduct & Standard operating procedures for dealing with women protestors.\n(ii) Form a team of female riot control force and training them.\n(iii) Emotional Intelligence training to SP's to enable them to deal with such cases.\n(iv) Use of non lethal & low impact alternatives like water cannon if situation gets out of hand.\n(v) Taking extra care to prevent manhandling of any protestor.\nThus there is a need to balance need of public order with protecting dignity of women.",
+          "fodder_material": {
+            "data_definitions": "Doctrine of proportionality is the principle that the response must be proportional to the threat.",
+            "case_studies": "Standard Operating Procedures (SOPs).",
+            "mnemonics": "C-F-E-U-T (Code of conduct, Female force, EI training, Use of non-lethal, Taking care)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 57
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A highway project in the Eastern Ghats faces tribal resistance. Discuss ethical issues, options for the DM, and the best course of action.",
+          "answer": "In the S.C. Gupta, the SC highlighted that there is need for the govt to act as balance makers in cases involving competing interest of environment and development.\n\n[Diagram]\nSemi conductor Companies -> Stakeholder\nNatural Govt -> Stakeholder\nContractor -> Stakeholder\nState Govt -> Stakeholder\nME (DM) -> Stakeholder\nTribals -> Stakeholder\n\n(a) Delicate balance to be maintained between competing interests.",
+          "fodder_material": {
+            "data_definitions": "Sustainable development is development that meets the needs of the present without compromising the ability of future generations to meet their own needs.",
+            "case_studies": "S.C. Gupta case.",
+            "mnemonics": "S-N-C-S-M-T (Semiconductor, Natural Govt, Contractor, State Govt, DM, Tribals)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 58
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A highway project in the Eastern Ghats faces tribal resistance. Discuss ethical issues, options for the DM, and the best course of action.",
+          "answer": "(iii) Right of Tribals to their livelihood & ancestral land vs National Security\n(iv) Politicisation of bureaucracy → external pressure by govt on DM\n(v) Crisis of conscience → whether to uphold tribal rights or national interests\n(vi) Environmental Ethics vs Economic development\n(b) Options Available\nOption 1: Allowing continuation of project\nPros\n(i) Fulfill national & economic interest\n(ii) Good books of ruling party\nCons\n(i) Violating right of tribals\n(ii) Crisis of conscience",
+          "fodder_material": {
+            "data_definitions": "Crisis of conscience is a moral dilemma where one's duty conflicts with one's values.",
+            "case_studies": "Tribal rights vs National security.",
+            "mnemonics": "R-P-C-E (Right of tribals, Politicisation, Crisis of conscience, Environmental ethics)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 59
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A highway project in the Eastern Ghats faces tribal resistance. Discuss ethical issues, options for the DM, and the best course of action.",
+          "answer": "② Option 2 -> Rescind Approval for Project\n\nPros | Cons\n--- | ---\n(i) Protect right of tribals | (i) Against national & economic interests\n(ii) Environmental protection | (ii) May negatively impact Career\n\nOption 3 -> Undertake thorough Environmental Impact Awareness and find Alternatives to continue project\n\nPros | Cons\n--- | ---\n(i) Follows procedural integrity | (i) May lead to cost over-runs\n(ii) Balances rights of tribals with economic rights | (ii) Increased political pressure",
+          "fodder_material": {
+            "data_definitions": "EIA (Environmental Impact Assessment) is a process of evaluating the likely environmental impacts of a proposed project.",
+            "case_studies": "Procedural integrity.",
+            "mnemonics": "P-E-A (Protect rights, Environmental protection, Alternatives)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 60
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A highway project in the Eastern Ghats faces tribal resistance. Discuss ethical issues, options for the DM, and the best course of action.",
+          "answer": "### **Course of Action**\n\n(1) Assessment Stage:\n(i) Document important areas of forests for tribals -> graveyards, cultivation fields etc.\n(ii) Preparation of detailed EIA report fast tracked with involvement of NGO, tribals & EIA experts.\n\n(2) Action Stage\n(i) Form committee of tribals & contractors to discuss alternatives\n(ii) Ensure just compensation to tribals as well as minimum environmental damage\n(iii) Mandate employment to tribals in",
+          "fodder_material": {
+            "data_definitions": "Just compensation is fair payment for loss or damage.",
+            "case_studies": "EIA report.",
+            "mnemonics": "D-P-F-E-M (Document areas, Preparation of EIA, Form committee, Ensure compensation, Mandate employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Aryan_Sirsikar_Rank_175_2025_GS2_3.pdf",
+        "page_number": 61
+      },
+      "qa_pairs": [
+        {
+          "question": "Case Study: A highway project in the Eastern Ghats faces tribal resistance. Discuss ethical issues, options for the DM, and the best course of action.",
+          "answer": "the infrastructure projects\n(iv) Compulsory afforestation to be undertaken in line with forest Conservation Act, 1980.\n\nLong Term\n(i) Mandate social audit by tribals to ensure terms of deal are upheld.\n(ii) Integrate technology like AI, GIS etc to monitor environmental impact.\n\nJustification.\nThis measure will ensure adherence to **Samatha Judgement** by ensuring sustainable development and adhering to Aristotle's Golden Mean.",
+          "fodder_material": {
+            "data_definitions": "Samatha Judgement is a landmark Supreme Court ruling on tribal land rights.",
+            "case_studies": "Forest Conservation Act 1980, Samatha Judgement.",
+            "mnemonics": "C-M-S-I (Compulsory afforestation, Mandate social audit, Samatha judgement, Integrate technology)."
+          }
+        }
+      ]
+    }
+  ]
+}
