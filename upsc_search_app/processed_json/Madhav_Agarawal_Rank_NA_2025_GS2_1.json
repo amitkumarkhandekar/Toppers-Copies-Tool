@@ -1,0 +1,888 @@
+{
+  "candidate_name": "Madhav Agarawal Rank Na 2025",
+  "candidate_rank": "",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-25 13:04:42",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1. Discuss the significance of Judicial Review in the context of the Basic Structure Doctrine.",
+          "answer": "### **Judicial Review**\n\nJudicial review is the power of courts to pronounce on the constitutionality of actions of legislature/executive/or self (Article 13, 32, 226). Rule of law calls for an independent judiciary. Judicial Review is necessary to uphold law & equality before law.\n\nJudicial review is part of **Basic Structure Doctrine (BSD)** via **Minerva Mills Case**.\n\nYes, most important:\n(1) Helps ensure constitutionalism.\n(**Example:** Shreya Singhal case (66A struck down))\n(2) Ensure judicial independence & freedom.\n(**Example:** Turning down NJAC 99th Amendment Act)\n(3) Ensures check & balance which is required to avoid concentration of power.",
+          "fodder_material": {
+            "data_definitions": "Judicial Review: Power of courts to examine the constitutionality of legislative and executive acts.",
+            "case_studies": "Minerva Mills Case, Shreya Singhal Case, NJAC Case.",
+            "mnemonics": "C-I-C (Constitutionalism, Independence, Check & Balance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1. Discuss the significance of Judicial Review in the context of the Basic Structure Doctrine.",
+          "answer": "(4) Protect rights of ordinary citizens\n(**Example:** MIGRANT issue, review of policy.\n**Example:** Bail for undertrials (Bel cloud case))\n\nYet there are other important aspects too in BSD such as:\n\n(1) Secularism: key to uphold Sarva Dhama Sadbhav in diverse country\n\n(2) Federalism: (SK Bommai case) ensure democratic decentralization.\n\n(3) Separation of power: basic feature as per Keshvanand Bharti case.\n\nJudicial Review is a power that comes with lot of responsibility and must be used with judicial accountability & restraint (as per Aravalli Golf course case).",
+          "fodder_material": {
+            "data_definitions": "Basic Structure Doctrine: Judicial principle that certain features of the Constitution cannot be amended.",
+            "case_studies": "SK Bommai Case, Keshvanand Bharti Case, Aravalli Golf Course Case.",
+            "mnemonics": "S-F-S (Secularism, Federalism, Separation of Power)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q2. Examine the special status of the National Capital Territory (NCT) of Delhi and the challenges in its governance structure.",
+          "answer": "The status of National Capital Territory (NCT) of Delhi is special and derives its powers from **Article 239AA** (69th Constitutional Amendment Act).\n\n| | In NCT of Delhi | In other states |\n| :--- | :--- | :--- |\n| Head of Executive | Lieutenant Governor (LG) | Governor as head (Article 153) |\n| Aid & Advice | (1) Acts as per aid & advice of CoM for matters other than public order, police & land (Govt of Delhi case 2018) <br> (3) (2) For other matters can take own discretion | (1) Has to act on aid & advice of CoM in the state <br> (2) Has some discretionary powers too (like reserving bill to President Article 201) |",
+          "fodder_material": {
+            "data_definitions": "Article 239AA: Special provisions for Delhi.",
+            "case_studies": "Govt of Delhi Case 2018.",
+            "mnemonics": "P-P-L (Public order, Police, Land - excluded from Delhi Govt)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q2. Examine the special status of the National Capital Territory (NCT) of Delhi and the challenges in its governance structure.",
+          "answer": "Acting as 'government'\nDerive powers from latest NCT of Delhi Act.\nNo such powers here.\n\nMatters incidental to the three subjects\nCan be covered & taken up even if the case is 'incidental'.\nNo such application here.\n\nRoles given from TAC under 5th Schedule\nNot applicable here.\nGiven powers for tribal welfare.\n\nThe Delhi Model must maintain the 'triple chain of accountability' as called by Supreme Court. LG must adopt restraint and exercise matters in its purview with care. The WASHINGTON model can be guiding light for governance of delhi in future.",
+          "fodder_material": {
+            "data_definitions": "Triple Chain of Accountability: Executive to Legislature, Legislature to Electorate, and Civil Servants to Executive.",
+            "case_studies": "NCT of Delhi Act.",
+            "mnemonics": "T-C-A (Triple Chain Accountability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q3. How does the judiciary navigate the tension between Right to Religion and Constitutional Morality?",
+          "answer": "Right to Religion is available from **Article 25-28** under Part III of constitution.\nConstitutional morality which constitutes of ideals of constitution sometime comes in conflict with above creating tensions.\n\nRole of judiciary to navigate tension\n\n(1) Shirur Mutt Case: developed the Doctrine of 'Essential Religious Practice' which will stay protected under Article 25.\n\n(2) Keshavanand Bharti Case: Started with land acquisition Issues and its conflict with Article 25 Right to administer own religious affairs.\n\n(3) Reformative policy: The practice of tandava was seen as not part",
+          "fodder_material": {
+            "data_definitions": "Essential Religious Practice (ERP): Doctrine used to determine if a practice is integral to a religion.",
+            "case_studies": "Shirur Mutt Case, Keshavanand Bharti Case.",
+            "mnemonics": "E-R-P (Essential Religious Practice)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q3. How does the judiciary navigate the tension between Right to Religion and Constitutional Morality?",
+          "answer": "of Essential practice of Ananda Marge Sect.\n\n(4) Role of Karnataka HC on Hijab case:\nwhich said its not part of ERP as per customs & judgement (later challenged)\n\n(5) Women rights: upheld via Indian Young Lawyers case by opening Sabrimala temple to all women.\n\nYet Judiciary has shown some issues:\n\n(1) Split verdict in Aishat Shifa (Hijab case): Right to Education V/S Right to Religion.\n\n(2) Delay in taking up by bench for female genital mutilation, Sabrimala, etc.\n\nIndia has 'principle distance' model of Secularism which ensures constitutional morality prevails while giving enough independence to all religions.",
+          "fodder_material": {
+            "data_definitions": "Principled Distance: Indian model of secularism where the state maintains a distance from religion but intervenes for reform.",
+            "case_studies": "Hijab Case, Sabrimala Case.",
+            "mnemonics": "P-D-S (Principled Distance Secularism)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q4. Compare the Indian model of Separation of Powers with the US model.",
+          "answer": "Separation of Power concept was developed by \"MONTESQUIEU\" in Spirit of Laws.\nIt is sourced from Article 50, 121, 122, 211, 212 of Indian Constitution.\n\n| | US Model | Indian Model |\n| :--- | :--- | :--- |\n| Basic | Strict Separation of Power (SoP) | Fluid mechanism with check & balance (as per Indira Gandhi case). |\n| Interference & reform | not allowed in other organs. | can check other organ. Eg: Judicial review by court for executive |\n| Cross participation | Not allowed (President separate from the House of Comons). | Allowed (here PM can take part as Leader of House in Parliament). |",
+          "fodder_material": {
+            "data_definitions": "Separation of Powers: Doctrine that the executive, legislative, and judicial branches should be separate.",
+            "case_studies": "Indira Gandhi Case.",
+            "mnemonics": "S-F-C (Strict vs Fluid vs Check & Balance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q4. Compare the Indian model of Separation of Powers with the US model.",
+          "answer": "Advantages of Check & Balance :-\n\n① Prevent over-reach of power by other organ e.g. Impeachment of judge for misconduct\n\n② Helps deliver justice to Comon people\ne.g. PIL - Hussainara Khatoon led to release of 40,000 undertrials.\n\n③ Ensuring Constitutional supremacy prevails\n\n④ Prevents authoritarianism by those in power e.g. Basic Stutre to check legislative powers of amendment (A 368)\n\nThe care must be taken that check & balance form of activism does not become 'Adventurism' and overreach.",
+          "fodder_material": {
+            "data_definitions": "Checks and Balances: System where each branch of government can limit the powers of the others.",
+            "case_studies": "Hussainara Khatoon Case.",
+            "mnemonics": "P-H-E-P (Prevent, Help, Ensure, Prevents)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q5. Discuss the role of the Sixth Schedule in fostering development and protecting tribal rights in Northeast India.",
+          "answer": "Sixth Schedule is a key module to balance self rule & respect for tribal rights in 4 states of North East.\n\n[Diagram: A rough map of Northeast India showing Assam, Meghalaya (MG), Tripura (TR), and Mizoram (MZ) highlighted.]\n\n6th Schedule\n\nFostering development & respecting tribal rights:\n\n1. Provisions for Autonomous Development Council with decision making autonomy.\n\n2. Laws of state government won't apply to ADC without permission.\n\n3. Freedom to manage customary practices, festivals and rituals.\n\n4. Making own regulations for trade, local markets subject to approval of Governor.",
+          "fodder_material": {
+            "data_definitions": "Sixth Schedule: Provisions for the administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram.",
+            "case_studies": "Autonomous District Councils (ADCs).",
+            "mnemonics": "A-M-T-M (Assam, Meghalaya, Tripura, Mizoram)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q5. Discuss the role of the Sixth Schedule in fostering development and protecting tribal rights in Northeast India.",
+          "answer": "(5) Provide representation to tribals for self rule.\n\n(6) Manage land rights based on customary practices (eg: matrilineal system in Garo-Khasi tribes).\n\n(7) Help reduce ill-effects of the insurgency and violence.\n\n(8) Sure conservation of forests through preserving sacred groves - eg: Meghalayan Root Bridges.\n\n(9) Regulate tourism fairly, prevent outsiders.\n\n6th Schedule has been key power. It faces issues of power tussle, delayed devolution which must be addressed for faster growth.",
+          "fodder_material": {
+            "data_definitions": "Matrilineal System: Descent traced through the mother's line.",
+            "case_studies": "Garo-Khasi tribes, Meghalayan Root Bridges.",
+            "mnemonics": "S-L-I-C-T (Self-rule, Land, Insurgency, Conservation, Tourism)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q6. Analyze the role of Civil Service Organisations (CSOs) as the third pillar of India's governance.",
+          "answer": "Civil Service Organisations (CSO) are specialised body constituting 3rd pillar of India's governance.\n\n[Diagram: A triangle with 'Government' at top, 'Market' at bottom left, and 'CSOs' at bottom right. Lines connect all three. Below the triangle is written 'Pillars'.]\nThree Pillars\n\nPartnership with Government for development goals :-\n\n(1) Policy Advocacy for environment: Parliament\n(eg) Bird Census by BHNS\n\n(2) Inclusive growth for vulnerable section\n(eg) Goonj for differently abled\n\n(3) Managing the implementation of schemes for KUPOSHAN MUKT BHARAT (eg) Akshay Patra in MDM scheme\n\n(4) Watchdog and accountability: brought by ADR (Association of Democratic Reforms) & Wada Na Todo Abhiyaan",
+          "fodder_material": {
+            "data_definitions": "CSOs: Non-state, non-market organizations that work for public good.",
+            "case_studies": "ADR, Goonj, Akshay Patra.",
+            "mnemonics": "P-I-M-W (Policy, Inclusive, Managing, Watchdog)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q6. Analyze the role of Civil Service Organisations (CSOs) as the third pillar of India's governance.",
+          "answer": "(5) Identification of target beneficiaries: In education by ASER of PRATHAM NGO\n(6) Gender parity & development: via SHGs like SEWA, Kudumbashree.\n(7) Sensitization for key issues: like Swatch Bharat, Menstrual care, etc.\n\nBut CSOs have inherent hurdles too:\n(1) Opacity: 10% file return as per CBI\n(2) Obstructionist Developmentalism: 2-3% GDP loss as per IB Report\n(3) Lack of inter party democracy; no accreditation\n\nFor true potential of 3rd wheel of development, we need National Accreditation Council, reforms as per Vijay Kumar Committee to be brought on war footing.",
+          "fodder_material": {
+            "data_definitions": "Obstructionist Developmentalism: CSOs hindering development projects.",
+            "case_studies": "Vijay Kumar Committee, SEWA, Kudumbashree.",
+            "mnemonics": "O-O-L (Opacity, Obstructionist, Lack of democracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q7. Why is lifelong learning essential for civil servants in the 21st century? Discuss the role of Mission Karmayogi.",
+          "answer": "\"The 21st century belongs to those who can \"learn, unlearn & relearn\".\nThe same applies to civil servants too.\n\nImportance of life long learning :-\n① Become experts in fields rather than generalists.\n② Manage the rising complexities of governance\neg: cyber security, technology savvy, AI.\n③ Staying update to changing legal reforms\neg: Bhartiya Nyaya Sanhita\n④ Adopt Best practices and skills from around the world.\n⑤ Tackle issue of status quoism, resistance to change, ends-means reversal.\n⑥ Work culture of citizen centric",
+          "fodder_material": {
+            "data_definitions": "Mission Karmayogi: National Programme for Civil Services Capacity Building (NPCSCB).",
+            "case_studies": "2nd ARC 12th Report.",
+            "mnemonics": "E-C-L-A-S-W (Experts, Complexities, Legal, Adopt, Status-quo, Work culture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Role of civil services in a democracy.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q7. Why is lifelong learning essential for civil servants in the 21st century? Discuss the role of Mission Karmayogi.",
+          "answer": "administration engenders (2nd ARC 12th Report)\nrather than 'Chalta Hai Attitude'\n\n⑦ Personal growth and self actualisation.\n\nRole of MISSION KARMAYOGI :-\n\n① Transfomation from rules based to Roles based learing.\n② Regular traing modules: via the i-GOT Platform\n③ Based on framework of roles, activities and competencies.\n④ Best in class learing platforms from the world\n⑤ on the job & off the job focus.\n⑥ Digilalisation : e-HRMS to mange the civil servants pool.\n\nMission Karmayogi can brig a revolution in bureaucracy and strengthen the STEEL FRAME in Amrit Kaal",
+          "fodder_material": {
+            "data_definitions": "i-GOT: Integrated Government Online Training platform.",
+            "case_studies": "Mission Karmayogi.",
+            "mnemonics": "R-R-T-F-O-D (Rules to Roles, Regular training, Framework, Focus, Digitalization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q8. Discuss the need for redefining the poverty line in India in the context of current socio-economic realities.",
+          "answer": "India is emerging a role model to tackle poverty and achieving half poverty as per SDG 1.\n\nIndias strides:\nBrought 13.5 crore people out of Poverty\n\n[Graph: Upward arrow pointing to 24.9%, downward arrow to 14.8%]\nBased on MPI level NITI Aayog NITI Aayog\n\nCurrent Poverty line: is based on Income level per capita based on Tendulkar Committee:\nUrban: 1000 per month\nRural: 816 per month\n\nBenefits for redefinition:-\n(1) Check relative nature of poverty: rather than only absolute\n(2) Incomes need to grow based on inflation",
+          "fodder_material": {
+            "data_definitions": "Poverty Line: Minimum income/expenditure level to meet basic needs.",
+            "case_studies": "Tendulkar Committee, NITI Aayog MPI.",
+            "mnemonics": "R-I-M-D-P (Relative, Inflation, Multidimensional, De-link, Pandemic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q8. Discuss the need for redefining the poverty line in India in the context of current socio-economic realities.",
+          "answer": "(3) Can include Multidimensional factors of food, non food rather than only income.\n(4) De link poverty estimates from Census so that high frequency surveys done.\n(5) Reflect the updated conditions after Pandemic.\n\nChallenges\n(1) Politicisation of definition of poverty.\n(2) Assessment challenges based on latest factors.\n(3) Comparison issues with no previous comparison.\n(4) Poor data integrity due to lack of regular reporting.\n(5) Time and financial constraints of exercise.\n\nThe idea of updation must be deliberated at highest levels and be aligned with global best standards of UN.",
+          "fodder_material": {
+            "data_definitions": "Multidimensional Poverty Index (MPI): Measures poverty beyond income, including health, education, and standard of living.",
+            "case_studies": "UN SDG 1.",
+            "mnemonics": "P-A-C-D-T (Politicisation, Assessment, Comparison, Data, Time)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q9. How should India navigate the deepening global divisions to advocate for institutional reforms?",
+          "answer": "As per Shiv Shankar Menon, the world is growing into a smaller, meaner & poorer world, as can be seen from deeping divisions.\nImpact of deeping divisions:\n(1) Delay in reform of multilateral bodies:\nlike UNSC, UN, World Bank, IMF, etc\n(2) Trade wars, tariff wars : due to violation of WTO dispute settlement by USA\n(3) Inaction for climate change: lack of fund mobilisation for $ 100 Billion\n(4) Tussle on definition of developing and developed in WTO, UNDP, etc. leads to imbalance in growth efforts.\n(5) Pursuit of conditions to divide the",
+          "fodder_material": {
+            "data_definitions": "Multilateralism: Cooperation among multiple countries.",
+            "case_studies": "UNSC, WTO, IMF.",
+            "mnemonics": "D-T-I-T-P (Delay, Trade, Inaction, Tussle, Pursuit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q9. How should India navigate the deepening global divisions to advocate for institutional reforms?",
+          "answer": "smaller contris into Bloc Politics\n(g) Tome of Rusia v/s Ukraine axis\n\nIndia should navigate divisions by:\n\n(1) Emerging as a leader of Global South as members work in reforms\n\n(2) Develop discourse for reforms: with like minded players (g) G4 / G77 for UNSC reforms\n\n(3) Using leverage of India's market: to persuade big powers.\n\n(4) Leverage model of Institution Building:\nlike ISA, NDB under BRICS.\n\n(5) Use Non western groupings: like SCO, BRICS as a leverage.\n\nIndia has the potential to usher reforms.\nAs today \"World wants to listen to India and wants to be seen with India\" (as seen in G20 success).",
+          "fodder_material": {
+            "data_definitions": "Global South: Developing countries in the Southern Hemisphere.",
+            "case_studies": "G20, BRICS, ISA.",
+            "mnemonics": "L-D-M-I-N (Leader, Discourse, Market, Institution, Non-western)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q10. Analyze the objectives and significance of India's Arctic Policy.",
+          "answer": "India's Arctic Policy is a symbol of extended diplomatic reach to secure global commons peace & harmony.\n\nIndia's Arctic Policy & broader objectives:\n\n(1) Calls for sustainable extraction, goes in hand with environmental aspects of foreign policy.\n\n(2) Arctic Policy aims for boosting scientific research (eg: via IndArc) - helps emerge as a tech power.\n\n(3) Maintain good relations on bilateral front with Russia, USA, Canada, etc in quest for Arctic.\n\n(4) Guide its actions on debate of preservation of cryosphere, flora & fauna.",
+          "fodder_material": {
+            "data_definitions": "Arctic Policy: India's strategy for engagement in the Arctic region.",
+            "case_studies": "IndArc.",
+            "mnemonics": "S-S-R-P (Sustainable, Scientific, Relations, Preservation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q10. Analyze the objectives and significance of India's Arctic Policy.",
+          "answer": "Collaboration & agreement with Arctic Council\n\n(4) Arctic Council involves members like USA, Russia, Canada, Norway, Sweden, Finland, Denmark.\n\n(1) India has held 'Observer status' at the Council.\n\n(2) Agreement for scientific research has been explored. E.g: for climate change.\n\n(3) Developing opportunities for VIDESH Ltd for mineral tapping.\n\n(4) Contribute to connectivity measures like Northern Sea Route.\n\nIndia is thus playing a key role in securing its interest through the model of / mini-maxing/.",
+          "fodder_material": {
+            "data_definitions": "Arctic Council: Intergovernmental forum for Arctic states.",
+            "case_studies": "VIDESH Ltd.",
+            "mnemonics": "O-S-M-C (Observer, Scientific, Mineral, Connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q13. Discuss the role of Judicial Activism in filling the vacuum created by legislative dysfunction.",
+          "answer": "Judicial activism is the assertive & proactive role played by the courts to fill the vacuum created by other organs. The main source of this power is from PIL (Justice Bhagwati).\n\nPersistent Legislative Dysfunction: → House disruption and political walkouts.\n→ Poor quality debate: As per PRS, Half Bills of 17th LS passed in two hours.\n\nReduced Attendance & duration: | 1950 | Curent |\n| ~120 days | ~70 days. |\n\nHence judicial intervention became key.\n\n① Securing gender parity in laws:\n(y) X v/s Govt: brought medical termination of pregnancy open to all girls (unmarried too).",
+          "fodder_material": {
+            "data_definitions": "Judicial Activism: Proactive role of judiciary in protecting rights and enforcing laws.",
+            "case_studies": "PIL, Justice Bhagwati.",
+            "mnemonics": "L-A-R (Legislative, Attendance, Rights)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q13. Discuss the role of Judicial Activism in filling the vacuum created by legislative dysfunction.",
+          "answer": "(2) Check wiring of investigation bodies:\n(g): CBI functioning overseen in Lodha case.\n\n(3) Bringing structural reforms:\n(g): Prakash Singh case: 2yrs term for DGP; State Security Commission, etc.\n\n(4) Keeping governance neutral:\n(g): Civil Service Board as per TSR Subramanian case.\n\n(5) Rights for common man:\n(g): Right to food as per PUCL case to tackle hunger & malnutrition.\n\nBut this often creates tensions too:\n\n(1) Judiciary does not enjoy people mandate unlike Executive.\n\n(2) Judiciary not competent to deliberate and deliver pronouncements (g): took backseat in same sex mariage case.",
+          "fodder_material": {
+            "data_definitions": "Judicial Overreach: When judiciary interferes in the domain of other branches.",
+            "case_studies": "Prakash Singh Case, TSR Subramanian Case, PUCL Case.",
+            "mnemonics": "C-S-G-R (CBI, Structural, Governance, Rights)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q13. Discuss the role of Judicial Activism in filling the vacuum created by legislative dysfunction.",
+          "answer": "(3) Can lead to judicial overreach:\n(eg): Delhi crackers case, National Anthem case (Shyam Narayan Chouksey)\n\n(4) Breaches Separation of Power (Article 50)\n\nNeed for the hour is to have quality debates in parliament via R&D support to MPs (via US Congressional Service model).\n\nAt same time Judicial activism can be a medicine not a daily bread thus need to respect 'Marayada' of SoP.",
+          "fodder_material": {
+            "data_definitions": "Article 50: Separation of judiciary from executive.",
+            "case_studies": "Delhi Crackers Case.",
+            "mnemonics": "M-A-R (Medicine, Activism, Respect)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q14. Why is internal democracy crucial for political parties in India? Suggest reforms.",
+          "answer": "Internal democracy encompasses the degree to which members of parties can discuss, raise and give their opinion for party good.\nThis impacts the functioning and legitimacy of parties in following manner :-\n(A) Lack of Internal democracy:\n① Division of party leading to fragmentation (Eg: NPC divided into two groups.\n② Allegation of \"family led politics\" without chance to others.\n③ Lack of acceptance to reforms:\n(Eg: creation of G23 group in INC",
+          "fodder_material": {
+            "data_definitions": "Internal Democracy: Democratic processes within political parties for leadership selection and decision-making.",
+            "case_studies": "G23 group in INC.",
+            "mnemonics": "F-A-D (Fragmentation, Allegation, Discontent)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q14. Why is internal democracy crucial for political parties in India? Suggest reforms.",
+          "answer": "(4) Reduced faith in sanctity of elections\n(eg) 30% not voted in 18th LS elections\n\n(5) Reduced space for women and other weaker sections.\n\n(6) Stagnation of parties due to internal feudes (eg) Shivsena division\n\n(7) Inability to check the ruling party and act as effective opposition.\n\n(B)\nPositive outcomes\nof internal\ndemocury\n→ Space for dissent & growth\n→ Dynamic leadership\n→ Not a one party leader model\n→ Greater acceptance & faith of people in politics\n→ Youth Involvement.",
+          "fodder_material": {
+            "data_definitions": "Political Party: Association of people with common political goals.",
+            "case_studies": "18th LS elections.",
+            "mnemonics": "F-S-S-I (Faith, Space, Stagnation, Inability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q14. Why is internal democracy crucial for political parties in India? Suggest reforms.",
+          "answer": "Refoms that can be brought:\n\n(1) Germany Model of Inter-Party democracy = Best Bactice.\n\n(2) Strengthen ECI Powers (255th Report Law Commission) to regulate the issue.\n\n(3) US Model: of caucuses & primaries to select the leaders in party.\n\n(4) Internal Grievance Redressal chanels.\n\n(5) Regional & local committee meetings to bring constant reforms.\n\n(6) Internal Reservation: for weaker sections like women & youth.\n\nThe political parties need to be the \"change\" to ensure free and fair election in world's largest democracy.",
+          "fodder_material": {
+            "data_definitions": "ECI: Election Commission of India.",
+            "case_studies": "255th Law Commission Report.",
+            "mnemonics": "G-E-U-I-R (Germany, ECI, US, Internal, Regional)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q15. Evaluate the role of the National Human Rights Commission (NHRC) in protecting human rights in India.",
+          "answer": "NHRC is a statutory body tasked with overseeing and protecting the human rights of citizens of India along with state bodies.\n\nNHRC as a beacon of hope -> took suo moto cognisance in the RG KAR college case.\n\nRole and Mandate of NHRC:\n\n(1) Umbrella body to protect and secure basic human dignity.\n\n(2) Mandate to conduct surprise inspection of jails for condition of undertrials.\n\n(3) Look into complaints filled by the people seeking justice.\n\n(4) Take up matters of national importance.",
+          "fodder_material": {
+            "data_definitions": "NHRC: Statutory body established under the Protection of Human Rights Act, 1993.",
+            "case_studies": "RG KAR college case.",
+            "mnemonics": "U-J-C-N (Umbrella, Jails, Complaints, National importance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q15. Evaluate the role of the National Human Rights Commission (NHRC) in protecting human rights in India.",
+          "answer": "As well of that in NCT of delhi\n\n(5) Suo-moto matter can be taken by NHRC\n(Eg: asked for reporting of custodial death in 48 hours.\n\n(6) Investigate the cases of gross violations of rights of vulnerable section.\n\n(7) Prepares state by state profile and suggest better practices.\n\n[Affect on independence & effectiveness.]\n\n(A) Current composition & functioning = Positive:\n\n(1) Wide representation from other bodies of SC, ST, women, children, etc.\n\n(2) Non-seap Security of tenure provided.\n\n(3) Takes up issue based on referrals or suo moto.\n\n(4) Judicial head as Chairperson ensure rule of law.",
+          "fodder_material": {
+            "data_definitions": "Suo-moto: Power to take action on its own motion.",
+            "case_studies": "Custodial death reporting.",
+            "mnemonics": "S-I-P (Suo-moto, Investigation, Profile)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q15. Evaluate the role of the National Human Rights Commission (NHRC) in protecting human rights in India.",
+          "answer": "B Issues:\n\n① Cannot take up matter after an year has lapsed\n\n② Neutrality harred: as appointment by the govement.\n\n③ Delays in acting on complaints and submissions.\n\n④ Ineffective due to no penal powers\n\n⑤ Reports often undiscussed\n\nWay ahead:\n-> Greater power of enforcement\n-> Independent oversight by committee of parliament\n\nNeed to play proative role.\n\nNHRC is a key \"accountability institution\" which will script the destiny of nation at 2047.",
+          "fodder_material": {
+            "data_definitions": "Accountability Institution: Bodies that hold the government accountable.",
+            "case_studies": "NHRC.",
+            "mnemonics": "T-N-D-I-R (Time, Neutrality, Delays, Ineffective, Reports)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q16. Discuss the challenges in achieving Universal Health Coverage (UHC) in India and the role of public-private partnership.",
+          "answer": "As per \"Bhore Committee\", Universal Health Coverage (UHC) encompasses health services to all people across line and space in affordable manner.\n\nHealth Equity critical barrier\n-> 70% of hospital beds in urban areas despite rural population being more.\n-> Doctors prefer to open clinic in urban areas.\n-> Digital divide: 30% don't have internet (NFHS-5) = leading e-health a distant dream.\n\nExpected Role for health access & outcomes:\n\n(A) Public sector:\n(1) Open primary health care facilities\n(2) Open \"Mohalla Clinics\" at Panchayat level\n(3) Health Medical colleges in each district",
+          "fodder_material": {
+            "data_definitions": "UHC: Ensuring all people have access to needed health services without financial hardship.",
+            "case_studies": "Bhore Committee, NFHS-5.",
+            "mnemonics": "U-D-D (Urban, Doctors, Digital divide)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q16. Discuss the challenges in achieving Universal Health Coverage (UHC) in India and the role of public-private partnership.",
+          "answer": "(4) Balance preventive & curative care\ne.g: Yoga, Eat Right Movement.\n\n(5) Equity: e.g: [PM JAY] = Ayushman Bharat | 5 crore people helped in 5 years |\n\n(B) Role of private sector:\n(1) Provide advanced tertiary care\n(2) Develop vaccines & medicines for Universal immunisation (Indra Dhanush)\n(3) Palliative\nTertiary care for < Women\n> Old age\n(4) Diagnostic services and labs\n\n| However, both of these have shortfalls: |",
+          "fodder_material": {
+            "data_definitions": "PM-JAY: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana.",
+            "case_studies": "Indra Dhanush, Eat Right Movement.",
+            "mnemonics": "P-P-T-D (Preventive, PM-JAY, Tertiary, Diagnostic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q16. Discuss the challenges in achieving Universal Health Coverage (UHC) in India and the role of public-private partnership.",
+          "answer": "(1) 1 in 5 doctors in rural areas is a quack.\n(2) Lack of investment due to poor demand supply.\n(3) Profit orientation of private sector.\n(4) Lack of funds: 21% of GDP v/s Needed 2.5%. National Health Policy\n(5) Quality of services is poor in public sector eg: lack of beds, meds, leading to ineffective care.\n(6) High out of pocket expenditure: at rate of 47%. persisting.\n\nWay ahead:\n-> Cuban model of health polyclinics\n-> Incentive to private for regional spread\n-> Special training & spread via e-health like e-Sanjeevni, NDHM.\n\nOnly an Inclusive Model to health care can lead to achievement of SDG3 in letter and spirit.",
+          "fodder_material": {
+            "data_definitions": "Out-of-pocket expenditure: Direct payments by individuals for health services.",
+            "case_studies": "e-Sanjeevni, NDHM.",
+            "mnemonics": "Q-I-P-F-Q-H (Quack, Investment, Profit, Funds, Quality, High expenditure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q17. How can Panchayats play a pivotal role in achieving Sustainable Development Goals (SDGs) at the grassroots level?",
+          "answer": "SDGs are set of 17 gaals for a dream of \"world we want to see\" in 2030. Their achievement calls for decentralisation making the 3rd tier of governance = Panchayats as pivotal.\n\nRole of Panchayat for grassroot development\n\n(1) local planning via Gram Panchayat Development Planning (GDPP) to ensure regional context.\n\n(2) Identification of real beneficiaries for government schemes (Eg:- Ayushman Bharat, UJJWALA Yojana leading to SDG3).\n\n(3) Participation & partnership with other players like corporates, NGOs to fulfill SDG17..",
+          "fodder_material": {
+            "data_definitions": "SDGs: 17 global goals set by the UN for sustainable development.",
+            "case_studies": "Gram Panchayat Development Planning (GDPP).",
+            "mnemonics": "L-I-P (Local planning, Identification, Participation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q17. How can Panchayats play a pivotal role in achieving Sustainable Development Goals (SDGs) at the grassroots level?",
+          "answer": "(4) Local issues taken up:\n(eg:) Lack of healthcare => Demand for primary care by Panchayat => fulfilled by Zila Parishad.\n\n(5) Elimination of poverty : by developing local work, skilling and employment\nSDG1: (eg:) Chauri Rajawat (MBA Sarpanch) :\n\nRole of Panchayat for Sustainable development : -\n① Promote sustainable agri practices :\nlike \"Sahi Fasal Campaign\" to avoid water intensive crops.\n\n② Protect forests by agroforestry, and conservation\n\n③ Check on mining by permission for mineral excavation.\n\n④ Deal with man animal conflicts (SDG 15).\n\n⑤ Promote decentralised \"Solar Glow Muft Bijli\" = [SDG 13] Climate change -",
+          "fodder_material": {
+            "data_definitions": "Sustainable Development: Development that meets the needs of the present without compromising the future.",
+            "case_studies": "Sahi Fasal Campaign, Solar Glow Muft Bijli.",
+            "mnemonics": "L-E-A-P-C (Local issues, Elimination of poverty, Agri, Protect, Climate)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q17. How can Panchayats play a pivotal role in achieving Sustainable Development Goals (SDGs) at the grassroots level?",
+          "answer": "However panchayat model has shortfalls:\n\n\"\nDecentralisation of Corruption (Manishankar Iyer Committee)\n\nLack of devolution of functions\n\nBureaucratic huddles\n\nTussle with State government for autonomy Lack of leaders & role models\n\nWay ahead\n2nd ARC 6th Report: local cadre for panchayats\nCapacity Building and activity mapping as per SDG\nSocial Audits & Technology: (GEOTAGGEING)\n\nIndia can only achieve SDG Targets when it is done with JAN BHAGIDARI based on \"Principle of Subsidiarity\".",
+          "fodder_material": {
+            "data_definitions": "Principle of Subsidiarity: Matters should be handled by the smallest, lowest, or least centralized competent authority.",
+            "case_studies": "Manishankar Iyer Committee, 2nd ARC 6th Report.",
+            "mnemonics": "C-D-B-T-L (Corruption, Devolution, Bureaucracy, Tussle, Lack of leaders)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q18. Evaluate the impact of the POCSO Act on the rights and welfare of children in India.",
+          "answer": "POCSO Act has brought an overarching framework to regulate and investigate cases of child sexual offences (below age of 18).\n\nImplication on Rights & Welfare of children.\n\n(1) Helps fulfill directive principle under Article 39(f).\n\n(2) Secure and safe environment to perform investigation (Special courts).\n\n(3) Reduce cases of child sexual abuse through faster justice delivery.\n\n(4) Reduce psychological impact on the children who are victims.\n\n(5) Uphold rule of law and deliver & justice.",
+          "fodder_material": {
+            "data_definitions": "POCSO Act: Protection of Children from Sexual Offences Act, 2012.",
+            "case_studies": "Article 39(f).",
+            "mnemonics": "D-S-R-P-U (Directive, Secure, Reduce, Psychological, Uphold)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q18. Evaluate the impact of the POCSO Act on the rights and welfare of children in India.",
+          "answer": "[Negative implications]\n(1) Criminalisation of consensual sexual acts of children below 18.\n(2) Negative impact on psyche in case of romantic relationships. (1 out of 4 cases as per SC).\n(3) Delays in justice delivery often beyond stipulated 6 month deadline.\n(4) Social sanctions prevail such as oppressions faced by family.\n(5) Lack of reporting -> under reporting due to stigma.\n\nRole of POCSO in transforming legal framework:\n(1) Strict timelines for investigations: of 2 months.\n(2) Speedy justice delivery: within 6 months.",
+          "fodder_material": {
+            "data_definitions": "Age of Consent: Legal age at which a person can consent to sexual activity.",
+            "case_studies": "Supreme Court observations on romantic relationships.",
+            "mnemonics": "C-N-D-S-L (Criminalisation, Negative impact, Delays, Social sanctions, Lack of reporting)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q18. Evaluate the impact of the POCSO Act on the rights and welfare of children in India.",
+          "answer": "(3) Organisation of 'Special courts'.\n(4) Higher penal provisions for defencere.\nDespite above it -> Delayed clone\nShortfalls: -> Mishandling of forensics\n-> Poor conviction rate of ~ 30%.\n\nPOCSO Act needs urgent reforms to ensure speedy trials, better forensic handling, increasing age of consent, etc to ensure real justice for our future demographic dividend.",
+          "fodder_material": {
+            "data_definitions": "Conviction Rate: Percentage of cases that result in a conviction.",
+            "case_studies": "POCSO Act.",
+            "mnemonics": "S-H-P-D (Special courts, Higher penalties, Poor conviction, Delayed trials)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q19. How do human rights and democratic value concerns impact India-US bilateral relations?",
+          "answer": "India-US ties are diverse in both breadth & depth and is often seen with an ability to shape the 21st century.\nHowever, human rights issues and question on democratic values have raised tension.\nNegative influence on bilateral ties:\n(1) Comment on condition of minorities : by US Reports which often bring divides in ties\n(2) Questions on press freedom seen by liberals in Senate who make comments which hurt the ties.\n(3) Doubts placed on electoral freedom by questioning involvement of all",
+          "fodder_material": {
+            "data_definitions": "Bilateral Relations: Relations between two countries.",
+            "case_studies": "US Reports on minorities.",
+            "mnemonics": "M-P-E (Minorities, Press, Electoral)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q19. How do human rights and democratic value concerns impact India-US bilateral relations?",
+          "answer": "sections / matters of citizenship (CAA), etc.\n④ Regular comments on J&K issue hurts the Indian sentiment who sees it as a bilateral issue.\nIndia's Response\n* has been sharp often showing the mirror to USA\n* asked other side to exercise restraint\n* Brought out papers highlighting loopholes in global indexes to counter narrative.\nAffect on bilateral agreements:\n↓\nNo FTA signed till date\n* Delayed signing of crucial defence agreement.\n* Issues of piracy / IPR raised in 301 Report leading to delayed investments from Bilateral agreements.",
+          "fodder_material": {
+            "data_definitions": "FTA: Free Trade Agreement.",
+            "case_studies": "CAA, J&K issue, 301 Report.",
+            "mnemonics": "C-J-F-D-I (CAA, J&K, FTA, Defence, IPR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q19. How do human rights and democratic value concerns impact India-US bilateral relations?",
+          "answer": "Ways to mitigate tensions:-\n\n(1) Understanding each others side before making coments.\n\n(2) Reports must be backed with adequate proofs - distinguish facts and media\n\n(3) Regulate media to not spread propaganda.\n\n(4) Discuss matters on the table, rather than by reports\n\n(5) Adopt 'Principle of Non-Interference' as per Panchsheel as much as possible.\n\nNavigating these issues diplomatically will be the true litmus test of their friendship.",
+          "fodder_material": {
+            "data_definitions": "Non-Interference: Principle of not intervening in the internal affairs of other states.",
+            "case_studies": "Panchsheel.",
+            "mnemonics": "U-P-R-D-N (Understanding, Proofs, Regulate, Discuss, Non-interference)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q20. Analyze the geopolitical challenges India faces in South Asia and suggest a way forward.",
+          "answer": "While India aspires to become a 'VISHWA MITRA' given its credential of 5th largest economy, largest population, etc, it still remain [BOXED UP IN] SOUTH ASIA\" as per [Happymon Jacob]\n\nGeopolitical challenges faced:\n\n(1) Political Instability in region:\n↳ fall of Taliban, Military coup in Myanmar, fall of Awami League in Bangladesh & turale in Srilanka.\n\n(2) Anti-India Sentiments: emerge from countries like Maldives #India Out Campaign.\n\n(3) Role of Chinese interference: by support to neighbours in form of BRI and\n(eg): Hambantota port in Sri Lanka. CPEC in Pakistan.",
+          "fodder_material": {
+            "data_definitions": "Geopolitics: Politics influenced by geographical factors.",
+            "case_studies": "BRI, Hambantota port, CPEC.",
+            "mnemonics": "P-A-C (Political instability, Anti-India, Chinese interference)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q20. Analyze the geopolitical challenges India faces in South Asia and suggest a way forward.",
+          "answer": "(4) China buildup 'String of Pearls' to encircle India in Indian Ocean.\n\n(5) Defunct regional bodies like : [SAARC] no meeting since 2016. Showing poor growth.\n\n(6) As per ADB, only (5%) is Intra-region trade = Less Integration.\n\n(7) Issues of drug trafficking, State Sponsored terrorism, insurgency etc.\n\n(8) [EAM S Jaishankar] said South Asia faces challenges of [3Us]\n\nUnintegrated region\nDivided on religion, language grounds.\n\nUnsettled Border\nBorder tussle with China (LAC), Nepal (Lipulekh), Pakistan (PoK).\n\nUnderutilised Opportunities\ne.g. renewable energy, trade",
+          "fodder_material": {
+            "data_definitions": "String of Pearls: Chinese strategy of building ports in the Indian Ocean.",
+            "case_studies": "SAARC, ADB, 3Us.",
+            "mnemonics": "S-D-I-T-U (String of Pearls, Defunct bodies, Integration, Trafficking, 3Us)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Madhav_Agarawal_Rank_NA_2025_GS2_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q20. Analyze the geopolitical challenges India faces in South Asia and suggest a way forward.",
+          "answer": "Yet there is a silver ling:\n→ BIMSTEC Charter signed\n→ Cooperation for medical aid during COVID via SAARC online meeting\n→ Regular security drills between partners\n→ Technology: use of UPI-BHIM for growth (Eg: Bhutan, BG.\n\nNavigating the challenges\n① Gujral Doctrine: of non-reciprocity.\n② Revive defunct bodies: SAARC - 1.\n③ Promote regional integration: Subregional model = BBIN, IMT Highway.\n④ Free Trade ties: to boost economies\n⑤ Leverage culture & P2P: ties for growth\nEg: Project Mausam.\n⑥ Shun Big Brother Attitude via the Neighborhood 1st approach\n\nSouth Asia can grow together via the \"UNITY OF VOICE\" & \"UNITY OF PURPOSE\".",
+          "fodder_material": {
+            "data_definitions": "Gujral Doctrine: Policy of non-reciprocity towards neighbors.",
+            "case_studies": "BIMSTEC, BBIN, Project Mausam.",
+            "mnemonics": "G-R-I-F-C-S (Gujral, Revive, Integration, Free trade, Culture, Shun)."
+          }
+        }
+      ]
+    }
+  ]
+}

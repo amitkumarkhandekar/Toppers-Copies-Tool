@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Neeraj Trar",
+  "candidate_rank": "180",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-25 18:46:49",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the scope and significance of the Supreme Court's advisory jurisdiction under Article 143 of the Constitution.",
+          "answer": "Art 143 gives president power to refer cases for interpretation of law to Supreme Court.\n\n**Example:** Recent judgment on Governor/President power to assent state Bill was referred for clarification.\n\n### **Scope of Advisory Jurisdiction**\n(1) Supreme Court may or may not accept to give judgment for ordinary situation.\n(2) Mandatory for SC to give ruling for pre-constitutional law refused.\n(3) Judgment is advisory not mandatory.",
+          "fodder_material": {
+            "data_definitions": "Article 143: Power of President to consult Supreme Court.",
+            "case_studies": "Reference regarding Governor/President power to assent state Bill.",
+            "mnemonics": "SC-AD (Supreme Court Advisory Duty)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the scope and significance of the Supreme Court's advisory jurisdiction under Article 143 of the Constitution.",
+          "answer": "### **Significance**\n① Helps resolve issue of dual interpretation.\n② Ensures less chance of litigation down road.\n③ Establish jurisprudence where vacuum present.\n④ Helps avoid bureaucratic/procedural steps & reaching to SC.\n\n### **Issue**\n→ Scope of re-litigation\n→ Not binding on govt.\n→ Judiciary not bound to give judgment.\n\nThus Art 143, needs to be used upholding constitutional morality.",
+          "fodder_material": {
+            "data_definitions": "Advisory jurisdiction is non-binding but carries high persuasive value.",
+            "case_studies": "In re Berubari Union (1960) - landmark use of advisory jurisdiction.",
+            "mnemonics": "S-I-E-H (Significance: Solve, Interpret, Establish, Help)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "What is delimitation, and why is it important? What challenges are associated with the delimitation exercise in India?",
+          "answer": "Delimitation is exercise of re-drawing territorial constituency based on latest census data.\n\n4 Delimitation -> 1952, 1962, 1973, 2002\n\n### **Importance**\n-> Uphold the principle of One Vote, One Value\n-> Reflect population of state in seats\n-> Ensure principle -> Allocation seats to SC/ST ensure rotation & equity\n-> Geographical Admin Similarity Continuity",
+          "fodder_material": {
+            "data_definitions": "Delimitation: The act of fixing boundaries of territorial constituencies.",
+            "case_studies": "Delimitation Commissions of 1952, 1962, 1973, 2002.",
+            "mnemonics": "V-P-E-G (Value, Population, Equity, Geography)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What is delimitation, and why is it important? What challenges are associated with the delimitation exercise in India?",
+          "answer": "### **Challenges associated with delimit**\n① North v/s South debate → Seat sharing frozen since 1976, south to lose seat if delimit happens after 2026 census.\n② Gerrymandering → distortion of constituency to favour certain side.\n③ Delay causes non-representation of women → 106th Const Amnd 33% reservation.\n④ Time taking exercise, non-regular since 1970s.\n\nThus need to balance issue of equal representation & population dynamic with greater consultation.",
+          "fodder_material": {
+            "data_definitions": "Gerrymandering: Manipulating boundaries to favor one party.",
+            "case_studies": "106th Constitutional Amendment Act (Nari Shakti Vandan Adhiniyam).",
+            "mnemonics": "N-G-D-T (North-South, Gerrymandering, Delay, Time)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "How has asymmetric federalism helped India accommodate its diverse regional needs? Discuss with suitable examples.",
+          "answer": "Asymmetric federalism refers to special provisions related some sub-regional in institution to ensure fair & equity in governance.\n\n### **Significance of Asymmetric in accomodating diverse regional needs**\n\n(1) Prevent regionalism and identity mobilisation\n**Example:** Art 371 gives Gujarat Gov right to setup boards for Saurashtra.\n\n(2) Ensure tribal & cultural right\n**Example:** Schedule 5 & 6 ensure tribal autonomous bodies.\n\n(3) Accession of states during partition\n**Example:** Art 370 for J&K.",
+          "fodder_material": {
+            "data_definitions": "Asymmetric Federalism: Granting different powers to different states based on specific needs.",
+            "case_studies": "Article 371 (Gujarat/Maharashtra), Schedule 5 & 6 (Tribal areas).",
+            "mnemonics": "P-E-A (Prevent, Ensure, Accession)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "How has asymmetric federalism helped India accommodate its diverse regional needs? Discuss with suitable examples.",
+          "answer": "(4) Ensure development through concessional funding\n**Example:** 90:10 in Central Sponsored Scheme for hilly areas.\n\n(5) Inclusive development through targeted approach\n**Example:** Dept of North Eastern Region.\n\n(6) Collaboration of state at regional level\n**Example:** Zonal Council.\n\nThus Asymmetric federalism ensured unity along with shared and selfrule.",
+          "fodder_material": {
+            "data_definitions": "Shared and Self-rule: Core of federalism.",
+            "case_studies": "Zonal Councils, North Eastern Council.",
+            "mnemonics": "D-I-C (Development, Inclusive, Collaboration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain how the terms 'socialist' and 'secular' in the Preamble embody specific meanings in the Indian context.",
+          "answer": "Words socialist & Secular were added by 42nd Const. Amend Act in Preamble.\n\n### **Meaning of Socialist in Indian Context**\n\n① No fixed doctrine adherence to socialism. (Property Owners Asr. Case)\n\n② Based on principle of democratic socialism → peacemeal reform no evolution.\n\n③ Emphasis on Welfare State to bridge Socio-economic inequality.\n**Example:** DPSP in Part IV.\n\n④ Based on Gandhian Ideal's of gram swaraj, bread labour & village republic.",
+          "fodder_material": {
+            "data_definitions": "Democratic Socialism: Mixed economy with welfare focus.",
+            "case_studies": "Property Owners Association Case.",
+            "mnemonics": "N-D-E-G (No doctrine, Democratic, Emphasis, Gandhian)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain how the terms 'socialist' and 'secular' in the Preamble embody specific meanings in the Indian context.",
+          "answer": "### **Meaning of Secular in Indian context**\n\n(1) Principled distance rather than arms length separation of west.\n(2) State can intervene to side of evil practices -> Hindu temple open for dalits.\n(3) Rather than indifference states promotes all religion.\n**Example:** Char Dham & Hajj falicitation mount\n(4) State learns from all religion\n**Example:** Satyamev Jayate from Upanishad\n(5) Based on idea \"Sarva Dharma Sambhava\"\n\nThus these terms have been interpreted in Indigenous way by Supreme Court.",
+          "fodder_material": {
+            "data_definitions": "Principled Distance: State maintains distance but intervenes for social reform.",
+            "case_studies": "S.R. Bommai Case (Secularism as Basic Structure).",
+            "mnemonics": "P-I-P-L-S (Principled, Intervention, Promotion, Learning, Sarva Dharma)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "The role of State Finance Commissions in building regional equity and strengthening the federal link has largely been underutilized. Discuss.",
+          "answer": "Art 280 mandates formation 73rd & 74th Amendment Act mandate formation of SFC for devolution state funds to Local self govts (LSG)\n\n### **Role of SFC in Regional Equity & fedual link**\n\n① To recommend share of net proceeds to be devolved from Consolidated state fund.\n② Grants for ensuring balanced regional growth\n③ Augument own resources of LSG\n④ Collaborate with 6 Finance Comm at union level.",
+          "fodder_material": {
+            "data_definitions": "SFC: Constitutional body under Art 243-I and 243-Y.",
+            "case_studies": "15th Finance Commission recommendations on local bodies.",
+            "mnemonics": "R-G-A-C (Recommend, Grants, Augment, Collaborate)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "The role of State Finance Commissions in building regional equity and strengthening the federal link has largely been underutilized. Discuss.",
+          "answer": "### **Underutilized ->**\n\n(1) Non appointment/formation SFC\n**Example:** 12 state didnt for deny duration of 15th FC.\n\n(2) Lack of independent functioning\n\n(3) Non-implementation & lack of Action taken report submission.\n\n(4) Representation of Local govt Representative is abysmal.\n\n(5) Limited oversight of SFC over fund disbursal & utilization\n\n### **Way forward**\n-> Linking FC with SFC\n-> SFC oversight over fund utilisation\n-> CAG & SFC collaboration",
+          "fodder_material": {
+            "data_definitions": "Fiscal Federalism: Devolution of funds to local tiers.",
+            "case_studies": "15th Finance Commission report on local body grants.",
+            "mnemonics": "N-L-N-R-L (Non-appointment, Lack, Non-implementation, Representation, Limited oversight)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you think has the National Commission for Protection of Child Rights (NCPCR) been successful in protecting and promoting child rights in India?",
+          "answer": "NCPCR is formed a statutory body under Child Rights (Protection) Act; to ensure future of nation is secure & flourishing.\n\n### **Success in protecting & promoting**\n\n① Review of safeguards of child under law\n**Example:** Amendment to child Right Act in 2016.\n\n② Prevent child / Bonded labour based on compliant.\n\n③ Advice govt on securing & scheme of children.\n\n④ Collaboration with foreign govt → Ensured citizenship for stateless child due to looplole.",
+          "fodder_material": {
+            "data_definitions": "NCPCR: Statutory body under CPCR Act, 2005.",
+            "case_studies": "NCPCR interventions in child labour cases.",
+            "mnemonics": "R-P-A-C (Review, Prevent, Advice, Collaboration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you think has the National Commission for Protection of Child Rights (NCPCR) been successful in protecting and promoting child rights in India?",
+          "answer": "### **Challenges in functioning**\n(1) Reactive approach based on media & reporting based.\n(2) Continued violation of rights\n↳ Child marriage ~ 23%\n↳ Child malnutrition ~ 35% stunted\n↳ Sexual violence\n(3) Limited participation of civil society expert\n(4) Overlap with ministries & NHRC.\n(5) Recommendatory advice not binding in nature.\n\nEmpowered NCPCR is necessary to secure bright future for \"Amrit Peedhi\"",
+          "fodder_material": {
+            "data_definitions": "Amrit Peedhi: Term used for the future generation of India.",
+            "case_studies": "NFHS-5 data on child malnutrition.",
+            "mnemonics": "R-V-L-O-R (Reactive, Violation, Limited, Overlap, Recommendatory)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Outline the salient features of New Education Policy (NEP) 2020 related to school education. What does it state about the medium of instruction in schools?",
+          "answer": "New Education Policy was formed by K. Kasturirangan Committee to modernise our education & make India as knowledge hub.\n\n### **Salient features related to School Education:**\n\n(1) New structure based on 5+3+3+4 formulae.\n\n(2) Emphasis on Early childhood Care & Education between (3-6 years)\n\n(3) focus on core compatency and understanding over rote learning.\n\n(4) Ensuring foundational Literacy and numeracy\n**Example:** NIPUN Bharat.",
+          "fodder_material": {
+            "data_definitions": "NEP 2020: Policy to transform India into a global knowledge superpower.",
+            "case_studies": "NIPUN Bharat Mission.",
+            "mnemonics": "S-E-C-F (Structure, Early, Competency, Foundational)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Outline the salient features of New Education Policy (NEP) 2020 related to school education. What does it state about the medium of instruction in schools?",
+          "answer": "⑤ New age curriculum → Computing & Algorithms financial & Digital literacy. → Environment studies\n⑥ focus on vocational education from 6th class onwards.\n⑦ Reformed assessment framework\n**Example:** PARAKH Std.\n\n### **Medium of Instructions in school**\n① Preferably in mother tongue, especially till class V.\n② three language formula:\n1 Regional + English + One other Indian language.\n\nThus NEP is to ensure revival of \"Nalanda Spirit\" where India emerges as education hub -",
+          "fodder_material": {
+            "data_definitions": "PARAKH: Performance Assessment, Review, and Analysis of Knowledge for Holistic Development.",
+            "case_studies": "Three Language Formula.",
+            "mnemonics": "C-V-A-M (Curriculum, Vocational, Assessment, Medium)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Throw light on the legal frameworks that are in place to ensure women's safety in India. What further steps are needed to enhance their safety and well-being?",
+          "answer": "According to NCRB, women related crime increased by 6% year on year in 2024, thus necessating relook in legal framework.\n\n### **Legal framework**\n(1) Domestic Violence Act\n(2) POSH Act for safety at workplace.\n(3) Criminal Law (Amendment) 2013 -> strigent punishment for rape.\n(4) One Stop Centres at police station to facilitate victims.\n(5) Nirbhaya fund to implement safety means -> CCTV in buses.\n(6) Women helpline to ensure redressal.",
+          "fodder_material": {
+            "data_definitions": "POSH Act: Prevention of Sexual Harassment at Workplace.",
+            "case_studies": "Nirbhaya Fund initiatives.",
+            "mnemonics": "D-P-C-O-N-W (Domestic, POSH, Criminal, One-stop, Nirbhaya, Women-helpline)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Throw light on the legal frameworks that are in place to ensure women's safety in India. What further steps are needed to enhance their safety and well-being?",
+          "answer": "### **further Steps needed**\n(1) Strict enforcement and fast track proceding for deterance.\n(2) Creating congenial environment for reporting.\n(3) Mahila police station to ensure safety.\n(4) Community patrolling with women volunteer.\n(5) Dismantling sterotype and gender barriers.\n(6) Training women in self defence.\n(7) Use of technology.\n→ AI based hotspot analysis.\n\nfinally, need education of youth & children at early stage in sensitisation.",
+          "fodder_material": {
+            "data_definitions": "Fast Track Courts: Special courts for speedy justice.",
+            "case_studies": "AI-based crime mapping.",
+            "mnemonics": "S-C-M-C-D-T-U (Strict, Congenial, Mahila, Community, Dismantling, Training, Use)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the significance of a multipolar world for India's strategic interests.",
+          "answer": "### **Multipolar world as necessity**\n(1) Gives room for manurvability, not committed to any alliance.\n(2) Hedge against different bilateral issues -> China assertion.\n(3) Maintain Strategic Autonomy, engaging on own term.\n(4) Issue based Multi-alignment, eg -> climate change => China/Brazil, Terrorism => USA/west.",
+          "fodder_material": {
+            "data_definitions": "Multipolarity: A world order where power is distributed among several states.",
+            "case_studies": "India's engagement in BRICS and Quad.",
+            "mnemonics": "M-H-S-I (Maneuverability, Hedge, Strategic, Issue-based)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the significance of a multipolar world for India's strategic interests.",
+          "answer": "### **leverage its position to strengthen MP**\n(1) Use of global forum to advance global south.\n(Eg) -> AU inclusion in G-20.\n(2) Balancing between China & USA\nQuad -> for inclusive Indo-pacific\nBRICS -> for inclusive institution\n(3) Provide resouce & alternative to hegemonic tendancy\n(Eg) -> Brahmos to philippines\n(4) Call for equity in global rules & inslitution\n(Eg) -> Common but differentiated Responsibility in climate change.\nLews need deft diplomacy to ensure inclusive & multipolar world.",
+          "fodder_material": {
+            "data_definitions": "Global South: Developing countries of the world.",
+            "case_studies": "African Union in G20, BrahMos export.",
+            "mnemonics": "G-B-P-C (Global, Balancing, Provide, Call)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "\"ASEAN is the cornerstone of India's Act East Policy and its Indo-Pacific vision.\" Elucidate.",
+          "answer": "PM Modi in recent ASEAN Summit said -\n\"21st Century will be Asian Century, with ASEAN at its centre.\"\n\n### **ASEAN at cornerstone of AEP & IPV**\n\n(1) Role of ASEAN in Geo-Economics\n↳ > $100 Bn trade\n\n(2) Ensure safety of sea lines of communication in South China Sea.\n\n(3) Development of North Eastern Asia. -> IMT highway\n-> Kaladan Project.",
+          "fodder_material": {
+            "data_definitions": "Act East Policy: India's diplomatic initiative to promote economic, strategic and cultural relations with Asia-Pacific.",
+            "case_studies": "Kaladan Multi-Modal Transit Transport Project.",
+            "mnemonics": "G-S-D (Geo-economics, Safety, Development)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "\"ASEAN is the cornerstone of India's Act East Policy and its Indo-Pacific vision.\" Elucidate.",
+          "answer": "(4) Counter China's strings of pearl with Necklace of diamond.\n\n(5) Humanitarian & Disaster relief in line with SAGAR policy.\n\n(6) Civilisation links -> Buddhism & Hindu temple of Indo-China.\n\n(7) Promote inclusive, rule based order.\n\n### **Issues**\n-> Instability -> Myanmar coup\n-> Thailand",
+          "fodder_material": {
+            "data_definitions": "SAGAR: Security and Growth for All in the Region.",
+            "case_studies": "Necklace of Diamonds strategy.",
+            "mnemonics": "C-H-C-P (Counter, Humanitarian, Civilisation, Promote)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the various administrative challenges faced by local self-governments (LSGs). What measures do you suggest for devolving administrative powers to LSGs, enabling them to function as institutions of genuine self-governance?",
+          "answer": "Mani Shankar Ayyar Committee on functioning of LSG, has said this is \"disillusionment\" with 73rd & 74th Const Amendment due to admin failures.\n\n### **Administrative Challenges**\n\n(1) Non devolution of powers by state to LSG, only function as implementing agency.\n(2) Irregular election, biased redrawing of boundaries, lack of independence of State ECs.",
+          "fodder_material": {
+            "data_definitions": "LSG: Local Self-Government (Panchayats and Municipalities).",
+            "case_studies": "Mani Shankar Ayyar Committee report.",
+            "mnemonics": "N-I (Non-devolution, Irregularity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the various administrative challenges faced by local self-governments (LSGs). What measures do you suggest for devolving administrative powers to LSGs, enabling them to function as institutions of genuine self-governance?",
+          "answer": "(3) Non-appointment of State finance Commission for allocation of fund\n\n(4) Low revenue generation\n→ only 5% for PRIs.\n\n(5) Administrative overlap with other para-statal agencies\n**Example:** Smart cities, Urban Ministries for Municipalities.\n\n(6) Poor Planning & capabilities.\n\n(7) Lack of independent cadre, bureacratic apathy.\n\n### **Suggestions**\n(1) Activity mapping based on subsidiarity principle.\n\n(2) Panchayat Ombudsman for Grievance Redressal.",
+          "fodder_material": {
+            "data_definitions": "Subsidiarity Principle: Matters should be handled by the smallest, lowest or least centralized competent authority.",
+            "case_studies": "Smart Cities Mission overlap.",
+            "mnemonics": "N-L-A-P-L-S-P (Non-appointment, Low-revenue, Administrative-overlap, Poor-planning, Lack-cadre, Suggestions-Activity, Panchayat-Ombudsman)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the various administrative challenges faced by local self-governments (LSGs). What measures do you suggest for devolving administrative powers to LSGs, enabling them to function as institutions of genuine self-governance?",
+          "answer": "(3) Capacity Building of women representatives\n**Example:** Rastriya Mahila Shashikaran.\n(4) Innovative financing models.\n↳ Municipal bonds, Capital instruments\n(5) Use of technology.\n↳ AI for monitoring work.\n↳ Blockchain for recordkeeping of land transaction.\n(6) Independent & powerful Mayor in urban localities\n(7) ECI's role in managing SEC's independent functioning.\n\nEmpowered LSGs are necessary to realise GANDHIAN Idea of SWARAJ & democratic decentralisation.",
+          "fodder_material": {
+            "data_definitions": "Democratic Decentralization: Transfer of power to local bodies.",
+            "case_studies": "Municipal Bonds (e.g., Pune, Vadodara).",
+            "mnemonics": "C-I-T-I-E (Capacity, Innovative, Technology, Independent-Mayor, ECI-role)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the significance and issues associated with the National Judicial Appointments Commission (NJAC).",
+          "answer": "### **Recent Developments**\n① Alleged corruption of Justice Yashwant Varma\n② Impropriety by Justice Shekar Yadav (Communal remark).\n③ Appointment of networked & 2nd/3rd gen justices.\n\n### **Significance of NJAC**\nTransparent → Outside member in process\n↓\nEnsure Merit → No Uncle judge Syndrome Based Appointment.",
+          "fodder_material": {
+            "data_definitions": "NJAC: Proposed body to replace the Collegium system.",
+            "case_studies": "NJAC Act (99th Amendment) struck down by SC.",
+            "mnemonics": "T-E-B (Transparent, Ensure-Merit, Broad-based)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the significance and issues associated with the National Judicial Appointments Commission (NJAC).",
+          "answer": "Broad Based → low women representation only 13% HC judges.\n→ Representation of SC/ST still below 5%\nRemove hold of powerful judicial families\nAccountable → Ineffectiveness of \"Inhouse inquiry\"\n→ Grievance Redressal procedure.\nAction taken Report to be submitted to president.\n\n### **Issues of NJAC**\n(1) May hamper judicial independence which is Basic Structure.",
+          "fodder_material": {
+            "data_definitions": "Basic Structure Doctrine: Kesavananda Bharati case.",
+            "case_studies": "Judicial representation statistics.",
+            "mnemonics": "B-R-A-I (Broad-based, Remove-hold, Accountable, Independence)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the significance and issues associated with the National Judicial Appointments Commission (NJAC).",
+          "answer": "(2) Executive overreach to appoint pliable justice.\n(3) lack of consensus in judiciary over procedure & method.\n(4) Reduce trust and credibility of judiciary as institution.\n\nThus need greater deliberation & consensus building. Change must come from within judiciary, As its said ->\n\"Not only Justice should be done, but also seem to be done\"",
+          "fodder_material": {
+            "data_definitions": "Judicial Independence: Essential for democracy.",
+            "case_studies": "Collegium vs NJAC debate.",
+            "mnemonics": "E-L-R (Executive, Lack-consensus, Reduce-trust)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between the clemency powers of the Presidents of India and the USA. Also, critically examine the vesting of clemency power in the executive.",
+          "answer": "Art 72 of constitution gives President power to pardon, remit, reduce judicial conviction & sentence.\n\n| Power of President of India | Power President of USA |\n| :--- | :--- |\n| (1) Exercised on recommendation of Council of Ministers | (1) As a real executive, has own authority. |\n| (2) May pardon for all cases | (2) Restricted to only federal laws. |\n| (3) Exercised only after person is convicted | (3) Can be exercised during litigation & even preempting possible charges. |\n| (4) Can be annulled by Judicial Review | (4) No scope of judicial review |",
+          "fodder_material": {
+            "data_definitions": "Clemency: Power to grant pardon, reprieve, respite, remission, commutation.",
+            "case_studies": "Article 72 (India) vs US Presidential Pardon.",
+            "mnemonics": "R-C-C-J (Recommendation, Cases, Conviction, Judicial-review)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between the clemency powers of the Presidents of India and the USA. Also, critically examine the vesting of clemency power in the executive.",
+          "answer": "### **Significance of vesting clemency power in executive**\n\n(1) Taking in account behaviour during period in carceration.\n\n(2) Based on idea of Reformative justice → ability to change.\n\n(3) Take in account mitigating circumstance.\n\n(4) Judiciary is not infallible, revise any error may committed.\n\n(5) Taking a compassionate view of vulnerable section → specially women, tribal & SC.",
+          "fodder_material": {
+            "data_definitions": "Reformative Justice: Focus on rehabilitation.",
+            "case_studies": "Epuru Sudhakar case (Judicial review of pardon).",
+            "mnemonics": "B-R-M-I-C (Behaviour, Reformative, Mitigating, Infallible, Compassionate)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between the clemency powers of the Presidents of India and the USA. Also, critically examine the vesting of clemency power in the executive.",
+          "answer": "### **Issues with clemency power**\n(1) Violation of Separation of power - perform judicial function.\n(2) Protect from due consequence to be face\n**Example:** President Nixon pardon by Gerald Ford.\n(3) Pocket Veto & cruelty on death row victim → Shatrughan Case\n(4) Demand in politically sensitive and polarising cases.\n**Example:** Beant Singh killer, Rajeev Gandhi convict.\n(5) Non exercise by Governors, even when state cabinet recommend.\n\nThus clemency special power should be used wisely in spirit of constitutional ethos.",
+          "fodder_material": {
+            "data_definitions": "Separation of Powers: Doctrine to prevent concentration of power.",
+            "case_studies": "Shatrughan Chauhan vs Union of India (Death row delay).",
+            "mnemonics": "V-P-P-D-N (Violation, Protect, Pocket-veto, Politically-sensitive, Non-exercise)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "What constitutes corrupt practices under the Representation of the People Act, 1951? Also, discuss the challenges in curbing such malpractices and suggest remedial measures.",
+          "answer": "Corrupt practices are those situation which may attract disqualification or considered unfair.\n\n### **Types of corrupt practices**\n1) Demanding votes on basis caste, religion etc.\n2) Use of govt machinery for electioneering.\n3) Non disclosure of money spent.\n4) Intimidation of opposition or other candidates.\n5) Booth capturing, double voting etc.",
+          "fodder_material": {
+            "data_definitions": "Corrupt Practices: Section 123 of RPA, 1951.",
+            "case_studies": "Abhiram Singh vs C.D. Commachen case.",
+            "mnemonics": "C-G-M-I-B (Caste, Govt-machinery, Money, Intimidation, Booth-capturing)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "What constitutes corrupt practices under the Representation of the People Act, 1951? Also, discuss the challenges in curbing such malpractices and suggest remedial measures.",
+          "answer": "### **Challenges in curbing malpractices**\n(1) Not a criminal offence → cannot register FIR/ case.\n(2) Limited power of ECI → cant deregister parties.\n(3) Poor enforcement capability → dependency on state bureaucracy for monitoring.\n(4) Societal acceptance or non reporting.\n(5) Corruption of Moral Values → use of money - muscle power.\n\n### **Remedial Measures**\n(1) Legislative amendment to strengthen punishment",
+          "fodder_material": {
+            "data_definitions": "ECI: Election Commission of India.",
+            "case_studies": "RPA 1951 provisions.",
+            "mnemonics": "N-L-P-S-C (Not-criminal, Limited-power, Poor-enforcement, Societal-acceptance, Corruption-values)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "What constitutes corrupt practices under the Representation of the People Act, 1951? Also, discuss the challenges in curbing such malpractices and suggest remedial measures.",
+          "answer": "(2) Active ECI -> using plenary power under Art 324.\n(3) Use of technology & social media monitoring\n**Example:** C-Vigil App.\n(4) Tracing & blocking illegal / black money in campaign.\n(5) Awareness campaign of voters\n**Example:** SVEEP.\n\nHence \"zero tolerance approach\" towards corrupt practices need to ensure free & fair elections.",
+          "fodder_material": {
+            "data_definitions": "SVEEP: Systematic Voters' Education and Electoral Participation.",
+            "case_studies": "C-Vigil App.",
+            "mnemonics": "A-T-T-A (Active-ECI, Technology, Tracing-money, Awareness)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role of the Vice-President as the Chairman of the Rajya Sabha. Also describe the procedure for his/her removal from office.",
+          "answer": "Vice-President is ex-officio chairman of Rajya Sabha, modeled on line of USA VP as Chairman of Senate.\n\n### **Role of Vice President as Chairman**\n\n(1) Conduct session of RS as presiding officer.\n\n(2) Administrative head of RS secretariat, controlling its functions & lead.\n\n(3) Nominate member to committee under control of RS\n\n(4) Give Oath to new member on behalf of president\n\n(5) He speaks on behalf RS as whole",
+          "fodder_material": {
+            "data_definitions": "Ex-officio: By virtue of one's position or status.",
+            "case_studies": "Article 64 (VP as ex-officio Chairman).",
+            "mnemonics": "C-A-N-O-S (Conduct, Administrative, Nominate, Oath, Speak)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role of the Vice-President as the Chairman of the Rajya Sabha. Also describe the procedure for his/her removal from office.",
+          "answer": "(6) His ruling are binding and precedent sitting when interpretation of rule comes\n(7) Maintains decorum through cally out member and there removal\n(8) Admits notices submitted by members.\n(9) Chairs business advisory committee to determine agenda of sittings\n(10) Determines disqualification under Schedule 10 for defection.\n(11) Chairs joint sitting in absence Lok sabha speaker.\n(12) Determines time & method of election of deputy speaker Chairman\n(13) Nominates members to panel of presiding in his absence.",
+          "fodder_material": {
+            "data_definitions": "Schedule 10: Anti-defection law.",
+            "case_studies": "Joint sitting of Parliament.",
+            "mnemonics": "R-M-A-C-D-C-D-N (Ruling, Maintain, Admits, Chairs, Determines, Chairs-joint, Determines-time, Nominates)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role of the Vice-President as the Chairman of the Rajya Sabha. Also describe the procedure for his/her removal from office.",
+          "answer": "### **Procedure for his removal**\n(1) Notice signed by atleast 50 member of RS needed\n(2) Deputy chairman presides in his removal process.\n(3) Needs Special Majority 2/3rd Rajya Sabha to pass resolution.\n(4) Concurrence of Simple majority present & voting in Lok Sabha.\n\nRecently VP Dhankar resigned from office citing health concern, triggering new election process.",
+          "fodder_material": {
+            "data_definitions": "Special Majority: Majority of total membership and 2/3rd of those present and voting.",
+            "case_studies": "Article 67 (Removal of VP).",
+            "mnemonics": "N-D-S-C (Notice, Deputy, Special-majority, Concurrence)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Universal Basic Income (UBI) is a viable solution to eradicate extreme poverty in India.\" Critically discuss the statement.",
+          "answer": "Universal Basic Income refers to providing fixed amount money to every citizen irrespective status / eligibility.\n\n### **Solution to eradicate Extreme Poverty**\n\n(1) Bridge deficit in public health / Education -> use private sector.\n(2) Inline with Rawlsian principle of distributive justice -> least advantage benefit.\n(3) Promote competition -> better through choice & non-monoplistion by public sector.\n(4) Reduce income inequality -> top 1% hold 40% wealth.",
+          "fodder_material": {
+            "data_definitions": "UBI: Periodic cash payment delivered to all on an individual basis, without means test or work requirement.",
+            "case_studies": "Rawlsian Theory of Justice.",
+            "mnemonics": "B-R-P-R (Bridge, Rawlsian, Promote, Reduce)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Universal Basic Income (UBI) is a viable solution to eradicate extreme poverty in India.\" Critically discuss the statement.",
+          "answer": "(5) Reduce effect of automation caused poverty.\n\n### **Challenges of UBI in eradicat extrempoverty**\n(1) fiscal burden → fiscal deficit chall 4.6%\n(2) Lack of 100% financial inclusion and literacy.\n(3) Moral hazard → creates dependency on govt doles.\n(4) Reduces govt. spend on infrastructure & capital building.\n(5) May not address issue of access\n**Example:** 80% only 20% hospital in rural area.\n\n### **Way forward**\n→ targeted UBI → PMKISAN\n→ Use of Voucher → e-Rupi\n→ Universal financial inclusion.",
+          "fodder_material": {
+            "data_definitions": "Fiscal Deficit: Excess of government expenditure over revenue.",
+            "case_studies": "PM-KISAN, e-RUPI.",
+            "mnemonics": "F-L-M-R-A (Fiscal, Lack, Moral, Reduces, May-not)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key determinants of malnutrition among under-five children in the country? Also, elaborate on the role of nutrition-specific and nutrition-sensitive interventions in addressing this issue.",
+          "answer": "According to NFHS-5, 35% & 18% of children are stunted & wasted respectively, showing acute malnutrition.\n\n### **Key determinants of malnutrition**\n(1) Maternal health -> 57% women are anaemic.\n(2) Immunization -> leads to greater resistance to disease.\n(3) Access to clean water, Sanitation and hygiene -> reduces water born disease like cholera, diarrhea.\n(4) Breast feeding leads to better absorption & primary immunity.",
+          "fodder_material": {
+            "data_definitions": "Stunting: Low height-for-age. Wasting: Low weight-for-height.",
+            "case_studies": "NFHS-5 data.",
+            "mnemonics": "M-I-A-B (Maternal, Immunization, Access, Breastfeeding)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key determinants of malnutrition among under-five children in the country? Also, elaborate on the role of nutrition-specific and nutrition-sensitive interventions in addressing this issue.",
+          "answer": "⑤ Access to healthcare -> institutional delivery, visit to PHCs,\n⑥ Education of parents specifically matur deturnin\n⑦ Availability of sufficent & nutritious diet.\n⑧ Prevalance of fast food -> sugary/oilly -> obesity 8% of unders\n\n### **Role of Nutrition - Specific & Nutrition Sensiti**\n① Address acute shortage of food\n**Example:** POSHAN Abhiyan.\n② Region and culture specific intervention\n**Example:** Millets in Rajasthan",
+          "fodder_material": {
+            "data_definitions": "Nutrition-Specific: Direct interventions (e.g., supplements). Nutrition-Sensitive: Indirect (e.g., water, sanitation).",
+            "case_studies": "POSHAN Abhiyan, Millet promotion.",
+            "mnemonics": "A-E-A-P-A-R (Access, Education, Availability, Prevalence, Address, Region)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key determinants of malnutrition among under-five children in the country? Also, elaborate on the role of nutrition-specific and nutrition-sensitive interventions in addressing this issue.",
+          "answer": "(3) Demand based address of issues\n**Example:** Protein deficiency.\n(4) Use of data analytics to strengthen\n**Example:** POSHAN tracker.\n(5) Civic society participation and Voluntarism\n**Example:** \"My School My Farm\" initiative.\n(6) focus on Outcomes and improvement than output.\n\nThus need is to shift focus from food security to nutrition security in line with SDG-2 zero Hunger.",
+          "fodder_material": {
+            "data_definitions": "SDG-2: Zero Hunger.",
+            "case_studies": "POSHAN Tracker, My School My Farm.",
+            "mnemonics": "D-U-C-O (Demand, Use, Civic, Outcomes)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is a robust data governance framework essential in the 21st century? Discuss the key components of such a framework.",
+          "answer": "Data in 21st century could be what oil was for 20th century, a source of prosperity & conflict, thus need for data governance framework.\n\n### **Need for transparent & Accountable Data Governance framework**\n\n(1) Right to privacy as declared by SC in KS Puttaswamy Case\n(2) Ensure informed consent for data processing.\n(3) Grievance Redressal of citizen against big tech.",
+          "fodder_material": {
+            "data_definitions": "Data Governance: Management of availability, usability, integrity, and security of data.",
+            "case_studies": "KS Puttaswamy vs Union of India (Right to Privacy).",
+            "mnemonics": "P-C-G (Privacy, Consent, Grievance)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is a robust data governance framework essential in the 21st century? Discuss the key components of such a framework.",
+          "answer": "(4) fair market competition -> non nonopolisation.\n(5) Data as public good -> use for building solution to social problem.\n(6) Ensure national security and security against cyber warfare.\n(7) Accountability for security breach and ensure safety.\n(8) Protect IP rights -> use of NPT data by others.\n\n### **Steps taken by Govt.**\n(1) Data protection Act, 2023 to govern processing personal data.\n(2) IT rules for social media intermediaries.",
+          "fodder_material": {
+            "data_definitions": "Digital Personal Data Protection Act, 2023.",
+            "case_studies": "IT Rules 2021.",
+            "mnemonics": "F-D-N-A-P-D-I (Fair, Data-public, National-security, Accountability, Protect-IP, Data-Act, IT-rules)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is a robust data governance framework essential in the 21st century? Discuss the key components of such a framework.",
+          "answer": "(3) National Cyber Policy 2013\n(4) CERT-In for responding cyber attack\n(5) I4C, cybercrime portal for report data breaches\n\n### **Steps needed further**\n(1) Proposed Digital India Act, to overhaul outdated IT Act 2003\n(2) Implement BN Srikrishna Comt recommend -> Right to be forgotten\n(3) Best Practices -> EU regulation\n\nGDPR rules -> Digital Markets Act -> AI regulation for safety.\n\nThus need to ensure effective architecture for Cyber Secure India.",
+          "fodder_material": {
+            "data_definitions": "CERT-In: Indian Computer Emergency Response Team.",
+            "case_studies": "BN Srikrishna Committee, GDPR (EU).",
+            "mnemonics": "N-C-I-D-I-B (National-Cyber, CERT-In, I4C, Digital-Act, Implement-Srikrishna, Best-practices)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the role of International Monetary Fund (IMF) in addressing debt distress in the Global South. How can India use its post-G20 presidency momentum to push IMF reforms?",
+          "answer": "IMF is Bretton-Woods institution provides loans for countries facing Balance of payment crisis.\n**Example:** India received bailout in 1991 BoP crisis.\n\n### **Role of IMF in address debt distress**\n(1) Provide diffrent facilitis for diffrent needs.\n↳ Immediate relief based SDR quotas.\n(2) Concensional funding for poverty alleivation programme.\n(3) Technical guidance to ensure macro economic stablity.",
+          "fodder_material": {
+            "data_definitions": "IMF: Bretton Woods institution for global financial stability.",
+            "case_studies": "1991 India BoP crisis.",
+            "mnemonics": "P-C-T (Provide, Concessional, Technical)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the role of International Monetary Fund (IMF) in addressing debt distress in the Global South. How can India use its post-G20 presidency momentum to push IMF reforms?",
+          "answer": "(4) structure debt along with players\n**Example:** Srilanka's $40+bn restructing\n(5) Chart Recovery plan\n**Example:** Structural Adjustment plan\n\n### **Issues with debt distress of Global South**\n① \"Conditionalities\" imposed on countries leads to austerity & poverty.\n② Lack of reform in quota & representation to global south\n③ Clandestine functioning on instruction of west / USA\n④ Questionable funding\n↳ $1 Bn for Pakistan after Operation Sindoor.",
+          "fodder_material": {
+            "data_definitions": "Structural Adjustment Program: Policy changes required for IMF loans.",
+            "case_studies": "Sri Lanka debt restructuring.",
+            "mnemonics": "S-C-C-L-C-Q (Structure, Chart, Conditionalities, Lack, Clandestine, Questionable)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically examine the role of International Monetary Fund (IMF) in addressing debt distress in the Global South. How can India use its post-G20 presidency momentum to push IMF reforms?",
+          "answer": "India during G-20 presidency called for reform of IMF & included African Union as representative of Global South.\n\n### **Push IMF reform**\n(1) Build alternatives -> New Development Bank of Brics.\n(2) Criticise through like minded countries\n**Example:** Voice of Global south Summit.\n(3) Greater funding to IMF by India.\n(4) Leverage relation b/w west & East (China/Russia) to build consensus.\n\nThus reformed IMF is need of our as PM Modi said \"21st century software cant run on 20th century type writer\"",
+          "fodder_material": {
+            "data_definitions": "G20: Group of 20 major economies.",
+            "case_studies": "African Union in G20.",
+            "mnemonics": "B-C-G-L (Build, Criticise, Greater-funding, Leverage)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "\"In a fluid geopolitical arena, engagement without formal endorsement is a pragmatic middle path.\" Do you agree? Explain in the context of India's current approach towards the Taliban regime in Afghanistan.",
+          "answer": "August 2021, Taliban regime toppled Ghani led govt to come topower, representing change of guard.\n\n### **India's current Approach**\n-> foreign Sec. Vikram Misri met Acting foreign minister in Qatar.\n-> \"Technical team\" reopening embassy in Afghanistan.\n-> Humanitarian Aid & Disaster relief.\n\n### **Engagement w/o Recognition as Middlepath**\n(1) Ensure Afg territory not used for terrorism in India.\n**Example:** Taliban anti ISKP operation.",
+          "fodder_material": {
+            "data_definitions": "Pragmatic Engagement: Diplomatic interaction without formal recognition.",
+            "case_studies": "India's technical team in Kabul.",
+            "mnemonics": "T-E-H (Technical, Embassy, Humanitarian)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "\"In a fluid geopolitical arena, engagement without formal endorsement is a pragmatic middle path.\" Do you agree? Explain in the context of India's current approach towards the Taliban regime in Afghanistan.",
+          "answer": "(2) Use friction between Pakistan & taliban as relationship building\n**Example:** TTP issue.\n(3) Ensure no loss of development gains -> >$3 Bn invested\n(4) Connectivity to Central Asian Republics through Chahbar Port.\n(5) Prevent China from gaining strategic foothold.\n(6) People to people ties -> 50,000 tn wheat for food security.\n\n### **Challenges.**\n(1) Legitmise taliban govt takeovr through force.\n(2) Human Right violation specially women prevented.",
+          "fodder_material": {
+            "data_definitions": "Chabahar Port: Strategic port in Iran for connectivity to Afghanistan.",
+            "case_studies": "Wheat aid to Afghanistan.",
+            "mnemonics": "U-E-C-P-P (Use, Ensure, Connectivity, Prevent, People)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Neeraj_Trar_Rank_180_2025_GS2_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "\"In a fluid geopolitical arena, engagement without formal endorsement is a pragmatic middle path.\" Do you agree? Explain in the context of India's current approach towards the Taliban regime in Afghanistan.",
+          "answer": "(3) Connection of pakistan deep state ISI with Haqqani network.\n(4) Delay in chahbar port due to Iran sanctions.\n(5) UN sanctions on members of Afg govt -> engagement violate.\n\nThus India's steps should be with caution, based on dictume \"trust but verify\".",
+          "fodder_material": {
+            "data_definitions": "Haqqani Network: Militant group in Afghanistan.",
+            "case_studies": "UN sanctions on Taliban leaders.",
+            "mnemonics": "C-D-U (Connection, Delay, UN-sanctions)"
+          }
+        }
+      ]
+    }
+  ]
+}
