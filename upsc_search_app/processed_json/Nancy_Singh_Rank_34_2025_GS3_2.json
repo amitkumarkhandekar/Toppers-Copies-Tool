@@ -1,0 +1,508 @@
+{
+  "candidate_name": "Nancy Singh",
+  "candidate_rank": "34",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 20:09:18",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "How does livestock rearing contribute to India's agricultural and economic landscape. Elaborating the key government initiatives for the growth and development of the sector, discuss the successes and limitations of livestock rearing in India.",
+          "answer": "Livestock sector contributes **5% to India's GDP** and **30% to agricultural GDP**.\n\nLivestock rearing includes raising of animals like cow, buffalo, goat, sheep etc and using them for production of milk, meat etc.\n\n### **SUCCESSES OF LIVESTOCK REARING**\n↳ **White Revolution** has made India the largest producer of milk with annual contribution of $ 1 bn in exports.\n↳ India ranks 8th in terms of meat production.\n\n### **CONTRIBUTION OF LIVESTOCK REARING**\n↳ Social security\n↳ Provides employment to about **8.8% of population** in India.\n↳ It is a source of livelihood to **2/3rd rural population**.\n↳ Livestock sector is more gender inclusive and equitable.",
+          "fodder_material": {
+            "data_definitions": "Livestock contributes 5% to GDP and 30% to Agri-GDP; 8.8% of population employed.",
+            "case_studies": "White Revolution (Operation Flood).",
+            "mnemonics": "L-I-V-E (Livelihood, Inclusive, Value-addition, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "How does livestock rearing contribute to India's agricultural and economic landscape. Elaborating the key government initiatives for the growth and development of the sector, discuss the successes and limitations of livestock rearing in India.",
+          "answer": "### **LIMITATIONS OF LIVESTOCK REARING**\n① Poor veterinary and vaccination facilities.\n② Poor connectivity to the markets.\n③ Absence of credit and insurance facilities.\n④ Deficit of fodder.\n⑤ Lack of food processing industries.\n⑥ Export issues related to sanitary and phytosanitary measures.\n⑦ Low productivity (1777 kg per animal while world average is 2699 kg per animal)\n⑧ Milk adulteration.\n\n### **GOVERNMENT INITIATIVES**\n① **National Animal Disease Control Programme**\n② Livestock sector package\n③ Development programmes (**Rashtriya Gokul Mission**, **National Programme for Dairy Development**)\n④ **Animal Husbandry infrastructure Fund**\n⑤ Livestock health and disease control\n⑥ **e-GOPALA app**\n⑦ **Dairy sahakar Scheme**\n\nLivestock sector should be reform to overcome the challenges as it can help in doubling farmers' income which is the need of the hour.",
+          "fodder_material": {
+            "data_definitions": "Productivity gap: 1777 kg/animal vs 2699 kg/animal world average.",
+            "case_studies": "Rashtriya Gokul Mission, e-GOPALA.",
+            "mnemonics": "V-C-I-F-P (Veterinary, Connectivity, Insurance, Fodder, Processing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "The Green Revolution, with its focus on land productivity, created a crisis for water productivity, leading to the situation of water stress in farming. In this perspective, suggest measures to make agriculture sustainable and future-ready.",
+          "answer": "Use of high yielding variety of seeds, chemical fertilizers, pesticides is collectively termed as **Green Revolution**. Though Green Revolution made India food surplus with increased productivity, it created a crisis for water.\n\n### **CRISIS OF WATER**\n↳ As per **Composite Water Management Index** by **NITI Aayog**, nearly 600 million people are facing water scarcity.\n↳ Agriculture uses 89% of surface water & 92% of groundwater leading to lowering of water table and salinization.\n↳ As per **Falkenmark Water Index**, nearly 76% people are in acute water scarcity.\n↳ According to **World Resources Institute**, India is 13th among the 17 most water stressed countries.\n↳ Acc. to GSI, number of districts reporting water scarcity is increasing.",
+          "fodder_material": {
+            "data_definitions": "Agriculture uses 89% surface and 92% groundwater; 600 million face water scarcity.",
+            "case_studies": "NITI Aayog Composite Water Management Index.",
+            "mnemonics": "W-A-T-E-R (Water table, Agriculture usage, Trends, Efficiency, Resources)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "The Green Revolution, with its focus on land productivity, created a crisis for water productivity, leading to the situation of water stress in farming. In this perspective, suggest measures to make agriculture sustainable and future-ready.",
+          "answer": "### **MEASURES TO MAKE AGRICULTURE SUSTAINABLE**\n① Adopting micro irrigation techniques like drip irrigation, sprinkler irrigation, sub-surface irrigation → **PMKSY**\n② Growing crops as per agro-climatic conditions.\n③ Recharging groundwater, aquifers → **Atal Bhujal Yojana**, **Amrit Sarovar Mission**.\n④ Construction of local water storages like Johads or tank, rainwater harvesting → **Catch the Rain Campaign**\n⑤ **Zero Budget Natural Farming**, **Organic Farming**, **Permoculture**, **Conservation agriculture**. Agroecology must be practiced.\n⑥ **Soil Health Card** to make efficient use of fertilizers.\n⑦ **Rainfed Area Development Programme** must be adopted efficiently.\n⑧ Integrated Farming to use waste of one as input of other.\n\nAgriculture is important sector as it 44% of workforce depends on it. It sustainable practices must be adopted to develop agriculture along with environment.",
+          "fodder_material": {
+            "data_definitions": "44% of workforce depends on agriculture.",
+            "case_studies": "PMKSY, Atal Bhujal Yojana, Amrit Sarovar.",
+            "mnemonics": "M-I-C-R-O (Micro-irrigation, Integrated farming, Conservation, Rainwater, Organic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Analysing various issues associated with farm subsidies, suggest ways to rationalise the same.",
+          "answer": "An agricultural or farm subsidy is a financial aid given by government to farmers, agri business owner and supplier of raw materials.\n\n**TYPES OF SUBSIDIES**\n→ Direct Ex: **PM-KISAN**, **MSP**\n→ Indirect Ex: **PDS**, Fertilizer, seed, irrigation subsidy.\n\n### **ISSUES RELATED TO SUBSIDIES**\n① Direct subsidies can divert resources towards non-productive work.\n**Example:** Marriage, Alcohol.\n② Environmental degradation\n↳ Fertilizer subsidy has led to soil degradation, salinization, top soil erosion.\n③ Irrigation subsidy has led to overextraction of groundwater depleting water table.\n④ Discourages crop diversification\n↳ **MSP** Assured MSP and **PDS** leads to",
+          "fodder_material": {
+            "data_definitions": "Direct vs Indirect subsidies; MSP and PDS as indirect support.",
+            "case_studies": "PM-KISAN.",
+            "mnemonics": "D-I-S-T-O-R-T (Diversion, Irrigation, Soil degradation, Top-soil, Over-extraction, Rice-Wheat bias, Trade-distorting)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Analysing various issues associated with farm subsidies, suggest ways to rationalise the same.",
+          "answer": "diversion of growth of crops like wheat and rice.\n**Example:** 40% of gross cropped area is of rice and wheat.\n④ Irrigation subsidy leads to diversion from agricultural to non-agricultural purposes like industry causing huge losses for DISCOMS.\n⑤ High import bill due to lack of growth of pulses and oilseeds.\n⑥ Subsidies disincentivise farmers to efficiently utilize resources.\n⑦ Urea subsidy resulted in smuggling for industrial activities.\n⑧ Huge burden on govt.\n\n### **WAYS TO RATIONALISE SUBSIDIES**\n① As per **Shanta Kumar Committee**, fertilizer subsidies must be given per hectare into the bank account.\n② Neem coating of urea and liquid nano urea to increase efficiency.\n③ Encourage crop diversification\n④ Provide extension services to farmers to grow crops as per agro-climatic conditions.\n\nBudget 2023-24 provisioned 1.97 lakh crore food subsidy and 1.75 lakh crore fertilizer subsidy. It is crucial to rationalise subsidies for both reducing fiscal burden as well as sustainable agriculture.",
+          "fodder_material": {
+            "data_definitions": "Budget 2023-24: 1.97 lakh crore food subsidy, 1.75 lakh crore fertilizer subsidy.",
+            "case_studies": "Shanta Kumar Committee, Neem Coated Urea.",
+            "mnemonics": "R-A-T-I-O-N (Rationalize, Account-based, Technology, Integrated, Oilseeds/Pulses, Need-based)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture sector needs to turn into an enterprise to become sustainable; ICT interventions are the key to this transformation. Comment.",
+          "answer": "Agriculture sector contributes 17% to India's GDP and employs 44% of workforce.\n\n### **WHY AGRICULTURE NEEDS TO TURN INTO ENTERPRISE TO BECOME SUSTAINABLE**\n(1) Informalisation of agriculture sector has resulting in decreasing efficiency.\n(2) Constant growth in agriculture\n(3) Unsustainable practices in agriculture has led to environmental degradation and decrease productivity.\n(4) To achieve Economies of scale and reap benefits of other sectors like livestock, fisheries, food processing, it is necessary that agriculture turns into enterprise.\n\n### **ICT INTERVENTIONS - KEY TO TRANSFORMATION**\n(1) Smart farming -> Semi-automatic robots can detect weed and kill them at the point of contact.\n-> GPS aided tractors can be operated from mere phone screens.",
+          "fodder_material": {
+            "data_definitions": "Agri contributes 17% to GDP, 44% workforce.",
+            "case_studies": "Smart farming, GPS tractors.",
+            "mnemonics": "E-N-T-E-R-P-R-I-S-E (Efficiency, New-tech, Technology, Economies-of-scale, Productivity, Resilience, Innovation, Sustainability, Enterprise)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture sector needs to turn into an enterprise to become sustainable; ICT interventions are the key to this transformation. Comment.",
+          "answer": "② Precision Farming\n↳ ICT can help in best time for sowing seeds\n**Example:** Microsoft has designed AI sowing app.\n③ **e-NAM** → It can create unified market and allow purchasing as per the needs and demand.\n④ Extension services\nIoT led remote sensors can be installed in farms to get information about nutrient, soil health and moisture via messages and thus resources can be used efficiently.\n⑤ Weather Forecasting → **KISAN SUVIDHA** mobile app.\n⑥ Market intelligence → **AGMARKNET** Portal\n⑦ AI enabled drones for monitoring of crops\n⑧ Mechanisation → Custom hiring centre and uber like platforms like Goldfarm.\n→ With Trrindo, Mahindra goes online to provide tractor on rent.\n⑨ **SBI YONO Krishi** app → for agricultural inputs.\n⑩ Digital connectivity for easy access to loans.\n\nBudget 2023-24 lays emphasis on development of digital infrastructure to provide farmer centric and inclusive solution for sustainable and climate smart agriculture.",
+          "fodder_material": {
+            "data_definitions": "Digital infrastructure for climate-smart agriculture.",
+            "case_studies": "e-NAM, KISAN SUVIDHA, AGMARKNET, SBI YONO Krishi.",
+            "mnemonics": "D-I-G-I-T-A-L (Drones, IoT, GPS, Intelligence, Tech-hiring, Apps, Loans)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What is regenerative agriculture? How is it helpful in addressing the issues of agriculture?",
+          "answer": "Regenerative agriculture is holistic farming system that focusses on soil health, food quality, water quality through methods such as reducing use of chemical fertilizers & pesticides, reducing tillage, integrating livestock.\n\n### **ADDRESSING ISSUES OF AGRICULTURE**\n(1) Maintaining soil quality\n↳ Regenerative agriculture keeps soil aerated and fertile, prevents top soil erosion.\n↳ Crop residues maintain fertility of soil by providing humus.\n\n(2) Doubling farmer's income\n↳ Integrated farming has high potential in doubling farmers' income.\n↳ Livestock provides off season employment.\n↳ Reduces pressure of population on land.",
+          "fodder_material": {
+            "data_definitions": "Regenerative agriculture: Holistic system focusing on soil, food, and water quality.",
+            "case_studies": "Integrated Farming Systems (IFS).",
+            "mnemonics": "S-O-I-L (Soil health, Organic, Integrated, Low-cost)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "What is regenerative agriculture? How is it helpful in addressing the issues of agriculture?",
+          "answer": "③ Maintaining food quality standards\n↳ **Zero Budget Natural Farming (ZBNF)**, Organic farming ensures food quality and minimises the risk of diseases.\n↳ Regenerative agriculture keeps nutrient content of crops high.\n\n④ Minimize cost of production\n↳ **ZBNF** can efficiently reduce the cost of production and at the same time can increase yield and productivity.\n↳ Waste of one sector can used as input for other. **Example:** Cow dung can be used as manure.\n\n⑤ Climate Resilient Agriculture\n↳ Regenerative agriculture ensures that water table is maintained which can help in addressing issues such as climate change that can have negative impact.\n\nRegenerative agriculture is the need of the hour. It must be extensively adopted for inclusive growth (**SABKA SATH, SABKA VIKAS**).",
+          "fodder_material": {
+            "data_definitions": "ZBNF as a cost-reduction and yield-enhancing tool.",
+            "case_studies": "ZBNF, Sabka Sath Sabka Vikas.",
+            "mnemonics": "C-L-I-M-A-T-E (Cost-reduction, Low-input, Integrated, Maintaining-quality, Adaptation, Table-water, Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the multifaceted significance of the fisheries sector and the challenges faced by it.",
+          "answer": "Fisheries sector has witnessed 11% growth per annum since 2015. India is the fourth largest exporter, third largest producer and second largest producer of aquaculture in fisheries sector.\n\n### **SIGNIFICANCE OF FISHERIES SECTOR**\n(1) It contributes 7% to agricultural GDP.\n(2) Fisheries provide support of livelihood to 280 lakh people.\n(3) It contributes 1.28% to national GDP.\n**Example:** Fisheries contributed ~ 8 billion in FY 2021-22 with a production of 16.25 MMT.\n(4) Fisheries are a source to double farmers' income.\n**Example:** Fisheries along with livestock can",
+          "fodder_material": {
+            "data_definitions": "11% growth p.a.; 7% of Agri-GDP; 1.28% of National GDP; 280 lakh livelihoods.",
+            "case_studies": "16.25 MMT production in FY 2021-22.",
+            "mnemonics": "F-I-S-H (Food security, Income, Sustainable, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the multifaceted significance of the fisheries sector and the challenges faced by it.",
+          "answer": "promote integrated farming → Fish Rice fish production\n⑤ Fish is a good source of protein which can address challenges of nutritional deficiency.\n⑥ Fisheries can provide employment all round the year unlike agriculture.\n⑦ India has a large coastline 7500 km which can be helpful in fisheries production.\n\n### **CHALLENGES FACED BY FISHERIES SECTOR**\n① Illegal, unregulated, unreported fishing\n↳ Fishing is highly unregulated which undermines the sector.\n② Lack of development of aquaculture\n↳ Aquaculture has become stagnant. Freshwater aquaculture is not on a decline.\n③ Demand issue\n↳ There is less demand for ready to eat marine products.",
+          "fodder_material": {
+            "data_definitions": "7500 km coastline.",
+            "case_studies": "Fish-Rice integrated farming.",
+            "mnemonics": "C-H-A-L-L-E-N-G-E (Coastline, Habitat, Aquaculture, Livelihood, Lack-of-demand, Export-issues, Net-issues, Governance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the multifaceted significance of the fisheries sector and the challenges faced by it.",
+          "answer": "④ Use of fine nets by the fishermen results in catching of fish larvae thus undermining production.\n⑤ Poor infrastructural and marketing facilities.\n⑥ Mechanised fishing creates issue with countries like Sri Lanka.\n**Example:** Use of deep sea trawlers has been\n\n### **STEPS TAKEN BY GOVERNMENT TO PROMOTE FISHERIES**\n① **PM Matsya Sampada Yojana**\n② **National Policy on Marine Fisheries 2017**\n③ Fisheries and aquaculture development fund.\n④ Construction of pond as an activity under **MGNREGA**.\n⑤ **Sagar Parikrama**.\n\nFisheries is also one of the crucial sector for development and doubling farmer's income. Its challenges must be overcome as per **Meena Kumari Committee** to move from Neel Kranti and to Arth Kranti.",
+          "fodder_material": {
+            "data_definitions": "Meena Kumari Committee recommendations.",
+            "case_studies": "PM Matsya Sampada Yojana, Sagar Parikrama.",
+            "mnemonics": "P-O-L-I-C-Y (PMMSY, Operations, Livelihood, Infrastructure, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the functioning of the Public Distribution System (PDS) in India. To what extent are the issues in PDS a result of the problems in Food Corporation of India?",
+          "answer": "Public distribution system is an intervention by government under **National food security Act, 2013** to ensure food security, as well as, nutrition security so that people can attain 'right to live with dignity'.\n\n### **FUNCTIONING OF PUBLIC DISTRIBUTION SYSTEM**\n① It aims at selling foodgrains - rice, wheat & millets at ₹3, ₹2, ₹1 respectively.\n② It covers 75% of rural population and 50% of urban population.\n③ It has 2 categories : entitled to receive\n↳ **Antyodaya Anna Yojana** = 35kg per family per month.\n↳ Priority sector households = entitled to receive 5kg per person per month at ₹1, ₹2, ₹3 (millets, wheat & rice).\n④ It aims to provide ration card to the female.",
+          "fodder_material": {
+            "data_definitions": "NFSA 2013: 75% rural, 50% urban coverage; AAY 35kg/family.",
+            "case_studies": "Antyodaya Anna Yojana.",
+            "mnemonics": "F-O-O-D (Functioning, Objectives, Organization, Distribution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the functioning of the Public Distribution System (PDS) in India. To what extent are the issues in PDS a result of the problems in Food Corporation of India?",
+          "answer": "FCI\nProcures foodgrains at MSP\n\nFCI then provides foodgrains to state government (At Central issue price)\n\nState government distributes food grains through Fair price shops\n\n↳ The function of identifying the beneficiaries rests with the state government.\n↳ Also, sometimes FCI can ask state government to procure food grains.\n\n### **ISSUES IN PDS AS A RESULT OF PROBLEMS IN FCI**\n↳ Storage issue: **CAG report** states that there is serious shortfall in storage of FCI.\n↳ Use of conventional methods like Cover & Plinth storage.\n↳ FCI procures double the amount which it is entitled to store leading to wastage. **Example:** As per UN, 40% of foodgrain is wasted post-harvest.\n↳ Leakages in procurement\nAs per planning commission, there are 36% leakages.",
+          "fodder_material": {
+            "data_definitions": "CAG report on storage; 36% leakages; 40% post-harvest wastage.",
+            "case_studies": "FCI procurement chain.",
+            "mnemonics": "S-T-O-R-A-G-E (Shortfall, Technology, Over-procurement, Report-CAG, Allocation, Governance, Efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the functioning of the Public Distribution System (PDS) in India. To what extent are the issues in PDS a result of the problems in Food Corporation of India?",
+          "answer": "However, there are other issues in PDS.\n↳ Inclusion & exclusion error\n↳ Corruption & leakages\n↳ Huge burden of subsidy.\n↳ Challenges related to quality, card issue etc.\n\n### **SHANTA KUMAR COMMITTEE RECOMMENDATIONS FOR REFORMS IN PDS**\n① FCI must outsource procurement through other agencies like Central Warehousing Corporation etc.\n② Exisiting storage system must be converted in silos & private investment must be allowed\n③ Food grains to priority sector households must be issued at 50% of MSP.\n④ % coverage must be brought down to 40%.\n⑤ FCI must procure only the surplus & rest to be procured by government.\n\nOTHER REFORMS → End to end computerisation of FPS\n↳ GPS aided trucks like in Tamil Nadu\n↳ Digitisation of ration cards.\n↳ DBT could be introduced (done on pilot basis in Puducherry, Chandigarh)\n\nPDS is an important welfare scheme that ensures food security but certain reforms are the need of the hour to bring in efficiency.",
+          "fodder_material": {
+            "data_definitions": "Shanta Kumar Committee recommendations.",
+            "case_studies": "DBT pilot in Puducherry/Chandigarh.",
+            "mnemonics": "R-E-F-O-R-M (Rationalization, Efficiency, Financial-burden, Outsourcing, Reforms, Modernization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are TOP (tomato, onion, potato) crops susceptible to large price fluctuations? Elaborating upon the implications of inflation in horticulture crops, assess the role of Operation Greens in containing the same.",
+          "answer": "Horticulture crops refer to the fruits, vegetables. With just 16% of gross cropped area, horticulture contributes 35% to agricultural GDP and employs 20% of workforce.\n\n### **TOP crops susceptible to large price fluctuations:**\n① Absence of broad production zones like foodgrains results in decrease in supply in one region to other regions.\n↳ 60-65% of gross cropped area is occupied by cereals (rice, wheat, millets).\n② Poor rail and air connectivity to transport high value horticulture crops.\n③ Absence of food producing industry which could convert tomato into purees or onions into dry onion which can then be used in case of deficiency in supply.",
+          "fodder_material": {
+            "data_definitions": "Horticulture: 16% area, 35% Agri-GDP, 20% workforce.",
+            "case_studies": "TOP (Tomato, Onion, Potato) volatility.",
+            "mnemonics": "T-O-P (Transport, Output-zones, Processing-lack)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are TOP (tomato, onion, potato) crops susceptible to large price fluctuations? Elaborating upon the implications of inflation in horticulture crops, assess the role of Operation Greens in containing the same.",
+          "answer": "④ Post-harvest losses\n↳ According to **NITI Aayog**, there is loss of 90k crore annually because of post harvest losses.\n⑤ Lack of integrated cold chain to minimise wastage.\n⑥ Dependency on rainfall is high\n⑦ Seasonal variabilities is high\n⑧ Lack of assured irrigation.\n\n### **IMPLICATIONS OF INFLATION IN HORTICULTURE CROPS**\n① Vitamins Nutritional deficiency\n↳ Fruits and vegetables which are a rich source of vitamins and minerals cannot be consumed by poor people leading to nutritional deficiencies.\n② Burden on families impacting savings\n③ Burden of diseases\n④ Impedes exports\n⑤ Stunting, wasting among children, maternal mortality etc.",
+          "fodder_material": {
+            "data_definitions": "90k crore annual post-harvest loss.",
+            "case_studies": "NITI Aayog data.",
+            "mnemonics": "I-N-F-L-A-T-E (Infrastructure, Nutritional-deficiency, Financial-burden, Losses, Access, Trade-impediment, Economic-impact)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Why are TOP (tomato, onion, potato) crops susceptible to large price fluctuations? Elaborating upon the implications of inflation in horticulture crops, assess the role of Operation Greens in containing the same.",
+          "answer": "Operation Greens was introduced to minimize the post harvest losses. It cover 22 crops except wheat and rice.\n\n### **ROLE OF OPERATION GREEN**\n(1) **Krishi Rail**, **Krishi Udan** to improve infrastructure and connectivity to markets.\n(2) Development of integrated cold chain, warehousing to address issues of post harvest losses.\n(3) Grading, packaging & sorting facilities provided at the farms.\n(4) Increased production and increased exports. **Example:** Apples of Himachal Pradesh.\n\n### **ISSUES OF OPERATION GREENS**\n(1) It yet lacks extensive coverage.\n(2) Lack of private sector participation.\n(3) Project delivery slow.\n(4) Essential Commodities Act.\n\nOperation Greens is a step in the right direction to increase and efficiently maintain production of horticulture crops. It must be promoted for overall growth & development.",
+          "fodder_material": {
+            "data_definitions": "Operation Greens covers 22 crops.",
+            "case_studies": "Krishi Rail, Krishi Udan.",
+            "mnemonics": "G-R-E-E-N (Grading, Rail-connectivity, Export, Essential-commodities, Network-cold-chain)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Adoption of millets can provide unique solutions to the problems of nutritional deficiency, ecological degradation, and receding farm incomes; however, the realisation of its complete potential is hindered by a slew of factors. Comment.",
+          "answer": "Millets are small seeded annual grasses that are cultivated as grain crops primarily on marginal lands in dry areas of temperate, tropical and sub-tropical regions. 2023 is declared as **International Year of Millets** by UN.\n\n### **MILLETS - A SOLUTION TO THE PROBLEMS**\n(A) Nutritional deficiency\n↳ Millets can address the issue of hidden hungers prevailing within the population.\n↳ It can bring down problems of stunting (35%) and wasting (~17%) among children.\n↳ Millets are highly nutritious food with gluten free. It can therefore address problems of obesity.\n↳ Millets have a longer shelf life and therefore can be consumed for longer duration.\n↳ Good source of protein, fibre, amino acids etc.",
+          "fodder_material": {
+            "data_definitions": "Stunting 35%, Wasting 17%.",
+            "case_studies": "International Year of Millets 2023.",
+            "mnemonics": "M-I-L-L-E-T-S (Minerals, Iron, Low-water, Long-shelf-life, Energy, Taste, Superfood)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Adoption of millets can provide unique solutions to the problems of nutritional deficiency, ecological degradation, and receding farm incomes; however, the realisation of its complete potential is hindered by a slew of factors. Comment.",
+          "answer": "(B) Ecological degradation\n↳ Millet is not a water intensive crop which can hence address the problem of lowering ground water table & salinization.\n↳ Millets add nitrogen to the soil therefore make the soil fertile.\n↳ Millet is a climate resilient crop which can address climate change.\n\n(C) Receding farm income\n↳ Millets have shorter maturity period of 60 to 70 days and hence can help in earning farmer faster income.\n↳ Resistant to pests and diseases and therefore it can minimize the use of pesticide and insecticide (minimise cost of production).\n↳ Minimize cost of production with respect to irrigation, fertilizer.\n↳ Awareness among youth regarding good health can increase millets consumption and hence increase in income to farmers.",
+          "fodder_material": {
+            "data_definitions": "60-70 days maturity period.",
+            "case_studies": "Climate resilient agriculture.",
+            "mnemonics": "E-C-O (Ecological, Cost-effective, Output-fast)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Adoption of millets can provide unique solutions to the problems of nutritional deficiency, ecological degradation, and receding farm incomes; however, the realisation of its complete potential is hindered by a slew of factors. Comment.",
+          "answer": "### **FACTORS HINDERING POTENTIAL**\n① Open procurement by FCI of wheat and rice discourages farmer for crop diversification.\n② PDS involves distribution of rice and wheat and so farmers are encouraged to produce wheat & rice.\n③ Low awareness among people regarding nutrition content of millets.\n④ Stereotyping of millets as 'food for poor'.\n⑤ Assured MSP of wheat and rice and multiple purchasing points for them discourages production of millets.\n⑥ Lack of food processing industry which could convert millets into ready to eat products.\n\n**MAHARISHI** initiative, development of Millets Research Centre in Hyderabad are steps in the right direction to promote millets. Millets are truly 'Shree Anna' with high nutrition benefits.",
+          "fodder_material": {
+            "data_definitions": "Shree Anna initiative.",
+            "case_studies": "MAHARISHI initiative.",
+            "mnemonics": "H-I-N-D-E-R (High-MSP-others, Infrastructure-lack, Nutrition-awareness-low, Diversification-lack, Exclusion-in-PDS, Rice-Wheat-bias)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Why has the growth in the Food Processing Sector remined subpar in the country? What measures can be taken to break this status-quo?",
+          "answer": "Food processing refers to any value addition in raw agricultural materials and livestock products that are suitable for production consumption. Food processing sector is a sunrise industry that contributes 9% to India's GDP.\n\n### **GROWTH IN FOOD PROCESSING REMAINED SUBPAR**\n① Infrastructure bottlenecks\n↳ Lack of storage facilities\n↳ Lack of integrated cold chain\n↳ Lack of all weathered metalled roads\n↳ Lack of warehousing, grading facilities\n\n② Lack of skilled manpower\n↳ Farmers of India have poor skills with respect to this sector which leads to demand supply mismatch ie. demand of industry & that of supply /production mismatch.",
+          "fodder_material": {
+            "data_definitions": "Food processing contributes 9% to GDP.",
+            "case_studies": "Sunrise industry status.",
+            "mnemonics": "S-U-B-P-A-R (Storage, Upstream-bottlenecks, Bottlenecks, Processing-lack, Awareness-low, Research-lack)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Why has the growth in the Food Processing Sector remined subpar in the country? What measures can be taken to break this status-quo?",
+          "answer": "③ Poor research & development in the food processing sector.\n④ Lack of assured credit and insurance facilities.\n⑤ Regulations\n↳ **APMC** highly regulates the food processing sector leading to lack of participation from private sector.\n↳ Also, corporates & retailers are not allowed to directly procure from farmers.\n⑥ Permissions required for setting up food processing unit is not only costly but also time consuming.\n⑦ Acts like **Essential Commodities Act** deters private investments in building cold storage chain.\n⑧ Poor rail & air connectivity for high value horticultural crops.\n⑨ Poor adherence to food safety standards.\n\n### **MEASURES THAT CAN BE TAKEN**\n① Developing integrated cold chain, agriculture",
+          "fodder_material": {
+            "data_definitions": "APMC and Essential Commodities Act as regulatory hurdles.",
+            "case_studies": "Regulatory bottlenecks.",
+            "mnemonics": "R-E-G-U-L-A-T-E (Regulations, Essential-commodities, Grading, Upstream-issues, Logistics, APMC, Time-consuming, Efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Nancy_Singh_Rank_34_2025_GS3_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Why has the growth in the Food Processing Sector remined subpar in the country? What measures can be taken to break this status-quo?",
+          "answer": "clusters to reduce post harvest losses.\n**Example:** **PM SAMPADA** involves development of mega food parks.\n② Providing extension services to farmers so that they can grow crops as per agro-climatic conditions.\n**Example:** **KISAN SUVIDHA** App.\n③ **PM MATSYA SAMPADA YOJANA** → That allots ₹ 6000 crore to develop fish and marine products.\n④ Inclusion of food processing industry & integrated cold chain in priority sector lending to ease credit facilities.\n⑤ Promoting schemes like **ONE DISTRICT ONE PRODUCT**, **Operation Greens**.\n⑥ 100% FDI under automatic route for setting up food processing industry.\n⑦ **PLI scheme** for food processing (₹ 10,800 crore)\n⑧ Rationalising essential commodities Act and promoting **e-NAM**.\n\nPrime Minister Narendra Modi has rightly said that 21 st century India needs post harvest or food processing revolution for increased income to households & increase in agricultural production.",
+          "fodder_material": {
+            "data_definitions": "PM SAMPADA, PLI scheme (10,800 crore).",
+            "case_studies": "One District One Product, PM Matsya Sampada.",
+            "mnemonics": "M-E-A-S-U-R-E (Mega-food-parks, Extension-services, Automatic-FDI, Schemes, Upstream-rationalization, Rationalizing-ECA, e-NAM)."
+          }
+        }
+      ]
+    }
+  ]
+}

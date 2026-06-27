@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Anjali Thakur",
+  "candidate_rank": "43",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 13:15:42",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Elaborate on the difference between Capital Account and Current Account as components of Balance of Payment (BOP), Suggest a few measures to balance the BOP deficit of India.",
+          "answer": "Balance of payment is the measure of **import & export** or **revenue & expenditure** done in any particular year.\n\n| 2 component |\n|---|\n| **Capital Account** | **Current Account** |\n| (1) mainly comprise **non-recurring expenditure** or **revenue**. | (1) **recurring nature** |\n| (2) Expenditure is mainly **asset creating** or **liability reducing** | (2) Towards **daily** or **administrative works** |\n| **Example:** - **Infrastructure** - Giving loans to other nation | **Example:** - **Schemes for welfare**. - **Interest payment** |",
+          "fodder_material": {
+            "data_definitions": "Balance of Payment (BOP): A statement that summarizes all economic transactions between residents of a country and the rest of the world during a specific period, usually a year. It comprises the Current Account and the Capital Account. Capital Account: Records all international transactions that involve a change in the ownership of financial assets and liabilities. Current Account: Records all international transactions related to goods, services, income, and current transfers.",
+            "case_studies": "India's BOP deficit has historically been influenced by factors like crude oil imports and gold imports. Managing this deficit is crucial for economic stability.",
+            "mnemonics": "BOP Components: **C**apital **A**ccount (Non-recurring, Asset/Liability changes), **C**urrent **A**ccount (Recurring, Daily/Administrative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Elaborate on the difference between Capital Account and Current Account as components of Balance of Payment (BOP), Suggest a few measures to balance the BOP deficit of India.",
+          "answer": "(3) **Capital Receipts** from sources like\n- **loan Repayment**\n- **Dividends**.\n(4) **FDI/FII** etc.\n\n(1) **Revenue Receipts**\n**Example:** **Interest payment** by **SriLanka**.\n(4) **Remittance**, **Service charge**\n\n### **Measures to balance of payment deficit**\n(1) Attract **investment** & improving the grounds through - **Plug & play mechanism**\n**Example:** **GIFT city**.\n\n(2) More **youth migration** in **Tech sector**\n↳ Earn **remittance** (**$111 bn in 2022**) (**WB**)\n**Example:** **migration & mobility agreement** with **Australia**.\n\n(3) **Forex reserve maintenance**\n**Example:** **Rupee depreciation** had a huge impact on forex (**70% depreciation in 2021**)\n\n(4) **Export enhancement** ↳ **FTAs** with countries in India's favour\n**Example:** **BTIA negotiations** with **EU**.\n\n**BoP crisis** can have huge impacts can be seen from **SriLanka**",
+          "fodder_material": {
+            "data_definitions": "Foreign Direct Investment (FDI): An investment made by a firm or individual in one country into business interests located in another country. Foreign Institutional Investor (FII): An investor or investment fund investing in a country other than where it is registered. Remittance: Money sent by foreign workers to their home country. Forex Reserve: Foreign exchange reserves held by a central bank.",
+            "case_studies": "GIFT City (Gujarat International Finance Tec-City) is a prime example of creating an attractive investment hub. India's migration and mobility agreements, such as with Australia, aim to boost remittances. The Sri Lankan economic crisis highlighted the severe consequences of a prolonged BOP deficit.",
+            "mnemonics": "BOP Deficit Measures: **I**nvestment, **M**igration, **F**orex, **E**xports (IMFE)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "The logistics sector is one of the important components of the growth of the manufacturing industry. Discuss. Also, mention various components of the recently announced National Logistics Policy 2022.",
+          "answer": "Logistic sector is main driving growth towards **export competitiveness** thus important for **Economic growth**.\n\n### **Importance**\n① **Export competitiveness** [**Example:** **14% logistic cost** (**US - Germany - 9%**)]\n② **Competition** from other nations like **China**, **Vietnam**, **Bangladesh**\n↳ Important to have better logistic support.\n③ Bring **efficiency**\n**Example:** **Turnaround time of JNPT** reduced from **3 days to 22 hour**.\n④ **Multiplier effect**\n**Supply enhancement** ⟶ **Manufacturing Industry** ⟶ **Better marketing**",
+          "fodder_material": {
+            "data_definitions": "Logistics Sector: The industry involved in the planning, implementation, and control of the efficient forward and reverse flow and storage of goods, services, and related information between the point of origin and the point of consumption. Export Competitiveness: The ability of a country's goods and services to compete effectively in international markets.",
+            "case_studies": "India's logistics cost is significantly higher (around 14% of GDP) compared to developed economies like the US and Germany (around 9%), impacting export competitiveness. The Jawaharlal Nehru Port Trust (JNPT) has shown improvements in turnaround time, demonstrating efficiency gains.",
+            "mnemonics": "Logistics Importance: **E**xport **C**ompetitiveness, **C**ompetition, **E**fficiency, **M**ultiplier Effect (ECCEM)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "The logistics sector is one of the important components of the growth of the manufacturing industry. Discuss. Also, mention various components of the recently announced National Logistics Policy 2022.",
+          "answer": "This **National logistic policy 2022** was announced recently with aim to **reduce logistic cost**.\n\n### **Components of National logistic Policy 2022**\n|\n|-- **Ease of Doing Business**\n|   |-- **Example:** contracting\n|   |-- **Judicial helps**\n|   |-- **fast electricity & registration**\n|\n|-- **Integration with Technology**\n|   |-- **Example:** **gps tracking**\n|\n|-- **Logistic Parks**\n    |-- **Example:** **multi-modal park in chennai**\n\nThe **logistic performance index** by **world bank** ranks India **38th** (improved from **42nd in 2020**) shows the potential of improvement in logistic sector which will boost growth.",
+          "fodder_material": {
+            "data_definitions": "National Logistics Policy (NLP) 2022: A policy aimed at reducing logistics costs, improving India's ranking in the Logistics Performance Index, and promoting seamless movement of goods. Logistics Performance Index (LPI): An interactive benchmarking tool created by the World Bank to help countries identify the challenges and opportunities they face in their performance on trade logistics.",
+            "case_studies": "The development of multi-modal logistics parks, such as the one planned in Chennai, is a key component of the NLP. India's improvement in the World Bank's Logistics Performance Index from 42nd in 2020 to 38th reflects the positive impact of policy interventions.",
+            "mnemonics": "NLP 2022 Components: **E**ase of Doing Business, **I**ntegration with **T**echnology, **L**ogistic **P**arks (EITL)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "What is India’s stand on the New Agreement on Fisheries Subsidies under WTO? How is the Fisheries sector significant for India? Enumerate the steps taken by the Government to develop this sector.",
+          "answer": "The **GENEVA Package of WTO** recently held (**2022**) talks about curbing **fisheries subsidies** as it distorts the '**Amber box**'.\n\n### **India's stand**\n(1) **Developing countries** like India give less **per capita subsidies** than **developed nations** (**USA**, **Europe**)\n(2) **Fisheries** - an important source of **livelihood for millions**\n↳ Need to be encouraged through **subsidies**\n(3) Important for **development**\n↓\n**Better vessels**\n↓\n**Better quality** to consumer\n\n### **Significance of the sector**\n(1) **Livelihood** to millions of **farmers** and **coastal community**.",
+          "fodder_material": {
+            "data_definitions": "Fisheries Subsidies: Financial support provided by governments to the fishing industry, which can include fuel subsidies, vessel construction subsidies, and price support. WTO Amber Box: A category of domestic support measures that are considered to distort trade and are subject to reduction commitments under the WTO Agreement on Agriculture.",
+            "case_studies": "The WTO's 2022 Geneva Package aimed to curb harmful fisheries subsidies. India, along with other developing nations, argues for special and differential treatment, highlighting the importance of subsidies for the livelihoods of its small-scale fishers, unlike developed nations like the USA and Europe.",
+            "mnemonics": "India's WTO Fisheries Stand: **D**eveloping **N**ations, **L**ivelihood, **D**evelopment (DLD)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What is India’s stand on the New Agreement on Fisheries Subsidies under WTO? How is the Fisheries sector significant for India? Enumerate the steps taken by the Government to develop this sector.",
+          "answer": "(2) **women empowerment** -> more engaged\n(3) **secure nutrition** -> **Rich source of protein**\n(4) **7517 km coast** -> more dependence on it\n      |\n    **70% inland fishing**\n      |\n    **30% marine**.\n(5) **cultural significance** attached\n    [**Example:**] **fish in marriage**\n    - in **madhubani painting**\n(6) **Economic Export** -> **largest shrimp exporter**\n    -> earn **forex**\n\n### **Steps by Government**\n(1) **PM matsya Sampada yojana** -> to **double the production**\n    -> **20,000 crore**            by **2024**\n    |\n   **11 K crore for infrastructure development**.\n\n(2) Support through **matsya Mitras** (**fisheries mitra**)\n    -> **Awareness**, **knowledge** etc.\n(3) **Technical & financial support** for **Aquaculture** to farmers.\n(4) Striving for providing easy **Access to marine areas**\n(5) **Pisciculture revolution**\n\nwe need to solve disputes with **Sri lanka** (**Katchthivu island**) and stop **IUUF** for **sustainable fishing**.",
+          "fodder_material": {
+            "data_definitions": "Pisciculture: The controlled breeding and rearing of fish. Aquaculture: The farming of aquatic organisms such as fish, crustaceans, molluscs, and aquatic plants. IUUF (Illegal, Unreported, and Unregulated Fishing): Fishing activities that violate national or international laws, are not reported to authorities, or are conducted by stateless vessels.",
+            "case_studies": "India's long coastline (7517 km) supports significant inland and marine fishing. The PM Matsya Sampada Yojana (PMMSY) is a flagship scheme with a budget of ₹20,000 crore to boost the sector. The Katchthivu island dispute with Sri Lanka highlights geopolitical challenges in marine resource management.",
+            "mnemonics": "Fisheries Significance: **W**omen, **N**utrition, **C**oast, **C**ulture, **E**xport (WNCCE). Govt Steps: **P**MMSY, **M**atsya **M**itras, **A**quaculture, **A**ccess, **P**isciculture (PMMAAP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the systemic and institutional constraints that continue to hinder land reform efforts in India and propose pragmatic solutions to ensure equitable distribution of land.",
+          "answer": "**Land Reform** started during **1950s** is a long pending agenda which will help in **Economic growth** through **reduced litigations**, **land pooling**, **crowding in private sector** etc.\n\n### **Systemic & Institutional concerns**\n(1) **Apathy of Bureaucracy** - [**Example:**] **corruption**\n\n(2) **Less adoption to technology**.\n[**Example:**] **electricity** and other technology like **drone use for survey**.\n\n(3) **Huge litigation** and **reverence towards land** - A **social status** Attached to land prevents reforms.\n\n(4) **Failure of contract farming** and **cooperative farming**\n↳ **caste hierarchy**\n↳ **Distressed migration**\n↳ **Less Trust** and **technology available**.",
+          "fodder_material": {
+            "data_definitions": "Land Reforms: Institutional measures aimed at altering the existing pattern of ownership, tenancy, and management of land. Contract Farming: Agricultural production carried out according to an agreement between a farmer and a buyer, which specifies the conditions for the production and marketing of a farm product.",
+            "case_studies": "Corruption within the bureaucracy often impedes the effective implementation of land reform policies. The slow adoption of modern technologies like drones for land surveys is a significant bottleneck. Social and cultural factors, including the perception of land as a status symbol, complicate reform efforts.",
+            "mnemonics": "Land Reform Hindrances: **A**pathy, **T**echnology gap, **L**itigation, **F**ailure of **C**ontract/Cooperative farming (ATLF)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the systemic and institutional constraints that continue to hinder land reform efforts in India and propose pragmatic solutions to ensure equitable distribution of land.",
+          "answer": "(6) **Benami transactions** (**Benami property holding**)\n(7) **Lack of Database or Record** to start with.\n\n### **Pragmatic solutions**\n(1) **Drone survey** should complete as soon as possible (**SWAMITVA**)\n(2) **Conclusive land titling** instead of **presumptive titling**.\n(3) Boost **contract farming** and **land pooling**\n(4) **Land modernization** is the need of the hour -> **Better data** will be there.\n    **Example:** **Digital India land modernization program (DILRMP)**\n(5) Learning **best practice**\n    **Example:** **Karnataka** doing on **land record computerization**\n(6) Use of **technology**\n    **Example:** Using **Bhuvan of ISRO & GIS technology**\n\n. **Land reforms** will lead to **crowding in private players** thus boosting growth.",
+          "fodder_material": {
+            "data_definitions": "Benami Transaction: A transaction where property is transferred to one person for a consideration paid or provided by another person. Conclusive Land Titling: A system where the government guarantees the title to land, making it legally indisputable. Presumptive Titling: A system where land records are presumed to be correct but can be challenged in court.",
+            "case_studies": "The SWAMITVA scheme, utilizing drone technology for mapping, aims to provide clear property ownership. The Digital India Land Records Modernization Programme (DILRMP) is a key initiative for modernizing land records. Karnataka's efforts in land record computerization serve as a best practice.",
+            "mnemonics": "Land Reform Solutions: **D**rone survey, **C**onclusive titling, **C**ontract farming, **L**and **M**odernization, **B**est practices, **T**echnology (DCCLM BT)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the unique features and capabilities of the BrahMos supersonic cruise missile, and how has it contributed to India's defence capabilities and strategic position in the region?",
+          "answer": "The recent **BRAHMOS deal** with **philippines** (**$ 375 mn**) shows the importance and capabilities of the missile.\n\n### **Unique features**\n(1) **Supersonic cruise missile**\n↳ speed more than **5 mach**\n\n(2) Can be **guided and maneuvered**\n↳ Add to the **developmental capability**\n\n(3) **long range development** (**more than 450 km**)\n↳ After India became member of **MTCR group**.\n\n(4) **Collaboration between India and Russia**",
+          "fodder_material": {
+            "data_definitions": "BrahMos: A supersonic cruise missile developed jointly by India and Russia. Supersonic: Traveling at a speed greater than the speed of sound (Mach 1). Mach 5: Five times the speed of sound. MTCR (Missile Technology Control Regime): A multilateral export control regime that aims to prevent the proliferation of missile and unmanned aerial vehicle technology.",
+            "case_studies": "The recent $375 million deal with the Philippines for BrahMos missiles highlights its export potential. India's membership in the MTCR group enabled the development of longer-range versions of BrahMos. The missile is a product of a successful India-Russia joint venture.",
+            "mnemonics": "BrahMos Features: **S**upersonic, **G**uided, **R**ange, **C**ollaboration (SGRC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the unique features and capabilities of the BrahMos supersonic cruise missile, and how has it contributed to India's defence capabilities and strategic position in the region?",
+          "answer": "### **Contribution in capabilities & strategic position.**\n(1) **Enhanced deterrence** as the range is getting increased.\n\n(2) places India in lines with **great powers** in the region along with **Russia**, **China** etc.\n\n(3) Makes India **defence exporter**\n**Example:** **Deal with phillippines** (**$ 375 mn**)\n\n(4) **Strategic development** -> use in **net security provider**\n-> **Assurance** to the **small nations** around India.\n\n(5) A new feather in the **capability & defence sector**\n-> strengthened ties with **Moscow**\n-> countering **China's influence**,\n\nThe **defence capabilities** are getting enhanced with this kind of systems along with **S-400**, **INS VIKRANT** etc.",
+          "fodder_material": {
+            "data_definitions": "Deterrence: The action of discouraging an action or event through instilling doubt or fear of the consequences. Net Security Provider: A country that actively contributes to regional and global security by providing assistance, resources, and stability.",
+            "case_studies": "The BrahMos missile enhances India's deterrence capabilities in the Indian Ocean Region. The Philippines deal positions India as a significant defense exporter. BrahMos, along with systems like the S-400 air defense system and INS Vikrant aircraft carrier, strengthens India's overall defense posture and strategic influence.",
+            "mnemonics": "BrahMos Contributions: **D**eterrence, **G**reat **P**ower status, **E**xporter, **S**trategic **P**osition, **C**apability (DGESC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "In line with the country's efforts to explore the depths of the ocean and harness the resources it holds, the Indian government has proposed a deep-sea exploration mission Samudrayaan. How can this mission contribute to the advancement of ocean science and technology in the country?",
+          "answer": "**Samudrayaan** by **Mo Earth Science** is a great leap towards enhancing the capabilities to reach resources and **deep sea exploration**.\n\n### **Contributions**\n(1) **Deep sea exploration** -> **capacity development** and **demonstration of capabilities** to other nations.\n\n(2) **Mineral resources**\n**Example:** **International seabed Authority (ISA)** has permitted to go for **mineral exploration**.\n\n(3) Can add to **energy & Economic security**\n**Example:** **Polymetallic nodules** and other minerals.",
+          "fodder_material": {
+            "data_definitions": "Samudrayaan Mission: India's deep-sea exploration mission to study the deep ocean's biodiversity, resources, and environment. Polymetallic Nodules: Potato-shaped, porous concretions of manganese, iron, and other metals found on the deep seafloor.",
+            "case_studies": "The Ministry of Earth Sciences is spearheading the Samudrayaan mission. The International Seabed Authority (ISA) grants permits for deep-sea mineral exploration, and India has a designated site in the Central Indian Ocean Basin for polymetallic nodule exploration.",
+            "mnemonics": "Samudrayaan Contributions: **C**apacity building, **M**ineral resources, **E**nergy & **E**conomic **S**ecurity (CMEES)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "In line with the country's efforts to explore the depths of the ocean and harness the resources it holds, the Indian government has proposed a deep-sea exploration mission Samudrayaan. How can this mission contribute to the advancement of ocean science and technology in the country?",
+          "answer": "④ **Bathymetric data** -> Information about **ocean evolution**, new forms of **reliefs** and other **discovery**\n\n⑤ **Enhanced capacity** in **oceanic exploration**\n\n⑥ **Demonstration of manned mission** in ocean.\n↳ may give confidence for **manned mission in space (Gaganyaan)**\n\n⑦ It will go **6000m deep** and collect **unknown informations**\n↳ Adding to the **scientific & Research capabilities** of the nation\n\n⑧ can help in leveraging India's position in middle of **Indian ocean**\n\nsome -> **safety concern**\nchallenge -> **unintended challenge** may emerge\n-> **Pollution** (as in space - **space Debris**)\n\nDespite some challenge **Samudrayaan** is a new step to add **glorification** and **leadership of India**.",
+          "fodder_material": {
+            "data_definitions": "Bathymetric Data: Information about the depth and topography of the seafloor. Manned Mission: A mission involving human occupants. Gaganyaan: India's first human spaceflight program.",
+            "case_studies": "The mission's ability to go 6000m deep will provide valuable bathymetric data. The success of a manned deep-sea mission could inspire and inform future manned space missions like Gaganyaan. Potential challenges include environmental pollution, similar to space debris concerns.",
+            "mnemonics": "Samudrayaan Advancements: **B**athymetry, **E**nhanced capacity, **M**anned mission, **R**esearch, **G**eopolitical leverage (BEMRG)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "What is Global Methane Pledge? Do you think the Global Methane Pledge is a positive step toward mitigating methane emissions? Explain India's stance on this issue.",
+          "answer": "**Global methane pledge (GMP)** is a step by global countries to **mitigate methane emission by 30% by 2030**.\n\n### **A positive step**\n(1) **Enhanced methane emission globally**\n**Example:** **14% by Indian agriculture**.\n(2) **Increased global warming**\n**Example:** **High global warming potential of Methane** (**Higher than CO2**)\n(3) **Methane is easy to target** than **CO2**.\n(4) To curb the **temperature increase** (**IPCC** -> **Reduce GHG** -> **Peak by 2030**)\n(5) Achieving **Net zero emission (2050)**\n\n### **Challenge**\n(1) **No global cooperation** **Example:** **India is out of it**.\n(2) **Less convergence** among countries for future mechanism.",
+          "fodder_material": {
+            "data_definitions": "Global Methane Pledge (GMP): An initiative launched at COP26 by the US and EU, aiming to reduce global methane emissions by at least 30% from 2020 levels by 2030. Global Warming Potential (GWP): A measure of how much energy the emissions of 1 ton of a gas will absorb over a given period of time, relative to the emissions of 1 ton of carbon dioxide (CO2). Methane has a much higher GWP than CO2 over a 20-year period.",
+            "case_studies": "Methane emissions from Indian agriculture contribute significantly to the global total. The IPCC reports emphasize the urgency of reducing greenhouse gas emissions, including methane, to limit global temperature rise. India has not joined the GMP, citing concerns about its impact on the agricultural sector.",
+            "mnemonics": "GMP Positives: **E**mission reduction, **G**lobal warming mitigation, **E**asy target, **T**emperature control, **N**et zero (EGETN)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "What is Global Methane Pledge? Do you think the Global Methane Pledge is a positive step toward mitigating methane emissions? Explain India's stance on this issue.",
+          "answer": "③ **No clear guidelines** given regarding mechanism to curb **methane emission**.\n④ **emissions are continuously increasing** as highlighted by **IPCC** .\n\n### **[India's stance]**\n① **India stayed out of it**\n② View it as **superficial** as it is without any **substantial Action plan**\n③ Can impose **curbs on Agricultural efforts** of India in names of **methane containment**.\n\n### **[Way forward]**\n-> **Individual efforts** are needed\n     ↓\n**global cooperation**\n     ↓\n**Include more countries** with **clear Action Commitments**\n- **Methane emission curbing** is the need of the hour to achieve **net zero emission by 2070**.\n\n**Example:** -> **mangrove plantation**\n  - **Reduced land degradation**\n  - **Organic farming**",
+          "fodder_material": {
+            "data_definitions": "Net Zero Emission: Achieving a balance between the amount of greenhouse gas emissions produced and the amount removed from the atmosphere. India has pledged to achieve Net Zero by 2070.",
+            "case_studies": "India's stance on the GMP reflects concerns about potential restrictions on its agricultural sector, a major source of methane. Strategies like mangrove plantation, reducing land degradation, and promoting organic farming are India's domestic efforts to mitigate emissions.",
+            "mnemonics": "India's GMP Stance: **S**tayed out, **S**uperficial, **A**gricultural curbs (SSA). Way Forward: **I**ndividual, **G**lobal, **A**ction (IGA)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "The COVID-19 pandemic has highlighted the importance of disaster management in public health. Discuss the key strategies and challenges for managing pandemics and other infectious disease outbreaks.",
+          "answer": "**COVID-19 pandemic** showed many loopholes and thus shown many corrective needs towards **pandemic management**.\n\n### **Importance of Disaster management In public Health**\n       → Can lead to **huge mortality**\n       → compromise with **Demographic dividend** of the country\n       → Important for **Human development indicator**.\n\n**Increased Issue of zoonotic Disease**.\n\n### **Key Strategies**\n① **One health approach** (**WHO + FAO**)\n      **Animal Environment Human**\n             → **one Health**\n       → show **convergence in management**",
+          "fodder_material": {
+            "data_definitions": "Disaster Management: The organization and management of resources and responsibilities for dealing with all humanitarian aspects of emergencies, in particular preparedness, response, and recovery. Zoonotic Disease: A disease that can be transmitted from animals to humans. One Health Approach: A collaborative, multisectoral, and transdisciplinary approach—working at the local, regional, national, and global levels—with the goal of achieving optimal health outcomes recognizing the interconnection between people, animals, plants, and their shared environment.",
+            "case_studies": "The COVID-19 pandemic exposed vulnerabilities in public health disaster management globally. The 'One Health' approach, advocated by organizations like WHO and FAO, emphasizes the interconnectedness of human, animal, and environmental health in managing zoonotic diseases.",
+            "mnemonics": "DM in Public Health Importance: **M**ortality, **D**emographic dividend, **H**DI, **Z**oonotic diseases (MDHZ)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "The COVID-19 pandemic has highlighted the importance of disaster management in public health. Discuss the key strategies and challenges for managing pandemics and other infectious disease outbreaks.",
+          "answer": "② **Affordable health care** -> reduced **out of pocket expenditure**\n\n③ Increased **public investment** (**Economic Survey 2019**)\n-> **2.1% of GDP**\n\n④ **Crowding in Private sector**\n-> **Better infrastructure (Resilient)**\n-> **Better Personnel & expertise**.\n\n### **[Challenges in managing]**\n\n① **Poverty & unemployment**\n② **Disaster like flood**, aggravates the situation.\n③ **Slums and overpopulation** burden the healthcare -> **No social distancing** -> **more rapid spread of infection**\n④ **Illiteracy & complacency** of people towards these infections.\n\nTo make the country grow we need to deal with **health disaster** as it is directly linked with the **productivity**.",
+          "fodder_material": {
+            "data_definitions": "Out-of-Pocket Expenditure (OOPE): The direct payments made by individuals to health care providers at the time of service use. Public Investment in Health: Government spending on healthcare infrastructure, services, and research.",
+            "case_studies": "The Economic Survey 2019 recommended increasing public health investment to 2.1% of GDP. Challenges like the rapid spread of infection in densely populated slums and the impact of natural disasters like floods on health infrastructure were evident during the COVID-19 pandemic.",
+            "mnemonics": "Pandemic Strategies: **A**ffordable healthcare, **P**ublic investment, **P**rivate sector (APP). Pandemic Challenges: **P**overty, **D**isasters, **S**lums, **I**lliteracy (PDSI)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The resource curse of Eastern and Central India has been a crucial driver of LWE\". Elaborate and suggest measures for sustainable and inclusive development of the region.",
+          "answer": "[Diagram: Map of India with highlighted region, labeled \"Naxal Belt\", \"Trijunction (MP-Maharashtra-Chhattisgarh)\", \"Coal\", \"Limestone\", \"Bauxite\", \"Forests (MFPs)\". Label below: \"fig : Resource\"]\n\nThe **resource curse** highlighted by **Economic Survey (2017)** is the phenomena where **huge dependence on resources hinders other growth**.\n\n### **Driver for LWE**\n(1) **Resource rich** -> but **diversion to Industries**\n(2) **No direct benefit** to local people create **dissent**.\n(3) **No industrialisation** in the region thus -> **Unemployment** -> **youth revolt**\n(4) the **less development** and **mindless mining** causes **environmental degradation**.",
+          "fodder_material": {
+            "data_definitions": "Resource Curse: The paradox that countries and regions with an abundance of natural resources tend to have less economic growth, less democracy, and worse development outcomes than countries with fewer natural resources. LWE (Left-Wing Extremism): A major internal security threat in India, primarily driven by Maoist ideology, often exploiting socio-economic grievances.",
+            "case_studies": "The 'Naxal Belt' in Eastern and Central India, spanning states like Chhattisgarh, Jharkhand, and Odisha, is rich in minerals (coal, limestone, bauxite) and forests. The Economic Survey (2017) discussed the resource curse in this context, where resource extraction often benefits external industries more than local communities, fueling LWE.",
+            "mnemonics": "LWE Drivers (Resource Curse): **D**iversion, **D**issent, **U**nemployment, **E**nvironmental **D**egradation (DDUED)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The resource curse of Eastern and Central India has been a crucial driver of LWE\". Elaborate and suggest measures for sustainable and inclusive development of the region.",
+          "answer": "↳ Affect **rights of local** (**Forest Right Act 2006**)\n(8) **Less role & empowerment of Gramsabha**,\n\n### **Measures for development**\n(1) **Employment opportunity** to youth\n(2) **education**, **skill development** and **negotiations with people**\n(3) **Developmental measures** like **infrastructure development**\n\n(4) **Implementation of SAMADHAN**\n**S** → **Smart infra**\n**A** → **Aggressive strategy**\n**M** → **motivation**\n**A** → **Action plan**\n**D** → **Dashboard linked performance**\n**H** → **Harness technology**\n**A** → **Access to resources**\n**N** → **No terror funding**\n\n\"**Growth without inclusion is meaningless and inclusion without growth is unsustainable**\"",
+          "fodder_material": {
+            "data_definitions": "Forest Rights Act (FRA) 2006: A landmark legislation that recognizes the rights of forest-dwelling tribal communities and other traditional forest dwellers to forest land and resources. Gram Sabha: The primary body of the Panchayati Raj system, consisting of all adult residents of a village or group of villages. SAMADHAN: A comprehensive strategy adopted by the Indian government to combat LWE, focusing on Smart leadership, Aggressive strategy, Motivation and training, Actionable intelligence, Dashboard-based KPIs, Harnessing technology, Action plan for each theatre, and No access to financing.",
+            "case_studies": "The Forest Rights Act 2006 aims to address historical injustices and empower local communities. The SAMADHAN strategy is a key government initiative to tackle LWE by combining security operations with development efforts.",
+            "mnemonics": "LWE Development Measures: **E**mployment, **E**ducation & **S**kill, **I**nfrastructure, **S**AMADHAN (EESI-SAMADHAN)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of the declining trend of violence in the North East and J&K region do you think that AFSPA has lived its utility? Comment.",
+          "answer": "The frequent clashes between among people and forces of **AFSPA** raises the debate of its utility.\n\n### **Utility**\n(1) check over \"**disturbed area**\" (**Section 3 of AFSPA Act**)\nDeclared by **Governor**\n(2) **Curbed insurgency** and **violent activities**\n**Example:** **North East & J&K**\n(3) check on other crimes\n**Example:** **organised crime**\n- **infiltration** etc.\n\n(4) **Porous borders** and **threats** makes it a necessary step as said by government.\n\n(5) **Less violence** has been shown before **Manipur crisis**\n**Example:** **MHA** -> **75% decline in violence in north east**.",
+          "fodder_material": {
+            "data_definitions": "AFSPA (Armed Forces (Special Powers) Act): An Act of the Parliament of India that grants special powers to the Indian Armed Forces to maintain public order in 'disturbed areas'. Disturbed Area: An area declared by the Governor or Central Government where the use of armed forces is deemed necessary to aid the civil power.",
+            "case_studies": "AFSPA has been applied in regions like the North East and Jammu & Kashmir to counter insurgency and violent activities. The Ministry of Home Affairs (MHA) has reported a significant decline in violence in the North East, though recent events like the Manipur crisis highlight ongoing challenges.",
+            "mnemonics": "AFSPA Utility: **D**isturbed areas, **I**nsurgency control, **C**rime check, **B**order security, **V**iolence reduction (DICBV)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "In light of the declining trend of violence in the North East and J&K region do you think that AFSPA has lived its utility? Comment.",
+          "answer": "### **critic**\n(1) **Excess power** -> **search w/o warrant** -> **fire without warning**\n(2) **misadventures** in the past\n**Example:** -> **killing of 14 civilians in Nagaland**.\n\n(3) **Allegations of violating Human Rights**\n**Example:** -> **Rapes allegations**\n\n### **way forward**\n-> **Jeevan Reddy committee** & **2nd ARC** -> **repeal the Act**\n-> **Coring the provisions** in other Acts like **UAPA** et.\n\nthough **AFSPA** may be important but needs to be checked as misused due to **excess powers**\n**Example:** -> **Human Right violations** like **Rapes** can should be investigated",
+          "fodder_material": {
+            "data_definitions": "UAPA (Unlawful Activities (Prevention) Act): An Indian law aimed at effective prevention of unlawful activities associations in India. It is primarily an anti-terrorism law.",
+            "case_studies": "Incidents like the killing of 14 civilians in Nagaland have drawn widespread criticism against AFSPA. Allegations of human rights violations, including rapes, have been reported. The Jeevan Reddy Committee and the 2nd Administrative Reforms Commission (ARC) have recommended repealing AFSPA or amending its provisions.",
+            "mnemonics": "AFSPA Criticisms: **E**xcess **P**ower, **M**isadventures, **H**uman **R**ights violations (EMHR). Way Forward: **R**epeal/Reform, **I**ntegrate provisions, **I**nvestigate abuses (RII)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "International trade is centred on the dominant currency paradigm (DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism.",
+          "answer": "**International trade** is occurring mainly in **dominant currency** like **dollar**. India's **80% international trade** happens in **USD**.\n-> Other **dominant currency** being **Renminbi (china)**, **Euro**, **Pound sterling** etc.\n\n### **[Importance of hard currency]**\n① **Easy to & convenient to give & take**\n② Give **immediate satisfaction** when comes into hand\n③ More **preferable** and **conventional method of payment**.\n④ **Easy to track** and **keep account of**.\n**Example:** **USD**, **Renminbi** etc.",
+          "fodder_material": {
+            "data_definitions": "Dominant Currency Paradigm (DCM): The theory that international trade and finance are primarily conducted in a few dominant currencies, such as the US Dollar. Hard Currency: A currency that is widely accepted around the world as a form of payment for goods and services. It is typically stable and liquid.",
+            "case_studies": "The US Dollar (USD) dominates international trade, with India conducting about 80% of its trade in USD. Other major hard currencies include the Chinese Renminbi, Euro, and Pound Sterling.",
+            "mnemonics": "Hard Currency Importance: **E**asy, **I**mmediate, **P**referable, **T**rackable (EIPT)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "International trade is centred on the dominant currency paradigm (DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism.",
+          "answer": "### **Critic**\n(1) Give rise to **Black money** and **parallel economy**.\n(2) **threats of sanctions** $\\Rightarrow$ \"**weaponization of money**\"\n    **Example:** **sanctioned Russian Exchange by USA**.\n(3) Against the ongoing efforts of **Digitalization**.\n\n### **Potential of Rupee acceptance**\n$\\hookrightarrow$ India is pushing towards **Rupee internationalisation**.\n(1) **Efforts to internationalize**\n    **Example:** **VOSTRO Account with Russia**.\n(2) **Exchanged in trade currently**\n    **Example:** **Buying oil from Russia**.\n(3) **Talks of Dedollarization** $\\Rightarrow$ gives chance to other currency\n    **Example:** **BRICS country calling for dedollarization**.",
+          "fodder_material": {
+            "data_definitions": "Weaponization of Money: The use of financial tools, such as sanctions, to achieve geopolitical objectives. Rupee Internationalization: The process of increasing the use of the Indian Rupee in international trade and financial transactions. VOSTRO Account: An account held by a bank for another bank, typically in the domestic currency of the country where the account is held.",
+            "case_studies": "The US sanctions on Russian exchanges exemplify the 'weaponization of money'. India's establishment of VOSTRO accounts with Russia for trade settlement and its purchase of oil in Rupees are steps towards rupee internationalization. The BRICS bloc has also advocated for dedollarization to reduce reliance on the USD.",
+            "mnemonics": "Hard Currency Criticisms: **B**lack money, **S**anctions, **D**igitalization hindrance (BSD). Rupee Potential: **I**nternationalization efforts, **T**rade exchange, **D**edollarization (ITD)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "International trade is centred on the dominant currency paradigm (DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism.",
+          "answer": "(4) India also pushing towards **digital currency**\n[**Example:**] **RBI 'concept note' on CBDC**\n\n(5) **Indian Rupee** can counter **chinese Renminbi**\n[**Example:**] - **LoC to small island countries (FIPIC)**\n- **loan of $4bn to Sri Lanka** etc. **Grant**\n\n### **challenges**\n(1) **Acceptance by global arena** is needed\n[**Example:**] not widely used.\n\n(2) **china threat**\n[**Example:**] if **De-dollarization** happened -> **Boost to Renminbi**\n\n(3) **Widespread use of dollar**\n[**Example:**] **80% of India's trade in dollar**.\n\n(4) **Rupee not in SDR of IMF**.\n\nThe recent **BRICS calls** and **Demands for Dedollarization** has actually given opportunity which India must use.",
+          "fodder_material": {
+            "data_definitions": "CBDC (Central Bank Digital Currency): A digital form of a country's fiat currency, issued by the central bank. SDR (Special Drawing Rights): An international reserve asset created by the IMF to supplement its member countries' official reserves.",
+            "case_studies": "The RBI's concept note on CBDC is a step towards digital currency. India's financial assistance to countries like Sri Lanka ($4bn loan) and Lines of Credit (LoC) to FIPIC nations can promote rupee usage. However, the Renminbi's growing influence and the dollar's continued dominance (80% of India's trade) pose challenges. The Rupee is not yet part of the IMF's SDR basket.",
+            "mnemonics": "Rupee Challenges: **A**cceptance, **C**hina threat, **D**ollar use, **S**DR exclusion (ACDS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "A demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition.",
+          "answer": "**Budget 2023** talks about making the youth as \"**AMRIT PEEDHI**\" to harness the **demographic dividend** as India is now **world's largest population with 142.8 crore**.\n\n### **Demographic Dividend not ensure growth as marred by challenges**\n-> **Human development indicators**\n**Example:** **high MMR, IMR** etc.\n-> **Educational indicators low**\n-> **low formal training and skills**.\n\n### **But provides potential to grow**\n(1) **Manufacturing sector**.\n-> **Expansion of the sector** (**Economic Survey 2014**)\n**Example:** As shown by **china**\n-> **more hands to work** boost the growth.",
+          "fodder_material": {
+            "data_definitions": "Demographic Dividend: The accelerated economic growth that can result from a decline in a country's birth and death rates and the subsequent change in the age structure of the population. MMR (Maternal Mortality Rate): The number of maternal deaths per 100,000 live births. IMR (Infant Mortality Rate): The number of deaths of infants under one year old per 1,000 live births.",
+            "case_studies": "Budget 2023's focus on 'Amrit Peedhi' highlights the government's intent to leverage India's large youth population (142.8 crore). Challenges like high MMR and IMR, and low educational attainment, can hinder the realization of the demographic dividend. China's economic growth is often cited as an example of successfully harnessing its demographic dividend through manufacturing.",
+            "mnemonics": "DD Challenges: **H**uman **D**evelopment, **E**ducation, **S**kills (HES). DD Potential: **M**anufacturing, **S**ervices, **A**griculture (MSA)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "A demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition.",
+          "answer": "(2) **Service sector** |\n     |\n **IT/BPO sector**   |-> more youth can go\n & **software sector**    | earn more **remittance**\n  **attracting FDI**.      |-> **World Bank** -> **$111 bn remittance in 2022**.\n\n(3) **Agricultural sector**\n -> **Agri Entrepreneurship**\n -> **women participation** => meaningful livelihood!\n\n### **Steps made by government**\n(1) **Support Entrepreneurial Activity**\n    |\n **Startup India**\n     |\n  **handholding support & financial aid**.\n\n    |\n **Standup India**\n     |\n  **Boost women, SC/ST startups**\n\n    |\n **Mudra Yojana**\n     |\n  **loan upto 10L**\n\n(2) **Manufacturing base**\n -> **Make in India scheme** -> Aim to increase **manufacturing by 25% by 2025**.\n -> **skills through PMKVY 4.0 (Budget 2023)**\n -> **Seed funds to SHGs, street vendors (SVANIDHI)**",
+          "fodder_material": {
+            "data_definitions": "Startup India: A government initiative to build a strong ecosystem for nurturing innovation and startups. Standup India: A scheme to promote entrepreneurship among women and Scheduled Castes/Tribes. Mudra Yojana: A scheme providing loans up to ₹10 lakh to non-corporate, non-farm small/micro enterprises. PMKVY 4.0 (Pradhan Mantri Kaushal Vikas Yojana): A flagship skill development scheme of the Ministry of Skill Development and Entrepreneurship.",
+            "case_studies": "The service sector, particularly IT/BPO, is a major contributor to remittances, with the World Bank reporting $111 billion in 2022. Government initiatives like Startup India, Standup India, and Mudra Yojana aim to foster entrepreneurship. The Make in India scheme targets increasing manufacturing's share to 25% by 2025, supported by skill development programs like PMKVY 4.0.",
+            "mnemonics": "Govt Steps for DD: **E**ntrepreneurship (Startup, Standup, Mudra), **M**anufacturing (Make in India, PMKVY, SVANIDHI) (EM)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "A demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition.",
+          "answer": "(3) **Service sector**\n→ Promoting **tourism (PRASHAD scheme)**\n\n(4) more **formal educational training**\n↓\n**Vocational training** through **NEP 2020**\n↓\n**Recognition of Prior Learning (RPL)**\n↓\n**SANKALP & STRIVE for skilling**\n\n### **challenges exist**\n(1) **low women participation** (**23% of LFPR**)\n(2) **CMIE** says **7.8% unemployment** exist.\n(3) **jobless growth** $\\Rightarrow$ How will demography get absorbed?\n(4) **Human development index** shows **low development indicators** (**132 rank**)\n(5) Only **3% workforce formally trained**.\n(6) \"**Dwarfism**\" in **MSME** (**Economic Survey 2016**)\n(7) **Drug abuse, Radicalization** etc. [**Example:**] **Punjab**\n\n### **Way Forward**\n→ Increased **manufacturing base** to absorb **unemployed youth** (**Lewisian Economy**)\n→ Harness **Geography, Geology and \"Jeans\"** for **structural transformation** (**ES 2016**)\n\nWe need to prevent **Demographic Dividend** to become **Demographic Disaster**.",
+          "fodder_material": {
+            "data_definitions": "LFPR (Labour Force Participation Rate): The percentage of the working-age population (15-64 years) that is either employed or actively looking for employment. Jobless Growth: Economic growth that does not lead to a significant increase in employment. Dwarfism in MSME: A term used in the Economic Survey 2016 to describe the phenomenon where small and medium enterprises remain small and do not grow into larger firms.",
+            "case_studies": "The PRASHAD scheme promotes tourism. NEP 2020, RPL, SANKALP, and STRIVE are initiatives for skill development. Challenges include low women's LFPR (23%), high unemployment (CMIE 7.8%), and 'jobless growth'. The Economic Survey 2016 highlighted 'dwarfism' in MSMEs and suggested leveraging 'Geography, Geology, and Jeans' for structural transformation.",
+            "mnemonics": "DD Challenges: **W**omen LFPR, **U**nemployment, **J**obless growth, **H**DI, **T**raining gap, **M**SME dwarfism, **S**ocial issues (WUJHTMS). Way Forward: **M**anufacturing, **G**eography/Geology/Jeans (MG)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "'Genome editing holds immense potential for crop improvement, but it also raises ethical and safety concerns'. How far do the new guidelines for the safety assessment of genome-edited plants in India, ensure the safety of genetically modified crops?",
+          "answer": "The new technologies like **CAR-T therapy** and **GM crops** has im- shows the potential of **Genome editing**.\n\n### **Potential in crop improvement**\n① **Adaptability & countering the harsh weather condition**.\n**Example:** **Bt cotton** -> **resistent against Bollworm**\n② **Resistence to Pest** and **high productivity**\n③ **More yield** -> **more income to farmer**.\n④ **Desirable changes** can be done => **Nutritional security** achieved.\n⑤ **low inputs** like **fertilizer & pesticides**.\n\n### **But concerns**\n**Ethical** -> Going against the **law of nature**\n**Experiment** -> **Plants also living thing** => making **changes in genes without of people consent**.\n-> what if something went wrong in long run?",
+          "fodder_material": {
+            "data_definitions": "Genome Editing: A type of genetic engineering in which DNA is inserted, deleted, modified or replaced in the genome of a living organism. GM Crops (Genetically Modified Crops): Plants used in agriculture, the DNA of which has been modified using genetic engineering methods.",
+            "case_studies": "CAR-T therapy is an example of advanced biotechnology. Bt cotton, genetically modified to resist the bollworm pest, demonstrates the potential for crop improvement. Ethical concerns often revolve around 'playing God' and the long-term, unforeseen consequences of altering natural genetic codes.",
+            "mnemonics": "GE Potential: **A**daptability, **P**est resistance, **Y**ield, **N**utrition, **L**ow inputs (APYN L). GE Ethical Concerns: **N**ature, **C**onsent, **U**nforeseen (NCU)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "'Genome editing holds immense potential for crop improvement, but it also raises ethical and safety concerns'. How far do the new guidelines for the safety assessment of genome-edited plants in India, ensure the safety of genetically modified crops?",
+          "answer": "### **Safety concern**\n(1) **Health impact** may emerge in long run.\n(2) **Biosafety issue**\n↳ **Biomagnification of toxics** in **food chain**.\n(3) reduced **environmental diversity** by **monocropping**.\n\n### **New guidelines**\n**M/o Environment forest & climate change** gave guidelines\n↳ Only **SDN1 & SDN2** will be exempted\nBut **SDN3** follow **clearance criteria**.\n\n### **Guideline ensure safety**\n(1) **SDN1 & SDN2** are **less modified**\n↳ **No external element/gene introduced**.\n(2) **Exemption** will also bring **innovation** and **R&D**\n↳ Can ensure **better food variety** and **Nutrition in market**\n(3) **Guidelines are based on study**",
+          "fodder_material": {
+            "data_definitions": "Biosafety: Measures taken to prevent the accidental release or exposure to biological agents and toxins. Biomagnification: The increasing concentration of a substance, such as a toxic chemical, in the tissues of organisms at successively higher levels in a food chain. SDN (Site-Directed Nuclease): A type of genome editing tool that makes precise cuts at specific locations in the DNA.",
+            "case_studies": "Concerns about biomagnification of toxins in the food chain and the impact of monocropping on biodiversity are key safety issues. The Ministry of Environment, Forest & Climate Change's guidelines exempt SDN1 and SDN2 genome-edited plants (which do not involve external gene introduction) from stringent regulations, aiming to foster innovation while maintaining safety standards.",
+            "mnemonics": "GE Safety Concerns: **H**ealth, **B**iosafety, **M**onocropping (HBM). Guidelines Ensure Safety: **L**ess modified (SDN1/2), **I**nnovation, **S**tudy-based (LIS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "'Genome editing holds immense potential for crop improvement, but it also raises ethical and safety concerns'. How far do the new guidelines for the safety assessment of genome-edited plants in India, ensure the safety of genetically modified crops?",
+          "answer": "### **However some challenges**\n|---|\n| (1) Though only **SDN3** has external gene -> **SDN1 and SDN3** also has modified gene -> can hamper health in long run. |\n| (2) Issue of **biomagnification** |\n| (3) Against **right to equality** -> making **SDN3** more difficult to produce. |\n| (4) **Private involvement** will work for **profiteering** -> **compromised safety** |\n| (5) **Lax regulation & oversight of GEAC** may cause concern in future. |\n| |\n### **Way forward**\n| -> **Better R&D investment** towards this |\n| -> **Pilot project** for other varieties **Example:** **DMH-11 mustard** etc. **Bt Brinjal** |\n| |\n| In era of **climate change** the changes in traits can ensure **better income & food production** in the country. |",
+          "fodder_material": {
+            "data_definitions": "GEAC (Genetic Engineering Appraisal Committee): The apex body in India that approves genetically modified crops for environmental release. DMH-11 Mustard: A genetically modified mustard variety developed in India.",
+            "case_studies": "Concerns persist that even SDN1 and SDN2 plants, despite lacking external genes, could have long-term health impacts. The GEAC's regulatory oversight is crucial. Pilot projects for varieties like DMH-11 mustard and Bt Brinjal are important for evaluating safety and efficacy.",
+            "mnemonics": "GE Challenges: **M**odified genes, **B**iomagnification, **E**quality, **P**rofiteering, **L**ax regulation (MBEPL). Way Forward: **R**&D, **P**ilot projects (RP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impact of direct and indirect farm subsidies on the agriculture sector in India. How have Minimum Support Prices (MSP) affected the agricultural economy?",
+          "answer": "With increased production, **farmers income remain stagnant** (**Dalwai committee**). Thus government give many **subsidies (Direct & indirect)** to fill the gap of **Agri-investment**.\n\n**Example:** **Direct** -> **PM KISAN**\n**Indirect** -> **water, electricity, fertilizer**.\n\n### **Impact of Direct subsidies**\n#### *Positive*\n(1) **Cash transfer** can lead to **investment in Agriculture**\n**Example:** **PM KISAN**\n(2) Ensure a means of **source of income to farmer**\n**Example:** **6000 per annum**.\n\n#### *Negative*\n(1) **Fiscal burden on government**\n**Example:** **2.56 Lakh crore on subsidy**\n(2) **Misuse & Diversion of subsidy** to **non-Agricultural sector**\n**Example:** **marriage**",
+          "fodder_material": {
+            "data_definitions": "Direct Farm Subsidies: Financial assistance provided directly to farmers, often as cash transfers. Indirect Farm Subsidies: Subsidies that reduce the cost of inputs for farmers, such as subsidized water, electricity, or fertilizers. PM KISAN (Pradhan Mantri Kisan Samman Nidhi): A central sector scheme providing income support to all eligible farmer families in India.",
+            "case_studies": "The Dalwai Committee highlighted stagnant farmer incomes despite increased production. PM KISAN, providing ₹6000 per annum, is a key direct subsidy. However, direct subsidies can lead to a significant fiscal burden (e.56 lakh crore) and potential diversion for non-agricultural uses.",
+            "mnemonics": "Direct Subsidy Impact: **P**ositive (**I**nvestment, **I**ncome), **N**egative (**F**iscal burden, **M**isuse) (PIINFM)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impact of direct and indirect farm subsidies on the agriculture sector in India. How have Minimum Support Prices (MSP) affected the agricultural economy?",
+          "answer": "(3) **Assurance of getting seed funds**\n[**Example:**] **women farmer** can get empowered\n\n### **Impact of Indirect subsidy**\n#### *Positive*\n(1) Provide **input at low cost**\n[**Example:**] **Fertilizer**\n(2) **Agricultural improvement**\n[**Example:**] **Access to irrigation water**\n(3) **Scientific temper** [**Art 51(h)**]\n[**Example:**] **farm equipment** like **happy seeder** at **Subsidised price**.\n(4) **Better quality of seed, equipments** etc.\n\n#### *Negative*\n(1) **Resource wastage**\n[**Example:**] **Excess fertilizer** cause **sun burn + Eutrophication**\n(2) **Environmental degradation**\n[**Example:**] **soil salinization**\n(3) **Diversion & smuggling of inputs given**\n[**Example:**] **40% urea supplied to industries**\n(4) **Fiscal burden**\n[**Example:**] **0.5% of GDP spent on Fertilizer subsidy**.",
+          "fodder_material": {
+            "data_definitions": "Eutrophication: The process by which a body of water becomes overly enriched with minerals and nutrients, which induce excessive growth of algae and other water plants, leading to oxygen depletion. Soil Salinization: The process by which water-soluble salts accumulate in the soil, often due to improper irrigation practices.",
+            "case_studies": "Indirect subsidies provide low-cost inputs like fertilizers and irrigation water, promoting agricultural improvement. The happy seeder, a farm equipment, is subsidized to encourage scientific farming practices. However, excess fertilizer use leads to eutrophication and soil salinization. Diversion of inputs, such as 40% of urea to industries, and a significant fiscal burden (0.5% of GDP on fertilizer subsidy) are major drawbacks.",
+            "mnemonics": "Indirect Subsidy Positive: **I**nput cost, **A**gri improvement, **S**cientific temper, **Q**uality (IASQ). Indirect Subsidy Negative: **W**astage, **E**nvironmental degradation, **D**iversion, **F**iscal burden (WEDF)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impact of direct and indirect farm subsidies on the agriculture sector in India. How have Minimum Support Prices (MSP) affected the agricultural economy?",
+          "answer": "**MSP** was brought to give **better price realization**.\n\n### **Effect of MSP - positive**\n(1) **Price realization better to farmer**.\n    **Example:** **1.5 times of cost of cultivation**.\n(2) **Assurance of procurement**\n    **Example:** - **PMAASHA**\n        - **FCI**\n(3) **Less exploitation** through **middlemen** and **APMCs** even if supply is more.\n\n### **Negative effects**\n(1) **skewed towards cereals - Rice & wheat**\n(2) Led to **soil degradation** and **post harvest loss** (**90,000 crore - NITI Aayog**)\n(3) **Economic Survey - 2015** -> **fiscal burden is huge**\n    ↓\n    **Economic cost of FCI** and **lack of cold storage or warehousing**.\n    ↓\n    **open market procurement causing loss**.\n\nWe need to rejuvenate & replan our schemes with the changing demand like increasing incentives for **Millets (Sri-Anna)**.",
+          "fodder_material": {
+            "data_definitions": "MSP (Minimum Support Price): A form of market intervention by the Government of India to protect agricultural producers against any sharp fall in farm prices. PMAASHA (Pradhan Mantri Annadata Aay Sanrakshan Abhiyan): An umbrella scheme to ensure remunerative prices to farmers for their produce. FCI (Food Corporation of India): A government-owned corporation that procures and distributes food grains.",
+            "case_studies": "MSP aims to ensure farmers receive 1.5 times their cost of cultivation. Schemes like PMAASHA and procurement by FCI provide assurance. However, MSP has led to a skew towards rice and wheat, causing soil degradation and significant post-harvest losses (₹90,000 crore, NITI Aayog). The Economic Survey 2015 highlighted the huge fiscal burden due to FCI's economic cost and storage issues. Promoting millets (Sri-Anna) is a step towards diversifying crops.",
+            "mnemonics": "MSP Positive: **P**rice realization, **P**rocurement assurance, **L**ess exploitation (PPL). MSP Negative: **S**kewed crops, **S**oil degradation, **F**iscal burden (SSF)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Antimicrobial resistance (AMR) is a rapidly escalating crisis that poses a grave threat to public health worldwide. What are the major contributing factors to the growing problem of antimicrobial resistance, and what steps can be taken to address this global health threat?",
+          "answer": "**AMR** is a situation where the **disease causing pathogen** become \"**superbug**\" and get **resistent to the further doses or cure** => causing **long lasting & chronic disease**.\n\n### **Escalating crisis:**\n- more **resistent variety of zoonotic diseases**\n  [**Example:** **COVID-19**, **inching**]\n- Increasing **TB-resistent**\n  [**Example:** **India** -> **2.95 mn patient (10% are MDR or XDR TB)**]\n\n### **Contributing factors**\n(1) **incomplete doses** -> people tend to leave medicines in between.\n[**Example:** **TB medicines**]\n\n(2) Sometimes di **side-effects** make people leave the treatment.",
+          "fodder_material": {
+            "data_definitions": "AMR (Antimicrobial Resistance): The ability of a microorganism (like bacteria, viruses, and some parasites) to stop an antimicrobial (like antibiotics, antivirals, and antimalarials) from working against it. Superbug: A strain of bacteria that has become resistant to most of the antibiotics commonly used to treat infections.",
+            "case_studies": "The emergence of drug-resistant zoonotic diseases, exemplified by COVID-19, highlights the escalating AMR crisis. India faces a significant challenge with TB, with 2.95 million patients, 10% of whom have MDR (Multi-Drug Resistant) or XDR (Extensively Drug-Resistant) TB. Incomplete doses and side effects of medicines, such as those for TB, contribute to resistance.",
+            "mnemonics": "AMR Definition: **S**uperbug, **R**esistant, **C**hronic (SRC). AMR Crisis: **Z**oonotic, **T**B (ZT). AMR Factors: **I**ncomplete doses, **S**ide effects (IS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Antimicrobial resistance (AMR) is a rapidly escalating crisis that poses a grave threat to public health worldwide. What are the major contributing factors to the growing problem of antimicrobial resistance, and what steps can be taken to address this global health threat?",
+          "answer": "**Example:** **Kanamycine** - a drug of **TB** has high side effects complains.\n(3) **effluents from Industry (pharma)** going to **Rivers** → **Bioaccumulation** and **Biomagnification** across **food web**.\n(4) use of **Antibiotic in livestocks** to increase profit.\n**Example:** **colistine to poultry**. **clostridium**\n(5) **cultural factors** like **Bathing in polluted river stretches**.\n**Example:** **CPCB** → **~200 river stretches are highly polluted**. (**Sabarmati stretch**)\n(6) **self prescribed medicines** → **Over the counter sale**.\n\n### **what steps needed?**\n(1) **Fixed combined doses (FCD)** in case of **TB** where **6-7 tablets** are to be taken\n↳ causes **compliance burden**.\n↳ **FCD** will make it **one tablet easy to take regularly**.",
+          "fodder_material": {
+            "data_definitions": "Bioaccumulation: The gradual accumulation of substances, such as pesticides or other chemicals, in an organism. Biomagnification: The concentration of toxins in an organism as a result of its ingesting other plants or animals in which the toxins are more widely disbursed. Fixed Combined Doses (FCD): A single tablet containing a combination of multiple drugs, often used to simplify treatment regimens and improve patient adherence.",
+            "case_studies": "Kanamycine, a TB drug, is known for its side effects. Pharmaceutical effluents polluting rivers lead to bioaccumulation and biomagnification. The use of antibiotics like colistin in poultry for profit contributes to AMR. CPCB reports ~200 highly polluted river stretches, including the Sabarmati, where cultural practices like bathing can spread resistance. Promoting Fixed Combined Doses (FCD) for TB treatment aims to improve patient compliance.",
+            "mnemonics": "AMR Factors: **P**harma effluents, **L**ivestock antibiotics, **C**ultural factors, **S**elf-prescription (PLCS). AMR Steps: **F**ixed **C**ombined **D**oses (FCD)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Antimicrobial resistance (AMR) is a rapidly escalating crisis that poses a grave threat to public health worldwide. What are the major contributing factors to the growing problem of antimicrobial resistance, and what steps can be taken to address this global health threat?",
+          "answer": "(2) **Banning use of medicines/Antibiotics unnecessarily to livestock**\n↳ Giving **vaccines (CSE)**\n\n(3) **Zero liquid discharge policy** to reduce **pollution** and **leaching into groundwater**.\n\n(4) **One Health Approach (WHO+FAO)**\n[Diagram: A rectangular box containing three intersecting circles labeled \"Human\", \"Environment\", and \"Animal\". An arrow points to the overlapping center of the circles labeled \"One Health\"]\n\n(5) Keeping checks on **non-veg meat markets**\n↳ **wet market of china**\n\n(6) **Strict check on over the counter sales**\n↳ **Red line campaign / schedule H drugs of Drug & cosmetic Act**)\n\nThe **global health concern** should be the priority taking cue from the **COVID-19**.",
+          "fodder_material": {
+            "data_definitions": "Zero Liquid Discharge (ZLD): A water treatment process in which all wastewater is purified and recycled, leaving zero liquid waste. Red Line Campaign: An initiative in India to raise awareness about the dangers of irrational use of antibiotics and to promote responsible prescribing and dispensing.",
+            "case_studies": "Banning unnecessary antibiotics in livestock and implementing Zero Liquid Discharge policies are crucial. The One Health Approach (WHO+FAO) emphasizes a holistic strategy. Strict checks on meat markets, like the wet markets in China linked to zoonotic disease outbreaks, are vital. The Red Line Campaign and Schedule H drugs under the Drug & Cosmetic Act aim to regulate over-the-counter antibiotic sales.",
+            "mnemonics": "AMR Solutions: **B**an livestock antibiotics, **Z**ero liquid discharge, **O**ne Health, **M**eat market checks, **O**TC sales control (BZOMO)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Disruptive innovations? What are some examples of disruptive innovation in recent times, and how have they changed the way industries operate?",
+          "answer": "**Disruptive innovations** can be defined as the **technological revolutions** and **innovations** having the capability of **changing the world & threat at the same time**.\n\n[Diagram]\n\n### **Examples from Recent Times**\n- **Artificial intelligence**\n- **Internet of things**\n- **Big data Analysis**\n- **Machine learning**\n- **Dark net**\n- **3D printing**\n\nCalled **Disruptive innovation** as has the capability of bringing challanges like -",
+          "fodder_material": {
+            "data_definitions": "Disruptive Innovation: An innovation that creates a new market and value network and eventually disrupts an existing market and value network, displacing established market-leading firms, products, and alliances. Artificial Intelligence (AI): The simulation of human intelligence processes by machines. Internet of Things (IoT): A network of physical objects embedded with sensors, software, and other technologies for the purpose of connecting and exchanging data with other devices and systems over the internet.",
+            "case_studies": "The rise of AI, IoT, Big Data, Machine Learning, Dark Net, and 3D printing are prime examples of disruptive innovations. These technologies not only offer transformative potential but also pose significant challenges.",
+            "mnemonics": "Disruptive Innovation Definition: **T**echnological **R**evolution, **C**hanging world, **T**hreat (TRCT). Examples: **AI, IoT, Big Data, ML, Dark Net, 3D Printing** (AIMD3)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Disruptive innovations? What are some examples of disruptive innovation in recent times, and how have they changed the way industries operate?",
+          "answer": "① the **AI generated pentagon burning picture** created chaos.\n\n② the **deepfake video** of creating interference in **Turkey's election**\n\n③ Issues of **copyright and privacy infringement** is huge\n↳ **cyber security** and other **threats** also can create menace to the society.\n\n### **How they have changed the Industry operations?**\n\n① Bringing **industrial revolution 4.0**.\n\n② **Industrial connectivity** - using **sensors** and developing the capability of **manufacturing**.\n⇩\nDealing with \"**Dwarfism**\" (**Economic Survey 2016**)",
+          "fodder_material": {
+            "data_definitions": "Deepfake: Synthetic media in which a person in an existing image or video is replaced with someone else's likeness. Industrial Revolution 4.0: The ongoing automation of traditional manufacturing and industrial practices, using smart technology.",
+            "case_studies": "The AI-generated image of the Pentagon burning and deepfake videos influencing Turkey's election demonstrate the misuse and disruptive potential of these technologies. These innovations are driving Industrial Revolution 4.0, enhancing industrial connectivity and manufacturing capabilities, and addressing issues like 'dwarfism' in MSMEs (Economic Survey 2016).",
+            "mnemonics": "DI Challenges: **AI** chaos, **D**eepfake, **C**opyright/Privacy, **C**ybersecurity (AIDC). DI Industry Change: **IR 4.0**, **I**ndustrial **C**onnectivity, **M**anufacturing (IICM)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Disruptive innovations? What are some examples of disruptive innovation in recent times, and how have they changed the way industries operate?",
+          "answer": "(3) **Expansion of production** will increase the \"**Tradeability**\"\n**Important for growth** (**Economic Survey**)\n\n(4) **Job creation** **Example:** **skilled jobs**\n\n(5) **Automation & Accuracy** has come\n[**Example:**] - **3D printed heart** was used.\n- **3D printed panchayat development in Bangalore**.\n\n### **Some challenges exist**\n[-> **job loss**\n[-> **debate of AI governance**\n[-> **lack of skill upgradation**.\n\nThus **Budget 2023** have emphasised upon **scientific advancements**\n[**Example:**] **semiconductor deal of Foxconn with Taiwan**.",
+          "fodder_material": {
+            "data_definitions": "Tradeability: The ease with which goods and services can be traded across borders. AI Governance: The development and implementation of policies, rules, and frameworks to guide the design, development, and deployment of artificial intelligence systems.",
+            "case_studies": "Disruptive innovations lead to expanded production and increased 'tradeability', as noted by the Economic Survey. Examples include 3D printed organs and 3D printed infrastructure in Bangalore. However, challenges like job displacement, the need for AI governance, and skill upgradation are critical. Budget 2023's emphasis on scientific advancements and deals like Foxconn's semiconductor investment with Taiwan highlight efforts to leverage these technologies.",
+            "mnemonics": "DI Industry Change (Cont.): **P**roduction, **J**ob creation, **A**utomation (PJA). DI Challenges (Cont.): **J**ob loss, **AI** governance, **S**kill gap (JAIS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Trace the evolution of the Loss and Damage fund, What are the major development related to loss and damage funds in COP 27?, What are the commitments made by India in this conference?",
+          "answer": "**Loss & Damage fund** established in **COP27** is a step towards **climate justice** where **vulnerable small nations** can demand justice for them.\n\n### **Evolution of Loss & Damage fund**\n**2009** -> **COP meeting** termed the **loss & damage fund** but nothing happened.\n\n**2013** -> **COP 13 - Warsaw**\n-> Established **Warsaw implementation program (WIP)**.\n-> talked about **Loss & Damage fund** but **opposition from developed countries**.\n\nMany **COPs** discussed it without any substantial way out.",
+          "fodder_material": {
+            "data_definitions": "Loss and Damage Fund: A financial mechanism established under the UNFCCC to provide financial assistance to developing countries that are particularly vulnerable to the adverse effects of climate change. Climate Justice: A term used to frame global warming as an ethical and political issue, rather than a purely environmental one, emphasizing that those who have contributed least to climate change often suffer its worst impacts.",
+            "case_studies": "The concept of a Loss and Damage fund was first discussed at COP meetings in 2009. At COP13 in Warsaw (2013), the Warsaw International Mechanism for Loss and Damage (WIM) was established, but the fund itself faced significant opposition from developed countries for years.",
+            "mnemonics": "L&D Fund Evolution: **2009** (Concept), **2013** (Warsaw WIP, Opposition) (2009-2013)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Trace the evolution of the Loss and Damage fund, What are the major development related to loss and damage funds in COP 27?, What are the commitments made by India in this conference?",
+          "answer": "**COP 27 - Egypt - Sharm El Sheikh**\n↳ **Loss & Damage fund was established**.\n\n### **Major developments related to it**\n→ **Loss & Damage fund established**.\n→ '**Santiago Network**' to reiterate the mechanism → Help in establishment of the fund.\n→ A **Transitional committee** to draw out mechanism for working & functioning of **loss & Damage fund**.\n\n### **Commitments made by india @ COP 27**\n- India submitted **LT-LEDS** and **updated INDC**.\n\n#### *Major commitments :-\n① **Electricity installed capacity**\n↓\n**three fold electricity generation from Nuclear energy by 2032**.\n\n↓\n**50% energy from Renewable**\n\n↓\n**500 GW from Non-fossil**.",
+          "fodder_material": {
+            "data_definitions": "COP27: The 27th Conference of the Parties to the UNFCCC, held in Sharm El Sheikh, Egypt, in 2022. Santiago Network: A network established under the WIM to catalyze technical assistance for implementing approaches to address loss and damage. LT-LEDS (Long-Term Low Emission Development Strategy): A country's long-term plan for achieving low greenhouse gas emissions. INDC (Intended Nationally Determined Contributions): Climate action plans submitted by countries under the Paris Agreement.",
+            "case_studies": "At COP27 in Sharm El Sheikh, the Loss and Damage fund was finally established, along with the Santiago Network and a Transitional Committee. India submitted its LT-LEDS and updated INDC, committing to significant targets like 50% energy from non-fossil sources, 500 GW renewable capacity, and a three-fold increase in nuclear energy by 2032.",
+            "mnemonics": "COP27 L&D Developments: **F**und, **S**antiago Network, **T**ransitional Committee (FST). India's COP27 Commitments: **N**uclear, **R**enewable, **N**on-fossil (NRN)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Trace the evolution of the Loss and Damage fund, What are the major development related to loss and damage funds in COP 27?, What are the commitments made by India in this conference?",
+          "answer": "(1) **Urbanization & Buildings**\n    ↳ **ECBC & green building mechanism**\n    ↳ **Retrofitting** and **Resilient structure**.\n    ↳ **ECO NIWAS Samhita for Residential**\n\n(3) **Industrial system**\n    ↳ '**waste to Energy**'\n    ↳ **Green Energy growth**\n    ↳ **Green hydrogen mission**.\n\n(4) **Transportation**\n    ↳ **BS VI transition**\n    ↳ **clean Railway** → **zero emission by 2030**\n\n(5) **Individual/Decentralized Efforts** → **LiFE mission**\n\n(6) **Co2 emission**\n    ↳ **carbon capture, Utilization & storage capacity**.\n    ↳ **sequester 1 bn tonne equivalent of Co2**.\n\n(7) **Land degradation**\n    ↳ **Restore 26 mn ha by 2030**.\n\nThese commitments along with '**PANCHAMRIT**' can ensure a **zero emission by 2070**.",
+          "fodder_material": {
+            "data_definitions": "ECBC (Energy Conservation Building Code): A code that provides minimum energy performance standards for commercial buildings. LiFE (Lifestyle for Environment) Mission: An India-led global movement to nudge individual and collective action to protect and preserve the environment. Panchamrit: India's five-fold climate action plan announced at COP26.",
+            "case_studies": "India's commitments include promoting ECBC and ECO NIWAS Samhita for green buildings, waste-to-energy and green hydrogen for industrial systems, BS VI transition and zero-emission railways by 2030 for transportation. The LiFE mission encourages individual efforts. India also aims to sequester 1 billion tonnes of CO2 and restore 26 million hectares of degraded land by 2030, aligning with its Panchamrit goals for Net Zero by 2070.",
+            "mnemonics": "India's Climate Commitments: **U**rbanization, **I**ndustry, **T**ransportation, **I**ndividual, **C**O2, **L**and (UITICL)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Disaster management is not just about responding to emergencies but also about building resilient communities. Discuss the key strategies that can be used to build community resilience and reduce the impact of disasters.",
+          "answer": "The increased **frequency & intensity of Disaster** shows the urge of making the **Disaster management more resilient**.\n\n[Diagram representing a map of India with the following labels:]\n- **Himachal Flood**\n- **Joshimath Land subsidence**\n- **Delhi urban flood**\n- **Heat waves**\n- **Assam flood**\n- **Biparjoy cyclone**\n- **Drought**\n- **cyclones (Fani)**\n- **Fig: Disaster in 2022**\n\nJust **Responding the disaster doesn't help**\n↳ only superficially worked to just **Rescue**\n↳ Not working toward **mitigation**.\n[Boxed text:]\n**Example:** > **80% funds are used towards Response 0.20% only to mitigation**",
+          "fodder_material": {
+            "data_definitions": "Disaster Resilience: The ability of individuals, communities, institutions, businesses, and systems within a city to survive, adapt, and grow no matter what kinds of chronic stresses and acute shocks they experience. Disaster Mitigation: The measures taken to reduce the harmful effects of a disaster.",
+            "case_studies": "India experienced numerous disasters in 2022, including Himachal floods, Joshimath land subsidence, Delhi urban floods, heatwaves, Assam floods, Cyclone Biparjoy, droughts, and Cyclone Fani. The current approach often allocates a disproportionate 80% of funds to response, with only 0.20% for mitigation, highlighting a need for a more resilient, proactive strategy.",
+            "mnemonics": "DM Resilience Need: **F**requency, **I**ntensity, **R**esponse-heavy, **M**itigation-poor (FIRM)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Disaster management is not just about responding to emergencies but also about building resilient communities. Discuss the key strategies that can be used to build community resilience and reduce the impact of disasters.",
+          "answer": "Rather it should be **holistic intervention**.\n\n(**Disaster**)\n(**Preparedness**) -> (**Rescue**)\n(**Resilient**) -> (**Holistic approach**) -> (**Recovery & Rehabilitation**)\n(**Planning**)\n\nIt should also have **community participation** as its important - why?\n\n1. **Timely information dissemination** through locals\n↳ more **trust** is there\n[**Example:**] During **Biparjoy**\n\n2. Helps in **Timely Relocation** if everyone cooperate\n[**Example:**] **Kuchch village** was vacated during **cyclone**.",
+          "fodder_material": {
+            "data_definitions": "Holistic Approach (DM): An integrated approach to disaster management that encompasses all phases: prevention, mitigation, preparedness, response, and recovery. Community Participation: The involvement of local people in the planning, implementation, and evaluation of development programs and projects.",
+            "case_studies": "A holistic disaster management approach integrates preparedness, rescue, resilience, planning, recovery, and rehabilitation. Community participation is vital for timely information dissemination, as seen during Cyclone Biparjoy, and for effective relocation efforts, such as the evacuation of Kuchch village during a cyclone.",
+            "mnemonics": "DM Holistic Approach: **P**reparedness, **R**escue, **R**esilience, **P**lanning, **R**ecovery (PRRPR). Community Participation Benefits: **I**nformation, **R**elocation (IR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Disaster management is not just about responding to emergencies but also about building resilient communities. Discuss the key strategies that can be used to build community resilience and reduce the impact of disasters.",
+          "answer": "(4) **cooperating with officials** during **rescue & having patience** and also **helping others**.\n\n### **key strategies**\n(1) **Mock drills** and **better training**\n(2) **School curriculum** should teach the **do's & don'ts** during **Disaster**.\n(3) **social media Nudging**\n**Example:** **Educational video** and **Live Rescue/Mock drills video**.\n(4) **People participation** while making **plan for disaster**\n(5) **Disaster resilient infrastructure** to instill **confidence** into them.\n\n**Disaster management** can be holistic if **community participate** as told by **SENDAI FRAMEWORK (2015)**",
+          "fodder_material": {
+            "data_definitions": "Mock Drills: Simulated emergency exercises conducted to test preparedness and response capabilities. Sendai Framework for Disaster Risk Reduction (2015-2030): A global agreement that aims to reduce disaster risk and losses.",
+            "case_studies": "Mock drills and training enhance community preparedness. Integrating disaster education into school curricula builds awareness. Social media can be used for nudging through educational videos and live drills. The Sendai Framework (2015) emphasizes the importance of community participation and building disaster-resilient infrastructure.",
+            "mnemonics": "Community Resilience Strategies: **M**ock drills, **S**chool curriculum, **S**ocial media, **P**eople participation, **R**esilient infrastructure (MSSPR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "The transformation of terrorism through the use of new and emerging technologies like metaverse and virtual assets is a matter of concern. How can we counter the Use of New and Emerging Technologies for Terrorist Purposes and Elucidate the importance of the \"Delhi declaration\" in this regard?",
+          "answer": "**Technology** can be a tool for **transformation** but if it falls into hands of **terrorist actors** → causes **huge menace to the society**.\n\n### **challenges of Technology → Terrorism**\n(1) Using **Dark Net** → **Terror financing**\n↓\n**communication plan**\n(2) Use for **training and recruiting youth**\n(3) **Propaganda and radicalisation**\n**Example:** → **Shamihandle → twitter account**.\n(4) **3D printing** → making **gun**\n(5) **Organised crime- linkages** through technology.\n(6) **Metaverse** → **training through Avatars**\n↓\n**All activities & recruitment without meeting**.",
+          "fodder_material": {
+            "data_definitions": "Dark Net: A part of the internet that is not indexed by search engines and requires specific software, configurations, or authorization to access, often used for illicit activities. Metaverse: A virtual-reality space in which users can interact with a computer-generated environment and other users. 3D Printing: A process of making three-dimensional solid objects from a digital file.",
+            "case_studies": "Terrorist groups exploit the Dark Net for financing and communication. Social media accounts like 'Shamihandle' have been used for propaganda and radicalization. 3D printing enables the creation of weapons. The metaverse presents new avenues for training and recruitment through avatars, allowing anonymity and remote operations.",
+            "mnemonics": "Tech-Terror Challenges: **D**ark Net, **T**raining/Recruitment, **P**ropaganda, **3D** printing, **O**rganized crime, **M**etaverse (DT P3OM)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "The transformation of terrorism through the use of new and emerging technologies like metaverse and virtual assets is a matter of concern. How can we counter the Use of New and Emerging Technologies for Terrorist Purposes and Elucidate the importance of the \"Delhi declaration\" in this regard?",
+          "answer": "**Virtual Assets** → **crypto funding** to **terror organizations**\n**provide links with organized criminals**\n**Terror funding**..\n\n### **How can we counter this?**\n\n(1) through **strict legal frameworks**\n**Example:** - **IT Act** should have provisions regarding **misuse of technology in Terrorism**.\n- **PMLA 2002**\n\n(2) creating a **task force** to have **oversight on it**\n**Example:** **Cybercrime Division under MHA**\n\n(3) **International collaborations**\n**Example:** **Makki in the list of UN terrorist (1267)**\n\n(4) **Frequent conferences and meeting**\n↳ **Define \"Terrorism\"**\n↳ **Better equipments and ways to deal with the menace**\n**Example:** \"**No money for Terror**\" - **3rd meeting in India**",
+          "fodder_material": {
+            "data_definitions": "Virtual Assets: Digital representations of value that can be digitally traded or transferred and used for payment or investment purposes (e.g., cryptocurrencies). IT Act (Information Technology Act): An Indian law dealing with cybercrime and electronic commerce. PMLA (Prevention of Money Laundering Act) 2002: An Act of the Parliament of India enacted to prevent money laundering.",
+            "case_studies": "Virtual assets like cryptocurrencies are increasingly used for terror funding. India's IT Act and PMLA 2002 provide legal frameworks. The Cybercrime Division under MHA is a task force for oversight. International collaborations, such as listing individuals like Makki under UN terrorist lists (1267), are crucial. Conferences like 'No Money for Terror' in India foster global cooperation.",
+            "mnemonics": "Countering Tech-Terror: **L**egal frameworks, **T**ask force, **I**nternational collaboration, **C**onferences (LTIC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "The transformation of terrorism through the use of new and emerging technologies like metaverse and virtual assets is a matter of concern. How can we counter the Use of New and Emerging Technologies for Terrorist Purposes and Elucidate the importance of the \"Delhi declaration\" in this regard?",
+          "answer": "→ It brought **Delhi Declaration** to deal with this menace.\n\n### **Importance**\n(1) **clear stand on international collaborations** [**Example:**] further meetings like **NMFT**.\n\n(2) **Institutional capabilities** [**Example:**] **FATF & CFT cells**.\n\n(3) **Regular exercises and collaborations** [**Example:**] to **Not serving as a haven to any terror organization**.\n\n(4) **Surveillance and oversight on media**\n↳ Not to be misused for **terror financing**.\n\n(5) **Curbing money laundering** and **crypto-use (private)** → to check **terror financing**.\n\n**Terrorism is a \"threat to humanity\"** and **funding is the blood of it** thus we have to stop **funding mechanism**.",
+          "fodder_material": {
+            "data_definitions": "Delhi Declaration: A declaration adopted at the 'No Money for Terror' conference in India, outlining a global approach to counter terror financing. FATF (Financial Action Task Force): An intergovernmental organization that sets international standards to prevent illegal activities like money laundering and terrorist financing. CFT (Countering Financing of Terrorism): Measures taken to prevent the flow of funds to terrorist organizations.",
+            "case_studies": "The Delhi Declaration, emerging from the 'No Money for Terror' conference, emphasizes international collaboration and strengthening institutional capabilities like FATF and CFT cells. It also calls for media surveillance and curbing money laundering and private crypto use to prevent terror financing.",
+            "mnemonics": "Delhi Declaration Importance: **I**nternational collaboration, **I**nstitutional capabilities, **E**xercises, **M**edia oversight, **C**rypto/Money laundering (IIEMC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Agnipath scheme is a bitter pill needed for the resilience and efficacy of our armed forces.\" Critically Analyze the statement with relevant arguments.",
+          "answer": "**Agnipath scheme** brought out many **protests** (**Example:** - **Bihar protest**) due to some of its **bitter pills** but it has its own benefits.\n\n### **Resilience & Efficacy**\n(1) Will bring down the **mean age of Army** (from **32 to 26 years**)\n\n(2) **Rejuvenated youth energy** and **innovation potential** to serve the country.\n\n(3) Even **females** will get the chance to be **Agniveer** in future.\n\n(4) **High efficiency** due to **high energy**\n\n(5) **High resilience** as the age is less and **strength of Army** will be increased.",
+          "fodder_material": {
+            "data_definitions": "Agnipath Scheme: A new recruitment scheme for the Indian Armed Forces, where soldiers (Agniveers) are recruited for a short tenure of four years. Resilience: The capacity to recover quickly from difficulties; toughness. Efficacy: The ability to produce a desired or intended result.",
+            "case_studies": "The Agnipath scheme faced protests, particularly in Bihar. Proponents argue it will reduce the average age of the army from 32 to 26 years, injecting youth energy, innovation, and increasing overall efficiency and resilience. The scheme also opens avenues for female Agniveers.",
+            "mnemonics": "Agnipath Resilience & Efficacy: **A**ge reduction, **Y**outh energy, **F**emale inclusion, **E**fficiency, **R**esilience (AYFER)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Agnipath scheme is a bitter pill needed for the resilience and efficacy of our armed forces.\" Critically Analyze the statement with relevant arguments.",
+          "answer": "(6) **Better human resource** as even after retirement → **preferences in jobs like paramilitary**.\n\n(7) **Less expenditure** → **No pension**\n**Example:** **70% of Defence budget is spent on pension**.\n→ **Saved amount** can be used in **better equipments** and **resilience of the army**.\n\n(8) **Security to Agniveer**\n↓\n**Regular Salary**\n↓\n**11.17 lakh amount**\n[**preferences 25% get absorbed in Army**]\n\n### **However a bitter pill**\n(1) A **meagre salary to Agniveer**.\n(2) **Only 25% absorbed** → Rest?\n↓ **Unemployment**\n(3) **No future planning** of what will be done at later stage after spending **4 years**.",
+          "fodder_material": {
+            "data_definitions": "Pension Bill: The amount of money spent by the government on pensions for retired defense personnel. Agniveer: The term for soldiers recruited under the Agnipath scheme.",
+            "case_studies": "Agniveers receive preferences in paramilitary jobs after their tenure. The scheme aims to reduce the defense pension bill, which accounts for about 70% of the defense budget, freeing up funds for equipment. Agniveers receive a regular salary and a 'Seva Nidhi' package of ₹11.17 lakh upon exit. However, concerns include the relatively low salary, the fate of the 75% not absorbed into the regular army, and a lack of clear future planning for these ex-Agniveers.",
+            "mnemonics": "Agnipath Benefits: **H**uman **R**esource, **E**xpenditure savings, **S**ecurity (HRES). Agnipath Concerns: **S**alary, **U**nemployment, **F**uture planning (SUF)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Anjali_Thakur_Rank_43_2025_GS3_1.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Agnipath scheme is a bitter pill needed for the resilience and efficacy of our armed forces.\" Critically Analyze the statement with relevant arguments.",
+          "answer": "④ **protests on age limit** - (**17-21 year**)\n⑤ **No proper training & too young**.\n   ↳ only **training of 6 months**.\n      ↓\n      **No role in combatant force**\n      ↓\n      due to **less training loss of lives** may be more in case of wars.\n\n⑥ **Less lucrative** → may turn into **less interests of youth**\n\n### **Way forward**\n   ↳ **Better outlining of plan** can be done\n   ↳ **More incentive**\n   ↳ **Better training**\n     ↳ **Harness Youth in cutting edge technology** through **good quality training**.\n\nthe **demographic Dividend** will not only serve in **Economy** but also in **security sector**.",
+          "fodder_material": {
+            "data_definitions": "Combatant Force: Military personnel who are directly involved in fighting during a war or conflict. Demographic Dividend: The economic growth potential that can result from shifts in a population’s age structure, mainly when the share of the working-age population (15 to 64) is larger than the non-working-age share.",
+            "case_studies": "Protests also focused on the age limit (17-21 years) and the short 6-month training period, raising concerns about Agniveers' readiness for combat roles and potential loss of lives. The scheme's perceived lack of lucrativeness could deter youth interest. A way forward involves better planning, more incentives, enhanced training, and leveraging youth for cutting-edge technology in the security sector.",
+            "mnemonics": "Agnipath Criticisms: **A**ge limit, **T**raining, **L**ucrativeness (ATL). Way Forward: **P**lan, **I**ncentives, **T**raining, **T**echnology (PITT)."
+          }
+        }
+      ]
+    }
+  ]
+}

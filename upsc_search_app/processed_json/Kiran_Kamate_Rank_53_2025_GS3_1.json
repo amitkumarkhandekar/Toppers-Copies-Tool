@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Kiran Kamate",
+  "candidate_rank": "53",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 18:11:19",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a 'Census'? Discuss the importance of Census for the economy and policy making.",
+          "answer": "Census 2026 will commence soon as per the government's recent declaration. First digital census of India.Census is the **enumeration of total population size and its characteristics** like distribution, urban-rural divide, age, caste, gender, occupation, migration etc.### **Importance for economy & policy making**1.  **Better policy making** that is date driven and evidence based.2.  **Accurate targeting of beneficiaries** for welfare scheme - reduce exclusion/inclusion errors.3.  **Better design & formulate economic budgeting** to address every section according to their needs.",
+          "fodder_material": {
+            "data_definitions": "Census: The official count or survey of a population, typically recording various details of individuals. India's upcoming Census 2026 will be the first digital census. The last general census was in 2011, and there has been no caste census since 1931.",
+            "case_studies": "The **Rohini Commission** (mentioned on the next page) is relevant in the context of data-driven policy making for caste-based reservations and welfare schemes.",
+            "mnemonics": "For importance: **P**olicy, **T**argeting, **B**udgeting (PTB)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a 'Census'? Discuss the importance of Census for the economy and policy making. (Contd.)",
+          "answer": "4.  help understand the **extent of benefits accrued by previous programmes**. eg **Rohini commission**5.  **Data is the new oil** - helps in assessing new demands of changes in population.6.  address the **demographic slump in south** and **youth bulge in North states**.7.  helps in **zerobased budget** -> improving efficiency of outcome: outcome based programme rather than output based.8.  **reduce leakage of public transfer**.9.  challenges:(1) **trained personnel**.(2) **errors in interpretation**.(3) **political misuse** of manipulation.Thus, census is needed. since 1931 there has been no caste census and 2011 was last general census. With help make better policies.",
+          "fodder_material": {
+            "data_definitions": "Zero-based budgeting: A method of budgeting in which all expenses must be justified for each new period, starting from a 'zero base'. Demographic slump: A decline in population growth or size. Youth bulge: A demographic situation where a large proportion of the population is young.",
+            "case_studies": "The **Rohini Commission** was constituted to examine the issue of sub-categorization of Other Backward Classes (OBCs) for equitable distribution of reservation benefits, highlighting the need for granular census data.",
+            "mnemonics": "For importance: **P**rogramme **E**valuation, **D**ata **D**emands, **D**emographic **A**ddress, **Z**ero-based **B**udget, **L**eakage **R**eduction (PEDDZL). For challenges: **T**rained **E**rrors **P**olitical (TEP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the role of NITI Aayog over the past decade in transforming the country's approach to planning and development.",
+          "answer": "2025 marks 10 years to **NITI Aayog** as it replaced the **planning commission in 2015**.### **Role of NITI Aayog over the decade in country planning & development**1.  **date driven policy making** -> use of **KPIs**.2.  promoting **competitive federalism** through various indices like **CWMI, SECI, Fiscal performance** etc.3.  \"**whole of - Government**\" approach -> involve think tank, experts, state & central govt (eg. **DhamDhanya**)4.  Focus on **bottom up approach** as against top-down by P.C.5.  **tailored policies** rather than \"one-size fits-all\" (eg. **Aspirational Dist. Programme**)",
+          "fodder_material": {
+            "data_definitions": "NITI Aayog (National Institution for Transforming India) replaced the Planning Commission in 2015. KPIs (Key Performance Indicators) are quantifiable measures used to evaluate the success of an organization, employee, etc., in meeting objectives.",
+            "case_studies": "**CWMI** (Composite Water Management Index), **SECI** (State Energy & Climate Index), **Aspirational Districts Programme**, **DhamDhanya** (an initiative promoting millets, involving multiple government levels).",
+            "mnemonics": "For NITI Aayog's role: **D**ata-driven, **C**ompetitive Federalism, **W**hole-of-Government, **B**ottom-up, **T**ailored Policies (DCWBT)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the role of NITI Aayog over the past decade in transforming the country's approach to planning and development. (Contd.)",
+          "answer": "6.  **short to long term policies documents** eg **India @ 75 document**, to regular shortterm goals use of sector specific research7.  based policy eg **AI for All policy**8.  **cooperative federalism** - **TEAM - INDIA approach** as PM Modi call it.collaboration with external9.  agencies eg **UNDP, oxfam** and **MPI index**(1) perceived **centralisation** by stateschallenge(2) lack of **financial powers**(3) **recommendations are not mandatory**.NITI Aayog over the decade has changed the paradigm of development via its \"**BHARATIYA MODEL OF INCLUSIVE GROWTH**\"",
+          "fodder_material": {
+            "data_definitions": "Cooperative Federalism: A concept where the central and state governments cooperate in the formulation and implementation of policies. MPI (Multidimensional Poverty Index) is an international measure of acute poverty.",
+            "case_studies": "**India @ 75 document** (NITI Aayog's vision document), **AI for All policy**, collaboration with **UNDP** and **Oxfam** for indices like **MPI**.",
+            "mnemonics": "For NITI Aayog's role: **S**hort-to-long term, **S**ector-specific, **C**ooperative Federalism, **E**xternal Collaboration (SSCE). For challenges: **C**entralisation, **F**inancial powers, **R**ecommendations (CFR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss various measures taken by the Government to strengthen the Cooperative movement and ensure \"Sahakar Se Samriddhi\".",
+          "answer": "what started in **1904 by Lord Curzon**, today cooperative movement has lead to prosperity, unity and development with over **80 lakh cooperatives (2025)**### **Measures taken to promote cooperative movement**1.  **5P approach**-> platform-> prosperity-> PACSPeople-> Policy2.  **Politics** -> **Multi state cooperative Act**,-> various State led Act3.  **Constitution** -> **97th Amendment**-> **A.19 (1)(b)**-> **Article 43 B**.-> **Part IX B**",
+          "fodder_material": {
+            "data_definitions": "Sahakar Se Samriddhi (Prosperity through Cooperation) is the vision of the Ministry of Cooperation. PACS (Primary Agricultural Credit Societies) are the lowest tier of the short-term cooperative credit structure.",
+            "case_studies": "The **97th Constitutional Amendment Act, 2011**, gave constitutional status and protection to cooperative societies, inserting Article 43B (Promotion of Cooperative Societies) and Part IXB (The Cooperative Societies) in the Constitution, and making the right to form cooperative societies a fundamental right under Article 19(1)(c).",
+            "mnemonics": "For measures: **5P** Approach, **P**olitics (Acts), **C**onstitution (5PPC)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss various measures taken by the Government to strengthen the Cooperative movement and ensure \"Sahakar Se Samriddhi\". (Contd.)",
+          "answer": "4.  **FPOs promotions** -> **Budget 2021**-> target of **10,000**5.  **Regulation of cooperative banks** by Registrar and RBI6.  **PSL framework** under RBI to lending to cooperatives.7.  **Internal democracy promotion** - via regular elections.8.  **Sahkaar se Samriddhi** - **M/o cooperation formed in 2021**.9.  **credit subvention** for best practices like early timely repayment.(1) **one-size fits all approach**(2) **traditional accounting & management practice**(3) lack of **physical infra & digital infra**(4) **politicisation of coop**.cooperatives movement can bring \"Prosperity\" via cooperation in **Viksit Bharat**",
+          "fodder_material": {
+            "data_definitions": "FPOs (Farmer Producer Organizations) are legal entities formed by farmers to collectively manage their produce and enhance market access. PSL (Priority Sector Lending) mandates banks to lend a certain portion of their funds to specific sectors.",
+            "case_studies": "The formation of the **Ministry of Cooperation in 2021** underscores the government's commitment. **Budget 2021** aimed to promote 10,000 FPOs.",
+            "mnemonics": "For measures: **F**POs, **R**egulation, **P**SL, **D**emocracy, **M**inistry, **C**redit (FRPDMC). For challenges: **O**ne-size, **T**raditional, **I**nfra, **P**oliticisation (OTIP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "India remains significantly dependent on imports to meet its pulses demand. Examine the key challenges in achieving self-reliance in pulses. Also, mention the major government initiatives taken in this regard.",
+          "answer": "India recently imported pulses from several African nations like **BOTSWANA** etc. This has both fiscal costs and nutritional costs to INDIA.### **Key challenges:**(1) **cereal centric policy** → wheat-paddy dominated MSP regime(2) lack of **awareness of health benefits**(3) **MSP coverage** - disincentive farmers to grow(4) **dietary habits have changed** → no market demand(5) lack of **drought/heat resistant varieties** to farmers(6) **skewed production region-wise** → west & south / central INDIA",
+          "fodder_material": {
+            "data_definitions": "MSP (Minimum Support Price) is a government-set price for certain crops to protect farmers from price fluctuations. Cereal-centric policy refers to agricultural policies that primarily favor cereal crops like wheat and rice.",
+            "case_studies": "India's reliance on imports from African nations like **Botswana** highlights the demand-supply gap. The **wheat-paddy dominated MSP regime** often discourages farmers from cultivating pulses.",
+            "mnemonics": "For challenges: **C**ereal-centric, **A**wareness, **M**SP, **D**ietary, **V**arieties, **P**roduction (CAMDVP)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "India remains significantly dependent on imports to meet its pulses demand. Examine the key challenges in achieving self-reliance in pulses. Also, mention the major government initiatives taken in this regard. (Contd.)",
+          "answer": "### **Govt. measures taken**1.  \"**Minus ten, plus five strategy**\" - reduce the rice/wheat area under cultivation and divert it to PULSES.2.  **Millet-sister Network** and **Decean Development Agency** - tie up with NGO/CSOs/FPOs.3.  promotion under **Mid Day meals** - to increase demand.4.  **Eat Right movement** - awareness.5.  **State-led projects** - **Andhra Pradesh pulses programme**.6.  \"**Year of PULSES**\" - **2025**7.  incentivisation through **NFSA, 2013** - across 24 states already.PULSES can be the **PULSE OF Indian agriculture**, if right policy, support, and awareness is built.",
+          "fodder_material": {
+            "data_definitions": "NFSA (National Food Security Act, 2013) aims to provide subsidized food grains to approximately two-thirds of India's population. 'Minus ten, plus five strategy' is a policy approach to shift cultivation from water-intensive cereals to pulses.",
+            "case_studies": "The **Millet-sister Network**, **Deccan Development Agency**, **Mid Day Meal Scheme**, **Eat Right Movement**, and **Andhra Pradesh pulses programme** are examples of initiatives. The declaration of **2025 as the 'Year of Pulses'** aims to boost production and consumption.",
+            "mnemonics": "For measures: **M**inus-ten-plus-five, **M**illet-sister, **M**id-day meals, **E**at Right, **S**tate-led, **Y**ear of Pulses, **N**FSA (MMMESYN)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a 'Black box'? Explain its significance in flight safety and airplane crash investigations.",
+          "answer": "**BLACK BOX** IS the **ultra-sensitive instrumental device** in the aircraft that forms the basis of sensitive information of the pilot communication with the external agency (say ATC).### **Significance in flight safety & investigation**1.  In the recent **Ahmedabad crash**, Black box info. revealed various details of the communication before crash.2.  It contain **communication of pilots**, the tabs opened or closed during the flight.3.  It remains **indestructible** - this makes it the only secure source post-accident.",
+          "fodder_material": {
+            "data_definitions": "A 'Black Box' (Flight Recorder) is an electronic recording device placed in an aircraft for the purpose of facilitating the investigation of aviation accidents and incidents. It records flight data and cockpit voice recordings.",
+            "case_studies": "The **Ahmedabad crash** is cited as an example where black box information was crucial for investigation.",
+            "mnemonics": "For significance: **C**ommunication, **T**abs, **I**ndestructible (CTI)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a 'Black box'? Explain its significance in flight safety and airplane crash investigations. (Contd.)",
+          "answer": "4.  The **AAIB** - agency for aircraft investment uses this to interpolate and extrapolate the major milestones.5.  **Black Box** - thus forms the important centre piece of investigationchallenges(1) sometimes it gets **heavily damaged**(2) **retrieval in crashes in deep ocean** is difficult(3) **forensic intelligence is less developed in INDIA**. eg INDIA had to transfer it to USA in recent incidentBlack box solves the mystery jigsaw puzzle of Aircraft crash. However, cooperation in tech. needs to be supported",
+          "fodder_material": {
+            "data_definitions": "AAIB (Aircraft Accident Investigation Bureau) is the Indian government agency responsible for investigating aircraft accidents and incidents.",
+            "case_studies": "An incident where **India had to transfer a black box to the USA** for forensic analysis highlights the domestic limitations in forensic intelligence.",
+            "mnemonics": "For significance: **A**AIB, **C**entral **P**iece (ACP). For challenges: **D**amage, **D**eep ocean, **F**orensic (DDF)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "How does NISAR mission exemplify international cooperation in space exploration and scientific research? In what ways will it help in climate change monitoring and natural hazard management?",
+          "answer": "**NISAR** (or) **NASA-ISRO Synthetic Aperture Radar** was an important milestone in recent space cooperation### **How it exemplifies cooperation in space research**1.  **joint partnership** - sharing the risks and benefits2.  playing according to **strengths** (eg India provided the **S band** - while NASA gave **L-band**)3.  India's expertise in **launch & payload** while NASA-space IS communication4.  supports/encourages more **joint venture** eg **Japan India**",
+          "fodder_material": {
+            "data_definitions": "NISAR (NASA-ISRO Synthetic Aperture Radar) is a joint Earth-observing mission between NASA and ISRO. Synthetic Aperture Radar (SAR) is a type of radar that creates high-resolution images.",
+            "case_studies": "The **NISAR mission** itself is a prime example, with **India providing the S-band radar** and **NASA providing the L-band radar**. The collaboration also encourages future joint ventures, such as with **Japan**.",
+            "mnemonics": "For cooperation: **J**oint **P**artnership, **S**trengths, **E**xpertise, **E**ncourages (JPSE)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "How does NISAR mission exemplify international cooperation in space exploration and scientific research? In what ways will it help in climate change monitoring and natural hazard management? (Contd.)",
+          "answer": "### **Benefits of NISAR**1.  **high resolution optics**.→ better quality changes reflected2.  **large bandwidth**→ **164 km viewing** at once horizontally.3.  covers the **entire earth in 12 days**→ real time changes4.  can view through **clouds & rains, snows, vegetation**.5.  can observe **smallest of changes** - both at land and sub-surface levels.6.  helps in **disaster management** like **GLOFs**.7.  help in **NDC ratchet mechanism** of tree cover/afforestation ↑NISAR is a game changer in the way space tech - Man-climate-disaster are all handled.",
+          "fodder_material": {
+            "data_definitions": "GLOFs (Glacial Lake Outburst Floods) are sudden releases of water from glacial lakes. NDC (Nationally Determined Contributions) are climate action plans submitted by countries under the Paris Agreement.",
+            "case_studies": "NISAR's capabilities in monitoring **GLOFs** and contributing to **NDC ratchet mechanisms** for afforestation are direct applications in climate change and disaster management.",
+            "mnemonics": "For benefits: **H**igh-resolution, **L**arge **B**andwidth, **E**arth **C**overage, **A**ll-weather, **S**mallest **C**hanges, **D**isaster **M**anagement, **N**DC (HLBEASCDN)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "While oceans are considered among mankind's best allies in the fight against climate change, they are themselves heavily impacted by the same. Discuss.",
+          "answer": "Oceans absorb over **50% of the total carbon** and thus are the nature's best allies. However, as per **IPCC AR6**, oceans now are **net-carbon-emitters**.### **Best Allies against climate change**1.  **absorb carbon** - of the total emission2.  **Nature based solution (NbS)**-> help address storm surge by waves3.  **Resilience to coastal livelihoods**e.g. Fishing community.### **They are themselves heavily impacted**1.  Increased **Marine heatwaves**-> leading to increased sea surface temperature",
+          "fodder_material": {
+            "data_definitions": "Nature-based Solutions (NbS) are actions to protect, sustainably manage, and restore natural or modified ecosystems, which address societal challenges effectively and adaptively, simultaneously providing human well-being and biodiversity benefits. IPCC AR6 (Sixth Assessment Report of the Intergovernmental Panel on Climate Change) provides the latest scientific understanding of climate change.",
+            "case_studies": "The **IPCC AR6** finding that oceans are becoming net-carbon-emitters is a critical data point. **Fishing communities** are an example of coastal livelihoods dependent on healthy oceans.",
+            "mnemonics": "For allies: **A**bsorb **C**arbon, **N**ature-based **S**olutions, **R**esilience (ANR). For impacts: **M**arine **H**eatwaves (MH)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "While oceans are considered among mankind's best allies in the fight against climate change, they are themselves heavily impacted by the same. Discuss. (Contd.)",
+          "answer": "2.  Lack of **intermixing of oceanic layers** due to stratification.3.  **Plastic pollution** - deepest trenches also find plastic. (G) **Marina Trench**.4.  Increased **cyclone activities** due to heating of ocean.5.  **AMOC weakening** leading disturbances to global conveyor belt mech.6.  **Oil spillage** - anthropogenic causes.### **WAY FORWARD**1.  better **weather forecasting**.2.  **coordination with IMD / WMO / NOAA**.3.  **community resilience** via **EWS** - early warning system.'oceans' are the shock absorbers of vagaries of climate change.",
+          "fodder_material": {
+            "data_definitions": "AMOC (Atlantic Meridional Overturning Circulation) is a large system of ocean currents that carries warm water from the tropics into the North Atlantic. EWS (Early Warning System) provides timely information to enable individuals and communities to prepare for and respond to hazards.",
+            "case_studies": "The presence of plastic in the **Marina Trench** highlights the extent of plastic pollution. Coordination with agencies like **IMD** (India Meteorological Department), **WMO** (World Meteorological Organization), and **NOAA** (National Oceanic and Atmospheric Administration) is crucial for effective ocean management.",
+            "mnemonics": "For impacts: **S**tratification, **P**lastic **P**ollution, **C**yclones, **A**MOC, **O**il **S**pillage (SPCAOS). For way forward: **W**eather **F**orecasting, **C**oordination, **C**ommunity **R**esilience (WFCCR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Disasters cannot be managed by a single agency, department, or ministry on its own. It requires a whole-of-government and whole-of-society approach.\" Elucidate.",
+          "answer": "It is said \"**disasters don't kill, it is the lack of preparedness**\"### **Need of whole of government & whole of society approach.**1.  Need **interdepartment coordination** eg. **NDMA, SDMA, DDMA**2.  creation of **local level governance** as first responders eg. **UDMA**; urban level.3.  **technological coordination** eg. **IMD's forecasting** and **NDMA's guideline** and **SDRF mock drill**.4.  The **training of local level** eg. schools, panchayat",
+          "fodder_material": {
+            "data_definitions": "Whole-of-Government approach: A collaborative approach to disaster management involving all levels and departments of government. Whole-of-Society approach: Involves all stakeholders including government, civil society, private sector, and communities.",
+            "case_studies": "**NDMA** (National Disaster Management Authority), **SDMA** (State Disaster Management Authority), **DDMA** (District Disaster Management Authority), **UDMA** (Urban Disaster Management Authority), **IMD** (India Meteorological Department), **SDRF** (State Disaster Response Force) are key agencies involved.",
+            "mnemonics": "For whole-of-government/society: **I**nter-departmental, **L**ocal **G**overnance, **T**echnological, **T**raining (ILTT)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Disasters cannot be managed by a single agency, department, or ministry on its own. It requires a whole-of-government and whole-of-society approach.\" Elucidate. (Contd.)",
+          "answer": "5.  **Integration of indigenous knowledge** of disaster awareness to the advanced tech.→ whole of society app.6.  **NGOs - Government - people app**.→ **PPPP - People-Private- public partnership**. eg **India Action NGO**### **Challenges**1.  **centralisation of data availability** and personnel.2.  **top down decision making**3.  lack of **pre-disaster planning** leading to miscommunication and duplicity.The new **NDMA rules** address the above issues and make way for whole of govt & society app.",
+          "fodder_material": {
+            "data_definitions": "PPPP (People-Private-Public Partnership) is a collaborative model involving various stakeholders for effective disaster management. Indigenous knowledge refers to traditional knowledge systems of local communities.",
+            "case_studies": "**India Action NGO** is an example of civil society involvement. The **new NDMA rules** aim to streamline disaster management efforts.",
+            "mnemonics": "For whole-of-government/society: **I**ndigenous **K**nowledge, **P**PPP (IKPPP). For challenges: **C**entralisation, **T**op-down, **P**re-disaster (CTP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "The convergence of organized crime and terrorism presents a formidable challenge to the country's internal security. Analyse.",
+          "answer": "\"**Organised crime and terrorism are problems without passport and present security challenge to sovereignty of country**\"### **Convergence of organised crime and Terrorism**networkingTerrorism <-----------> organised crimeproceeds ofcrime1.  They act as **two-way street**-2.  each **funding and supporting**3.  while organised crime like **smuggling, FICN, organ transporation**, heavily leads to **proceeds of crime** -> terrorism gives the to route map, networking and personnel",
+          "fodder_material": {
+            "data_definitions": "Organized crime: Criminal activities carried out by structured groups. Terrorism: The unlawful use of violence and intimidation, especially against civilians, in the pursuit of political aims. FICN (Fake Indian Currency Notes) is a form of organized crime that can fund terrorism.",
+            "case_studies": "Examples of organized crime like **smuggling, FICN, and organ transportation** directly contribute to funding terrorist activities.",
+            "mnemonics": "For convergence: **T**wo-way **S**treet, **F**unding, **P**roceeds of **C**rime, **R**oute **M**ap (TSFPR)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "The convergence of organized crime and terrorism presents a formidable challenge to the country's internal security. Analyse. (Contd.)",
+          "answer": "4.  **challenger to NE states and frontier border states**.5.  helps support **Non-state actors terrorism**. eg **Op. sindoor** and **The Resistance Front (TRF)**.6.  The proceedings of **Drugs trade in golden crescent** aids **TALIBAN** and this is used by **Pakistan** is a strategic depth against INDIA### **Measure taken**1.  **FATF** - cubing networks of ML/TF2.  **regulation of crypto assets and dark web**.3.  **multilateral bodies** like **SCO, NATO**4.  strengthening laws like **PMLA / FCRA**\"**No tolerance to terrorism**\" and no diff. between non-state actor or its supporter - calls of PM post op. sindoor",
+          "fodder_material": {
+            "data_definitions": "Golden Crescent: A major illicit opium production area in Asia, encompassing Afghanistan, Iran, and Pakistan. FATF (Financial Action Task Force) is an intergovernmental organization that combats money laundering and terrorist financing. ML/TF (Money Laundering/Terrorist Financing).",
+            "case_studies": "**Op. Sindoor** and **The Resistance Front (TRF)** are examples of non-state actors. The **Golden Crescent's drug trade** funding the **Taliban** and its use by **Pakistan** is a significant challenge. **FATF, SCO, NATO, PMLA, and FCRA** are measures and frameworks to counter this convergence.",
+            "mnemonics": "For challenges: **N**E **S**tates, **N**on-**S**tate **A**ctors, **D**rugs **T**rade (NSADT). For measures: **F**ATF, **C**rypto, **M**ultilateral, **L**aws (FCML)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "In an era of complex security challenges, examine the ways in which the private sector can contribute to strengthening India's internal security.",
+          "answer": "The era of AI has added a new layer of complexity to the existing conventional threats leading to \"**ASSYMETRIC security challenge**\"### **Role of Private sector in strengthening India's Internal security**1.  **Defence production**Via defence startups- smart fencingISR enhancement2.  **Cybersecurity**-> frameworks to secure dataData Localisation practices by private3.  **Awareness of \"cyber hygiene\"** and cybersecurity to critical infrastructure.",
+          "fodder_material": {
+            "data_definitions": "Asymmetric security challenge: A conflict between belligerents whose relative military power differs significantly. ISR (Intelligence, Surveillance, Reconnaissance) refers to the coordinated and integrated collection, processing, and dissemination of information to support military operations. Cyber hygiene: Practices and steps that users of computers and other devices can take to improve their online security.",
+            "case_studies": "The role of **defence startups** in areas like **smart fencing** and **ISR enhancement** is crucial. **Data localization practices** by private companies contribute to cybersecurity.",
+            "mnemonics": "For private sector role: **D**efence **P**roduction, **C**ybersecurity, **A**wareness (DCA)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "In an era of complex security challenges, examine the ways in which the private sector can contribute to strengthening India's internal security. (Contd.)",
+          "answer": "4.  **collaboration on addressing fake news; disinformation campaign**.(eg) **SAHYOG PORTAL** all section **79(3)(b) of IT Act**5.  **investment in P P P project of defence corridor** and defence infrastructure in Border states.6.  **Space technology**(eg) **Agnikul, skyroot, Pixxel**.=> space based monitoring of border areas### **challenges**1.  lack of **private investment in cyber security**2.  strategic sectors like defence/space - **govt. reluctant**3.  neglect by private=> prerogative of National govt.\"**Private players can be active participants of National security**\"",
+          "fodder_material": {
+            "data_definitions": "Section 79(3)(b) of the IT Act provides safe harbor to intermediaries from liability for third-party content, provided they observe due diligence. PPP (Public-Private Partnership) involves collaboration between government and private entities.",
+            "case_studies": "**SAHYOG PORTAL** is an example of collaboration against fake news. Private space tech companies like **Agnikul, Skyroot, and Pixxel** contribute to space-based monitoring. **Defence corridors** are initiatives to boost domestic defence manufacturing.",
+            "mnemonics": "For private sector role: **C**ollaboration (fake news), **P**PP **I**nvestment, **S**pace **T**echnology (CPIS). For challenges: **L**ack of **I**nvestment, **G**ovt **R**eluctance, **N**eglect (LIGN)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Reserve Bank of India (RBI) announced a transfer of surplus to the Union Government for the financial year 2024-25. What does 'surplus' mean in this context? How does the RBI generate it, and what is its significance for the country's fiscal policy?",
+          "answer": "The **RBI** under its **Economic Capital framework (ECF)** transfers surplus to the Government of India For the year **2024-25**, it was **2.75 lakh cr**.### **What does surplus mean**1.  the **net gain over its profits** over its administrative costs & liabilities.2.  Governed by recommendations of various committees over the years.- **BIMAL JALAN committee (2019)**- **USHA THORAT (2004)**",
+          "fodder_material": {
+            "data_definitions": "Surplus (in RBI context): The excess of RBI's income over its expenditure, after making provisions for contingencies and internal reserves. ECF (Economic Capital Framework): A framework that determines the adequate level of capital the RBI needs to hold.",
+            "case_studies": "The **Bimal Jalan Committee (2019)** and **Usha Thorat Committee (2004)** provided recommendations on the RBI's economic capital and surplus transfer policy. The **2.75 lakh crore transfer for FY 2024-25** is a significant recent event.",
+            "mnemonics": "For surplus meaning: **N**et **G**ain, **C**ommittee **R**ecommendations (NGCR)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Reserve Bank of India (RBI) announced a transfer of surplus to the Union Government for the financial year 2024-25. What does 'surplus' mean in this context? How does the RBI generate it, and what is its significance for the country's fiscal policy? (Contd.)",
+          "answer": "### **How does RBI generate it ?**1.  significant part comes from \"**seignorage**\" - i.e diff. between cost of printing money and its intrinsic value.2.  Through its earning via **reverse repo and repo lending** to the commercial banks.3.  interest gained/earned over its **Gold Holdings**.4.  lending to state governments through \"**ways & means**\" framework.5.  **Foreign exchange earnings**6.  other Miscellaneous investment and earnings thereof.",
+          "fodder_material": {
+            "data_definitions": "Seignorage: The profit made by a government by issuing currency, especially the difference between the face value of coins and their production costs. Repo/Reverse Repo: Monetary policy tools used by the RBI to control liquidity in the banking system. Ways and Means Advances (WMA): Temporary loan facilities provided by the RBI to central and state governments to tide over temporary mismatches in receipts and payments.",
+            "case_studies": "The RBI's operations in **repo and reverse repo markets**, management of **gold holdings**, and provision of **Ways and Means Advances** to state governments are key mechanisms.",
+            "mnemonics": "For generation: **S**eignorage, **R**epo/Reverse Repo, **G**old **H**oldings, **W**ays & **M**eans, **F**oreign **E**xchange, **M**iscellaneous (SRGWFM)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Reserve Bank of India (RBI) announced a transfer of surplus to the Union Government for the financial year 2024-25. What does 'surplus' mean in this context? How does the RBI generate it, and what is its significance for the country's fiscal policy? (Contd.)",
+          "answer": "### **Significance to Fiscal Policy**1.  **Additional source of revenues** to govt.2.  ease the **fiscal deficit constraint**.3.  Help govt during **contingencies and exigencies** like **COVID-19**.4.  aid the **revenue and capital expenditure**.5.  address governments **external debt**.### **challenges**1.  \"**Moral Hazard**\" as highlighted by **RAGHURAM RAJAN**.2.  leads to lack of **fiscal discipline** among govt.3.  **wastage, misuse and diversion threats**.The surplus transfer by RBI aids the govt's fiscal stress, however it should be regulated as per the **BIMAL JALAN comm. recommendation**.",
+          "fodder_material": {
+            "data_definitions": "Fiscal deficit: The difference between the government's total expenditure and its total receipts (excluding borrowings). Moral Hazard: A situation where one party takes on more risk because another party has agreed to bear the cost of those risks.",
+            "case_studies": "The **COVID-19 pandemic** is an example of a contingency where RBI surplus transfers can be crucial. **Raghuram Rajan** highlighted the 'Moral Hazard' associated with large transfers. The **Bimal Jalan Committee** recommendations are key for regulating these transfers.",
+            "mnemonics": "For significance: **R**evenue, **F**iscal **D**eficit, **C**ontingencies, **E**xpenditure, **E**xternal **D**ebt (RFCED). For challenges: **M**oral **H**azard, **F**iscal **D**iscipline, **W**astage (MFDW)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the role of Public-Private Partnership (PPP) model in the development of ports in India.",
+          "answer": "The recent inauguration of India's first **transshipment deep water port in Vizhingam via PPP** is a major success in development of Ports.### **Role of PPP model in port development in India**1.  It helps in providing the **viability gap funding** to projects that are economically reasonable but financially unviable.2.  port development is a **long gestation project**.∴ needs assistance of private players through innovative investments.3.  **Risk-sharing** - derisking the project vulnerabilities and also risk distribution.",
+          "fodder_material": {
+            "data_definitions": "PPP (Public-Private Partnership) is a long-term contract between a public sector authority and a private party for providing a public asset or service. Viability Gap Funding (VGF) is a grant to support infrastructure projects that are economically justified but not financially viable.",
+            "case_studies": "The **Vizhinjam transshipment deep water port** is a recent example of a successful PPP in port development.",
+            "mnemonics": "For PPP role: **V**iability **G**ap **F**unding, **L**ong **G**estation, **R**isk-sharing (VGLR)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the role of Public-Private Partnership (PPP) model in the development of ports in India. (Contd.)",
+          "answer": "4.  brings **advanced technology transfer** via private engagement(eg) **Adani in Vizhinjam ports**5.  **faster completion of project** for a port-led development ambition6.  **better management systems** - ease of doing business7.  **Reduce govt's liability** to finance large amount.8.  better **risk distribution** according to each's strengths & weakness.(eg) Govt: land aquisition Private: Finance/tech/expertise9.  Explore various models based on the terms, objectives and suitability(eg) **BOT, DBT, HAM**,### **challenges exist**1.  **dispute resolution mechanism**-> India still has complex mechanisms; emphasis on conventional court over arbitration",
+          "fodder_material": {
+            "data_definitions": "BOT (Build-Operate-Transfer), DBT (Design-Build-Transfer), HAM (Hybrid Annuity Model) are different types of PPP models. Port-led development aims to boost economic growth through efficient port infrastructure.",
+            "case_studies": "**Adani's involvement in Vizhinjam ports** exemplifies private sector technology transfer. Models like **BOT, DBT, and HAM** are commonly used in infrastructure projects.",
+            "mnemonics": "For PPP role: **T**echnology **T**ransfer, **F**aster **C**ompletion, **M**anagement **S**ystems, **R**educed **L**iability, **R**isk **D**istribution, **V**arious **M**odels (TTFMRRV). For challenges: **D**ispute **R**esolution (DR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the role of Public-Private Partnership (PPP) model in the development of ports in India. (Contd.)",
+          "answer": "2.  **financing by Banks** - hesitant to lend.3.  **uneven terms of risk sharing** - leading to conflict, delays.4.  **dominance of few players** leading to \"concern of fair market practices\".5.  lack of proper **EIA** - as seen in **A&N port development**.6.  **corporate bond market** - still very nascent - just **18% of GDP**7.  lack of **innovative financing options**.Thus, PPP can be a greater booster to **SAGARMALA** & port development idea. Needs to create suitable ecosystem to incentivise more.",
+          "fodder_material": {
+            "data_definitions": "EIA (Environmental Impact Assessment) is a process of evaluating the likely environmental impacts of a proposed project or development. Corporate bond market: A market where corporations issue debt securities to raise capital.",
+            "case_studies": "Concerns about **EIA in A&N (Andaman & Nicobar) port development** highlight environmental challenges. The **Sagarmala project** aims for port-led development.",
+            "mnemonics": "For challenges: **B**ank **F**inancing, **U**neven **R**isk, **D**ominance, **E**IA, **C**orporate **B**ond, **I**nnovative **F**inancing (BURDECI)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "“Legalizing the Minimum Support Price (MSP) would create more challenges than it resolves.” Comment.",
+          "answer": "Various groups like **MKSS, AKSS, Shethakari Sangathan** staged massive protests demanding legalising **Minimum Support Price (MSP)** recently.### **Legalising creates more challenges than it resolves**1.  huge **fiscal stress to the govt exchequer**. eg study by **Yogendra Yadav**, it needs **75,000 cr every year** at the current coverage of **23 crops**.2.  demand for **more crops** - as currently only **25% of total produce** is covered under MSP.3.  demand by **perishable goods** like vegetables & fruits.",
+          "fodder_material": {
+            "data_definitions": "MSP (Minimum Support Price) is a government-set price for certain crops to protect farmers from price fluctuations. Fiscal stress: A situation where a government faces significant financial difficulties due to high expenditure and/or low revenue.",
+            "case_studies": "Protests by groups like **MKSS, AKSS, and Shethakari Sangathan** highlight the demand for MSP legalization. A study by **Yogendra Yadav** estimated the fiscal cost at 75,000 crore annually for 23 crops.",
+            "mnemonics": "For challenges: **F**iscal **S**tress, **M**ore **C**rops, **P**erishable **G**oods (FSMC)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "“Legalizing the Minimum Support Price (MSP) would create more challenges than it resolves.” Comment. (Contd.)",
+          "answer": "4.  **distorts market prices** and disturbs natural price discovery5.  leads to **skewed pricing and procurement regime**→ cereal centric agriculture6.  hinders the growth of pulses, millets, oilseeds etc→ threatens **food security**7.  **water guzzling crops will be promoted** - leading to **GW depletion at 1.5 ft /year rate**8.  increases **debt liabilities to govt**.→ already **1.75 La - Fertiliser subsidy** **2.1 La - Food subsidy**9.  will lead **penalty from WTO** against its '**de minimis policy**' of govt. price support.10. **Private players disincentived** to investment in stocking/warehousing",
+          "fodder_material": {
+            "data_definitions": "De minimis policy (WTO): Allows developing countries to provide agricultural subsidies up to 10% of the total value of agricultural production without violating WTO rules. Groundwater (GW) depletion: The long-term decline in water levels in aquifers.",
+            "case_studies": "The promotion of **cereal-centric agriculture** due to MSP can lead to environmental issues like **groundwater depletion**. High **fertilizer and food subsidies** already strain government finances. Potential **WTO penalties** under the 'de minimis policy' are a concern.",
+            "mnemonics": "For challenges: **M**arket **D**istortion, **S**kewed **P**ricing, **F**ood **S**ecurity, **W**ater **G**uzzling, **D**ebt **L**iabilities, **W**TO **P**enalty, **P**rivate **D**isincentive (MSFWDPP)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "“Legalizing the Minimum Support Price (MSP) would create more challenges than it resolves.” Comment. (Contd.)",
+          "answer": "### **Benefits of legalizing MSP**1.  sense of **income security**.2.  improves the **income of farmer** => decrease the debt liability.3.  **guarantee by govt of procuring the produce**.4.  **consumer-centric**-> reduces the prices of foodgrains from increasing rapidly5.  **competitiveness in international market**.### **WAY FORWARD**1.  provide **alternatives like DBT of fertilisers, PM-KISAN** etc2.  update the formula of MSP calculation from **A2 to C2**.3.  **options trading / butures should be promoted**\"**MSP has lived its age and purpose**\" says **dr. Ashok Gulati**, need to promote market based mechanisms.",
+          "fodder_material": {
+            "data_definitions": "DBT (Direct Benefit Transfer) involves directly transferring subsidies to beneficiaries' bank accounts. PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) is a scheme providing income support to farmers. A2+FL and C2 are different methods for calculating MSP, with C2 being more comprehensive.",
+            "case_studies": "**DBT of fertilizers** and **PM-KISAN** are existing alternative support mechanisms. The recommendation to shift MSP calculation from **A2 to C2** is a key policy debate. Economist **Dr. Ashok Gulati** is a prominent voice advocating for market-based mechanisms.",
+            "mnemonics": "For benefits: **I**ncome **S**ecurity, **D**ebt **R**eduction, **P**rocurement **G**uarantee, **C**onsumer-centric, **I**nternational **C**ompetitiveness (ISDRPIC). For way forward: **A**lternatives, **F**ormula **U**pdate, **O**ptions **T**rading (AFUOT)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Why does India's agricultural export performance remain weak despite high production levels? What measures would you suggest to improve agri-export competitiveness?",
+          "answer": "India's export of agriculture produce occupies merely **2.4% of total trade**, despite being largest producer of milk, fruits, vegetables, foodgrains etc.### **Why Agri-export performance remains weak despite high production level**1.  **foodgrains increase to 330 (2024-25) MMT**-> export of paddy only **20 MMT**2.  it has **dipped after reaching 52 MMT**.",
+          "fodder_material": {
+            "data_definitions": "Agri-export competitiveness: The ability of a country's agricultural products to compete effectively in international markets. MMT (Million Metric Tons).",
+            "case_studies": "India is a **largest producer of milk, fruits, vegetables, and foodgrains**, yet its share in global agri-trade is only **2.4%**. Foodgrain production reached **330 MMT in 2024-25**, but paddy export was only **20 MMT**.",
+            "mnemonics": "For weak performance: **L**ow **E**xport **S**hare, **D**ipped **E**xports (LESD)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Why does India's agricultural export performance remain weak despite high production levels? What measures would you suggest to improve agri-export competitiveness? (Contd.)",
+          "answer": "3.  lack of **food processing**\"**remains the missing middle of agriculture**\" - **ECONOMIC SURVEY**- struggles at **23%**. even just 23% after decade.4.  **high wastage**ex **1, 52, 790 cr rupees of food grain wastage** ↓ lack of standard export quality5.  **assessment**eg **Participatory Guarantee scheme** is not recognized by EU; while **NPOP** - integrated prog. on organic prod. is recognised.6.  increased **NBT: non-tariff barrier** like **SPS** - sanitary & pytosanitary standards (or) **CBAM**7.  **uniform standards of quality** like grading, polishing, branding8.  lack of **value addition** to the primary produce.",
+          "fodder_material": {
+            "data_definitions": "Food processing: The transformation of agricultural products into food, or of one form of food into other forms. NBT (Non-Tariff Barriers): Trade barriers that restrict imports or exports of goods and services through mechanisms other than the simple imposition of tariffs. SPS (Sanitary and Phytosanitary) measures are applied to protect human, animal or plant life or health. CBAM (Carbon Border Adjustment Mechanism) is a carbon tariff on carbon-intensive products imported into the EU.",
+            "case_studies": "The **Economic Survey** termed food processing as the 'missing middle of agriculture', with only **23%** of produce processed. **1,52,790 crore rupees of food grain wastage** is a significant loss. The non-recognition of **Participatory Guarantee Scheme** by EU, while **NPOP** is recognized, highlights quality assessment issues. **CBAM** is a new non-tariff barrier.",
+            "mnemonics": "For weak performance: **F**ood **P**rocessing, **W**astage, **Q**uality **A**ssessment, **N**on-**T**ariff **B**arriers, **U**niform **S**tandards, **V**alue **A**ddition (FPWQNUV)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Why does India's agricultural export performance remain weak despite high production levels? What measures would you suggest to improve agri-export competitiveness? (Contd.)",
+          "answer": "### **Measures To Improve**1.  **Standardise organic processing standards**.2.  **Negotiate bilaterally** → **EU, USA, UK-CETA***3.  **Promote exports at South Asia & South East Asia**4.  **Cold storage and warehousing** - currently just **37 MMT capacity**5.  **FPOs** -> for bargaining power and economies of scale6.  **Relook at corporate farming** to address fragmented farming→ land pooling & cooperativisation7.  promote **options/futures trading** - **MS SWAMINATHAN**8.  **Reversing farm to Fork Model** for better decision-making.Thus, for India to become **Viksit Bharat** its agri-exports too need to play its part.",
+          "fodder_material": {
+            "data_definitions": "FPOs (Farmer Producer Organizations) help farmers achieve economies of scale. Corporate farming involves large-scale agricultural production by corporations. Options/futures trading are financial derivatives that allow farmers to hedge against price risks. Farm to Fork Model: A holistic approach to food systems, from production to consumption.",
+            "case_studies": "Bilateral negotiations with blocs like **EU, USA, UK-CETA** are crucial. India's **cold storage capacity is only 37 MMT**. **MS Swaminathan** advocated for options/futures trading to support farmers.",
+            "mnemonics": "For measures: **O**rganic **S**tandards, **B**ilateral **N**egotiations, **R**egional **P**romotion, **C**old **S**torage, **F**POs, **C**orporate **F**arming, **O**ptions **T**rading, **F**arm-to-**F**ork (OSBRCFCOF)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "How the application of Artificial Intelligence (AI) can help India in its socio-economic development? Identify the hurdles in its large-scale adoption and suggest corrective measures.",
+          "answer": "**AI is the ability of machine to mimic human thinking and give responses accordingly**.### **Applications in socio-economic development**1.  **BHASHINI** - to address the language barriers.2.  AI helps in acting as \"**personal mentor**\" for school children.3.  AI can help in **repetitive works** being done efficiently and error-free.4.  **ChatBOTS** - helps address **grievance redressal mechanism**. (Eg. **Railways**)",
+          "fodder_material": {
+            "data_definitions": "AI (Artificial Intelligence): The simulation of human intelligence processes by machines, especially computer systems. BHASHINI: India's AI-powered language translation platform.",
+            "case_studies": "**BHASHINI** is a key Indian initiative. **Railways** using chatbots for grievance redressal is a practical application.",
+            "mnemonics": "For applications: **L**anguage **B**arriers, **P**ersonal **M**entor, **R**epetitive **W**orks, **G**rievance **R**edressal (LPRG)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "How the application of Artificial Intelligence (AI) can help India in its socio-economic development? Identify the hurdles in its large-scale adoption and suggest corrective measures. (Contd.)",
+          "answer": "5.  create new art - and help develop **skills like CODING**.6.  help the cause of **digital health and telemedicine**. eg recently, **ChatGPT helped detect wrong dosage of prescription**.7.  Help in **AI based toll collection** eg **A NICE Road** - Traffic violation captured via AI8.  **Smart Camera** - for traffic management9.  help elderly → **AI assistant** eg **Japan's Okinawa adopted it**.### **Hurdles to large scale adoption**1.  **energy intensive**+ requires large and continuous supply power.2.  **water intensive** :- eg **1 ChatGPT search = 500 ml of water**",
+          "fodder_material": {
+            "data_definitions": "Telemedicine: The remote delivery of healthcare services. Energy-intensive: Requiring a large amount of energy. Water-intensive: Requiring a large amount of water.",
+            "case_studies": "**ChatGPT** detecting wrong prescription dosage highlights AI's potential in healthcare. **A NICE Road** using AI for toll collection and traffic management. **Japan's Okinawa** adopting AI assistants for the elderly.",
+            "mnemonics": "For applications: **A**rt & **S**kills, **D**igital **H**ealth, **T**oll **C**ollection, **T**raffic **M**anagement, **E**lderly **A**ssistance (ADTTM). For hurdles: **E**nergy **I**ntensive, **W**ater **I**ntensive (EWI)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "How the application of Artificial Intelligence (AI) can help India in its socio-economic development? Identify the hurdles in its large-scale adoption and suggest corrective measures. (Contd.)",
+          "answer": "3.  lack of **digital infrastructure** - Rural divide4.  **gender divide**: only **33% Rural women can access smartphone**.5.  **Bias in training** - leads to concentration of societal biases.6.  \"**outsourcing of thinking**\" as trained by various tech experts7.  **job loss**### **corrective Measures**1.  **Training and accountability**2.  more **data sets to address inclusivity**3.  **energy-efficient AI Tools**.4.  **training to address skill gap**.\"**AI for ALL**\" should be the mantra for INDIA'S AI policy.",
+          "fodder_material": {
+            "data_definitions": "Digital infrastructure: The underlying technological framework that supports digital services and connectivity. Gender divide: Disparities in access to or use of technology between genders. Bias in training: When AI models reflect and amplify existing societal biases present in their training data.",
+            "case_studies": "The statistic that **only 33% of rural women can access smartphones** highlights the gender divide. The vision of \"**AI for ALL**\" guides India's AI policy.",
+            "mnemonics": "For hurdles: **D**igital **I**nfrastructure, **G**ender **D**ivide, **B**ias, **O**utsourcing **T**hinking, **J**ob **L**oss (DIGBOJ). For measures: **T**raining & **A**ccountability, **D**ata **S**ets, **E**nergy-**E**fficient, **S**kill **G**ap (TADSEG)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a Geographical Indication (GI)? What are the legal frameworks governing it? How does it differ from a trademark? How can GI infringement be tackled?",
+          "answer": "The recent **PRADA's infringement of Kolhapuri Chappal GI Rights** led to concerns over GI Tag regulation.### **Geographical Indicators**are **unique copyright-like rights** given to **products & processes** of various **geographical entity**.(e.g.) **Darjiling Chai / Mysore Ganifa cards**.### **Legal Framework**1.  **GI / Geographical Indication Act and Rules**.2.  gives protection for upto **20 years**.3.  Need to be **renewed**.",
+          "fodder_material": {
+            "data_definitions": "Geographical Indication (GI): A sign used on products that have a specific geographical origin and possess qualities or a reputation that are due to that origin. It is a form of Intellectual Property Right (IPR).",
+            "case_studies": "**PRADA's infringement of Kolhapuri Chappal GI rights** is a recent example. Other GIs include **Darjeeling Tea** and **Mysore Ganjifa cards**.",
+            "mnemonics": "For GI definition: **U**nique **C**opyright-like **R**ights, **P**roducts & **P**rocesses, **G**eographical **E**ntity (UCRPPGE). For legal framework: **G**I **A**ct, **P**rotection **Y**ears, **R**enewal (GAPYR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a Geographical Indication (GI)? What are the legal frameworks governing it? How does it differ from a trademark? How can GI infringement be tackled? (Contd.)",
+          "answer": "### **How is it different from trademark**1.  **Trademark is governed by Trademark Act**.2.  Trademark are **unique to any particular business logos or product logos**.eg. **Nike's logo**.3.  Trademark are given **protection less than 20 years**.### **How GI infringement can be tackled**1.  **Proactive outreach & awareness programme**.2.  **GI Tag popularisation via marketplace like GeM**.3.  **Mainstreaming GI tag products via Flipkart / Amazon**.4.  Use of **social media to promote awareness** of various GI products.",
+          "fodder_material": {
+            "data_definitions": "Trademark: A recognizable sign, design, or expression which identifies products or services of a particular source from those of others. GeM (Government e-Marketplace) is an online platform for public procurement in India.",
+            "case_studies": "**Nike's logo** is a classic example of a trademark. Platforms like **GeM, Flipkart, and Amazon** can be used for popularizing GI products.",
+            "mnemonics": "For difference from trademark: **T**rademark **A**ct, **U**nique **L**ogos, **L**ess **P**rotection (TULLP). For tackling infringement: **O**utreach & **A**wareness, **P**opularisation, **M**ainstreaming, **S**ocial **M**edia (OPMS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a Geographical Indication (GI)? What are the legal frameworks governing it? How does it differ from a trademark? How can GI infringement be tackled? (Contd.)",
+          "answer": "5.  **dedicated e-Market place exclusively for GI products**### **Challenge**1.  lack of **awareness** among people or) traders.2.  **fraudulent GI Tags** to dupe foreign consumers.3.  lack of **govt-support of NE states**.4.  **dispute resolution is weak**e.g) **Rosgolla controversy b/w WB and Orissa**GI Tag thus needs to protected / promoted and secured via \"**whole of govt -approach**\".",
+          "fodder_material": {
+            "data_definitions": "Whole-of-Government approach: A collaborative approach involving all government departments and agencies to achieve a common goal.",
+            "case_studies": "The **Rosgolla controversy between West Bengal and Odisha** is a prominent example of a GI dispute.",
+            "mnemonics": "For tackling infringement: **D**edicated **E**-marketplace (DE). For challenges: **A**wareness, **F**raudulent, **G**ovt-**S**upport, **D**ispute **R**esolution (AFGSD)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Mangroves contribute significantly to the coastal economy and ecology, but they are threatened by numerous factors\". Elaborate. Also, state the measures taken by the government for mangrove conservation and restoration.",
+          "answer": "**Mangroves are transitional ecosystems** between coastal and land based system leading to niche ecosystems.### **Significance to coastal economy & ecology**1.  they act as **shock absorbers** and first line of defence against floods / storm surges2.  they are source of **medicinal plants**3.  unique **habitat to flora and fauna**4.  **economic uses**: fishing, paddy cultivation etc.5.  **recreational activities** like boating & tourism ↑",
+          "fodder_material": {
+            "data_definitions": "Mangroves: Salt-tolerant trees and shrubs that grow in intertidal zones of tropical and subtropical coastlines. Niche ecosystems: Specific environmental conditions that support unique species.",
+            "case_studies": "Mangroves provide various **economic uses** such as supporting **fishing** and **paddy cultivation**, and promoting **recreational activities** like **boating and tourism**.",
+            "mnemonics": "For significance: **S**hock **A**bsorbers, **M**edicinal **P**lants, **H**abitat, **E**conomic **U**ses, **R**ecreational **A**ctivities (SMHERA)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Mangroves contribute significantly to the coastal economy and ecology, but they are threatened by numerous factors\". Elaborate. Also, state the measures taken by the government for mangrove conservation and restoration. (Contd.)",
+          "answer": "### **Threatened by various factors**1.  **Urbanisation** - leading to land-use change and divesting of land.2.  **Industrialisation** -> leading to industry effluents discharge.3.  **Heavy metal contamination** affecting the biodiversity.4.  **Over-exploitation** leading to **TRAGEDY OF COMMONS**.5.  **Plastic pollution** - leading to clogging and algal blooms -> benthic zones increasing.6.  **Rainfall decreasing** - leading to decrease in levels of water.7.  **Overtourism** -> oil pollution, plastic and overfishing.8.  **Community neglect** (eg) **Mangroves of Mangalore**.",
+          "fodder_material": {
+            "data_definitions": "Tragedy of the Commons: An economic problem in which every individual tries to reap the greatest benefit from a given resource. Benthic zones: The ecological region at the lowest level of a body of water, including the sediment surface and some sub-surface layers.",
+            "case_studies": "The **Mangroves of Mangalore** are cited as an example of community neglect. **Plastic pollution** and **overtourism** are significant anthropogenic threats.",
+            "mnemonics": "For threats: **U**rbanisation, **I**ndustrialisation, **H**eavy **M**etals, **O**ver-exploitation, **P**lastic **P**ollution, **R**ainfall **D**ecrease, **O**vertourism, **C**ommunity **N**eglect (UIHMOPROC)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Mangroves contribute significantly to the coastal economy and ecology, but they are threatened by numerous factors\". Elaborate. Also, state the measures taken by the government for mangrove conservation and restoration. (Contd.)",
+          "answer": "### **Steps Taken by Govt**1.  **MISHTI-scheme** - Mangrove protection and regeneration2.  **80 Ramsar sites**→ acc to **Ramsar convention**3.  **Environment protection Act, 1986**4.  **Disposal of affluents** only after treating→ new **CPCB Rules of classification**5.  **community participation**(eg) Recovery and replanting of mangroves in **ORISSA G SAVE Sathabayu**6.  **environment based solutions (Nbs)**→ **Muthupet Mangroves**As **M.S. Swaminathan** says \" Mangroves are the natural coastguards there protection is to extend the services and focusing on deep ecology\"",
+          "fodder_material": {
+            "data_definitions": "MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes) is a government scheme for mangrove plantation. Ramsar Convention: An international treaty for the conservation and sustainable use of wetlands. CPCB (Central Pollution Control Board) sets environmental standards.",
+            "case_studies": "The **MISHTI scheme** and the designation of **80 Ramsar sites** are key government initiatives. The **Environment Protection Act, 1986**, and **CPCB Rules** provide legal backing. **Odisha's G SAVE Sathabayu** and **Muthupet Mangroves** are examples of community and NbS efforts. **M.S. Swaminathan's** quote emphasizes their ecological role.",
+            "mnemonics": "For measures: **M**ISHTI, **R**amsar, **E**PA, **C**PCB, **C**ommunity **P**articipation, **N**bS (MRECPS)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "What is oil pollution? What are its impacts on the marine ecosystem? In what way is oil pollution particularly harmful for a country like India?",
+          "answer": "**oil polution is the ingraining of hazardous oil spillage into biological resources like water**. The recent **ELS-5 of Liberian vessel oil spillage in Kerala coast** is a case in point.### **Impact of oil Polution on Marine ecosystem**1.  **Alters the enviroment of marine ecosystem**. eg. **deoxygenation**.2.  affects the **biological systems (or) reproductive system of Marine animals**.3.  **death of fauna and flora** due to hazardous oils.",
+          "fodder_material": {
+            "data_definitions": "Oil pollution: The release of liquid petroleum hydrocarbon into the environment, especially marine ecosystems, due to human activity. Deoxygenation: The reduction of oxygen content in water bodies.",
+            "case_studies": "The **ELS-5 Liberian vessel oil spillage in Kerala coast** is a recent example of oil pollution and its immediate impacts.",
+            "mnemonics": "For impacts: **A**lters **E**nvironment, **A**ffects **B**iological **S**ystems, **D**eath of **F**auna & **F**lora (AADF)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "What is oil pollution? What are its impacts on the marine ecosystem? In what way is oil pollution particularly harmful for a country like India? (Contd.)",
+          "answer": "4.  **stratification of ocean layers** leading to lack of intermixing⇒ increases the sea temperature5.  **hot oil spillage**→ sea surface temperature ↑↑6.  **coral ecosystem**→ reef collapse and atolls destruction7.  change the **chemical composition of sea**⇒ changes in marine livelihoods8.  **Blue economy is hurt**→ livelihoods of fishing community is affected.### **How particularly harmful to a country like INDIA**1.  India has **large coastal distance of 11,000+ kms** and **14500 km inland water**⇒ any oil pollution leads to large negative effect.",
+          "fodder_material": {
+            "data_definitions": "Stratification of ocean layers: The formation of distinct layers in the ocean due to differences in temperature, salinity, or density. Blue Economy: Sustainable use of ocean resources for economic growth, improved livelihoods, and ocean ecosystem health.",
+            "case_studies": "Impacts on **coral ecosystems** (reef collapse) and the **Blue Economy** are significant. India's **extensive coastline (11,000+ kms)** and **inland waterways (14,500 km)** make it highly vulnerable.",
+            "mnemonics": "For impacts: **S**tratification, **H**ot **O**il, **C**oral **E**cosystem, **C**hemical **C**omposition, **B**lue **E**conomy (SHCCB). For harmful to India: **L**arge **C**oastline (LC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "What is oil pollution? What are its impacts on the marine ecosystem? In what way is oil pollution particularly harmful for a country like India? (Contd.)",
+          "answer": "2.  India's focus on **Blue Economy will be disturbed**.3.  affects the composition of **safe drinking water**4.  India is the among **largest marine/inland fisheries producer**⇒ will lead to food insecurity and export losses.5.  **fishing community is large**⇒ reduces their earning livelihood### **Measures**1.  **MARPOL convention**2.  **London convention** due to shipping oil leakage.3.  **bio-augmentation techniques** like **OIL ZAPPER**4.  **environment protection Act**5.  **CRZ Rules**oil pollution - leads to large scale economic, ecological and equity losses.",
+          "fodder_material": {
+            "data_definitions": "MARPOL Convention: International Convention for the Prevention of Pollution from Ships. London Convention: Convention on the Prevention of Marine Pollution by Dumping of Wastes and Other Matter. Bio-augmentation: The introduction of a group of natural microbial strains or a genetically engineered variant to treat contaminated soil or water. CRZ (Coastal Regulation Zone) Rules: Regulations in India to protect coastal ecosystems.",
+            "case_studies": "India's status as a **largest marine/inland fisheries producer** makes it vulnerable to food insecurity and export losses. **MARPOL Convention, London Convention, OIL ZAPPER, Environment Protection Act, and CRZ Rules** are key measures.",
+            "mnemonics": "For harmful to India: **B**lue **E**conomy, **D**rinking **W**ater, **F**ood **I**nsecurity, **F**ishing **C**ommunity (BEDWFI). For measures: **M**ARPOL, **L**ondon, **B**io-augmentation, **E**PA, **C**RZ (MLBEC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Unmanned Aerial Vehicles (UAVs) have become an integral aspect of modern conflict and warfare, employed by both state and non-state actors. Discuss its implications for India's security architecture and state the measures being taken to address them. Also suggest other steps to tackle the threats emanating from UAVs.",
+          "answer": "The conflict of **Armenia- Azerbaijan** started a new warfare strategy of using **UAVs**. This was also witnessed in recent **op-sindoor**.1.  **asymmetrical warfare**2.  adds to the conventional strategies through (**ISR**) - **intelligence, reconnaissance & surveillance**3.  use by **non-state actors** (eg) **ULFA in cross border**4.  **Proxy warfare** (eg) **BALAKOT strike**5.  **Lt Gen. Chauhan** - \"**it is cheap. But difficult to avert**\"integral part of modern warfare",
+          "fodder_material": {
+            "data_definitions": "UAVs (Unmanned Aerial Vehicles), commonly known as drones, are aircraft without a human pilot aboard. Asymmetrical warfare: Warfare between belligerents whose relative military power differs significantly. ISR (Intelligence, Surveillance, Reconnaissance) is the coordinated and integrated collection, processing, and dissemination of information to support military operations.",
+            "case_studies": "The **Armenia-Azerbaijan conflict** and **Op-Sindoor** demonstrated the use of UAVs. **ULFA** (United Liberation Front of Assam) is an example of a non-state actor. The **Balakot strike** involved proxy warfare. Lt. Gen. Chauhan's quote highlights the challenge.",
+            "mnemonics": "For integral aspect: **A**symmetric **W**arfare, **C**onventional **S**trategies, **N**on-**S**tate **A**ctors, **P**roxy **W**arfare, **C**heap **D**ifficult (AWCSNAPC)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Unmanned Aerial Vehicles (UAVs) have become an integral aspect of modern conflict and warfare, employed by both state and non-state actors. Discuss its implications for India's security architecture and state the measures being taken to address them. Also suggest other steps to tackle the threats emanating from UAVs. (Contd.)",
+          "answer": "### **Implications for India's security architecture**1.  **Drone swarming** to overwhelming the air radar system of adversary.2.  helps in **attacking accurately without non-escalation**.(eg) **Kamikaze Drones**.3.  **loitering munition** - attam credible intelligence and give ISR.4.  helps in **advance info. to the conventional fighter jet**.=> as seen in **Op. Sindooe**.5.  help in engaging battle at **non-human presence level**.(eg) **Gadwan Sakshgam** and ice caps like **Siachen**.6.  **Non-linear impact** - can cause large losses if not handled carefully. (eg) **Azerbaijan**.",
+          "fodder_material": {
+            "data_definitions": "Drone swarming: The coordinated use of multiple drones to overwhelm enemy defenses. Kamikaze Drones: Drones designed to crash into a target, often carrying explosives. Loitering munition: A weapon system that loiters around a target area for some time, detects targets, and attacks once a target is identified.",
+            "case_studies": "**Kamikaze Drones** and **loitering munition** are examples of advanced UAV capabilities. **Op. Sindoor** and conflicts in areas like **Gadwan Sakshgam, Siachen**, and **Azerbaijan** demonstrate the tactical implications.",
+            "mnemonics": "For implications: **D**rone **S**warming, **A**ccurate **A**ttacks, **L**oitering **M**unition, **A**dvance **I**nfo, **N**on-**H**uman **B**attle, **N**on-**L**inear **I**mpact (DSALAINL)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Unmanned Aerial Vehicles (UAVs) have become an integral aspect of modern conflict and warfare, employed by both state and non-state actors. Discuss its implications for India's security architecture and state the measures being taken to address them. Also suggest other steps to tackle the threats emanating from UAVs. (Contd.)",
+          "answer": "### **Measure to address**1.  **indigenous development** - **RUSTOM**2.  **counterdamage drone**→ to realtime neutralisation3.  better **inter-dept coordination**4.  **Drone Rules, 2022**### **Steps to tackle threats from UAVS**1.  increase the **sensitivity of the radar system**- as UAVs pose/disguise with low-surface area going undetected.2.  **international collaboration with ISRAEL / RUSSIA** to develop antidrone technology.UAVs are unmanned, but not their objectives. They have changed the way wars are fought and INDIA needs to take proactive steps to address them.",
+          "fodder_material": {
+            "data_definitions": "Counter-drone technology: Systems designed to detect, track, identify, and/or intercept drones. Drone Rules, 2022: Regulations governing the operation of drones in India.",
+            "case_studies": "**RUSTOM** is an example of indigenous UAV development. **Drone Rules, 2022**, provide a regulatory framework. Collaboration with countries like **Israel and Russia** is crucial for anti-drone technology.",
+            "mnemonics": "For measures: **I**ndigenous **D**evelopment, **C**ounter-**D**rone, **I**nter-**D**ept **C**oordination, **D**rone **R**ules (IDCIDR). For steps to tackle: **R**adar **S**ensitivity, **I**nternational **C**ollaboration (RSIC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key maritime challenges faced by India, and how do they impact its overall security?",
+          "answer": "**Mackinder - Mahan theory** debates around the need to secure marine challenge and its implication for overall security. India being at the centre of **INDO-PACIFIC** is more prone to maritime challenge.### **Maritime challenges**| Conventional | Non-conventional ||---|---|| 1. **Naval attack** eg: **1971 - USA fleet** | 1. **Blockade** eg: **suez crisis** || 2. **piracy** eg: **Djibouti** | 2. **oil spillage** and enviroment issue. || 3. **Axis of resistance in Red sea** | |",
+          "fodder_material": {
+            "data_definitions": "Mackinder-Mahan theory: Geopolitical theories emphasizing the importance of land power (Mackinder) and sea power (Mahan) in global dominance. Indo-Pacific: A biogeographic region of the Earth's seas, comprising the tropical waters of the Indian Ocean and the western and central Pacific Ocean.",
+            "case_studies": "The **1971 USA fleet** movement, **piracy in Djibouti**, and the **Axis of resistance in the Red Sea** are conventional challenges. The **Suez Crisis** and **oil spillage** are non-conventional examples.",
+            "mnemonics": "For conventional challenges: **N**aval **A**ttack, **P**iracy, **A**xis of **R**esistance (NAPA). For non-conventional challenges: **B**lockade, **O**il **S**pillage (BOS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key maritime challenges faced by India, and how do they impact its overall security? (Contd.)",
+          "answer": "### **Key Maritime challenges in INDIA**1.  **long coastline** → **11,000 km** (latest)2.  **China's increasing encirclement** leading to **SAGAR MANTHAN** (cc. Rajasthan) via **string of pearls**3.  lack of **coordination between the architecture of Navy/ Coast Guard & state police**4.  Increasing **china's footprint in the region** - **salami slicing technique**5.  **SLOCS** → **sea lanes of communication** + valuable trade.6.  **piracy** → due to \"**flag-changing**\" technique employed7.  **illegal migration** - via SL, Bangladesh8.  **terrorism : Ajmal Kasab** via coast of Gujarat and then Bombay",
+          "fodder_material": {
+            "data_definitions": "String of Pearls: A geopolitical theory describing China's potential intention to establish a network of military and commercial facilities along its sea lines of communication. Salami slicing technique: A strategy of making small, incremental actions that are individually minor but cumulatively significant. SLOCS (Sea Lanes of Communication): The primary maritime routes used for trade and military purposes.",
+            "case_studies": "India's **11,000 km coastline** makes it vulnerable. **China's 'String of Pearls'** strategy and **'salami slicing technique'** pose significant threats. The **Ajmal Kasab (26/11 Mumbai attacks)** incident highlighted coastal terrorism vulnerability.",
+            "mnemonics": "For challenges: **L**ong **C**oastline, **C**hina's **E**ncirclement, **L**ack of **C**oordination, **C**hina's **F**ootprint, **S**LOCS, **P**iracy, **I**llegal **M**igration, **T**errorism (LCCCFSPIT)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kiran_Kamate_Rank_53_2025_GS3_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the key maritime challenges faced by India, and how do they impact its overall security? (Contd.)",
+          "answer": "### **Measures taken**1.  Recent **NMDA** - **National Maritime domain awareness programme**2.  **QUAD** Indo pacific maritime domain awareness3.  **IFC** - **information fusion centre** - at **Gurugram**4.  **coastal guard / Navy**5.  **state police**6.  **Navy**7.  **IONS** - **Naval symposium**8.  **IORA** -> **Indian ocean regional organisation**9.  **SAGAR Doctrine** and recent **MAHASAGAR**10. **joint exercises**: eg with **philippines in South china sea**Maritime dominance was always india's strength since the **CHOLAS** the current security architecture needs to be further strengthened",
+          "fodder_material": {
+            "data_definitions": "NMDA (National Maritime Domain Awareness) aims to enhance India's awareness of its maritime surroundings. QUAD (Quadrilateral Security Dialogue) is a strategic dialogue between Australia, India, Japan, and the United States. IFC (Information Fusion Centre) is a regional hub for maritime information sharing. IONS (Indian Ocean Naval Symposium) is a forum for naval cooperation. IORA (Indian Ocean Rim Association) is a regional forum for economic cooperation. SAGAR (Security and Growth for All in the Region) Doctrine is India's vision for maritime cooperation.",
+            "case_studies": "**NMDA, QUAD, IFC Gurugram, IONS, IORA, SAGAR Doctrine, MAHASAGAR**, and **joint exercises with the Philippines** are key initiatives. The historical strength of the **Cholas** in maritime dominance provides a historical context.",
+            "mnemonics": "For measures: **N**MDA, **Q**UAD, **I**FC, **C**oast **G**uard/Navy/Police, **I**ONS, **I**ORA, **S**AGAR/MAHASAGAR, **J**oint **E**xercises (NQIICISJ)"
+          }
+        }
+      ]
+    }
+  ]
+}

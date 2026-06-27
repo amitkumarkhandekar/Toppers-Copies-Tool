@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Ritu Goyal",
+  "candidate_rank": "223",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 22:46:09",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) What factors have expedited the digitalization of the economy in the recent past? Explain with suitable examples.",
+          "answer": "### **Digitisation** refers to increasing use of information technology services in day to day economic activities.\n\n### **Reasons for digitisation of economy:**\n\n- **e-governance initiatives and National Digital program:** Ex establishment of common services centres (CSC) at panchayats, PM-WANI public wifi, mobile towers, data.gov.in, my.gov, various online portals., online procurement by govt.\n\n- **Agriculture:** agri stack, e-NAM for selling of agricultural produce",
+          "fodder_material": {
+            "data_definitions": "Digitisation: Integration of digital technologies into everyday life and business processes.",
+            "case_studies": "PM-WANI, e-NAM, Common Service Centres (CSC).",
+            "mnemonics": "D-I-G-I-T (Data, Infrastructure, Governance, Internet, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) What factors have expedited the digitalization of the economy in the recent past? Explain with suitable examples.",
+          "answer": "- **COVID-19 induced lockdown:** reduction in contact intensive services.\n\n- **Financial digitisation:** Jan Dhan accounts for poor, increasing penetration and ease of use of UPI in payments. >50% in India.\n\n- **Internet Penetration:** BharatNet bringing internet to Panchayats. >80% in India.\n\n- **Mobile Penetration**\n\n### **Areas where digitisation is still behind**\n\n- universal internet penetration not achieved.\n- lack of digital literacy in old aged citizens, rural population.\n- growth of cyber crimes & fraud.\n\nIndia needs effective implementation of **Digital Personal Data Protection Act 2023** to protect citizen data & privacy. (A21)",
+          "fodder_material": {
+            "data_definitions": "Digital Personal Data Protection Act 2023: Framework for processing digital personal data.",
+            "case_studies": "BharatNet, UPI, Digital Personal Data Protection Act 2023.",
+            "mnemonics": "C-I-A (Cybersecurity, Infrastructure, Awareness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Why has there been an increased focus on negotiating, renegotiating and concluding Free Trade Agreements (FTAs) by India in recent years?",
+          "answer": "India has recently concluded **ECTA** with **EFTA** countries (European Free trade Area), UAE, interim agreement with Australia, actively negotiating with EU, Canada & UK, renegotiating with ASEAN and discussing bilateral trade agreement with USA.\n\n### **Reasons**\n\n- **Death of multilateralism:** WTO's dispute settlement body has been dysfunctional for a long time.\n\n- **USA:** fear of additional tariffs under trump's regime on India's exports to US.",
+          "fodder_material": {
+            "data_definitions": "FTA: An agreement between two or more countries to reduce or eliminate trade barriers.",
+            "case_studies": "India-Australia ECTA, India-UAE CEPA, EFTA agreement.",
+            "mnemonics": "M-A-R-S (Multilateralism, Access, Resilience, Strategic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Why has there been an increased focus on negotiating, renegotiating and concluding Free Trade Agreements (FTAs) by India in recent years?",
+          "answer": "- **Encourage FDI and investments** to create jobs. **Example:** EFTA promised $100 bn FDI & jobs.\n- **Inability to join RCEP** due to Chinese threat of flooding the country with cheap goods has led India to renegotiate FTA with ASEAN.\n- **UK:** improve trade, immigration conditions and FPI post Brexit, taking advantage of UK's independent trade conditions.\n- **EU:** aims to reduce restrictions imposed by EU such as sanitary & phytosanitary measures, carbon border adjustment (**CBAM**) on steel exports.\n\nFTAs provide India an opportunity to reduce its trade deficit and current account deficit thus boosting the GDP.",
+          "fodder_material": {
+            "data_definitions": "CBAM: Carbon Border Adjustment Mechanism, a climate measure to prevent carbon leakage.",
+            "case_studies": "RCEP, ASEAN, CBAM, EFTA.",
+            "mnemonics": "T-R-A-D-E (Tariffs, Resilience, Access, Diversification, Exports)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) The Horticulture sector offers opportunities to transform the agricultural landscape of the country but is constrained by various factors. Elaborate.",
+          "answer": "**Horticulture sector** refers to the cultivation of fruits and vegetables by farmers.\n\n### **Opportunities**\n\n- increasing farmers income due to higher prices and profits\n- greater demand among urban affluent consumers who are health conscious\n- **Truck farming and market gardening:** to supply horticulture produce to urban centres.\n- **Food processing and value add:** **Example:** JAMS, pickles\n- Indigenous cultivation of Dragon fruit, Avocado, berries",
+          "fodder_material": {
+            "data_definitions": "Horticulture: The branch of agriculture concerned with the cultivation of fruits, vegetables, and ornamental plants.",
+            "case_studies": "Dragon fruit cultivation, Food processing units.",
+            "mnemonics": "H-I-G-H (Health, Income, Growth, Horticulture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) The Horticulture sector offers opportunities to transform the agricultural landscape of the country but is constrained by various factors. Elaborate.",
+          "answer": "### **[Challenges]**\n\n- Inadequate cold storage and transportation infrastructure.\n- Lack of food processing industries around horticulture.\n- Knee-jerk government policies on export bans on onions discourage farmers.\n- Lack of MSP procurement\n- Issues with marketing and sale: excessive fees at APMC, exploitation under contract farming **Example:** PEPSICO over potato farmers.\n- Farmer lack knowledge and are hesitant to shift from rice/wheat to agriculture.\n\nGovernment's initiatives like **National mission on Horticulture (NHM)**, **Kisan Sampada yojna** for cold storage infra development will address some of these issues.",
+          "fodder_material": {
+            "data_definitions": "Cold Chain: A temperature-controlled supply chain.",
+            "case_studies": "Kisan Sampada Yojana, NHM.",
+            "mnemonics": "C-O-L-D (Cold storage, Operations, Logistics, Distribution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) What is AgriStack? How will it benefit the agricultural sector?",
+          "answer": "**Agristack** is an information database that integrates the data about land ownership records, crops grown, weather patterns, Adhar of scheme beneficiaries etc.\n\n### **Benefits**\n\n- weeding out bogus/duplicate beneficiaries from agricultural schemes.\n- Informed decision making by government by accurately forecasting agricultural output, crop losses etc.",
+          "fodder_material": {
+            "data_definitions": "AgriStack: A digital infrastructure for agriculture based on farmers' unique IDs.",
+            "case_studies": "Digital Agriculture Mission.",
+            "mnemonics": "D-A-T-A (Digital, Accurate, Transparent, Agriculture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) What is AgriStack? How will it benefit the agricultural sector?",
+          "answer": "- Prevent leakage of subsidies from through **DBT** with help of Adhar :- help in fiscal consolidation\n\n- Predict crop losses / accurate assessments for **PM fasal Bima yojna**.\n\n- Equitable distribution of scheme benefits across regions to reduce regional imbalances like east & North east\n\n- settling court cases on land disputes\n\nAgristack is a step in right direction to increase digitisation in Agriculture to support informed decision making and improve farmer livelihoods.",
+          "fodder_material": {
+            "data_definitions": "DBT: Direct Benefit Transfer.",
+            "case_studies": "PM Fasal Bima Yojana.",
+            "mnemonics": "S-T-A-C-K (Subsidies, Transparency, Assessment, Consolidation, Knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Explain the concept of Brain-Computer Interface (BCI) technology and discuss its potential applications in diverse fields.",
+          "answer": "**BCI technology** refers to the use of electrical signals transmitted in brain which are detected using sensors and interpreted on computers to extract information about a persons thoughts and emotions.\n\n### **Potential Applications**\n\n- Crime investigations: poly graph lie detector test.\n\n- Physical communication & aids for physically challenged.",
+          "fodder_material": {
+            "data_definitions": "BCI: A direct communication pathway between an enhanced or wired brain and an external device.",
+            "case_studies": "Neuralink, Polygraph tests.",
+            "mnemonics": "B-R-A-I-N (Brain, Research, Artificial, Interface, Neural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Explain the concept of Brain-Computer Interface (BCI) technology and discuss its potential applications in diverse fields.",
+          "answer": "persons.\n\n- Body suits that can move based on brain signals for persons with spinal cord injuries.\n\n- Datasets for Artificial Intelligence\n\n- Curing / seeds into identifying people with depression and other mental illness **Example:** Alzheimers.\n\nBCI technology can also have adverse unintended consequences if not regulated by the government **Example:** profiling of persons, privacy invasion, this requires an appropriate consent mechanism for its use.",
+          "fodder_material": {
+            "data_definitions": "Neuroethics: The study of ethical, legal, and social implications of neuroscience.",
+            "case_studies": "Alzheimer's treatment, Spinal cord injury rehabilitation.",
+            "mnemonics": "P-R-I-V-A-C-Y (Protection, Regulation, Integrity, Validation, Awareness, Consent, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) What do you understand by nanotechnology and how is it helping in environmental remediation?",
+          "answer": "**Nanotechnology** refers to the use of particles which are less than 100 nm in size. Smaller size of particles provide unique benefits in various applications like faster absorption, deeper penetration etc.\n\n### **Applications in Environmental Remediation**\n\n- **Nano fertilizers** **Example:** Nano urea & Nano DAP to reduce the excessive use of traditional fertilisers which lead to soil pollution & harm water bodies. Nano fertilisers are required in",
+          "fodder_material": {
+            "data_definitions": "Nanotechnology: Manipulation of matter on an atomic, molecular, and supramolecular scale.",
+            "case_studies": "Nano Urea, Nano DAP.",
+            "mnemonics": "N-A-N-O (New, Advanced, Nature, Optimization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) What do you understand by nanotechnology and how is it helping in environmental remediation?",
+          "answer": "small quantity and have better absorption potential by plants.\n\n- To remediate oil spills in oceans : greater adsorption by nano materials can cure oil spills effectively.\n\n- **Carbon nano tubes:** have better strength compared to traditional materials and are also biodegradable.\n\nNanotechnology also has applications in various other fields apart from environment remediation such as drug delivery to specific organs, faster computing, high tech clothing for security agencies",
+          "fodder_material": {
+            "data_definitions": "Adsorption: The adhesion of atoms, ions, or molecules from a gas, liquid, or dissolved solid to a surface.",
+            "case_studies": "Oil spill remediation, Carbon nanotubes.",
+            "mnemonics": "C-L-E-A-N (Carbon, Liquid, Environment, Absorption, Nano)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) While oceans are considered among mankind's best allies in the fight against climate change, they are themselves heavily impacted by the same. Discuss.",
+          "answer": "Oceans comprise > 70% of surface area on earth and play an important role in fighting climate change.\n\n### **Role in climate change**\n\n- oceans are biggest carbon sink on earth ∴ help in preventing global warming.\n\n- Reducing day time temperature due to sea breeze\n\n- bring rainfall through winds blowing over seas **Example:** monsoon",
+          "fodder_material": {
+            "data_definitions": "Carbon Sink: Anything that absorbs more carbon from the atmosphere than it releases.",
+            "case_studies": "Monsoon patterns, Global warming mitigation.",
+            "mnemonics": "O-C-E-A-N (Oxygen, Carbon, Environment, Atmosphere, Nature)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) While oceans are considered among mankind's best allies in the fight against climate change, they are themselves heavily impacted by the same. Discuss.",
+          "answer": "### **Impact of climate change on oceans**\n\n- **Coral bleaching:** Rise in sea surface temperature has caused massive bleaching events destroying corals.\n- **Sea level rise:** due to melting of glaciers, water expansion due to rise in surface temperature.\n- **Ocean Acidification:** excessive absorption of CO2 from air.\n- Impact on marine species due to Algal Blooms\n\n**SDG 15:** requires countries to protect life under water. **BBNJ treaty** on high seas to declare marine Protected Areas aims to fulfill this goal.",
+          "fodder_material": {
+            "data_definitions": "Ocean Acidification: The ongoing decrease in the pH of the Earth's oceans, caused by the uptake of carbon dioxide.",
+            "case_studies": "BBNJ Treaty, Coral bleaching events.",
+            "mnemonics": "A-C-I-D (Acidification, Coral, Impact, Degradation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) \"Disasters cannot be managed by a single agency, department, or ministry on its own. It requires a whole-of-government and whole-of-society approach.\" Elucidate.",
+          "answer": "Disasters have widespread impacts ranging from economic, infrastructure distruction, humanitarian crisis, relief and rehabilitation. This requires whole of government & whole of society approach:\n\n### **Need for whole of government & whole of society approach**\n\n-> proper coordination between National (**NDRF**) and state level Disaster (**SDRF**) Response forces during disasters\n-> Centre-state coordination in planning for disaster mitigation",
+          "fodder_material": {
+            "data_definitions": "Disaster Management: The organization and management of resources and responsibilities for dealing with all humanitarian aspects of emergencies.",
+            "case_studies": "NDRF, SDRF.",
+            "mnemonics": "W-H-O-L-E (Whole-of-government, Holistic, Organization, Local, Engagement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) \"Disasters cannot be managed by a single agency, department, or ministry on its own. It requires a whole-of-government and whole-of-society approach.\" Elucidate.",
+          "answer": "considering local factors like topography, seismology, population density etc.\n\n-> Inter ministerial coordination b/w finance, home ministry\n\n-> Involvement of civil society organisations like NGOs for relief and rehabilitation coordination\n\n-> of state police and **CAPF** for law and order maintanence in disaster relief camps.\n\nThus disasters require communication and coordination between different ministries, agencies and civil society.",
+          "fodder_material": {
+            "data_definitions": "CAPF: Central Armed Police Forces.",
+            "case_studies": "Disaster relief operations.",
+            "mnemonics": "C-O-R-E (Coordination, Organization, Relief, Engagement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) 'Grey-zone' warfare challenges traditional notions of sovereignty and conflict. Examine.",
+          "answer": "**Grey zone warfare** is being increasingly used by countries such as china to create security threats by using non conventional techniques instead of direct military confrontation. **Example:** using economic sanctions political means etc.\n\n### **[challenges of Grey zone warfare]**\n\n-> **Example:** Salami slicing strategy deployed by china in Ladakh & South China sea to acquire land bit by bit threatening territorial integrity.",
+          "fodder_material": {
+            "data_definitions": "Grey-zone warfare: Conflict that occurs between peace and open war, using non-military tools.",
+            "case_studies": "Salami slicing in Ladakh, South China Sea.",
+            "mnemonics": "G-R-E-Y (Geopolitics, Resilience, Economic, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) 'Grey-zone' warfare challenges traditional notions of sovereignty and conflict. Examine.",
+          "answer": "-> Risk of being labelled as the escalator of conflict is the affected country responds militarily using traditional military attack ie risks bringing international condemnation.\n\n-> The affected country does not even know it is under attack due to the secret nature of grey zone warfare.\n\n-> Has the ability create large scale impact over a long period of time threatening sovereignty.\n\nGrey zone warfare requires affected countries to respond diplomatically and use economic and political means to preserve its sovereignty.",
+          "fodder_material": {
+            "data_definitions": "Salami Slicing: A strategy of divide and conquer, breaking a large threat into small, manageable pieces.",
+            "case_studies": "Cyber warfare, Economic coercion.",
+            "mnemonics": "S-O-V-E-R-E-I-G-N (Strategy, Operations, Vigilance, Economic, Response, Engagement, Intelligence, National)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Elaborate on the need for a clearly articulated National Security Strategy (NSS) for systematic, consistent and coherent approach towards national security.",
+          "answer": "India has not formulated its **National security strategy (NSS)** which countries like US have.\n\n### **Need for NSS mandate**\n\n-> To clearly establish goals of Indian security forces & agencies.\n\n-> Establish a coordination mechanism between various forces (military & paramilitary) and intelligence agencies.\n\n-> Delineate clear stragies against adversarial countries like Pakistan.",
+          "fodder_material": {
+            "data_definitions": "NSS: A document that outlines a nation's security goals and the means to achieve them.",
+            "case_studies": "US National Security Strategy.",
+            "mnemonics": "S-T-R-A-T (Security, Tactics, Response, Accountability, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) Elaborate on the need for a clearly articulated National Security Strategy (NSS) for systematic, consistent and coherent approach towards national security.",
+          "answer": "-> Better response to non traditional and emerging threats like cybersecurity, Social media, communication networks & prevent their misuse.\n\n-> overall better response in case of attack.\n\n-> mechanism to establish accountability in case of breach of security **Example:** Pegasus snooping which targetted many MPs, journalists.\n\nIndia faced many conventional & non conventional security threats and NSS is vital to overcome these.",
+          "fodder_material": {
+            "data_definitions": "Cybersecurity: The practice of protecting systems, networks, and programs from digital attacks.",
+            "case_studies": "Pegasus snooping.",
+            "mnemonics": "A-C-T (Accountability, Coordination, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) The proliferation of Global Capability Centers (GCCs) across India has earned it the title of \"GCC Capital of the World\". Describe the reasons behind this proliferation and throw light on its impact on the country's economic landscape.",
+          "answer": "**Global capability centres** have been established in India in fields of Banking, investments, electronics, IT etc in cities like Mumbai, Bengaluru, Hyderabad and NCR region.\n\n### **Reasons for proliferation**\n\n-> Demography : high % of youth in engineering & with domain knowledge acros IT services.\n\n-> Favourable laws for corporates : **Example:** social security laws are less strict compared to EU",
+          "fodder_material": {
+            "data_definitions": "GCC: Offshore centers that provide services like IT, R&D, and business operations to parent companies.",
+            "case_studies": "Bengaluru as a tech hub.",
+            "mnemonics": "G-C-C (Growth, Capability, Capital)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) The proliferation of Global Capability Centers (GCCs) across India has earned it the title of \"GCC Capital of the World\". Describe the reasons behind this proliferation and throw light on its impact on the country's economic landscape.",
+          "answer": "-> Low wages : talented employees hired at wages lower than developed countries like US in PPP terms (purchasing power parity) providing economic benefits\n\n-> Design linked incentive scheme by government of India is for semiconductor chip design\n\n### **Impact on country's economic landscape**\n\n-> Increase in FPI : narrowing of current account deficit.",
+          "fodder_material": {
+            "data_definitions": "PPP: Purchasing Power Parity, a measure of relative price levels.",
+            "case_studies": "Design Linked Incentive (DLI) scheme.",
+            "mnemonics": "P-A-Y (PPP, Advantage, Youth)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) The proliferation of Global Capability Centers (GCCs) across India has earned it the title of \"GCC Capital of the World\". Describe the reasons behind this proliferation and throw light on its impact on the country's economic landscape.",
+          "answer": "-> prevents brain drain of talented population.\n-> Export of these services to contributes to GDP of the country.\n-> Increase in R&D among by private players\n-> Competition and improvement in quality of services by domestic firms.\n-> Negative\n  promoting western culture\n-> competition for resources **Example:** funds, manpower for MSMEs & domestic firms.\n-> repatriation of profits out of the country\n-> increasing stress levels among youth.\n\nGCC have contributed positively to the economy but its impact on society & MSMEs needs to be checked by effective regulation",
+          "fodder_material": {
+            "data_definitions": "Brain Drain: The emigration of highly trained or intelligent people from a particular country.",
+            "case_studies": "Impact on MSMEs.",
+            "mnemonics": "R-E-G-U-L-A-T-E (Regulation, Economy, Growth, Utility, Labor, Access, Talent, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) As the Pradhan Mantri Jan Dhan Yojana (PMJDY) completes a decade of its implementation, evaluate its effectiveness in promoting financial inclusion and economic empowerment in the country.",
+          "answer": "**PMJDY** is the central sector scheme of ministry of finance - govt of india that provides zero balance bank accounts to the unbanked households of the country.\n\n### **Provisions under scheme**\n\n-> Jan Dhan accounts with no minimum balance requirement for all households selected from 2011 SECC.\n\n-> Free accidental insurance coverage of Rs 2L.\n\n-> Rupay debit card facility.\n\n-> Overdraft facility.",
+          "fodder_material": {
+            "data_definitions": "Financial Inclusion: The availability and equality of opportunities to access financial services.",
+            "case_studies": "PMJDY, SECC 2011.",
+            "mnemonics": "J-A-N (Jan Dhan, Access, Network)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) As the Pradhan Mantri Jan Dhan Yojana (PMJDY) completes a decade of its implementation, evaluate its effectiveness in promoting financial inclusion and economic empowerment in the country.",
+          "answer": "### **effectiveness in promoting financial inclusion**\n\n### **merits**\n-> encouraged savings habit among poor population\n-> women of the family chosen as account holder leading to their financial inclusion\n\n-> Bank accounts for farmers (to PM kisan)\n\n-> Increased loan availability, inclusion in formal banking system\n\n### **demerits**\n-> Jan dhan accounts used as money mules by the wealthy during 2016 demonetisation to escape scrutiny",
+          "fodder_material": {
+            "data_definitions": "Money Mules: Individuals who transfer illegally acquired money on behalf of others.",
+            "case_studies": "Demonetisation 2016.",
+            "mnemonics": "I-N-C-L-U-D-E (Inclusion, Network, Credit, Loans, Utility, Deposits, Empowerment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) As the Pradhan Mantri Jan Dhan Yojana (PMJDY) completes a decade of its implementation, evaluate its effectiveness in promoting financial inclusion and economic empowerment in the country.",
+          "answer": "### **Impact on economic empowerment**\n\n### **merits**\n-> Empowers women of households with deposits of Rs 500 & Rs 1000 during COVID-19 to sustain lockdown.\n-> Direct Benefit Transfer for schemes such as Ujjwala, PM Kisan (Rs 6000)\n-> MNREGA wages trans-fired directly to accounts preventing leakages.\n\n### **Demerits**\n-> Inclusion & exclusion errors of beneficiaries\n-> Accounts not used, maintained at zero balance.\n-> cash withdrawals as soon as money/salaries recieved\n\nPM JJDY's synergies with other schemes such as AADHAR DBT has led to financial inclusion & economic empowerment.",
+          "fodder_material": {
+            "data_definitions": "DBT: Direct Benefit Transfer, a mechanism to transfer subsidies directly to beneficiaries.",
+            "case_studies": "PM Kisan, Ujjwala, MNREGA.",
+            "mnemonics": "E-M-P-O-W-E-R (Empowerment, Money, Payments, Opportunities, Welfare, Economic, Rights)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) Critically examine the role of Primary Agricultural Credit Societies (PACs) in achieving the twin targets of boosting rural economy and mainstreaming small and marginal farmers.",
+          "answer": "**Primary agriculture credit societies** are cooperative societies at in rural areas regulated by respective state registrar of cooperative societies.\n\n### **Role in Boosting Rural economy**\n\n-> Provides credit to small & marginal farmers to undertake farming activities, personal expenditure\n-> setting up storage facilities to prevent distress sale\n-> Prevents rural distress in case of crop failure\n-> Financial inclusion of small & marginal farmers.",
+          "fodder_material": {
+            "data_definitions": "PACS: Village-level cooperative credit societies that serve as the last link in the three-tier cooperative credit structure.",
+            "case_studies": "Cooperative movement in India.",
+            "mnemonics": "P-A-C-S (Primary, Agriculture, Credit, Societies)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) Critically examine the role of Primary Agricultural Credit Societies (PACs) in achieving the twin targets of boosting rural economy and mainstreaming small and marginal farmers.",
+          "answer": "-> Farmers can collectively form farmer produces organisations (**FPO**) to club their resources for better access to credit.\n\n-> Role in mainstreaming\n\n-> Cooperative society functions as a platform for farmers to come together and discuss various issues.\n\n-> I vote per farmer i.e giving equal voice to small & marginal farmers in deciding issues.",
+          "fodder_material": {
+            "data_definitions": "FPO: Farmer Producer Organization, a legal entity formed by primary producers.",
+            "case_studies": "FPO formation.",
+            "mnemonics": "C-O-O-P (Cooperative, Organization, Opportunity, Participation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) Critically examine the role of Primary Agricultural Credit Societies (PACs) in achieving the twin targets of boosting rural economy and mainstreaming small and marginal farmers.",
+          "answer": "-> Plays an important role in voicing their concerns to the state governments and have a collective bargaining power\n\n### **Challenges**\n\n-> Corruption and politicisation of PACS\n-> No-uniformity in regulation among different states.\n-> High default percentage on loans reducing their ability to lend. further.\n-> unable to prevent farmer suicides and distress selling.\n\nNon Performing Assets (**NPA**) in PACS is a major problem preventing its success. Tighter regulation on lending norms is required to reduce it.",
+          "fodder_material": {
+            "data_definitions": "NPA: A loan or advance for which the principal or interest payment remained overdue for a period of 90 days.",
+            "case_studies": "PACS reform.",
+            "mnemonics": "R-E-F-O-R-M (Regulation, Efficiency, Finance, Organization, Reform, Management)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) How will you explain the irony of low millet cultivation and consumption despite their multifarious benefits? Also, suggest measures to curb this anomaly.",
+          "answer": "Millets called as '**Shree Anna**' in India are nutrient dense and fibre rich foods with India having highest production in the world.\n\n### **Reasons for low cultivation & consumption**\n\n### **Benefits of millet cultivation & consumption**\n\n-> It can be cultivated in low rainfall areas **Example:** Rajasthan, Karnataka. - require minimal irrigation contributing to water conservation",
+          "fodder_material": {
+            "data_definitions": "Millets: Small-seeded grasses that are hardy and grow well in dry zones.",
+            "case_studies": "International Year of Millets 2023.",
+            "mnemonics": "S-H-R-E-E (Sustainable, Healthy, Resilient, Economic, Efficient)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) How will you explain the irony of low millet cultivation and consumption despite their multifarious benefits? Also, suggest measures to curb this anomaly.",
+          "answer": "-> Health benefits : high fibre content supporting gut health & digestion. Nut nutrient dense **Example:** iron (Ragi), calcium, magnesium etc\n-> cheaper compared to traditional grain\n-> Lower glycemic index compared to traditional grains like rice & wheat\n\n### **Reasons for low cultivation & consumption**\n\n-> Green revolution in 1960s introduced high yield Rice & wheat varieties shifting cultivation in their favours\n-> Lack of incentives to farmers of millets **Example:** MSP not properly implemented ⇒ MSP majorly given for rice & wheat",
+          "fodder_material": {
+            "data_definitions": "Glycemic Index: A value assigned to foods based on how slowly or quickly those foods cause increases in blood glucose levels.",
+            "case_studies": "Green Revolution impact.",
+            "mnemonics": "M-I-L-L-E-T (Market, Incentives, Low-water, Low-GI, Education, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) How will you explain the irony of low millet cultivation and consumption despite their multifarious benefits? Also, suggest measures to curb this anomaly.",
+          "answer": "-> Lack of food processing / marketing initiatives for millets.\n-> Lack of R&D to increase their yields and develop pest / climate resistant varieties.\n\n### **(Measures to curb this anomaly)**\n\n-> Awareness generation about it benefits → **Example:** International year of Millets 2023, status of \"Shree Anna\"\n-> Higher procurement under PDS and PM POSHAN scheme for mid day meals.\n-> **MAHARSHI** - R&D for millets\n-> ensure higher benefits under MSP **Example:** 60% - 70% of A2+FL cost\n\nmillets consumption and production can fulfil twin objectives of increasing farmers income and contribute to nutrition and food security (SDG-3)",
+          "fodder_material": {
+            "data_definitions": "A2+FL: Cost of production including actual paid-out costs and imputed value of family labor.",
+            "case_studies": "MAHARSHI initiative.",
+            "mnemonics": "A-N-N-A (Awareness, Nutrition, New-tech, Access)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) \"India's Space Technology is virtually touching every person's life\". In light of this statement, describe how advancements in space technology have impacted various aspects of daily life in the country.",
+          "answer": "India contributes to 2% of the global space economy with **ISRO** - the public sector undertaking contributing major chunk followed by startups supported by ISRO thru **IN-SPACe**.\n\n### **Impact of Advancements in space technology**\n\n-> Communication: satellite communication in Remote areas\n\n-> Internet: use of Low earth orbit satellites to provide satellite internet in rural areas - **Example:** Starlink partnering with Jio & Airtel.",
+          "fodder_material": {
+            "data_definitions": "Space Economy: The full range of activities and the use of resources that create and provide value and benefits to human beings in the course of exploring, understanding, managing, and utilizing space.",
+            "case_studies": "IN-SPACe, Starlink.",
+            "mnemonics": "S-P-A-C-E (Satellite, Positioning, Agriculture, Communication, Economy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) \"India's Space Technology is virtually touching every person's life\". In light of this statement, describe how advancements in space technology have impacted various aspects of daily life in the country.",
+          "answer": "-> Transportation : **NAVIC** : India's indigenous positioning system and navigation system covering Indian boundaries + 1500 kms.\n\n-> Agriculture : Weather information allowing timely sowing, navigation of drones for spraying pesticides, land mapping to give titles to land owners, surveys of crops sown, farm fires in NCR region.\n\n-> Border security : satellite surveillance through Remote sensing satellites, terrain mapping for army, wind speeds for Navy Air force.",
+          "fodder_material": {
+            "data_definitions": "NAVIC: Navigation with Indian Constellation, an autonomous regional satellite navigation system.",
+            "case_studies": "NAVIC, Remote sensing.",
+            "mnemonics": "N-A-V-I-G-A-T-E (Navigation, Agriculture, Vision, Infrastructure, Governance, Army, Technology, Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) \"India's Space Technology is virtually touching every person's life\". In light of this statement, describe how advancements in space technology have impacted various aspects of daily life in the country.",
+          "answer": "-> Air Traffic monitoring and navigation of flights.\n-> weather forecasts, warnings and disaster preparedness: modelling of climate patterns, winds etc can help predict cyclones, rainfall.\n\nThus indian space economy has impacted each & every corner of the society with potential to reach 10% of global space economy in future",
+          "fodder_material": {
+            "data_definitions": "Remote Sensing: The process of detecting and monitoring the physical characteristics of an area by measuring its reflected and emitted radiation.",
+            "case_studies": "Cyclone prediction, Air traffic management.",
+            "mnemonics": "S-K-Y (Space, Knowledge, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) How can 'agrivoltaics' benefit India's agriculture and energy sectors? Highlighting the factors hindering its widespread adoption, suggest remedial measures.",
+          "answer": "**Agrivoltaics** refers to producing of energy/electricity in the farm itself to conduct farm operations.\n\n### **Potential**\n\n-> Agriculture sector\n• on demand electricity for irrigation based on crop needs.\n• supplementary income for farmer from sale of excess electricity.\n• use of wasteland/fallow land to generate income.",
+          "fodder_material": {
+            "data_definitions": "Agrivoltaics: The practice of using land for both solar photovoltaic power generation and agriculture.",
+            "case_studies": "PM KUSUM scheme.",
+            "mnemonics": "A-G-R-I (Agriculture, Generation, Revenue, Irrigation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) How can 'agrivoltaics' benefit India's agriculture and energy sectors? Highlighting the factors hindering its widespread adoption, suggest remedial measures.",
+          "answer": "-> Energy sector\n• Reduce pressure on grid from electricity supplied for irrigation.\n• Reduction in electricity subsidies for farm sector.\n• Improving energy efficiency of GDP \"Panchamrit target\" of India.\n• Energy conservation; reduce oil imports.\n\n### **Challenges**\n-> Lack of knowledge and training, high illiteracy among farmers.\n-> Land fragmentation: unable to install solar panels on small farm lands.\n-> >50% of agriculture in India is rainfed.\n-> Tractors / machines either not used or mostly based on diesel (ICE engine).",
+          "fodder_material": {
+            "data_definitions": "Panchamrit: India's five-point climate action plan announced at COP26.",
+            "case_studies": "Energy efficiency, Land fragmentation.",
+            "mnemonics": "E-N-E-R-G-Y (Efficiency, Net-zero, Electricity, Renewable, Grid, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) How can 'agrivoltaics' benefit India's agriculture and energy sectors? Highlighting the factors hindering its widespread adoption, suggest remedial measures.",
+          "answer": "-> Lack of battery storage facilities to store energy generated.\n\n### **measures.**\n-> Government shld organise workshops, use Kisan TV to educate farmers\n-> Incentives for solar power generation\n-> Encor increase installation of Net meters.\n-> Electrification of farm machines & tractors.\n-> Procure critical minerals **Example:** Lithium from chile (**KABIL**).\n\nAgrivoltaics is an emerging technology which is still far away from being adopted by Indian farmers. Government **PM KUSUM** scheme is a set in right direction to encourge agrivoltaics.",
+          "fodder_material": {
+            "data_definitions": "KABIL: Khanij Bidesh India Ltd, a joint venture to identify and acquire overseas mineral assets.",
+            "case_studies": "PM KUSUM, KABIL.",
+            "mnemonics": "S-O-L-A-R (Storage, Operations, Lithium, Awareness, Regulation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Project Tiger's 50-year journey is marked by significant achievements, yet persistent socio-economic and ecological challenges related to tiger conservation highlight the need for a more holistic and integrated approach. Discuss.",
+          "answer": "**Project Tiger** was launched in 1974 to establish Tiger Reserves in India to protect and increase tiger population in the country. Since its launch, the\n\n### **Achievements**\n\n-> More than doubling of tiger population\n\n-> established corridors for free movement of tigers b/w between 2 protected areas.\n\n(critical tiger habitat)\n-> Core regions of tiger reserved: undisturbed by human activities\n\n-> Peripheral areas: established to encourage community",
+          "fodder_material": {
+            "data_definitions": "Project Tiger: A wildlife conservation movement initiated in 1973 to protect the Bengal tiger.",
+            "case_studies": "Tiger corridors, Madhav National Park.",
+            "mnemonics": "T-I-G-E-R (Tiger, Integrated, Growth, Ecosystem, Reserves)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Project Tiger's 50-year journey is marked by significant achievements, yet persistent socio-economic and ecological challenges related to tiger conservation highlight the need for a more holistic and integrated approach. Discuss.",
+          "answer": "engagement and scientific research\n-> Efficient monitoring: camera traps, **M-strips** application. Significant upgrade from the age old pug marks technique.\n\n-> Increase in the number of tiger reserves across the country -> latest addition being Madhav National Park in MP.\n\n-> Ecosystem & food chain preservation: maintanence of sufficient amount of prey species.\n- Tigers are umbrella species leading of overall ecological conservation.",
+          "fodder_material": {
+            "data_definitions": "Umbrella Species: Species selected for making conservation-related decisions, typically because protecting these species indirectly protects the many other species that make up the ecological community.",
+            "case_studies": "M-STrIPs, Madhav National Park.",
+            "mnemonics": "M-O-N-I-T-O-R (Monitoring, Organization, Nature, Integration, Technology, Observation, Research)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Project Tiger's 50-year journey is marked by significant achievements, yet persistent socio-economic and ecological challenges related to tiger conservation highlight the need for a more holistic and integrated approach. Discuss.",
+          "answer": "### **Challenges**\nSocio-economic -> deforestation for development\n-> centrally sponsored scheme -> States required to contribute 60% funds. Some states already suffer from severe fiscal deficit.\n-> opportunity cost : low spending on health & education sectors.\n-> Tribal Rights and resettlement from core areas leading to conflicts and activism.\n-> Infrastructure projects : **Example:** Ken-Betwa river linking causing submergence of tiger habitat :\n\n### **Ecological Challenges**\n-> Global warming reducing prey population\n-> wildfires and reduction in water availability in peak summer season.\nProtecting the tiger umbrella species will help a long way in achieving **SDG 14**: life on land.",
+          "fodder_material": {
+            "data_definitions": "SDG 15: Life on Land (Note: Candidate mentioned SDG 14, but context is land).",
+            "case_studies": "Ken-Betwa river linking.",
+            "mnemonics": "C-H-A-L-L-E-N-G-E (Conservation, Habitat, Activism, Land, Linking, Ecology, Nature, Global-warming, Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Explain the various causes and the effects of landslides. Also, discuss the measures to mitigate their impact, with a special emphasis on National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "**Landslides** is a phenomenon of mountainous regions and involves sudden slides of rocks/pieces of land under the influence of gravity.\nIt can be aided by various geomorphic agents like wind/rain etc.\n\n### **Causes**\n-> western ghats : excessive rainfall loosening the soil.\n-> himalayas : successive heating & cooling of rocks causes fractures to develop resulting in breaking away of pieces of rocks.",
+          "fodder_material": {
+            "data_definitions": "Landslide: The movement of a mass of rock, debris, or earth down a slope.",
+            "case_studies": "Himalayan landslides, Western Ghats.",
+            "mnemonics": "L-A-N-D (Land, Activity, Nature, Disaster)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Explain the various causes and the effects of landslides. Also, discuss the measures to mitigate their impact, with a special emphasis on National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "-> unplanned construction in seismically active areas of himalaya **Example:** hill stations of shimla, manali\n-> large infrastructure projects. **Example:** dams affecting water flow causing landslides.\n-> deforestation : loosens the soil.\n\n### **Effects**\n\n-> Infrastructure destruction : homes, dams, telecom towers / cables, electricity poles uprooted.\n-> humanitarian disaster : loss of lives.\n-> connectivity lost due to road blocks\n-> biodiversity impacted : trees uprooted, animals to suffer.\n-> Economic losses, rehabilitation & recovery costs.",
+          "fodder_material": {
+            "data_definitions": "Seismically active: Areas prone to earthquakes.",
+            "case_studies": "Shimla, Manali construction.",
+            "mnemonics": "E-F-F-E-C-T (Economic, Fatalities, Fragmentation, Environment, Connectivity, Terrain)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Explain the various causes and the effects of landslides. Also, discuss the measures to mitigate their impact, with a special emphasis on National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "### **[Measures to mitigate impact]**\n\n-> use of geo textiles to cover mountaineous slopes.\n-> planned infrastructure creation: avoid heavy settlements along vulnerably hill slopes and seismically active regions.\n-> adhere of ecologically sensitive area guidelines in western ghats (**ESA**).\n-> Terrace farming to reduce water flow along slopes.\n-> sensors for early detection and warning dissemination.\n\n**NDMA** formed under **NDMA Act 2005** has issued comprehensive guidelines to mitigate the impact to landslides and protect both humanity and environment.",
+          "fodder_material": {
+            "data_definitions": "Geo-textiles: Permeable fabrics which, when used in association with soil, have the ability to separate, filter, reinforce, protect, or drain.",
+            "case_studies": "NDMA Guidelines, ESA Western Ghats.",
+            "mnemonics": "M-I-T-I-G-A-T-E (Mitigation, Infrastructure, Technology, Integration, Guidelines, Awareness, Terrace, Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Ethnic fault lines represent a serious security challenge, but they are only one aspect of the broader security concerns in the Northeast. Analyse.",
+          "answer": "India's northeast comprise of multiple ethnicities like Naga, Bodo, Kuki, Mizo, Meiti, BRU, Chakmas etc which have closer affinities to south east Asia than rest of India & south asia.\n\n### **Ethic challenges in North east India:**\n-> historical reason: administered by British as 'frontier areas' with little contact to central administration.\n∴ they didn't accept Indian state sovereignty on independence.\n-> Demands for seperate state/homeland, more autonomy & seperate homeland **Example:**",
+          "fodder_material": {
+            "data_definitions": "Ethnic Fault Lines: Divisions between different ethnic groups that can lead to conflict.",
+            "case_studies": "Naga, Bodo, Kuki, Meiti conflicts.",
+            "mnemonics": "E-T-H-N-I-C (Ethnic, Tensions, History, Nationalism, Identity, Conflict)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Ethnic fault lines represent a serious security challenge, but they are only one aspect of the broader security concerns in the Northeast. Analyse.",
+          "answer": "Bodoland, greater Nagalim.\n-> Inter tribal conflicts: state boundaries have little consonance with ethic divisions **Example:** Meiti-kuki conflict.\n-> Control of local resources: **Example:** land; poor implementation of **FRA 2006** & schedule 6.\n-> lack of economic development, disgruntled youth, demands for reservation in J (**Example:** Meitis), poor infrastructure & social sectors like health / hospitals\n\n### **Other Border Security Concerns in North East**\n-> Illegal migration: **Example:** Rohingyas (myanmar), Bangladeshis ⇒ changing demography of states.",
+          "fodder_material": {
+            "data_definitions": "FRA 2006: Forest Rights Act, recognizes the rights of forest-dwelling communities.",
+            "case_studies": "Meiti-Kuki conflict, FRA 2006.",
+            "mnemonics": "B-O-R-D-E-R (Boundary, Organized-crime, Resources, Demography, Extremism, Refugees)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Ethnic fault lines represent a serious security challenge, but they are only one aspect of the broader security concerns in the Northeast. Analyse.",
+          "answer": "-> safe heavens for seperatists in myanmar ⇒ close ethnic linkages of these tribes with myanmar.\n-> free movement Regime (**FRM**) with myanmar upto 16km.\n-> smuggling of Drugs (from golden triangle region), cattle (from bangladesh), human trafficking, arms.\n-> Chinese support to seperatists in form of funding, training, arms & ideology. Chinese incursions in Tawang (2020)\n-> Geographical constraints : forests along Bhutan boundary provide hideouts to militants, plains & marshes with Bangladesh (no natural barrier)\n-> Political instability in Bangladesh & myanmar - ethnic & communal clashes\nGovernment's initiatives like vibrant village program, Modernisation of police Force, **NRC** will help mitigate this.",
+          "fodder_material": {
+            "data_definitions": "Golden Triangle: The area where the borders of Thailand, Laos, and Myanmar meet, a major drug-producing region.",
+            "case_studies": "Vibrant Village Program, FRM.",
+            "mnemonics": "S-E-C-U-R-E (Smuggling, Extremism, Chinese-influence, Under-development, Refugees, Ethnic-linkages)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Maritime security challenges involve threat to India's marine installations, artificial islands, vessels, ships and coasts. Discuss.",
+          "answer": "Maritime security challenges involves threat to India's marine installations, artificial islands, vessels, ships and coasts.\n\n### **Maritime Security challenges in India**\n* Conventional threats\n-> Maritime terrorism: **Example:** use of coastal route for terrorist infiltration **Example:** during 26/11 attacks in Mumbai 2008.\n\n-> Smuggling of drugs:\nproximity to golden crescent region and India acts as transit hub for transportation to western countries.",
+          "fodder_material": {
+            "data_definitions": "Maritime Security: The protection of maritime domains from threats like terrorism, piracy, and illegal trafficking.",
+            "case_studies": "26/11 Mumbai attacks.",
+            "mnemonics": "M-A-R-I-N-E (Maritime, Attacks, Routes, Illegal, Network, Economy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Maritime security challenges involve threat to India's marine installations, artificial islands, vessels, ships and coasts. Discuss.",
+          "answer": "unconventional threats\n-> Smuggling of gold, electronics etc in containers\n-> Human trafficking & illegal migration on ships\n-> Fisherman conflicts with Sri Lanka\n-> Piracy : in gulf of Aden, somalia coast\n-> Chinese Presence in Indian ocean region : **Example:** Research vessels in Hambantota port, Djibouti, Gwadar\n-> Threat to trade at key choke points **Example:** malacca strait, hormuz st.\n\n### **Government measures**\n-> Institutional : Maritime security maintained by navy, coast gaurd & state marine police force\n-> National command control communication & intelligence network (**NC3I**) to gather",
+          "fodder_material": {
+            "data_definitions": "Choke Point: A strategic narrow route providing passage through or to another region.",
+            "case_studies": "Hambantota port, Malacca Strait.",
+            "mnemonics": "C-H-O-K-E (Chinese-presence, Human-trafficking, Organized-crime, Key-trade-routes, Enforcement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritu_Goyal_Rank_223_2025_GS3_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Maritime security challenges involve threat to India's marine installations, artificial islands, vessels, ships and coasts. Discuss.",
+          "answer": "data on ships, vessels, boats in Indian waters:\n-> Piracy Act 2022 :- allows operations bg # in op high seas, special courts for trial, deportation to any country with which India has mutual legal assistance.\n-> Compulsory registration of all fishing boats.\n-> Navy's Information Fusion Centre at Gurgaon for maritime Domain Awareness\n-> Navy's Maritime security strategy\n-> Deployment of stealth frigates, aircraft carriers & submarines.\n\nIn addition to the above measures, India should closely cooperate with like minded countries like **QUAD** to ensure free, open and inclusive Indo-Pacific region.",
+          "fodder_material": {
+            "data_definitions": "QUAD: Quadrilateral Security Dialogue between India, USA, Japan, and Australia.",
+            "case_studies": "Piracy Act 2022, Information Fusion Centre.",
+            "mnemonics": "Q-U-A-D (QUAD, Understanding, Awareness, Defense)."
+          }
+        }
+      ]
+    }
+  ]
+}

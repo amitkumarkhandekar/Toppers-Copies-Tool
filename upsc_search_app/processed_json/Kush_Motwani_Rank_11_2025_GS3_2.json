@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Kush Motwani",
+  "candidate_rank": "11",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 18:43:32",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1 What do you understand by windfall tax? Do you think they can effectively redistribute wealth and promote greater econ equality?",
+          "answer": "In the aftermath of the Russia-Ukraine crisis - countries including India, UK, Italy, Germany, etc imposed **windfall tax** on crude refiners - on account of the abrupt increase in prices of crude and refinery products.\n\n### **Windfall tax:**\nTax the profits of a company that are derived from an external \"black swan\" like event.\nThe tax is:\n1. Not attributable to anything a company did/did not do.\n2. Temporary in nature.\n3. Usually unanticipated by management, etc.\n4. Due to erratic nature of industry\n**Example:** Volatility in crude prices.\n\nPost Russia-Ukraine crisis:\n(doubled from $60 to $120)\n\nYes, windfall taxes do play a role in wealth redistribution, and equitable growth, yet they are not a panacea.",
+          "fodder_material": {
+            "data_definitions": "Windfall tax is a one-off tax levied by governments on companies that have benefited from something they were not responsible for (e.g., sudden price spikes).",
+            "case_studies": "Post-Russia-Ukraine crisis windfall taxes in India, UK, Italy, and Germany.",
+            "mnemonics": "T-U-N-E (Temporary, Unanticipated, Not-attributable, Erratic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1 What do you understand by windfall tax? Do you think they can effectively redistribute wealth and promote greater econ equality?",
+          "answer": "### **Role in wealth redistribution:**\n1. Increase govt revenues for welfare\n2. Help citizens deal with unanticipated inflation\n   [Russia-Ukraine crisis] -> [crude price increased] -> [unanticipated inflation]\n   [welfare using windfall taxes bringing relief] -> [ordinary citizens in trouble]\n3. Redistribution of corporate profits.\n\n### **Role in equitable growth:**\n1. Level playing field for businesses\n2. Competitive economy\n3. Controlling perverse incentives of commodity producers to make supernormal profits.\n\nYet, windfall taxes are not a panacea:\n1. If windfall tax is too high, it can disincentivize commodity businesses\n2. Can lead to debt crisis. (commodity businesses such as oil usually have a lot of debt)\n3. Policy uncertainty\nThus, in the given global scenario, windfall tax is a good approach, but it can't be used all the time.",
+          "fodder_material": {
+            "data_definitions": "Windfall taxes aim to capture 'supernormal' profits during market anomalies.",
+            "case_studies": "Impact of crude price volatility on inflation and welfare spending.",
+            "mnemonics": "R-E-D (Revenue, Equitable growth, Disincentivize risks)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q2: Discuss perceived successes and weaknesses of implementing inflation targeting under the new MPC regime.",
+          "answer": "Govt of India, on the recommendations of **Urjit Patel committee** amended RBI Act in 2016 to institutionalize inflation targeting as means for monetary policy, by a 6 membered **Monetary Policy committee (MPC)** headed by RBI Governor.\n\n### **Successes in implementing inflation targeting:**\n1. Inflation has remained in 2-6% target range for 22/28 quarters. \n   i.e, success rate of 75%.+\n2. Inflation has never crossed 8.5%. (since 2016)\n3. MPC has succeeded in controlling inflation despite 2 major macroeconomic shocks\n   (COVID, Russia-Ukraine crisis)\n4. led to INNOVATION in monetary policy\n   **Example:** Variable repo, Variable reverse repo\n5. led to formation of NEW TOOLS of monetary policy",
+          "fodder_material": {
+            "data_definitions": "Inflation targeting: A monetary policy framework where the central bank sets a target inflation rate and adjusts interest rates to achieve it.",
+            "case_studies": "MPC performance during COVID-19 and Russia-Ukraine crisis.",
+            "mnemonics": "S-I-N (Success, Innovation, New tools)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q2: Discuss perceived successes and weaknesses of implementing inflation targeting under the new MPC regime.",
+          "answer": "**Example:** Long term Repo (LTRO), Targeted Long term Repo (TLTRO)\n\n6. led to reform of Priority sector lending:\nagri loan requirement increased to 22%\nof which 12% is for small and marginal farmers\nfarmers benefited\n\n### **Challenges:**\n\n1. Supply side issues:\nRBI has no control over\n-> monsoon\n-> protectionism by developed nations\n-> oil cartalization\nwhich impact Indian inflation\n\n2. Less dependence of Indian banks on RBI\nbanks have depositors as source of funds\ndelay in transmission of monetary policy\n\n3. High borrowing by govt\n-> tendency to induce inflation.\n\n4. Presence of informal moneylenders -> not under purview of RBI\n\n5. Structural issues in economy: infra deficit, lack of manufacturing\nlimits ability of monetary policy\n\nThus, while MPC has been successful in inflation targeting, aforementioned challenges need to be resolved.",
+          "fodder_material": {
+            "data_definitions": "Transmission mechanism: The process by which central bank policy rates affect the broader economy.",
+            "case_studies": "Impact of supply-side shocks like oil cartels on Indian inflation.",
+            "mnemonics": "S-I-G-I-S (Supply, Informal, Govt borrowing, Infrastructure, Source of funds)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q3: Assess the potential for millet production in India, in promoting sust. agri. and improving food security.",
+          "answer": "FAO and UN have declared 2023 as **International Year of Millets**, and honorable Prime Minister has referred to as millets as **Sri Anna** with reverence, as a key part of Indian culture since pre-historic times.\n\n### **Potential of millet production in India for sustainable agriculture:**\n\n1. Area under cultivation:\n   -> [Reduced] from 35 million hectares in 1947 to 15 million hectares in 2022.\n   -> i.e., [~ 60% decrease]\n   -> increase in area under cultivation will lead to sustainable agriculture over much larger area.\n\n2. Climate resilience:\n   -> DROUGHT resistant } -> [SDG 6] (clean water).\n   -> need less water\n   -> can grow in poor soil conditions } -> [SDG 13; Life on land].\n   -> can help to bring back degraded lands",
+          "fodder_material": {
+            "data_definitions": "Millets are small-seeded grasses, hardy and requiring low inputs.",
+            "case_studies": "International Year of Millets 2023; 'Sri Anna' initiative.",
+            "mnemonics": "C-A-R-E (Climate resilience, Area expansion, Resource efficiency, Ecosystem services)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q3: Assess the potential for millet production in India, in promoting sust. agri. and improving food security.",
+          "answer": "3. Adaptability to wide range of temperature.\n4. Provide ecosystem services\n   ↓\n   replenishing soil nutrients.\n\n5. Less resource intensive : (low investment reqd)\n   ↓\n   FINANCIAL SUSTAINABILITY\n\n### **Potential to improve food security :**\n1. Rich source of nutrients\n   [fiber, protein (higher than wheat and rice), vitamins, minerals]\n\n2. Gluten free\n3. Low glycemic index\n   ↓\n   Suitable for people with high sugar/ diabetes\n   ↓\n   Relevant in this era of lifestyle diseases.\n\n4. Answer to triple burden of malnutrition.\n5. Challenges\n   [less R&D, lower productivity, lacking awareness, not part of MSP]\n\nRecent steps such as introduction in Mid day meal\nwill go a long way in increasing the relevance\nof millets. Millet Revolution will lead to\nfood security in era of climate change.",
+          "fodder_material": {
+            "data_definitions": "Triple burden of malnutrition: Undernutrition, micronutrient deficiency, and obesity.",
+            "case_studies": "Inclusion of millets in Mid-Day Meal schemes.",
+            "mnemonics": "N-U-T-R-I (Nutrient-rich, Universal, Triple-burden, Resilience, Inclusion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q4: JJM has the potential to end the regional disparity in availability and accessibility of drinking water. Highlighting its significance - discuss the underlying impediments in achieving desired objectives.",
+          "answer": "**Jal Jeevan Mission (JJM)** with aim of **Har Ghar Nal se Jal** was launched with the objective of covering all households with piped drinking water by 2024.\n\n### **Significance of JJM:**\n\n(I): Increase in coverage of piped water to households [from ~17% in 2019] [to ~58% in 2023].\nie, [3.5 times more households got tap connections in past 4 years than in preceding 72 years since independence].\n\n(II): Potential to **end Regional Disparity**:\nby [Universal access] [of 55 litres per capita per day] [of service level Benchmark quality]\n\n(III): [Improving access]:\n-> household supply\n-> aimed at using local sources.",
+          "fodder_material": {
+            "data_definitions": "JJM aims for Functional Household Tap Connection (FHTC) to every rural household.",
+            "case_studies": "Progress from 17% to 58% coverage.",
+            "mnemonics": "W-A-T-E-R (Water access, Accountability, Tap connections, Empowerment, Recharge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q4: JJM has the potential to end the regional disparity in availability and accessibility of drinking water. Highlighting its significance - discuss the underlying impediments in achieving desired objectives.",
+          "answer": "(III): Comprehensive focus\n    Rain water harvesting\n    groundwater and aquifer recharge\n    reusing household wastewater for agriculture.\n\n(IV): Women empowerment:\n    (earlier burden of water used to fall on women\n    freed up for productive and developmental activity)\n\n(V): Impact on healthcare:\n    -> via special focus on Japanese Encephalitis affected areas\n    -> water borne diseases have reduced\n\n### **Impediments:**\n(I): quality not monitored:\n    -> quality sensors installed only in a small percentage of villages.\n\n(II): supply by groundwater extraction in some areas\n    -> increased burden on groundwater\n\n(III): 40% households still left to cover in less than 2 years.\n\n(IV): lack of recycling\n\n(V): lack of maintenance after initial installation\n\nFocus now must shift to maintenance and operations and recycling, for continued sustainability.",
+          "fodder_material": {
+            "data_definitions": "Service Level Benchmark: Quality and quantity standards for water supply.",
+            "case_studies": "Reduction in water-borne diseases in JE-affected areas.",
+            "mnemonics": "Q-U-I-C-K (Quality, Usage, Infrastructure, Coverage, Knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q5. What do you understand by Battery Energy Storage Systems (BESS)? Discuss their applications and how it can revolutionize the energy program of India.",
+          "answer": "**Battery Energy Storage Systems (BESS)** are devices that enable energy from renewables (such as solar/wind) to be stored, and released for use when needed.\n\nBESS is critical to increase share of renewables in energy mix of India, due to NON-DISPATCHABLE nature of renewable energy (because renewables are not available 24 x 7)\n**Example:** solar available only for 5-9 hrs/day, etc.\n\n### **Types of BESS**\n- lithium-ion batteries\n- other chemical batteries\n- green hydrogen based storage\n- Pumped hydro storage, etc.\n\n### **Applications:**\n1. Higher mix of renewable energy\n2. Decentralization of energy system of country.\n3. Balancing load and demand",
+          "fodder_material": {
+            "data_definitions": "BESS: Technology that stores electrical energy in batteries for later use.",
+            "case_studies": "NTPC 2 GW pumped hydro project.",
+            "mnemonics": "S-T-O-R-E (Storage, Transmission, Optimization, Renewables, Efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q5. What do you understand by Battery Energy Storage Systems (BESS)? Discuss their applications and how it can revolutionize the energy program of India.",
+          "answer": "4. Handling peak load demand\n5. Minimize grid losses by load dispatch organisations\n**Example:** State load dispatch centres / Regional load dispatch centres (RLDCs)\n6. Potential for trading of energy via energy exchange such as IEX, etc\n7. Supply energy to hard to reach areas (Eg: Lakshadweep, North East, etc)\n8. Pumped hydro storage: helps in irrigation too.\nThus, they will revolutionise the energy program of India by making renewable energy truly possible on scale.\n\nIn this context, recent steps:\n1. National Green Hydrogen Mission\n2. Production linked incentive for Advanced chemical batteries\n3. NTPC : 2 GW pumped hydro project\n\nThese steps will go a long way in energy security of India by 2047.",
+          "fodder_material": {
+            "data_definitions": "Grid stability: Maintaining frequency and voltage within limits.",
+            "case_studies": "National Green Hydrogen Mission and PLI for batteries.",
+            "mnemonics": "P-E-A-K (Peak load, Energy trading, Access, Knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "06: Discuss the developments and challenges in Gaganyaan mission. What are possible benefits of the mission to society?",
+          "answer": "**Gaganyaan** is the Manned **SPACE FLIGHT** mission of ISRO, it would carry 3 Indian astronauts into space, including a woman. \nIt would put India in the league of few nations such as USA, Russia, China, etc to have a manned space program.\n\n### **Developments in the mission:**\n1. First unmanned launch test completed.\n2. Payloads under development:\n   -> crew module\n   -> service module\n3. Training ongoing in Russia.\n4. GSLV will be used for launch.\n5. RE-ENTRY and landing after orbit using crew recovery module.\n\n### **Challenges to the mission:**\n1. Lack of indigenisation in training - have to depend on Russia.",
+          "fodder_material": {
+            "data_definitions": "Gaganyaan: India's first indigenous human spaceflight mission.",
+            "case_studies": "Unmanned test flights and crew training in Russia.",
+            "mnemonics": "C-R-E-W (Crew module, Re-entry, Engineering, Weight)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "06: Discuss the developments and challenges in Gaganyaan mission. What are possible benefits of the mission to society?",
+          "answer": "2. High weight of crew module\n   (due to crew).\n3. No possibility of testing crew module with\n   crew ahead of launch.\n   (hence unmanned tests conducted)\n4. Acclimatization of astronauts to zero gravity\n\n### **Significance and benefits to society :**\n\n1. Development of scientific temper and\n   inspiration to youth\n   (Article 51 A(h))\n2. Growth of private sector in space\n   ↓\n   lot of parts of Gaganyaan are being\n   sourced from pvt companies and\n   local MSMEs\n3. Development of technology for auxiliary\n   industries\n   ↓\n   Civil                     Defence\n   aerospace\n\n4. Growth of new initiatives such as INSPACE, etc.\n5. Any scientific observations made by sensors on\n   Orbital Module\n\nThus, Gaganyaan will be \"a small step for man,\na giant leap for mankind\".",
+          "fodder_material": {
+            "data_definitions": "Scientific Temper: A way of life, an individual and social process of thinking and acting by using the scientific method.",
+            "case_studies": "IN-SPACe and private sector participation in space.",
+            "mnemonics": "S-P-A-C-E (Scientific temper, Private sector, Auxiliary industries, Capacity building, Exploration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "07: \"Green Hydrogen can be the silver bullet in our quest to tackle climate change and pollution\" - critically analyze in light of National Green Hydrogen Mission.",
+          "answer": "**Green hydrogen** refers to the hydrogen produced by electrolysis of water using renewable energy.\nThis hydrogen acts as a store of the renewable energy, and can be used as a source of clean energy when renewable is not available (such as when the sun is down/wind is not blowing, etc).\n\nHence, it is critical in our quest to tackle climate change and pollution:\n\n1. It is a clean fuel => only water vapour and energy released on combustion.\n2. Acts as a store of energy => key to energy transition.\n3. Help balance renewable supply and demand.\n4. Help in decarbonization of direct primary fuel consuming heavy industries: iron and steel, fertilizer.\n\n\"National Green Hydrogen Mission has potential to make India the first country to industrialize without carbonization\"\n- Ex Niti Aayog CEO",
+          "fodder_material": {
+            "data_definitions": "Green Hydrogen: Hydrogen produced via electrolysis powered by renewable energy.",
+            "case_studies": "National Green Hydrogen Mission targets.",
+            "mnemonics": "C-L-E-A-N (Clean fuel, Long-term storage, Energy transition, Abatement, Net-zero)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "07: \"Green Hydrogen can be the silver bullet in our quest to tackle climate change and pollution\" - critically analyze in light of National Green Hydrogen Mission.",
+          "answer": "5. Targets : | 60 - 100 GW of electrolyser capacity |\n             | 125 GW green hydrogen generation capacity |\n\n6. Pollution reduction :\n   50 MMT (million metric tonnes)\n   ANNUAL CO2 emissions reduction.\n\n7. Decarbonisation of transport\n   ↓\n   using hydrogen based fuel cells.\n\n8. Reduction of transport pollution.\n   ↓\n   help achieve targets of reduction of\n   PM10 and PM2.5\n\n9. Use of municipal solid waste for green hydrogen\n   ↓\n   waste management\n   ↓\n   Swachh Bharat and less pollution\n\nHowever, it is not a panacea :\n1. Climate change is a problem of scale\n   ↓\n   requires solutions of scale\n   ↓\n   green H2 is just one solution.\n\n2. Significant cost reduction is needed to make\n   it economically viable\n   (from 6$ to 2$/kg)\n\n3. Research and development in Electrolysers needed\n\nAddressing aforementioned challenges will make the\nmission successful.",
+          "fodder_material": {
+            "data_definitions": "Electrolyser: Device that uses electricity to split water into hydrogen and oxygen.",
+            "case_studies": "Cost reduction targets for green hydrogen.",
+            "mnemonics": "S-C-A-L-E (Scale, Cost, Abatement, Local waste, Electrolyser R&D)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "08: What are key lessons for DM and env conservation in Himalayan region, in light of recent disaster at Joshimath, Uttarakhand?",
+          "answer": "Joshimath recently experienced severe land subsidence, and a crack developed in the city - leading to concerns about survival of the entire town.\n\n### **Key lessons for disaster management:**\n\n1. Landslide hazard zone mapping\n2. Slope stabilization and slope management\n3. Implementation of Sendai framework\n   for Disaster Risk Reduction\n   (DRR)\n4. Involvement of CDRI (Coalition for Disaster\n   Resilient Infra), before any infrastructure project\n5. Comprehensive Environment Impact Assessment.\n6. PM's 10 point agenda on DRR\n   [Leadership of women] -> [Use of technology] -> [disaster management planning should percolate to all sectors] -> [community participation]\n\n7. MISHRA COMMITTEE: analysis of soil's\n   load-bearing capacity",
+          "fodder_material": {
+            "data_definitions": "Land subsidence: Gradual caving in or sinking of an area of land.",
+            "case_studies": "Joshimath subsidence and Mishra Committee report.",
+            "mnemonics": "S-L-O-P-E (Sendai, Landslide mapping, Oversight, PM's agenda, Environment assessment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "08: What are key lessons for DM and env conservation in Himalayan region, in light of recent disaster at Joshimath, Uttarakhand?",
+          "answer": "8. Immediate sealing of cracks using [lime, local soil and sand] - (Mishra committee)\n\n9. Careful excavation of any tunnels (if at all mandatory). (context: Tapovan Vishnugad project on Dhauliganga)\n\n### **Key lessons for environment conservation**\n\n1. River bank stabilization.\n   ↓\n   Preventing erosion, siltation.\n\n2. Strictest punishment to illegal sand mining (including death penalty).\n\n3. Compulsory afforestation - better utilization of CAMPA - for slope stabilization.\n\n4. Involvement of local community, including women.\n\n5. Wastewater disposal system (so that natural water systems are not blocked).\n\n6. Limiting agriculture and development on moderate slopes.\n\nIt is important that we learn these lessons, to preserve and conserve the pristine nature of the Himalayas.",
+          "fodder_material": {
+            "data_definitions": "CAMPA: Compensatory Afforestation Fund Management and Planning Authority.",
+            "case_studies": "Tapovan Vishnugad project and Dhauliganga.",
+            "mnemonics": "R-I-V-E-R (River bank, Illegal mining, Vegetation, Engagement, Regulation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q9: \"Recent trends in Punjab show Khalistan issue is still simmering\". Discuss with respect to recent developments and suggest measures to handle it.",
+          "answer": "The recent issue of the arrest of Amritpal Singh has shown that the Khalistan issue is still simmering.\n\n### **Other recent developments:**\n\n1. Khalistan sympathisers - stormed a police station\n   forced police to release their aide.\n\n2. Continued external interference (cross border)\n   (from Pakistan) - across\n\n3. Funding from developed nations -\n   such as Canada.\n   +\n   Vandalism of Indian embassies abroad\n   by Khalistan sympathisers.\n\n4. Election of pro-Khalistan candidate to\n   Lok Sabha\n\n### **Measures to handle it:**\n\n1. Local development and on-ground connect\n   \"Human development is inseparable from\n   human security\" -\n   UN declaration on human rights",
+          "fodder_material": {
+            "data_definitions": "Extremism: Beliefs or actions that are far outside the mainstream, often involving violence.",
+            "case_studies": "Amritpal Singh arrest and embassy vandalism.",
+            "mnemonics": "D-E-V-E-L-O-P (Development, External interference, Vigilance, Engagement, Law, Outreach, Policing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q9: \"Recent trends in Punjab show Khalistan issue is still simmering\". Discuss with respect to recent developments and suggest measures to handle it.",
+          "answer": "2. Reaching out to people:\n     [ awareness about ]          [ making people part ]\n     [ agenda driven     ]    ->  [ of development     ]\n     [ Khalistani        ]        [ agenda.            ]\n     [ violence          ]\n\n3. Use of FATF, PMLA Act, FEMA Act\n    ⇓\n   to stop funding\n\n4. Diplomatically : work with countries such as\n   UK, Canada, to stop Khalistani elements\n   there.\n\n5. Capacity building of local police\n\n6. Stoping fake news on social media\n\n7. Working on drug de-addiction and\n   stopping drug trafficking\n   (due to links of terrorism to\n   drug trafficking.)\n\nAforementioned steps will lead to both human\ndevelopment and human security in\nPunjab",
+          "fodder_material": {
+            "data_definitions": "FATF: Financial Action Task Force, global money laundering and terrorist financing watchdog.",
+            "case_studies": "Links between drug trafficking and terrorism in Punjab.",
+            "mnemonics": "F-I-N-D (Funding, Intelligence, Networking, De-addiction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q10: Anonymity and ease of drone operations contribute to challenges of India's border security. Elaborate and give suggestions to tackle drone problem in border areas.",
+          "answer": "Drones are unmanned aerial vehicles - which have dual use applications, and even within military domain - variety of uses.\n\nRecently, use of a drone to drop an IED (Improvised Explosive Device) during an attack in J&K shows the challenges due to drones. (Poonch)\n\n### **Anonymity contributing to border challenges (drone):**\n1. Large border - difficult to track origin of drone.\n2. Variety of drone operating systems\n  ↓\n  No standardisation\n  ↓\n  difficult to trace even if drone is found.\n3. Increasingly higher operational capability\n4. Easy availability -> hard to trace who sold it.\n5. Anonymity and small size also leads to\n  surveillance challenges\n  ↓\n  anonymous surveillance//.",
+          "fodder_material": {
+            "data_definitions": "UAV (Drone): Aircraft without a human pilot on board.",
+            "case_studies": "IED drop in Poonch, J&K.",
+            "mnemonics": "A-S-S-E-T (Anonymity, Small size, Standardisation, Ease of access, Tracking)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q10: Anonymity and ease of drone operations contribute to challenges of India's border security. Elaborate and give suggestions to tackle drone problem in border areas.",
+          "answer": "### **Ease of operation contributing to border challenges;**\n\n1. Unmanned - remotely operatable / autonomous\n\n2. difficult to shoot down\n(due to small size)\n\n3. Small Radar Cross Section (RCS)\n↓\ndifficult to detect\n↓\neasy to operate.\n\n4. Cost asymmetry / asymmetric warfare\n↓\nvery cheap to make a drone,\nvery expensive to deploy anti-drone technology\n\n5. Potential to target victims with accuracy\n(Eg: USA Predator drones used to target\nterrorists in Afghanistan, Iran\n\n### **Suggestions to tackle drone problem in border areas.**\n1. Defensive system\n↓\nBoth \"hard kill\"\nand \"soft kill\"\n→ Israeli Iron Dome like system.\n→ electronic jamming\n→ Radio frequency identification\n→ laser based attack\n\n2. Aerial domain awareness - using radar.\n\n3. Awareness\n\n4. New drone policy implementation -\nno permission, no take off",
+          "fodder_material": {
+            "data_definitions": "Hard kill: Physical destruction of a target. Soft kill: Electronic disruption.",
+            "case_studies": "Israeli Iron Dome system.",
+            "mnemonics": "D-E-F-E-N-D (Detection, Electronic jamming, Frequency identification, Engagement, New policy, Domain awareness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1: Electricity Amendment Bill 2022 brings several advantages for consumers, DISCOMs as well as environment. Elaborate. Also list out its shortcomings - suggesting way forward.",
+          "answer": "**Electricity Amendment Bill 2022** seeks to amend Electricity Act 2003 - to liberalize and revitalize the distribution sector - to make it more relevant for 21st century challenges.\n\n### **Key features:**\n1. Permission for more than one distribution license in a given area.\n2. No requirement to supply electricity through their own network.\n3. Open and non-discriminatory access to network of a network-owning DISCOM.\n4. Cross-subsidy balancing fund.\n5. Payment security mechanism.\n6. Existing PPAs to be shared with new entrants.\n\n### **Advantages for consumers:**\n1. Competition between DISCOMs -> will bring down price -> higher disposable income.\n2. Competition -> better service delivery.\n3. Cross-subsidy balancing fund -> subsidy for agricultural consumers preserved.",
+          "fodder_material": {
+            "data_definitions": "DISCOM: Distribution Company responsible for delivering electricity to end-users.",
+            "case_studies": "Electricity Amendment Bill 2022 provisions.",
+            "mnemonics": "C-O-M-P-E-T-E (Competition, Open access, Market, Price, Efficiency, Transparency, Equity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1: Electricity Amendment Bill 2022 brings several advantages for consumers, DISCOMs as well as environment. Elaborate. Also list out its shortcomings - suggesting way forward.",
+          "answer": "4. 24 x 7 access\n(via Electricity Rules 2021)\n5. Grievance Redressal.\n\n### **Advantages for DISCOMs:**\n1. Non-discriminatory and open access - for non network owning DISCOMs\n2. Network used as a \"public good\"\n3. Existing PPAs shared => economic feasibility for new entrants.\n4. Payment security\n   ↓\n   to generators\n   ↓\n   sustainable relation between Discom and generator.\n\n### **Advantages for environment:**\n1. Enforcement of RPOs for DISCOMs (Renewable Purchase Obligations)\n2. No requirement to supply through own network\n   ↓\n   better utilization of existing network\n   ↓\n   [greater efficiency, less heat loss]\n   ↓\n   good for environment\n3. Ea sharing of existing PPAs will make renewable PPAs more sustainable\n4. Greater potential for new PPAs which are renewable.",
+          "fodder_material": {
+            "data_definitions": "PPA: Power Purchase Agreement, a contract between a generator and a buyer.",
+            "case_studies": "Renewable Purchase Obligations (RPO) enforcement.",
+            "mnemonics": "E-N-V-I-R-O (Efficiency, Network, Value, Integration, Renewables, Optimization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1: Electricity Amendment Bill 2022 brings several advantages for consumers, DISCOMs as well as environment. Elaborate. Also list out its shortcomings - suggesting way forward.",
+          "answer": "### **Short comings and challenges :**\n\n1. Existing PPAs to be shared => may affect long-term nature of PPAs\n2. Network owning Discom will play [2 roles] :\n   network provider  <--------->  electricity supplier\n   [CONFLICT OF INTEREST]\n3. Risk of inequity - Pvt Discoms may only bid for lucrative areas.\n4. Potential infringement on federalism.\n   (responsibility of power distribution is of States)\n\n### **Way forward :**\n1. Consultative mechanism with states.\n   (via Inter State Council - Article 263)\n2. Division of areas - such that inequity in terms of areas does not arise.\n3. [reducing role of network owning Discom to that of network provider]\n4. Impetus to short term PPAs, and energy trading via IEX.\n\nThese steps will benefit all the stakeholders, and help increase per capita energy consumption. //",
+          "fodder_material": {
+            "data_definitions": "Federalism: Division of power between central and state governments.",
+            "case_studies": "Article 263 Inter-State Council consultation.",
+            "mnemonics": "C-O-N-S-U-L-T (Consultation, Oversight, Neutrality, Sustainability, Utility, Liberalization, Trading)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q12: SEBI plays an important role in regulation of share market and safeguarding interests of investors. Highlight challenges faced by SEBI, and suggest reforms in this regard.",
+          "answer": "**SEBI** is a statutory quasi-judicial body, with the role of promotion and regulation of the securities market in India.\nIt has been in news recently, due to the investigation being undertaken by SEBI into the Hindenburg report on the Adani group.\n\n| Role in regulation of market. | Challenge faced. |\n| :--- | :--- |\n| (I): Regulates PROCESS of issuing securities: bonds, shares, IPO, REITs, INVITS, etc. (powers under Securities Contracts Regulations Act 1956) | 1. Misinformation in prospectus document. |\n| | 2. Over-subscribed / under-subscribed IPOs |\n| | 3. Lack of transparency during bonus issue / merger / de-merger (eg: Nykaa bonus issue) |",
+          "fodder_material": {
+            "data_definitions": "SEBI: Securities and Exchange Board of India, the regulator for the securities market.",
+            "case_studies": "Hindenburg report on Adani group; Nykaa bonus issue.",
+            "mnemonics": "P-L-A-C-E (Process, Listing, Accountability, Compliance, Enforcement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q12: SEBI plays an important role in regulation of share market and safeguarding interests of investors. Highlight challenges faced by SEBI, and suggest reforms in this regard.",
+          "answer": "(II) : Regulates [PLACES] :\nRepositories, stock exchanges,\ncommodity exchanges, etc\n\n1. co-location scam\n   (NSE).\n2. monopoly of exchanges\n   ↓\n   harmful for investors\n   **Example:** MCX monopoly in\n   commodity exchanges\n\n(III) : Regulates [PERSONS] :\ninvestors, brokers,\ncompanies, fund managers,\netc\n\n1. Lack of disclosure\n   by companies\n2. insider trading\n3. Front Running\n   (mutual funds)\n4. unethical brokers\n   **Example:** dabba trading, etc\n\n### **Reforms for more efficient regulation :**\n\n(I) : of [PROCESS] :\n1. crowdsourced verification of prospectus\n2. timelines for bonus / merger / de-merger issues.\n\n(II) : of [PLACES] :\n1. encourage competition among exchanges.\n2. transparency with respect to co-location\n\n(III) : of [PERSONS] :\n1. fines for lack of disclosure.\n2. crowdsourcing for insider trading surveillance\n3. Greater oversight over brokers and\n   fund houses. //",
+          "fodder_material": {
+            "data_definitions": "Front Running: Illegal practice of a broker trading on advance information from a client.",
+            "case_studies": "NSE co-location scam; MCX monopoly.",
+            "mnemonics": "C-R-O-W-D (Crowdsourcing, Regulation, Oversight, Whistleblowing, Disclosure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q12: SEBI plays an important role in regulation of share market and safeguarding interests of investors. Highlight challenges faced by SEBI, and suggest reforms in this regard.",
+          "answer": "| Role in safeguarding investor interests | Challenges |\n| :--- | :--- |\n| 1. Ensuring information symmetry | → insider trading |\n| 2. Level playing field for retail investors | → lack of disclosure by companies |\n| 3. Protecting from sudden price volatility | → lack of liquidity |\n| 4. Protecting from scams/ \"finfluencers\" | → proliferation of social media and online \"advice\" |\n\n### **Reforms for more effective safeguarding of investor interests**\n1. Use of \"Banning of Unregulated Deposits Scheme 2019\" - to regulate collective investment schemes\n2. Awareness about SCORES portal - for grievance redressal\n3. Regulating finfluencers - taking action against social media influencers (who are acting without permission)\n4. \"Backstop org\" - proposed in Budget 2019 - for liquidity\n\nAforementioned reforms will both help in stronger regulation and investor protection, leading to **DEEPENING OF CAPITAL MARKETS**",
+          "fodder_material": {
+            "data_definitions": "Finfluencers: Financial influencers on social media providing investment advice.",
+            "case_studies": "SCORES portal for grievance redressal.",
+            "mnemonics": "S-C-O-R-E-S (SCORES, Collective investment, Oversight, Regulation, Education, Safeguarding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q 13: Despite being major contributor to Indian economy, agri sector is plagued by several constraints, that impede its growth and dev. Discuss role of tech in overcoming these constraints.",
+          "answer": "Agriculture and allied sectors contribute to 15% to of GDP, and employ 40%+ of the population, thus being a major contributor to Indian economy.\n\n| Constraint faced by agri sector | How technology can help. |\n| :--- | :--- |\n| (I): At input stage - [Land fragmentation] | 1. Using rented machinery for mechanization of small landholdings <br> 2. Land pooling using assessment by drones. |\n| (II): At input stage - [water] <br> → lack of irrigation <br> (only 50% coverage) <br> → groundwater shortage | 1. Drip irrigation <br> 2. Fertigation. <br> 3. Use of piezometers for real time ground water measurement |\n| (III): At input stage: [seeds] <br> → quality seeds not available | 1. GM seeds to increase productivity <br> 2. Hybrid seeds to increase pest/climate resilience |",
+          "fodder_material": {
+            "data_definitions": "Land fragmentation: Division of land into small, uneconomical plots.",
+            "case_studies": "Use of drones for land assessment.",
+            "mnemonics": "T-E-C-H (Tools, Efficiency, Climate-resilience, Hybrid-seeds)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q 13: Despite being major contributor to Indian economy, agri sector is plagued by several constraints, that impede its growth and dev. Discuss role of tech in overcoming these constraints.",
+          "answer": "(IV): At input stage:\n[fertilizers]\n→ excess focus on urea.\n→ excess use of urea.\n\n1. Precision agriculture, using sensors\n↓\nbetter use of fertilizers\n2. Soil Health card, real time soil health\n\n(V): input:\n[machinery]\n→ India / women specific machinery not available\n\n1. use of happy seeders, zero till seed drill - to stop stubble burning\n2. women specific machinery - KRITAGYA hackathon\n\n(VI): Harvest stage:\n[Storage]\n(on farm).\n→ distress sale due to lack of on-farm storage.\n\n1. \"subjee cooler\" in Odisha\n2. On farm storage using traditional technology\n↓\nto help farmers get better price by avoiding distress sale\n\n(VII): Post harvest\nStorage\n→ warehouse losses.\n\n1. e-NWR\ne-Negotiable Warehouse Receipts.\n2. Smart warehouses (to prevent losses.)\n\n(VIII): Post harvest\nsale\n→ lack of national market\n\n1. e-NAM\n2. Quality assaying labs at APMCs.",
+          "fodder_material": {
+            "data_definitions": "Precision Agriculture: Farming management concept based on observing, measuring, and responding to inter- and intra-field variability in crops.",
+            "case_studies": "KRITAGYA hackathon; e-NAM; e-NWR.",
+            "mnemonics": "S-M-A-R-T (Soil health, Machinery, Assaying, Receipts, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q 13: Despite being major contributor to Indian economy, agri sector is plagued by several constraints, that impede its growth and dev. Discuss role of tech in overcoming these constraints.",
+          "answer": "(IX) : Linkages to\nfood processing\n\n→ Backward : → cold storage, standardized\ntech quality\n\n→ forward : → supply chain management,\nusing blockchain\n\n(X) sale : [Exports] : → lab testing\n↓\n→ rejection on grounds to pass to [Phyto sanitary\nof SPS barriers to Restrictions]\ntrade\n\n(XI) : [agri financing] : → 1. JAM-trinity\n2. Kisan Credit Cards.\n3. Online disbursal of\nworking capital loans\n\n(XII) : [Livestock] : 1. Nakul swasthya Patra -\n→ livestock diseases Animal UID card\n→ indigenous breeds for livestock health\ndeclining 2. [Rashtriya Gokul Mission] :\nfor indigenous breeds of\ncows.\n3. Vaccination : against\nbrucellosis, FMD, etc\n\nThus, technology has a role to play in resolving\nconstraints at each stage of agriculture",
+          "fodder_material": {
+            "data_definitions": "JAM Trinity: Jan Dhan, Aadhaar, Mobile for direct benefit transfer.",
+            "case_studies": "Rashtriya Gokul Mission; Nakul Swasthya Patra.",
+            "mnemonics": "L-I-N-K (Livestock, Infrastructure, Networking, Knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q14: Evaluate impact of irrigation on environment and natural resources. Suggest measures to ensure sustainability of and equity of irrigation practices.",
+          "answer": "Supply of water to a crop at different\nintervals - called irrigation - is key to high\nyield from agriculture.\n\nBroadly, there are 3 types of irrigation used\nin India - depending on geography, local crops, etc\n\n        |                   |                 |\n  Canal               tank/pond          tube well\n  based                 based           groundwater\n                                           based.\n\n### **Type 1: Canal based**\n* Used in areas of perennial rivers and plains\n**Example:** Ganga - Yamuna basin\n\n### **Positive impact on environment and natural resources:**\n1. Helps in transporting water to drought prone\nareas\n   ↓\n   helps ecology there\n   **Example:** Indira Gandhi Canal.\n2. Canal water can be used for plantations in\narid regions.\n   **Example:** neem / kabaal / khejr' afforestation\n         in Aravallis",
+          "fodder_material": {
+            "data_definitions": "Irrigation: Artificial application of water to land to assist in the production of crops.",
+            "case_studies": "Indira Gandhi Canal; Aravalli afforestation.",
+            "mnemonics": "C-A-N-A-L (Canal, Arid-regions, Natural-resources, Afforestation, Land-productivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q14: Evaluate impact of irrigation on environment and natural resources. Suggest measures to ensure sustainability of and equity of irrigation practices.",
+          "answer": "3. Help in controlling floods - by shifting away \nexcess water from basin.\n↓\nnatural resources met destroyed.\nNegative impact → salinisation of soil\n→ erosion of river channel\n→ less carrying capacity of river.\n\n### **Type 2: tank / pond based** \nUsed in Deccan, where there are lot of plateaus.\n**Example:** Mission Kakatiya in telangana \n\nPositive impact → revival of local ecosystems.\n→ prevents expansion of desert.\n→ involvement of local community\nin conservation of natural resources.\n\nNegative impact → Proliferation of disease causing\norganisms\n→ spread of pests.\n\n### **Type 3: groundwater / tubewell based** \nUsed in places such as Punjab, haryana\nPositive impact → mixed farming\n**Example:** fish cultivation in flooded\npaddy fields.\n\nNegative impact → depletion of ground water.\n→ ground water pollution\ncarcinogenic elements in groundwater.\n↓\nbio accumulation.",
+          "fodder_material": {
+            "data_definitions": "Salinisation: Accumulation of soluble salts in soil.",
+            "case_studies": "Mission Kakatiya, Telangana.",
+            "mnemonics": "T-A-N-K (Tank, Aquifer, Negative-impacts, Knowledge-sharing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q14: Evaluate impact of irrigation on environment and natural resources. Suggest measures to ensure sustainability of and equity of irrigation practices.",
+          "answer": "### **Measures to ensure sustainability and equity of irrigation practices :**\n1. Increased \"irrigation water productivity\" :\n   less water for same impact:\n   [ PM Krishi Sinchayee Yojana ]\n   |           |           |                  |\n[Fertigation] [Mulching] [drips and       ] [Per Drop]\n                         [sprinklers       ] [more crop]\n\n2. Revival of traditional irrigation practices\n   **Example:** Jal Mandir in Gujarat\n         Zabo in Nagaland.\n         Eris and Ooranis in TN.\n\n3. Jal Shakti Abhiyan ; -> behavioural change;\n   Atal Bhujal.             watershed development\n\n4. Empowerment of local communities\n   |\n   **Example:** Water Use Associations,\n         water Banks, etc.\n\n5. Decentralization\n   **Example:** Mission kakotiya.\n   **Example:** Gram Sabha in charge of minor\n         irrigation projects under PESA 1996\n\n6. Utilization of MGNREGA to modernize village\n   level irrigation infra\n\n7. Use of domestic greywater after treatment\n\nThese steps will help ensure enough water is\navailable for food security in the context of\nclimate change.",
+          "fodder_material": {
+            "data_definitions": "PMKSY: Pradhan Mantri Krishi Sinchayee Yojana, focusing on 'Per Drop More Crop'.",
+            "case_studies": "Jal Shakti Abhiyan; Zabo irrigation.",
+            "mnemonics": "W-A-T-E-R (Water productivity, Atal Bhujal, Traditional practices, Empowerment, Reuse)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q15: How India benefited strategically from contributions of Dr Bhabha and Dr Sarabhai in fields of atomic energy and space tech respectively?",
+          "answer": "Vikram Sarabhai and Homi Bhabha were pioneers in their field, but beyond that, true nationalists, ensuring their knowledge is used for nation's progress.\n\n### **Strategic benefit from contributions of Dr Homi Bhabha:**\n\n(I) Scientific benefit:\n1. Particle physics - speculation about Meson.\n2. Analysis of sub-atomic particle decays.\n3. Study of effects of relativity.\n\n(II): Institutional benefit:\n1. Establishment of TIFR\n(Tata Institute for Fundamental Research)\n2. Atomic Energy Establishment:\nDr Bhabha personally recommended to then PM Nehru, that AEC should be answerable straight to PM - a system that continues to this day.\n3. This ensures sanctity of India's nuclear program.",
+          "fodder_material": {
+            "data_definitions": "Homi Bhabha: Father of India's nuclear program.",
+            "case_studies": "Establishment of TIFR and AEC.",
+            "mnemonics": "A-T-O-M (Atomic energy, TIFR, Oversight, Mission)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q15: How India benefited strategically from contributions of Dr Bhabha and Dr Sarabhai in fields of atomic energy and space tech respectively?",
+          "answer": "(II) security benefits :\n1. India's nuclear program\n   $\\Downarrow$\n   ultimately leading to deterrence.\n\n(IV) developmental benefit:\n1. nuclear energy for electricity\n2. radio-isotopes for healthcare.\n\n### **Strategic benefit from contribution of Dr Vikram Sarabhai**\n\n(I) : scientific benefit:\n1. Research on cosmic rays.\n2. Research on solar winds.\n\n(II) : Institutional benefit\n1. Dr Sarabhai set up INCOSPAR\n   $\\Downarrow$\n   later restructured into ISRO.\n\n2. Set up Physical Research laboratory (PRL)\n3. Set up IIM Ahmedabad\n\n(III) : security benefit :\n1. first rocket launch site at Thumba.\n2. Use of satellites and space for defence and security",
+          "fodder_material": {
+            "data_definitions": "Vikram Sarabhai: Father of India's space program.",
+            "case_studies": "INCOSPAR to ISRO transition; Thumba launch site.",
+            "mnemonics": "S-P-A-C-E (Space, PRL, Ahmedabad, Cosmic rays, Establishment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q15: How India benefited strategically from contributions of Dr Bhabha and Dr Sarabhai in fields of atomic energy and space tech respectively?",
+          "answer": "(iv) : developmental benefit :\n1. Use of satellite for cable TV\n   ↓\n   first program was for farmers.\n\n2. Use of satellites for communication,\n   & weather forecasts,\n   etc\n\n3. First satellite : Aryabhatta.\n\nWork of both culminated in Smiling Buddha\nnuclear test in 1974,\nand their legacy continues to this day,\nin all the space and progress of space\nand atomic program.",
+          "fodder_material": {
+            "data_definitions": "Smiling Buddha: India's first successful nuclear test.",
+            "case_studies": "Aryabhatta satellite; Smiling Buddha test.",
+            "mnemonics": "L-E-G-A-C-Y (Legacy, Education, Growth, Aryabhatta, Communication, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q16: Generative AI holds the potential to push boundaries of innovation in the near future, yet its societal impact raises substantial challenges. Elaborate.",
+          "answer": "**Generative AI** refers to a type of machine learning that can create new and original content (text/images/video, etc), using certain input prompts, training data, and machine learning algorithms.\n\nIt holds potential to push boundaries of innovation in near future as:\n\n1. Potential to lead to a new generation of art.\n   $\rightarrow$ DALL-E, etc: image creation.\n   $\rightarrow$ chat-GPT: text, \n   (generative pre-trained transformer)\n\n2. Composition of poetry, music, etc.\n\n3. Innovation in medicine:\n   $\rightarrow$ Generative AI assisted drug discovery\n   $\rightarrow$ Prediction of protein structure.\n\n4. Innovation in design and architecture:\n   $\rightarrow$ Generative AI can make new architectural designs.",
+          "fodder_material": {
+            "data_definitions": "Generative AI: AI that generates new content based on patterns learned from training data.",
+            "case_studies": "DALL-E, ChatGPT, AlphaFold (protein structure).",
+            "mnemonics": "I-N-N-O-V-A-T-E (Innovation, New content, Neural networks, Originality, Versatility, Algorithms, Transformation, Efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q16: Generative AI holds the potential to push boundaries of innovation in the near future, yet its societal impact raises substantial challenges. Elaborate.",
+          "answer": "→ Its simulations can be used to push\nboundaries of what construction is\npossible using given materials.\n→ Similarly, can lead to innovative interior\ndesigning.\n\n5. Chat-bots:\n(Eg:) based on chat-GPT.\n\n6. Democratization of professional knowledge.\n↳ Legal advice:\n(Eg:) recently a judge of Punjab and Haryana\nHigh Court used chat-GPT for research.\n\n↳ \"no-code\" coding:\n(Eg:) Github Copilot\ncan help people to code, who don't\nknow how to code,\netc.\n\nYet, its societal impact raises several challenges.\n\n1. Governance challenges:\n→ Pvt entities are themselves governing\ngenerative-AI.\n→ raises societal concerns around sovereignty.\n\n2. Deep fakes: using GANS\n(Generative Adversarial Networks)\n→ potential to destabilize society with fake news.\n→ violate dignity of women (deep fake pornography)",
+          "fodder_material": {
+            "data_definitions": "Deepfake: Synthetic media where a person in an existing image or video is replaced with someone else's likeness.",
+            "case_studies": "Punjab and Haryana High Court judge using ChatGPT.",
+            "mnemonics": "C-H-A-L-L-E-N-G-E (Copyright, Harassment, Accountability, Lack of transparency, Liability, Ethics, News-fake, Governance, Evolution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q16: Generative AI holds the potential to push boundaries of innovation in the near future, yet its societal impact raises substantial challenges. Elaborate.",
+          "answer": "3. Lack of transparency:\n→ Black box algorithms.\n→ even the developers themselves can-not-\nexplain their algorithms\n\n4. fear of job losses: across professions.\n(Eg): law, architecture, IT services, etc\n↓\nsocietal instability (by Sam Altman -\nfounder of Chat-GPT)\n\n5. Reduced development of human mind.\n↓\nif all work is outsourced to AI\n↓\nevolutionary threat\n\n6. Intellectual property and copyright issues:\nif original work is based on data by question.\ncopyrighted work, then the ethical question\nis that of allocation/violation of intellectual\nproperty\n\n7. National security risks.\n↳ information warfare, etc\n\n8. Bias in Generative AI - due to bias in training data.\n\n### **Way forward:**\n1. focus on explainability of AI\n2. Deep fake prevention and detection\n(Eg): using: Reality Defender; Diptace\n3. Awareness and education\n4. Diverse training data - which is unbiased.",
+          "fodder_material": {
+            "data_definitions": "Black Box Algorithm: AI system whose internal decision-making process is opaque.",
+            "case_studies": "Reality Defender, Diptace for deepfake detection.",
+            "mnemonics": "S-A-F-E (Security, Accountability, Fairness, Explainability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1: Explain the purpose of \"Mangrove Alliance for Climate\" launched at COP 27. Elaborate on importance of mangroves in maintaining coastal ecology of tropical nations.",
+          "answer": "Mangroves have a key role to play in the fight against global warming, and in this context, \"Mangrove Alliance for Climate\" was launched at COP 27 at Egypt.\n\n### **Purpose of \"Mangrove Alliance\" :**\n\n1. Understand role of mangroves in\n   maintaining ecological balance and fight against climate change.\n\n2. Coastal nations who have joined the alliance should work together to prevent mangrove erosion.\n\n3. Spread awareness about role of mangroves.\n\n4. Work with local communities, including fishing communities - for mangrove conservation.\n\n5. Restoring of mangroves which have been eroded.\n\n6. Sharing of best practices, technology, etc.",
+          "fodder_material": {
+            "data_definitions": "Mangroves: Salt-tolerant trees that grow in intertidal zones of tropical and subtropical regions.",
+            "case_studies": "Mangrove Alliance for Climate at COP27.",
+            "mnemonics": "M-A-N-G-R-O-V-E (Mitigation, Awareness, Networking, Growth, Restoration, Observation, Vitality, Ecology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1: Explain the purpose of \"Mangrove Alliance for Climate\" launched at COP 27. Elaborate on importance of mangroves in maintaining coastal ecology of tropical nations.",
+          "answer": "### **Importance of mangroves in maintaining coastal ecology of tropical nations :**\n\n1. Nutrient cycling : (nitrates, phosphates, etc)\n   cycle nutrients between land and sea.\n\n2. foundation for coastal ecosystem\n   [breeding ground for fish] [mangrove plantations] [birds in coastal ecotone]\n\n3. Protect coastal ecosystems from cyclones, etc\n   first line of defence\n\n4. Carbon sequestration\n\n5. Binding coastal soil -> preventing coastal erosion\n\n6. Habitat to coastal fauna.\n   **Example:** Batagur baska - fishing cat\n          in sundarbans.\n   **Example:** northern river terrapin\n\n7. Diversity of marine fauna :\n   **Example:** fish, shrimps, prawns, etc\n\n8. In light of the aforementioned importance of\n   mangroves, India has taken several steps\n   for mangroves.",
+          "fodder_material": {
+            "data_definitions": "Carbon Sequestration: Process of capturing and storing atmospheric carbon dioxide.",
+            "case_studies": "Sundarbans biodiversity (Batagur baska).",
+            "mnemonics": "C-O-A-S-T (Carbon, Ocean-health, Adaptation, Soil-binding, Tsunami-protection)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q1: Explain the purpose of \"Mangrove Alliance for Climate\" launched at COP 27. Elaborate on importance of mangroves in maintaining coastal ecology of tropical nations.",
+          "answer": "1. MISHTI in budget 2023-24\n   → Mangrove initiative for shoreline habitat\n      and tangible incomes.\n\n2. Mangrove restoration model.\n   **Example:** Mundra port, Gujarat.\n\n3. Holistic approach to biodiversity conservation.\n\n4. Community based approach\n   ↓\n   Keeping community at the centre\n   of conservation efforts.\n\nThese steps will complement \"Mangrove Alliance for\nClimate\" //",
+          "fodder_material": {
+            "data_definitions": "MISHTI: Mangrove Initiative for Shoreline Habitats & Tangible Incomes.",
+            "case_studies": "Mundra port mangrove restoration.",
+            "mnemonics": "M-I-S-H-T-I (Mangrove, Initiative, Shoreline, Habitat, Tangible, Income)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q18: Formation of CDRI brings more robustness to DM approach in India. Comment and justify the need for a new strategy to tackle disasters in India.",
+          "answer": "India has been the founding member of **Coalition for Disaster Resilient Infra (CDRI)**, at Climate Action Summit in 2019.\n\nFormation of CDRI brings a more robust approach to Disaster Mgt in India as:\n\n1. Formal platform where knowledge is preserved and exchanged\n   ⬇\n   [Repository of information for disaster resilient Infra.]\n\n2. Bringing together all stakeholders:\n   Civil society ⬅ Public sector ⬅ Pvt sector ⬅ academia\n   \n   Encouraging all to bring their [Technical expertise] for Disaster Risk Reduction (DRR).\n\n3. Robust approach via well defined thematic areas:",
+          "fodder_material": {
+            "data_definitions": "CDRI: Global partnership of national governments, UN agencies, and private sector to promote disaster-resilient infrastructure.",
+            "case_studies": "CDRI founding at Climate Action Summit 2019.",
+            "mnemonics": "C-D-R-I (Collaboration, Disaster-resilience, Research, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q18: Formation of CDRI brings more robustness to DM approach in India. Comment and justify the need for a new strategy to tackle disasters in India.",
+          "answer": "[formulation of standards] -> [Risk assessment] -> [finance and recovery mechanisms]\n\n   ie, over the entire \n   [lifecycle of the project]\n\n4. Convergence with [SDG goals]\n   |\n   V\n   [Sendai framework for DRR]   [PM's 10 point agenda on DRR]\n\n5. Adequate focus on [technology and its role]\n   -> [importance of imbibing principles of DRR at all levels]\n\nIn this context, need for a new strategy to tackle disasters.\n\n1. Shift disaster management from [Reactive] to [Proactive]\n\n2. Bottom-up approach - via -> [leadership of women]\n                        -> [full participation of local communities]\n\n(in line with PM's 10 point agenda on DRR)",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework: Global framework for disaster risk reduction.",
+            "case_studies": "PM's 10-point agenda on DRR.",
+            "mnemonics": "S-T-R-A-T-E-G-Y (Sendai, Technology, Resilience, Assessment, Training, Engagement, Governance, Yield)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q18: Formation of CDRI brings more robustness to DM approach in India. Comment and justify the need for a new strategy to tackle disasters in India.",
+          "answer": "3. Risk mapping and risk assessment for\n   all disasters and all geographical regions\n   **Example:** landslide atlas of India.\n   **Example:** comprehensive flood map for\n   Chennai, Mumbai, etc.\n\n4. Focus on technological solutions\n   **Example:** use of technical textiles in\n   disaster resilient infra.\n\n5. Utilization of social media for awareness,\n   mobilisation.\n\n6. Private finance for DRR\n   **Example:** via catastrophe bonds.\n\n7. Greater academia-public-pvt partnerships\n\n8. Action plan and sops for each possibility,\n   and ready deployment of\n   disaster response forces //.\n\nThese steps will create a sustainable new\nstrategy for disaster response //.",
+          "fodder_material": {
+            "data_definitions": "Catastrophe Bonds: Risk-linked securities that transfer risk from the issuer to investors.",
+            "case_studies": "Landslide Atlas of India.",
+            "mnemonics": "M-A-P-S (Mapping, Awareness, Partnerships, Solutions)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q19: Recent rise in ransomware attacks targeting critical infra and major corporations has highlighted urgent need for stronger cybersecurity measures and policies. Discussing key factors for this trend, analyze the impact of these attacks on various sectors.",
+          "answer": "In 2021, the Dark side Group - a cyber-terror group alleged to be based in Eastern Europe hacked into USA Keystone Pipeline, and led to US President declaring a state of emergency. This hack was done using a ransomware, which demanded payment in bitcoins.\n\nAbove incident shows risk of ransomware attacks on critical infrastructure and major corporations.\n\n**Ransomware:** malware designed to deny a user access to his/her systems without a ransom payment.\n\n### **Key reasons for this trend:**\n\n1. Rising digitisation, rising mobile penetration.\n→ Mobile penetration to be 120 cr in India by 2024\n→ No of internet users is 70 cr.",
+          "fodder_material": {
+            "data_definitions": "Ransomware: Malicious software that encrypts data and demands payment for decryption.",
+            "case_studies": "DarkSide Group attack on Keystone Pipeline.",
+            "mnemonics": "R-A-N-S-O-M (Rising digitization, Attacks, Network, Security, Online-banking, Malware)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q19: Recent rise in ransomware attacks targeting critical infra and major corporations has highlighted urgent need for stronger cybersecurity measures and policies. Discussing key factors for this trend, analyze the impact of these attacks on various sectors.",
+          "answer": "2. Push to digital banking and digital public goods\n   ⇓\n   Ransomware attackers feel confident about their success.\n3. Digital illiteracy and digital divide.\n4. Critical infrastructure coming online:\n   \n   [Smart cities] -> [Online civic infra]\n   [Smart grids] -> [electricity infra]\n   [Smart gas pipelines] -> [and so on]\n   \n   ⇓\n   led to attack on gas pipeline in USA.\n5. Organisations not following principles of:\n   \n   [\"security by design\"]\n   [\"privacy by design\"]\n   \n   (recommended by symantec, etc)\n6. Ransomware attacks beyond current legal framework.\n7. Beyond jurisdiction of any one nation.\n8. lack of trained staff : 30000 vacancies in cyber agencies in India,\n9. Import dependence : on 3rd party hardware\n   ⇓\n   concerns of \"back door\"\n   (hence, Huawei prohibited from supplying 5G hardware)",
+          "fodder_material": {
+            "data_definitions": "Security by Design: Integrating security features into the development process from the start.",
+            "case_studies": "Huawei 5G hardware ban.",
+            "mnemonics": "D-I-G-I-T-A-L (Digital divide, Infrastructure, Governance, Illiteracy, Trained-staff, Access, Legal-framework)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q19: Recent rise in ransomware attacks targeting critical infra and major corporations has highlighted urgent need for stronger cybersecurity measures and policies. Discussing key factors for this trend, analyze the impact of these attacks on various sectors.",
+          "answer": "### **Impact of these attacks on various sectors**\n(I) : society :\n        -> distrust in society\n        -> less faith in digital systems.\n        **Example:** elderly population in India doesn't yet trust digital banking, etc\n\n(II) : economy : ~ 1% global GDP loss\n        -> critical infra threatened\n        -> may cause debilitating impact on economy.\n\n(III) : on human rights and fundamental rights.\n        -> violation of privacy\n        -> concerns of state surveillance to prevent cyber crime\n\n(IV) : on international relations:\n        -> \"data free flows with trust\" - G20\n          (India didn't sign)\n        -> Budapest Accords (India not a signatory).\n        -> Indian concern: may violate national sovereignty\n\n(V) : on environment :\n        -> cryptocurrency used by ransomware attackers has significant carbon footprint\n\nThus, these attacks have an impact on all sectors,\ninternational consensus is needed to address these\nimpact.",
+          "fodder_material": {
+            "data_definitions": "Budapest Convention: International treaty on cybercrime.",
+            "case_studies": "G20 'Data Free Flow with Trust' debate.",
+            "mnemonics": "I-M-P-A-C-T (International, Money, Privacy, Awareness, Critical-infra, Trust)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q20: In context of border security, how can coop and coord between diff security agencies be improved to ensure effective and efficient management of naval and terrestrial borders?",
+          "answer": "Security apparatus of India involves variety of agencies, including ground border forces, intelligence agencies, research orgs, etc.\n\nIn this context, cooperation and coordination between them can go a long way in making borders more secure:\n\n### **Terrestrial borders:**\n(I): Better cooperation between border forces\n1. BSF - Pakistan, Bangladesh border.\n2. Assam Rifles - Myanmar border\n3. ITBP - China border\n4. SSB - Nepal, Bhutan border.\n\n2. Thus, border forces are distinct, but border\n   challenges are the same\n   (eg) drug trafficking - from golden triangle\n   and golden crescent\n   (eg) arms smuggling, etc.",
+          "fodder_material": {
+            "data_definitions": "Border Security: Management of national boundaries to prevent illegal activities.",
+            "case_studies": "Golden Triangle and Golden Crescent drug routes.",
+            "mnemonics": "B-O-R-D-E-R (BSF, Operations, Responsibility, Deployment, Enforcement, Reporting)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q20: In context of border security, how can coop and coord between diff security agencies be improved to ensure effective and efficient management of naval and terrestrial borders?",
+          "answer": "3. Hence, border forces need [interoperability]\n      ↓\n   to jointly combat organized crime.\n\n(Eg: one part of illegal arms is smuggled\n        via Myanmar, another via Nepal\nCase study: finally assembled in India.\n        ↓\n    need agencies to work together to\n    combat the joint nature of threats.\n\n4. Hence:\n   Kargil Review committee recommended\n   [\"One nation one border force\"]\n\n(II): better coordination between intelligence agencies\n1. internal intelligence - IB\n   external intelligence - R&AW.\n   financial intelligence - DRI/FIU, etc.\n2. Yet, nature of threat is convergent,\n   (Eg: money laundering.\n3. Hence, need to stop working in silos.\n4. [Realtime platform] for information sharing\n        ↓\n   [more effective and efficient\n      management]\n\n(III): links of border threats to other crimes.\n1. (Eg: cattle smuggling via West Bengal\n2. Hence, [coordination with State Police] is also\n      a must.",
+          "fodder_material": {
+            "data_definitions": "Interoperability: Ability of different systems or organizations to work together.",
+            "case_studies": "Kargil Review Committee recommendations.",
+            "mnemonics": "C-O-O-P (Coordination, Organized-crime, Operations, Platform)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Kush_Motwani_Rank_11_2025_GS3_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q20: In context of border security, how can coop and coord between diff security agencies be improved to ensure effective and efficient management of naval and terrestrial borders?",
+          "answer": "### **Maritime borders:**\n\n(I): better coordination of Navy, Coast Guard and State Coastal Police\n\nie,\nclear demarcation of responsibility\n\n{\nNAVY (EEZ)\nterritorial water (upto 12 NM)\nCOAST GUARD\nLAND\ninternal water\ncoastal police\n}\n\n(II): Unified sea command for coastal districts\nset up after 26/11 attacks.\nfor effective management.\n\n(III): New institution: commander, coastal command (after 26/11).\nresponsible for centre - state coordination\nmore effective maritime security.\n\nThus, as experience post 26/11 with maritime security shows, cooperation and coordination can go a long way in security of borders via [information sharing] [interoperability] and joint logistics",
+          "fodder_material": {
+            "data_definitions": "EEZ: Exclusive Economic Zone, area where a country has special rights regarding exploration and use of marine resources.",
+            "case_studies": "26/11 Mumbai attacks and subsequent maritime security reforms.",
+            "mnemonics": "S-E-A (Security, Enforcement, Agency-coordination)."
+          }
+        }
+      ]
+    }
+  ]
+}

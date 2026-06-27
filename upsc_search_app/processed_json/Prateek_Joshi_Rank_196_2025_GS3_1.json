@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Prateek Joshi",
+  "candidate_rank": "196",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 21:07:40",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Achieving inclusive growth requires a multidimensional approach that goes beyond economic growth. Discuss in context of India.",
+          "answer": "According to OECD, **Inclusive growth** refers to growth that is distributed among different sectors of economy and brings prosperity to all stakeholders.\n\n[Diagram: A central box labeled \"Conventional Economic Growth model\" with arrows pointing to:\n- \"Ineffective Redistribution\"\n- \"Skewed to certain sectors\"\n- \"Inequalities in societies\"\n- \"Focus on GDP growth only.\"\n- \"Environmental degradation\"\n- \"Human Capital at backseat\"\n- \"Negligence of labour Rights\"\n- \"Race to bottom for cheapest Production\"]\n\n### **Inclusive Growth beyond Economic growth**\n(1) Factoring in Environmental costs\n**Example:** Green GDP\n(2) Not just Economic poverty but multidimensional poverty reduction\n**Example:** India brought 24.8 crore people out of multidimensional poverty in last 10 years (NITI).",
+          "fodder_material": {
+            "data_definitions": "Inclusive growth: Growth distributed among different sectors bringing prosperity to all stakeholders.",
+            "case_studies": "NITI Aayog data on multidimensional poverty reduction.",
+            "mnemonics": "E-D-I-T (Environment, Distribution, Inequality, Transformation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Achieving inclusive growth requires a multidimensional approach that goes beyond economic growth. Discuss in context of India.",
+          "answer": "(3) Protection of Marginalized sections\nTribals, Women, labourers in market economy.\n**Example:** PM JANMAN scheme to ensure Tribal entrepreneurship\n\n(4) Ensure that growth is not Region-Centric and address developmental deficits.\n**Example:** PM DEVINE scheme for Northeast.\n\n(5) Data-based decision-making instead of historical underpinnings.\n**Example:** NITI Aayog's Local SDG Index.\n\n### **Issues**\n-> HDI rank - 132/193.\n-> Income Inequality\n(Top 10% own 76% of wealth) (Oxfam)\n-> Digital divide.\n\nInclusive Growth necessary to ensure \"Sabka sath sabka vikas\" in journey to being $5 Trillion Economy.",
+          "fodder_material": {
+            "data_definitions": "HDI rank 132/193; Top 10% own 76% of wealth (Oxfam).",
+            "case_studies": "PM JANMAN, PM DEVINE, NITI Aayog Local SDG Index.",
+            "mnemonics": "P-R-I-D-E (Protection, Region-centric, Inclusion, Data, Empowerment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the implications of the expansion of gig workforce on economic growth and employment scenario in the country.",
+          "answer": "Gig workforce refers to a employment type where labour is paid 'per gig' or 'per unit' of work achieved (NITI Aayog).\n\n### **Implications of Expansion of Gig workforce**\n\n(1) Opens up [new sectors] for employment\n**Example:** Food Delivery Business\n\n(2) [Unskilled labour workforce] able to escape poverty.\n\n(3) Reduces under-employment of agriculture sector.\n\n(4) Women as part of gigforce unlocking their productive role\n**Example:** Salons by Urbanclap.\n\n[Gig workforce]\n| 23 crore\n| /\n| / \n| 77 lakh\n| / \n|/_________________> Year\n 2024 2034\nNITI Aayog projection",
+          "fodder_material": {
+            "data_definitions": "Gig workforce: Labour paid per gig or per unit of work.",
+            "case_studies": "NITI Aayog gig workforce projection (77 lakh to 23 crore).",
+            "mnemonics": "G-I-G (Growth, Inclusion, Gender-parity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Examine the implications of the expansion of gig workforce on economic growth and employment scenario in the country.",
+          "answer": "### **Issues with Gig Workforce expansions**\n\n(1) Social security net missing for labour\n**Example:** No Gratuity & Pension.\n\n(2) Employee treated as 'contractor' - no informal social network.\n\n(3) Work relegated to just Algorithmic Remuneration based on rating without creativity\n**Example:** Uber drivers.\n\n(4) Reserve Army of labour ready to replace labour -> poor bargaining power.\n\n**Case Study:** Mumbai Dabbawalas\nHow informal system based of illiterate labour functions with least error rate. Possible due to strong value system of gig model.",
+          "fodder_material": {
+            "data_definitions": "Algorithmic management in gig economy.",
+            "case_studies": "Mumbai Dabbawalas.",
+            "mnemonics": "S-A-R-A (Social security, Algorithmic, Reserve army, Accountability)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "What is precision agriculture? How can precision agriculture help in optimizing crop production and resource management?",
+          "answer": "Precision agriculture refers to application of agriculture inputs based on selective & scientific needs rather than bulk application.\n\n### **Types**\n-> Precision Irrigation\n-> Precision Fertilizers\n-> Precision Pesticides\n-> Precision Fungicides.\n\n### **Precision Agriculture's role**\n\n(1) Effective resource utilization thus increased profit margins.\n\n(2) Soil Productivity intact for long period through optimum usage.\n\n(3) Crop Produced has low Pesticide content -> Health benefits",
+          "fodder_material": {
+            "data_definitions": "Precision Agriculture: Input application based on selective/scientific needs.",
+            "case_studies": "N/A",
+            "mnemonics": "I-F-P-F (Irrigation, Fertilizers, Pesticides, Fungicides)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What is precision agriculture? How can precision agriculture help in optimizing crop production and resource management?",
+          "answer": "(4) Prevents Sanitary & Phytosanitary [Non-Tariff barriers], thus increased exports.\n\n(5) Environment degradation curbed through effective water-use\n[ India extracts 25% of global groundwater extracted]\n\n### **Achieving Precision Agriculture**\n\n(1) Fertigation methods to reduce leaching of fertilizers into\n\n(2) AI & IoT based sensors for soil nutrient profiling\n\n(3) Nudging farmer adoption through incentives of market linkage.\nIn a country with 18% of population & only 2.4% of land resource, Precision Agriculture necessary to ensure future viability.",
+          "fodder_material": {
+            "data_definitions": "India extracts 25% of global groundwater.",
+            "case_studies": "N/A",
+            "mnemonics": "A-I-F (AI, IoT, Fertigation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "While MSMEs are the backbone of the Indian economy, they encounter various hurdles in their operation and expansion. Discuss. Also, suggest steps to support the growth of the MSME sector.",
+          "answer": "MSMEs form 40% of exports, 30% of manufacturing GDP & thus forms backbone of Indian Economy (NITI Aayog).\n\n### **Hurdles faced by MSMEs**\n(1) 'dwarfism' to prevent regulatory oversight\n(2) Poor Economics of scale leading to less competitiveness.\n(3) land purchase still not streamlined (Need for land Banks)\n(4) Human Resource quality low leading to poor innovation (India Skills Report - >50% graduates not employable)\n(5) Need for Creative destruction",
+          "fodder_material": {
+            "data_definitions": "MSMEs: 40% of exports, 30% of manufacturing GDP.",
+            "case_studies": "India Skills Report.",
+            "mnemonics": "D-E-L-H-C (Dwarfism, Economics of scale, Land, Human resource, Creative destruction)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "While MSMEs are the backbone of the Indian economy, they encounter various hurdles in their operation and expansion. Discuss. Also, suggest steps to support the growth of the MSME sector.",
+          "answer": "to iron-out inefficiencies. (Schumpeterian Theory)\n(6) Chakaranyuh' Challenge of non-exits.\n(7) Credit Issue leading to informal high interest-rate loans.\n\n### **Steps to support Growth**\n\n(1) Supportive policy to enable expansion in 'sunrise' sectors.\n**Example:** \"Sugar Bowl\" of shyamli, Baghpat lacking in Food Processing\n(2) Access to formal credit through NABARD & SIDBI.\n\n(3) Technology transfer to ensure global competitiveness.\n(4) Policy framework to support growth of 'network Products'\nGerman Mittelsand Model to ensure potential utilization of MSMEs is need of hour.",
+          "fodder_material": {
+            "data_definitions": "Schumpeterian Theory of Creative Destruction.",
+            "case_studies": "German Mittelsand Model.",
+            "mnemonics": "C-A-T-P (Credit, Access, Technology, Policy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the significance of Intellectual Property Rights (IPRs) in transforming India into a knowledge-based and innovation-driven economy. Also, mention various government initiatives aimed at strengthening the protection and enforcement of IPRs in India.",
+          "answer": "Intellectual Property Rights refers to ownership rights over an industrial idea(Patent/Trademark) or a creative ideas (copyright)\n\n### **Significance of IPR**\n\n(1) Robust IPR regime propels innovation & curbs 'reward-effort' mismatch\n\n(2) Pool of knowledge generated through IPR act as future multiplying factor in growth.\n\n(3) Industrial patents can lead to growth of new sectors.\n**Example:** Tesla's Battery Patents.\n\n(4) It protects startups from exploitation by MNCs",
+          "fodder_material": {
+            "data_definitions": "IPR: Ownership rights over industrial or creative ideas.",
+            "case_studies": "Tesla's Battery Patents.",
+            "mnemonics": "I-P-R (Innovation, Protection, Revenue)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the significance of Intellectual Property Rights (IPRs) in transforming India into a knowledge-based and innovation-driven economy. Also, mention various government initiatives aimed at strengthening the protection and enforcement of IPRs in India.",
+          "answer": "### **Government Initiatives**\n\n(1) National IPR Policy to ensure robust IPR regime.\n\n(2) Particular Acts like Patents Act, Copyrights Act for specific type of IPR.\n\n(3) Separate GI Act for protection of ge regional knowledge system.\n\n(4) NITI Aayog's Atal Innovation mission to help companies in securing Government services regarding IPR.\n\nThus, Robust knowledge economy through IPRs allows companies to be 'Risk-Taking' & ensure invisible hand of market is coupled with hand of trust",
+          "fodder_material": {
+            "data_definitions": "National IPR Policy, GI Act.",
+            "case_studies": "Atal Innovation Mission.",
+            "mnemonics": "P-A-G-A (Policy, Acts, GI, Atal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Gaganyaan mission is a landmark endeavour for India, marking significant advancements in space exploration and contributing to broader national objectives; however, overcoming the associated technical and safety challenges is crucial for its success. Analyse.",
+          "answer": "Gaganyaan mission is the pioneering human-flight mission of ISRO to put astronauts in low earth orbit & bring them back safely.\n\n### **Landmark Endeavour for India**\n\n(1) Next step in ISRO's capabilities after soft landing on Moon.\n\n(2) Promote the case for India's own space station in future.\n\n(3) Achieving National Objective of developing robut space economy (current market size-$8 billion)\n\n(4) New & improved technology in form of cryogenic engines,",
+          "fodder_material": {
+            "data_definitions": "Gaganyaan: Human-flight mission to LEO.",
+            "case_studies": "ISRO space economy ($8 billion).",
+            "mnemonics": "S-P-A-C-E (Station, Propulsion, Astronauts, Capability, Economy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Gaganyaan mission is a landmark endeavour for India, marking significant advancements in space exploration and contributing to broader national objectives; however, overcoming the associated technical and safety challenges is crucial for its success. Analyse.",
+          "answer": "heat resistant materials & cooling systems.\n\n### **Overcoming technical & safety challenges**\n\n(1) Complex connected system under heat stress crumble\n**Example:** Sunita Williams stuck in space.\n\n(2) Loss of life, a huge concern.\n**Example:** Kalpana chawla experience\n\n(3) Providing contingency escape mechanism in case of failures.\n\n(4) Astronaut Training in Russia & France to gain experience.\nGaganyaan Mission next feather in shinning cap of ISRO but adequate safety measures should be kept in check.",
+          "fodder_material": {
+            "data_definitions": "Contingency escape mechanism.",
+            "case_studies": "Sunita Williams, Kalpana Chawla.",
+            "mnemonics": "H-E-A-T (Heat, Escape, Astronauts, Training)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the challenges in the safe management of e-waste in India? How can collaboration among multiple stakeholders help in sustainable e-waste management?",
+          "answer": "India is the 3rd largest producer of E-waste in world behind USA & china (E-Waste monitor)\n\n### **Challenges in E-waste Management**\n(1) 85% of E-Waste is handled by unorganized sector (FICCI)\n\n(2) Consists of rare-earth elements which can cause environ-mental damage upon degradation\n\n(3) No Proper segregation at source\n\n(4) Electronics companies 'limiting the life' of gadgets to breed in consumerism leads to more e-waste generation.\n\n(5) Dumping in Oceans leading to",
+          "fodder_material": {
+            "data_definitions": "India: 3rd largest E-waste producer.",
+            "case_studies": "FICCI report on unorganized sector.",
+            "mnemonics": "U-R-S-L (Unorganized, Rare-earth, Segregation, Life-limiting)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the challenges in the safe management of e-waste in India? How can collaboration among multiple stakeholders help in sustainable e-waste management?",
+          "answer": "severe marine pollution.\n\n### **Collaboration among stakeholders**\n\n(1) Ensure that Polluter Pays Principle is ensured in practice.\n\n(2) \"Right to Repair\" should be brought to centre-stage.\n\n(3) Introduction of biodegradable materials in as far as possible.\n\n(4) Process of returning back the product to seller at end of shelf life.\n\nWith increased technological penetration, E-waste bound to increase further. Need Coordinated efforts as only way out to ensure safe disposal.",
+          "fodder_material": {
+            "data_definitions": "Polluter Pays Principle, Right to Repair.",
+            "case_studies": "N/A",
+            "mnemonics": "P-R-B-R (Polluter, Repair, Biodegradable, Return)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Define Environmental Impact Assessment (EIA) and mention its various stages. Also, highlight the significance of EIA in balancing developmental needs with environmental conservation in the country.",
+          "answer": "Environment Impact Assessment refers to calculation of potential environmental impact of any anthropogenic process or project.\n\n### **Stages of EIA**\n\n[Screening] => Project requirement & essential features\n[Scoping] => Extent of Impact & Term of exposure\n[Report Generation] => Scientific studies & expert opinions\n[Consultation] => with the local Gram Sabha & other impacted stakeholders\n[Decision-Making] => Consensus based on Principle of subsidiarity\n[Monitoring & Publicity] => Grievance Redressal & Rehabilitation",
+          "fodder_material": {
+            "data_definitions": "EIA: Calculation of potential environmental impact of anthropogenic projects.",
+            "case_studies": "N/A",
+            "mnemonics": "S-S-R-C-D-M (Screening, Scoping, Report, Consultation, Decision, Monitoring)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Define Environmental Impact Assessment (EIA) and mention its various stages. Also, highlight the significance of EIA in balancing developmental needs with environmental conservation in the country.",
+          "answer": "### **EIA's significance in balancing developmental needs with env. conservation**\n\n(1) Time-series data-backed studies helps in understanding long-term impact\n\n(2) Consultative mechanism ensures less future conflicts\n\n(3) Ensures Access & Benefit Sharing of developmental gains with indigenous communities.\n\n(4) Clear & Robust Mechanism, thus helping companies to escape red-tapism & corruption of bureaucracy\n\nEIA as a important step in achieving SDG Goal 9 of Sustainable Industry, Infrastructure & Innovation.",
+          "fodder_material": {
+            "data_definitions": "SDG Goal 9.",
+            "case_studies": "N/A",
+            "mnemonics": "T-C-A-R (Time-series, Consultative, Access, Robust)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Integrated Theatre Commands shall bring jointness in operation, synergy of resources and enable armed forces in carrying out swift, effective, and decisive actions. Do you agree with this view? Justify your answer.",
+          "answer": "Integrated Theatre Command refers to congruence of tri-service resources & personnel for issue specific problem solving.\n\n### **Role of Integrated Theatre Commads**\n(1) Jointness in operation\nComplementarities of all services coming together & ensuring effective response\n\n(2) Synergy of Resources\nEasy resource mobilization across service and also cross-service interactions leading to better resource availability\n\n(3) Enable armed force in swift, effective & decisive actions",
+          "fodder_material": {
+            "data_definitions": "Integrated Theatre Command: Tri-service resource congruence.",
+            "case_studies": "N/A",
+            "mnemonics": "J-S-E (Jointness, Synergy, Effectiveness)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Integrated Theatre Commands shall bring jointness in operation, synergy of resources and enable armed forces in carrying out swift, effective, and decisive actions. Do you agree with this view? Justify your answer.",
+          "answer": "Focus on particular theatre leads to expertise development.\n\nHowever, there are challenges:\n\n(1) Service Parochialism - as no service wants to give up own privileges.\n\n(2) Leadership tussle among the three-services.\n\nHowever, India's 2 Integrated Theatre Commands' experience shows that this can be effective strategy to deal with 2.5 front-war that India faces.",
+          "fodder_material": {
+            "data_definitions": "2.5 front war.",
+            "case_studies": "N/A",
+            "mnemonics": "P-L (Parochialism, Leadership)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "India's internal security dynamics is inextricably linked with the peace and stability in the neighborhood. Explain with special reference to instability on the eastern border.",
+          "answer": "As Rajiv Sikri argues that India situated around the \"Arc of Instability & Turbulence\" India's security dynamics become linked with its neighbourhood.\n\n### **Internal security dynamics linked with Peace & Stability in Neighbourhood**\n\n(1) Terrorism & Drug smuggling in Golden Cresent (Pakistan, Iran, Afghanistan) leading to Radicalization in India.\n\n(2) In eastern border, Junta Coup in Myanmar leading to refugee influx in India & demography changes.\n\n(3) The current coup in Bangladesh",
+          "fodder_material": {
+            "data_definitions": "Arc of Instability & Turbulence (Rajiv Sikri).",
+            "case_studies": "Golden Crescent, Myanmar Junta, Bangladesh coup.",
+            "mnemonics": "T-R-C (Terrorism, Refugee, Coup)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "India's internal security dynamics is inextricably linked with the peace and stability in the neighborhood. Explain with special reference to instability on the eastern border.",
+          "answer": "leading to large-scale migrations in west Bengal & Tripura.\n\n(4) Chinese Incursions into Arunachal Pradesh based on its Pincer strategy.\n\n(5) Porus Borders along Northeast leading to arms trafficking, drug cartels & money laundering\n↳ These issues fuels issue like [Kuki-Meitei conflict] in Manipur.\n\nIn order to deal with repercussions, initiatives like curbing of Free Movement Regime (FMR) with Myanmar, Installation of [CIBMS system], Heavy BSF deployment of Bangladesh Border are steps in right direction.",
+          "fodder_material": {
+            "data_definitions": "Free Movement Regime (FMR), CIBMS.",
+            "case_studies": "Kuki-Meitei conflict.",
+            "mnemonics": "M-A-P (Migration, Arms, Pincer)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "The introduction of Goods and Services Tax (GST) was hailed as a transformative fiscal reform; however, the journey of GST has been a mixed bag of successes and challenges. Analyse.",
+          "answer": "The 101st Constitutional Amendment Act introduced GST as destination based indirect-tax regime throughout the country.\n\n### **Hailed as Transformative Reform**\n\n(1) Multiple tax rates clubbed into 5 slabs - 0%, 5%, 12%, 18%, 28%.\n\n(2) GSTN Network to curb tax leakage in tax collection.\n\n(3) Multiple taxes like Central Excise Duty, Sales Tax subsumed into One tax\n\n(4) Introduced as a means to curb Inverted Duty Structure",
+          "fodder_material": {
+            "data_definitions": "101st Amendment, GSTN, Inverted Duty Structure.",
+            "case_studies": "N/A",
+            "mnemonics": "S-L-A-B (Slabs, Leakage, Amendment, Base)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "The introduction of Goods and Services Tax (GST) was hailed as a transformative fiscal reform; however, the journey of GST has been a mixed bag of successes and challenges. Analyse.",
+          "answer": "### **Successes of GST's Journey**\n\n(1) Tax compliance improved. (105 Registered GST payers).\n\n(2) Single-window Portal regarding grievance redressal → improved Ease of Doing Business.\n\n(3) Tax buoyancy improved with GST collections > 17 lakh crore.\n\n### **Associated Challenges**\n\n(1) Revenue Neutral Rate of 15% yet not achieved.\n\n(2) Regulatory burden of MSMEs leading to Dwarfism.\n\n(3) Petroleum Products out of GST",
+          "fodder_material": {
+            "data_definitions": "Revenue Neutral Rate, Tax buoyancy.",
+            "case_studies": "N/A",
+            "mnemonics": "C-O-M-P-L-I-A-N-C-E (Compliance, Portal, Collections)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "The introduction of Goods and Services Tax (GST) was hailed as a transformative fiscal reform; however, the journey of GST has been a mixed bag of successes and challenges. Analyse.",
+          "answer": "(4) Inverted duty structure still in place.\n**Example:** Shoe Industry\nleather (18%) -> slippers (5% GST)\n\n(5) & states complaining about Centre's inadequate distribution of GST revenue (Federalism Issues)\n\nNeed for further techno-logical intervention to ensure robustness & compliance of GST system",
+          "fodder_material": {
+            "data_definitions": "Federalism issues in GST.",
+            "case_studies": "Shoe industry inverted duty.",
+            "mnemonics": "F-E-D (Federalism, Exclusions, Duty-structure)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the potential of food processing sector in addressing the issues of low value addition, high post-harvest losses and disguised unemployment plaguing Indian agriculture. Also, explain why the sector has underperformed despite its significant potential.",
+          "answer": "FPI Food Processing Industry refers to sector which processes raw products/agriculture produce into and convert them into value-added final & consumable products.\n\n### **Potential of Food Processing sector**\n\n### **Addressing low-value addition**\n\n(1) High Perishability of Horticulture products due to tropical climate\n(2) Wastage in FCI godowns due to open-ended procurements\n(3) Plinth & sheet warehousing leading to contamination.\n\n### **High Post-Harvest Losses**\n\n(1) >90,000 crore post-harvest losses in India (NASSCOM study)",
+          "fodder_material": {
+            "data_definitions": "FPI: Value-added final products.",
+            "case_studies": "NASSCOM study on post-harvest losses.",
+            "mnemonics": "V-A-L-U-E (Value, Agriculture, Losses, Unemployment, Economy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the potential of food processing sector in addressing the issues of low value addition, high post-harvest losses and disguised unemployment plaguing Indian agriculture. Also, explain why the sector has underperformed despite its significant potential.",
+          "answer": "(2) Poor supply chain management as cold storage lacking.\n(3) High logistics cost (13-14% of GDP) leading to poor competitiveness.\n\n### **Disguised Employment in Agriculture**\n\n(1) 45% workforce employed in Agriculture but only 18% contribution in GDP.\n(2) Inefficient family labour instead of farm mechanization\n(India farm Mechanization ~45%, USA >90% (ICAR))\n\n### **Reason for Sector's Underperformance**\n\n(1) Low adoption Rates due to cultural orientation towards fresh fruitage",
+          "fodder_material": {
+            "data_definitions": "Logistics cost: 13-14% of GDP.",
+            "case_studies": "ICAR data on farm mechanization.",
+            "mnemonics": "L-O-G-I-S-T-I-C-S (Logistics, Cold-storage, Mechanization)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the potential of food processing sector in addressing the issues of low value addition, high post-harvest losses and disguised unemployment plaguing Indian agriculture. Also, explain why the sector has underperformed despite its significant potential.",
+          "answer": "(2) Value-added food getting too expensive for masses to consume.\n\n(3) Sectors like - wine making, bread making yet not adequately supported.\n\n(4) Poor quality of raw produce decreases nutritional profile.\n\n(5) Human capital not skilled enough for the sector.\n\nFood Processing sector has huge potential to bring out Indian Agriculture on global map. Adequate support through schemes like PLI as contribute in sector's multifaceted growth.",
+          "fodder_material": {
+            "data_definitions": "PLI scheme.",
+            "case_studies": "N/A",
+            "mnemonics": "S-K-I-L-L (Skills, Knowledge, Infrastructure, Logistics, Labour)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite the government's ambitious targets, rooftop solar installations in India are hindered by multiple factors. Elaborate. How far do you think that PM Surya Ghar Yojana can incentivise the adoption of rooftop solar installations?",
+          "answer": "Current Rooftop power generation in India is 11GW while government aims to increase this to 50GW by 2025.\n\n### **Reason for Hinderance**\n\n(1) High cost & low durability of current solar-cells\n↳ Need to adopt technology like perovskite solar cells.\n\n(2) Less incentives for public to swith to solar generation.\n\n(3) Urban Cities with flat-based residential systems puts out urban population from these efforts.",
+          "fodder_material": {
+            "data_definitions": "Rooftop solar: 11GW current, 50GW target.",
+            "case_studies": "Perovskite solar cells.",
+            "mnemonics": "C-O-S-T (Cost, Output, Solar-cells, Technology)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite the government's ambitious targets, rooftop solar installations in India are hindered by multiple factors. Elaborate. How far do you think that PM Surya Ghar Yojana can incentivise the adoption of rooftop solar installations?",
+          "answer": "(4) [Grid Integration] not improper in Tier 2- Tier 3 cities, leading to infrastructure issues.\n\n(5) [PM KUSUM initatives] issue in bringing attitudinal change.\n\n### **[PM Surya Ghar Yojana as incentivizing]**\n\n(1) Incentive-based on free electricity upto 300 units\n\n(2) [Viability Gap Funding] by government in setting up rooftop solar.\n\n(3) Digital Platform to lodge grievances against Power companies.",
+          "fodder_material": {
+            "data_definitions": "PM KUSUM, Viability Gap Funding.",
+            "case_studies": "N/A",
+            "mnemonics": "G-R-I-D (Grid, Reliability, Integration, Distribution)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite the government's ambitious targets, rooftop solar installations in India are hindered by multiple factors. Elaborate. How far do you think that PM Surya Ghar Yojana can incentivise the adoption of rooftop solar installations?",
+          "answer": "(4) Target of increasing adoption to 1 crore households\n↳ • Nudging households towards Climate change Awareness.\n\n### **Issues with PM Surya Ghar Yojana**\n(1) Inconsisent supply & storage issues yet not addressed.\n(2) AT&C losses not and leakages not fixed.\n(3) Capacity Building measures lacking.\n\nPM Surya Ghar Yojana right step in utilizing India's Comparative Advantage of being tropical country with high solar energy.",
+          "fodder_material": {
+            "data_definitions": "AT&C losses.",
+            "case_studies": "N/A",
+            "mnemonics": "S-O-L-A-R (Supply, Optimization, Losses, Awareness, Resilience)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Agricultural marketing reforms are imperative for addressing market inefficiencies and boosting farm incomes. Analyse.",
+          "answer": "Agricultural Marketing refers to mechanisms of connecting the 'farm to market' and ensuring farmers get adequately remunerated for their produce.\n\n### **Current systems of Agri Marketing**\n→ APMCs as nodal agency.\n→ Farmers bound with 'regional mandis'\n→ High cost of middlemen\n→ Agriculture as state subject\n\n### **Agricultural Marketing Reforms Imperative**\n(1) Market inefficiency due to improper price discovery by APMCs\n**Example:** farmers receives only 18-30% of products final cost price (ICAR).",
+          "fodder_material": {
+            "data_definitions": "APMC: Nodal agency for agri-marketing.",
+            "case_studies": "ICAR data on price discovery.",
+            "mnemonics": "M-A-R-K-E-T (Marketing, APMC, Remuneration, Knowledge, Efficiency, Technology)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Agricultural marketing reforms are imperative for addressing market inefficiencies and boosting farm incomes. Analyse.",
+          "answer": "(2) High middlemen haircuts in APMC. (2-18%)\n\n(3) MSP & PDS shifted cropping pattern towards cereal centric agriculture.\n\n(4) Poor technology transfer from private sector due to less adoption of contract farming.\n\n(5) Post-harvest losses > 90,000 crore due to inadequate FCI procurement (NASSCOM study)\n\n### **Boosting farm incomes**\n\n(1) National marketplace in form of e-NAM ensures fair price for farmers.",
+          "fodder_material": {
+            "data_definitions": "e-NAM, MSP, PDS.",
+            "case_studies": "NASSCOM study on post-harvest losses.",
+            "mnemonics": "H-A-I-R-C-U-T (Haircuts, APMC, Inefficiency, Reform, Cereal, Utilization, Technology)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Agricultural marketing reforms are imperative for addressing market inefficiencies and boosting farm incomes. Analyse.",
+          "answer": "(2) Export potential can be unlocked through market competition.\n\n(3) Cluster-based marketing in form of FPOs can help achieve improve bargaining power.\n\n(4) Supply chain robustness through warehouses, cold chain infra can help reduce wastages.\n\nAgricultural Market Reforms can help in achieving goal of \"doubling farmers' Income\" through adequate market linkages.",
+          "fodder_material": {
+            "data_definitions": "FPOs (Farmer Producer Organizations).",
+            "case_studies": "N/A",
+            "mnemonics": "C-L-U-S-T-E-R (Competition, Linkages, Utilization, Supply-chain, Technology, Export, Robustness)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the contribution of livestock sector to the rural economy and the empowerment of women. Also, highlight main challenges faced by the livestock sector in the country and suggest strategies to overcome these challenges.",
+          "answer": "Livestock sector contributes 4% to the National GDP and 25% to the Agricultural GDP. (MoA)\n\n### **[Contribution of livestock sector]**\nTo rural Economy\n\n(1) Alternate source of income for farmers.\n\n(2) Act as [insurance] against crop failure in face of inadequate monsoon.\n\n(3) [Milk Production] helps in securing nutritional needs & improve human capital.\n\n(4) linkage wit Ensures rural-urban economic networking",
+          "fodder_material": {
+            "data_definitions": "Livestock: 4% of National GDP, 25% of Agri GDP.",
+            "case_studies": "N/A",
+            "mnemonics": "L-I-V-E (Livestock, Income, Vulnerability-reduction, Empowerment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the contribution of livestock sector to the rural economy and the empowerment of women. Also, highlight main challenges faced by the livestock sector in the country and suggest strategies to overcome these challenges.",
+          "answer": "through 'pure-quality' animal products.\n\n### **For empowerment of women**\n\n(1) Shifts women from reproductive & care economy roles to productive roles.\n\n(2) Women SHGs around livestock products increases their bargaining power.\n\n(3) Increases (FLFRR) thus frees women from clutches of patriarchy.\n\n### **Challenges faced by livestock sector**\n\n(1) Sub-par breed quality\n\n(2) Poor economies of scale leading to low competitiveness.",
+          "fodder_material": {
+            "data_definitions": "FLFRR (Female Labour Force Participation Rate).",
+            "case_studies": "Women SHGs.",
+            "mnemonics": "W-O-M-E-N (Work, Organization, Money, Empowerment, Networking)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the contribution of livestock sector to the rural economy and the empowerment of women. Also, highlight main challenges faced by the livestock sector in the country and suggest strategies to overcome these challenges.",
+          "answer": "(3) Market linkages broken as supply-chain & infrastructure inadequate.\n\n(4) No centralized pricing platform for price discovery.\n\n### **Strategies to overcome**\n\n(1) Need Academia-farmer linkages to infuse scientific temper.\n\n(2) Cooperatives movement needs to be strengthened further\n\n(3) Breed-improvement through Genetic Engineering.\n\nThus, while Agriculture is backbone of rural economy, livestock sector is its heartbeat.",
+          "fodder_material": {
+            "data_definitions": "Genetic Engineering in livestock.",
+            "case_studies": "Cooperatives movement.",
+            "mnemonics": "S-T-R-A-T-E-G-Y (Science, Technology, Research, Academia, Training, Engineering, Growth, Yield)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Generative AI holds immense potential to transform various aspects of daily life, offering both benefits and challenges. Elaborate. What policy measures do you suggest to maximize its benefits and mitigate its risks?",
+          "answer": "Generative AI refers to advanced NLP based Natural Language based Neural Network Models which can take up user query inputs & generate audio, video or text content as per requirement. Ex Open AI's ChatGPT\n\n### **Potential to transform daily life**\n\n### **Positives Benefits**\n\n(1) synchronized knowledge becomes easily accesible\n\n(2) New artistic imaginations can be unlocked through prompt engineering\n\n(3) Improve Government service delivery through vernacular",
+          "fodder_material": {
+            "data_definitions": "Generative AI: NLP-based neural network models.",
+            "case_studies": "OpenAI ChatGPT.",
+            "mnemonics": "A-I-D (Access, Imagination, Delivery)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Generative AI holds immense potential to transform various aspects of daily life, offering both benefits and challenges. Elaborate. What policy measures do you suggest to maximize its benefits and mitigate its risks?",
+          "answer": "grievance Redresal.\n(4) Aid Professionals like doctors, lawyers, CA with case-specific informations\n(5) Discover new laws of nature & imp augment scientific research.\n\n### **Challenges**\n(1) Algorithmic Biases leading to new fault-line conflicts.\n**Example:** Racism in Google GEMINI'S responses.\n\n(2) Curbs human inquisitiveness & motivation for discovery.\n\n(3) Info Incorrect Information in critical scenarios can lead to hampering.",
+          "fodder_material": {
+            "data_definitions": "Algorithmic Bias.",
+            "case_studies": "Google GEMINI.",
+            "mnemonics": "B-I-A-S (Bias, Inquisitiveness, Accuracy, Safety)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Generative AI holds immense potential to transform various aspects of daily life, offering both benefits and challenges. Elaborate. What policy measures do you suggest to maximize its benefits and mitigate its risks?",
+          "answer": "(4) Extreme manifestation in form of Frankenstein monster leading to system takeover by AI.\n\n### **Policy Measures**\n\n(1) Regulatory sandboxing model should be followed regarding AI innovations.\n\n(2) Ensure Environmental Sustainability in processing of creating AI systems.\n**Example:** ChatGPT uses 500ml of water for approx 15 queries (University of California Research)\n\n(3) Ensure that monopolisation does not lead to digital colonialism.\n**Case in Point:** Bletchley Declaration - Realizing the 'double-edged sword' nature early & ensuring adequate regulation.",
+          "fodder_material": {
+            "data_definitions": "Regulatory Sandboxing, Digital Colonialism.",
+            "case_studies": "Bletchley Declaration.",
+            "mnemonics": "S-A-F-E (Sandbox, Accountability, Fairness, Environment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the major outcomes of the 28th session of the Conference of Parties (COP) to the United Nations Framework Convention on Climate Change (UNFCCC). What were the major engagements of India in this conference?",
+          "answer": "COP 28 held in Dubai, provided forum for top-level coordination regarding decion-making in climate change issues.\n\n### **Outcomes of COP28**\n\n(1) Idea of \"Phase-down\" of fossil fuels.\n\n(2) Operationalization of loss and Damage fund to protect small Island developing states (SIDS)\n**Example:** Tuvalu facing threats by sea-level rise.\n\n(3) Global Stocktake as part of Paris Agreement\n\n(4) Global Renewable Energy Pledge",
+          "fodder_material": {
+            "data_definitions": "COP28, Loss and Damage Fund, Global Stocktake.",
+            "case_studies": "Tuvalu sea-level rise.",
+            "mnemonics": "P-L-S-R (Phase-down, Loss-fund, Stocktake, Renewable)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the major outcomes of the 28th session of the Conference of Parties (COP) to the United Nations Framework Convention on Climate Change (UNFCCC). What were the major engagements of India in this conference?",
+          "answer": "to triple global renewable energy to 12,000 GW by 2030.\n\n### **Major Engagements for India**\n\n(1) India sign as part of Global River Cities Alliance.\n\n(2) Launch of Green Credits Initiative for creating carbon sinks to through people's participation.\n\n(3) LEADIT 2.0 initiative by India & Sweden for Industry Transition.\n\n### **[Unaddressed Issues]**\n\n(1) Focus on Coal but not on Natural Gas.",
+          "fodder_material": {
+            "data_definitions": "Global River Cities Alliance, Green Credits Initiative, LEADIT 2.0.",
+            "case_studies": "N/A",
+            "mnemonics": "R-I-V-E-R (Renewable, Initiative, Vision, Engagement, Responsibility)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe the major outcomes of the 28th session of the Conference of Parties (COP) to the United Nations Framework Convention on Climate Change (UNFCCC). What were the major engagements of India in this conference?",
+          "answer": "(2) Loss & Damage fund, Developed countries not following principles of Common but differentiated responsibility (CBDR)\n\n(3) Kindleberger Trap - In race of globalization, no country to provide public goods at global level\n\n(4) Climate denialism by developed countries.\n\nAs Barack Obama pens down \"We are the first generation to see impact of climate change & last ones to do something about it\". Hence COP as highest decision making has very important role to play.",
+          "fodder_material": {
+            "data_definitions": "CBDR, Kindleberger Trap.",
+            "case_studies": "Barack Obama quote.",
+            "mnemonics": "C-L-I-M-A-T-E (CBDR, Loss-fund, Inequality, Mitigation, Adaptation, Trap, Engagement)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the causes and impacts of landslides. Also, discuss the various measures to mitigate their impact, with a special emphasis on National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "Landslides refer to mass movement of soil, debris, land-parcele down the slope due to external forces like surface water, groundwater or tectonic impacts.\n**Example:** Wayanad landslides causing >500 fatalities.\n\n### **Causes of landslides**\n\n(1) Cloudburst induced floods as major reason.\n\n(2) Deforestation leading to loosening of top soil.\n\n(3) Construction activities leading to shaking up of mountain debris.",
+          "fodder_material": {
+            "data_definitions": "Landslide: Mass movement of soil/debris.",
+            "case_studies": "Wayanad landslides.",
+            "mnemonics": "C-L-O-U-D (Cloudburst, Loosening, Operations, Urbanization, Deforestation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the causes and impacts of landslides. Also, discuss the various measures to mitigate their impact, with a special emphasis on National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "(4) Aquifer puncturing leading to denundation by groundwater.\n\n(5) Tectonic impacts of earthquakes, plate movements.\n\n(6) Mining activities & blasting can set in landslides.\n\n### **Impact of landslides**\n(1) loss of forests & biodiversity\n\n(2) Damage to critical infrastructure like Power lines, Communication etc.\n\n(3) loss of Human life\n\n(4) Washing away of top-soil leading to agricultural ruin\n\n(5) River Channels getting disturbed leading to ecological impacts",
+          "fodder_material": {
+            "data_definitions": "Aquifer puncturing.",
+            "case_studies": "N/A",
+            "mnemonics": "I-M-P-A-C-T (Infrastructure, Mortality, Pollution, Agriculture, Channels, Top-soil)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the causes and impacts of landslides. Also, discuss the various measures to mitigate their impact, with a special emphasis on National Disaster Management Authority (NDMA) guidelines.",
+          "answer": "### **Measures to mitigate Impacts**\n\n(1) Coordinate with locals for rescue & relief operations.\n\n(2) Using Civil society to ensure effective timely action.\n\n(3) GIS-based mapping to plant out infrastructure development in sensitive areas (NDMA)\n\n(4) Afforestation measures to ensure improve soil-holding capacity.\n\n(5) learning from Internation Best practices like Japan's Infrastructural Resilience.\n\nlandslides can cause large damage to ecosystem. need for synchronized efforts to limit its negative impacts.",
+          "fodder_material": {
+            "data_definitions": "GIS-based mapping, NDMA guidelines.",
+            "case_studies": "Japan's Infrastructural Resilience.",
+            "mnemonics": "M-I-T-I-G-A-T-E (Mapping, Infrastructure, Training, Integration, GIS, Afforestation, Technology, Education)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Left-Wing Extremism (LWE) is showing a downward trend, but still affects many parts of the country. Highlighting the reasons for the continuance of LWE in certain pockets, suggest strategies to deal with this menace.",
+          "answer": "From 465 Police stations in 96 districts (2004) to 140 Police stations in 27 districts (2023), reporting LWE crimes, Left-wing Extremism is showing downward trend.\n\n### **Still many parts affected**\n(3) Red-Corridor areas, through shrinked from its \"Tirupati to Pashupati\" idea, is still present\n\n[Map of India with a highlighted region]\n--> Red corridor Areas\n\nfig: Left wing Extremism.",
+          "fodder_material": {
+            "data_definitions": "LWE: Downward trend (465 to 140 police stations).",
+            "case_studies": "Red Corridor.",
+            "mnemonics": "L-W-E (Linkages, Weakness, Extremism)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Left-Wing Extremism (LWE) is showing a downward trend, but still affects many parts of the country. Highlighting the reasons for the continuance of LWE in certain pockets, suggest strategies to deal with this menace.",
+          "answer": "### **Reason for Continuance**\n\n(1) Developmental deficit leading to discontent against state.\n\n(2) Support from external state & non-state actors to hurt India's internal security.\n\n(3) Poor Human Capital leading to easy trap in extremist ideology.\n\n(4) Ungoverned forest space as conducive for propagation.\n\n(5) Linkages with broader Arme smuggling & Narco Terrorism networks.",
+          "fodder_material": {
+            "data_definitions": "Developmental deficit, Narco-terrorism.",
+            "case_studies": "N/A",
+            "mnemonics": "D-E-F-I-C-I-T (Development, External, Forest, Ideology, Capital, Internal, Terrorism)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Left-Wing Extremism (LWE) is showing a downward trend, but still affects many parts of the country. Highlighting the reasons for the continuance of LWE in certain pockets, suggest strategies to deal with this menace.",
+          "answer": "### **Strategies to deal with menance**\n\n(1) Special Police Battalions like (COBRA, C60)\n\n(2) Developmental schemes like ROSHINI for skill development\n\n(3) offering \"Olive Branch\" for surrender & reconciliation -\n\n(4) Hard Policy in form of Operation Greyhound by Andhra Pradesh.\n\nMinistry of Home Affairs SAMADHAN framework to deal with the issues.\n(Smart leadership) S\n(No access to finance) N\n(Aggressive strategy) A\n(Harnessing Tech) H\nSAMADHAN\nA (Actionable Intelligence)\nM (Motivation)\nA (Action plan for each theatre)\nD (Dashboard based on KPI)",
+          "fodder_material": {
+            "data_definitions": "SAMADHAN framework, COBRA, C60.",
+            "case_studies": "Operation Greyhound, ROSHINI scheme.",
+            "mnemonics": "S-A-M-A-D-H-A-N (Smart, Aggressive, Motivation, Actionable, Dashboard)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the adoption of emerging and disruptive technologies for money laundering is adding new layers of complexity to an already intricate issue. Also, highlight the measures taken to tackle the problem of money laundering both at national and international levels.",
+          "answer": "Money laundering with the shift of warfare from dynamite to Metaverse & from AK-47 to Virtual Digital Assets, the adoption of technology adding complexity to money laundering issues.\n\n### **New layers of complexity**\n\n(1) Proceeds of crime stored decentralized into cryptocurrency.\n\n(2) Illegal dark-net markets for linking money laundering & drug trafficking.\n↳ Silk Road.\n\n(3) AI-based cryptography cracks leading to identity thefts.",
+          "fodder_material": {
+            "data_definitions": "Money laundering: Shift to Virtual Digital Assets.",
+            "case_studies": "Silk Road.",
+            "mnemonics": "C-R-Y-P-T-O (Cryptocurrency, Risks, Yield, Platforms, Technology, Organized-crime)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the adoption of emerging and disruptive technologies for money laundering is adding new layers of complexity to an already intricate issue. Also, highlight the measures taken to tackle the problem of money laundering both at national and international levels.",
+          "answer": "(4) Technology augmenting the anonymization of criminals.\n\n(5) Manipulation of stock Markets, shell companies, Fake export Receivables as new forms of money laundering.\n\n### **[Measures taken to tackle the issue]**\n\n### **India**\n(1) Prevention of money laundering Act, 2002 (PMLA) to specifically deal with Money laundering.\n\n(2) FEMA Act, 1999 to check forex-based money laundering.",
+          "fodder_material": {
+            "data_definitions": "PMLA 2002, FEMA 1999.",
+            "case_studies": "N/A",
+            "mnemonics": "L-A-W-S (Laundering, Act, Watchdog, System)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Prateek_Joshi_Rank_196_2025_GS3_1.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the adoption of emerging and disruptive technologies for money laundering is adding new layers of complexity to an already intricate issue. Also, highlight the measures taken to tackle the problem of money laundering both at national and international levels.",
+          "answer": "(3) Benami Transaction Prohibition Act for prohibiting Hawala, Angadiya systems\n\n(4) Financial Intelligence Unit (FIU-IND) for technological support\n\n### **Global Efforts**\n\nFinancial Action Task Force as global money laundering watchdog\n↳ Issues Grey & Black list\n\nThus, as SC Supreme court provides 'Money laundering is a heinous crime affecting the socio-economic fabric of nation'. Hence concerted efforts required to curb its dissemination.",
+          "fodder_material": {
+            "data_definitions": "FATF (Grey/Black list), FIU-IND.",
+            "case_studies": "Hawala, Angadiya systems.",
+            "mnemonics": "F-A-T-F (Financial, Action, Task, Force)"
+          }
+        }
+      ]
+    }
+  ]
+}

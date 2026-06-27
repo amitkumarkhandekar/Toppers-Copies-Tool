@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Mudit Foujdar",
+  "candidate_rank": "353",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 19:47:59",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "The concentration of wealth at the top necessitates addressing scarcity of resources for the masses. In this context, assess the potential of Universal Basic Income (UBI) in furthering the goals of economic equity.",
+          "answer": "Oxfam India Report 2021 remarked that top **10% Indians owned 77% of the entire wealth** owned by Indians. In this context of rising inequalities, **UBI** is proposed as a remedy.\n\n### **Arguments in Favour of UBI**\n1. Will prevent **destitution, indebtedness, extreme poverty, trafficking & bondage**.\n2. Will counter **leakage & gaps** in implementation.\n3. Will address **inclusion & exclusion errors**.\n4. Will improve **nutritional, health & educational outcomes** (**Madhya Pradesh pilot**).",
+          "fodder_material": {
+            "data_definitions": "Universal Basic Income (UBI): A program for a government to regularly provide all citizens with a fixed, unconditional sum of money, regardless of their income, resources, or employment status. Oxfam India Report 2021: Stated that the top 10% of Indians owned 77% of the country's wealth.",
+            "case_studies": "Madhya Pradesh UBI pilot project demonstrated improvements in nutritional, health, and educational outcomes.",
+            "mnemonics": "Benefits of UBI (PICA): **P**revent destitution, **I**mprove outcomes, **C**ounter leakage, **A**ddress errors."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "The concentration of wealth at the top necessitates addressing scarcity of resources for the masses. In this context, assess the potential of Universal Basic Income (UBI) in furthering the goals of economic equity.",
+          "answer": "5. Will ensure **Economic Justice** (Preamble).\n6. Will improve **aggregate demand** in the economy.\n\n### **Arguments Against UBI**\n1. May lead to culture of **freebies, doles & laziness**.\n2. High **fiscal costs** (India - **Tax to GDP only at 17%**).\n3. **Misuse of funds** by beneficiaries (drugs, alcohol).\n4. **Leakages** due to digital illiteracy.\n5. May lead to **inflationary pressures** (High labour costs).\n6. Politically infeasible to discontinue other welfare schemes to make fiscal space.\n\nThe **3 pillars of Effectiveness, Economy & Equity** need to be balanced in the implementation of UBI to ensure India's commitment to **SDG 1**.",
+          "fodder_material": {
+            "data_definitions": "SDG 1: No Poverty. Fiscal Cost: The financial burden or expenditure incurred by the government. India's Tax to GDP ratio: Approximately 17%.",
+            "case_studies": "The concept of 'freebies' and 'doles' is often debated in Indian political discourse regarding welfare schemes. The challenge of discontinuing existing welfare schemes for UBI implementation highlights political feasibility issues.",
+            "mnemonics": "Challenges of UBI (FFMLIP): **F**reebies, **F**iscal costs, **M**isuse of funds, **L**eakages, **I**nflationary pressures, **P**olitically infeasible. UBI Pillars (EEE): **E**ffectiveness, **E**conomy, **E**quity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Digital commerce is reshaping the global business environment, but its potential is marred by anti-competitive practices, supply chain gaps and limited participation from MSMEs. Discuss the statement and highlight the role of Open Network Digital Commerce (ONDC) in democratizing e-commerce sector.",
+          "answer": "NASSCOM has predicted that India's **E-commerce industry will reach a whopping $200 billion by 2026 & will surpass USA by 2034**.\n\n### **Challenges of Digital Commerce**\n1. **Malpractices by global E-commerce giants**: **Eg. Amazon** listing its own products at the top.\n2. **Monopolies / Duopolies** created. Hampers competition: **Eg. Flipkart & Amazon** in India.\n3. **Small sellers at a disadvantage** due to heavy marketing expenditure by established sellers.\n4. Buyers have to register on **multiple platforms** to compare prices.",
+          "fodder_material": {
+            "data_definitions": "Digital Commerce: The buying and selling of goods and services using digital technologies and the internet. NASSCOM: National Association of Software and Service Companies, an Indian non-governmental trade association and advocacy group.",
+            "case_studies": "Amazon's practice of listing its own products at the top of search results. The duopoly of Flipkart and Amazon in the Indian e-commerce market.",
+            "mnemonics": "Challenges of Digital Commerce (MMSM): **M**alpractices, **M**onopolies, **S**mall seller disadvantage, **M**ultiple platform registrations."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Digital commerce is reshaping the global business environment, but its potential is marred by anti-competitive practices, supply chain gaps and limited participation from MSMEs. Discuss the statement and highlight the role of Open Network Digital Commerce (ONDC) in democratizing e-commerce sector.",
+          "answer": "5. Lack of **trust in private players** among the general public.\n6. **Micro-level players** (local **Kirana stores**) not listed.\n\n### **For the Seller**\n- **Easy listing**.\n- Malpractices by platforms can be evaded.\n- Access to consumers.\n\n### **For the Buyer**\n- **Price comparison easier**.\n- No need of registering on multiple platforms.\n- Fair & Increased Choices.\n\n### **Role of ONDC in Democratising Digital Commerce**\n\n### **For the Government**\n- Data generated may be utilised for governance.\n- Ensures regulation of the sector.\n\n### **For Private Players**\n- Opens up new avenues for expansion.\n- Access to new consumers (in rural India).\n\nA **UPI-like revolution** in the E-commerce space can be initiated through **ONDC**.",
+          "fodder_material": {
+            "data_definitions": "Open Network Digital Commerce (ONDC): An initiative by the Department for Promotion of Industry and Internal Trade (DPIIT) to create a facilitative model for open e-commerce. UPI-like revolution: Refers to the transformative impact of the Unified Payments Interface (UPI) on digital payments in India.",
+            "case_studies": "The exclusion of local Kirana stores from major e-commerce platforms. The success of UPI as a public digital infrastructure.",
+            "mnemonics": "ONDC Benefits (SEBG): **S**ellers (Easy listing, Evade malpractices, Access consumers), **B**uyers (Price comparison, No multiple registrations, Fair choices), **G**overnment (Data for governance, Regulation), **P**rivate Players (New avenues, Access rural consumers)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the reasons for India's import dependence in edible oil. How far can National Mission on Oilseeds and Oil Palm (NMOOP) aid the country in becoming self-reliant in edible oil?",
+          "answer": "Edible oils form India's largest import bill after **crude oil & gold**. India imports around **60% of its needs & is the world's larger importer of edible oil**.\n\n### **Reasons for Import Dependence**\n1. **Cereal-centric agricultural policies**.\n2. **Low MSP for oilseeds**.\n3. **Palm Oil** -> Plantation crop + Long gestation period discourages farmers.\n4. **Political lobbying for cereals** (Rice-wheat).\n5. **Stagnation of acreage** under oilseeds.\n6. Lack of adoption of **HYV seeds**.\n7. **Huge consumer demand**.",
+          "fodder_material": {
+            "data_definitions": "Edible Oils: Oils derived from plants or animals, used in food preparation. MSP (Minimum Support Price): A form of market intervention by the Government of India to protect agricultural producers against any sharp fall in farm prices. HYV seeds: High Yielding Variety seeds.",
+            "case_studies": "India's import dependence on edible oils is a significant drain on foreign exchange reserves. The political lobbying for cereal crops like rice and wheat often overshadows support for oilseeds.",
+            "mnemonics": "Reasons for Edible Oil Import Dependence (CLPPLSH): **C**ereal-centric policies, **L**ow MSP, **P**alm oil issues, **P**olitical lobbying, **S**tagnation of acreage, **L**ack of HYV seeds, **H**uge consumer demand."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the reasons for India's import dependence in edible oil. How far can National Mission on Oilseeds and Oil Palm (NMOOP) aid the country in becoming self-reliant in edible oil?",
+          "answer": "Private players will be attracted through **viability-gap funding**.\n**Acreage under oilseeds will be increased**. (Southern & North Eastern states)\n\n### **Role of NMOOP in making India Self-Reliant**\n\n**High yielding varieties will be introduced**.\n\n**Price support from the government**.\n\nUse of **mechanisation & emerging technologies** in irrigation, post-harvest, etc.\n\n**NMOOP** may be a game-changer for India's oilseeds sector. However, care has to be maintained regarding **land degradation, health impacts of vegetable oils**, etc. The saved foreign exchange should be invested back in the oilseeds sector too.",
+          "fodder_material": {
+            "data_definitions": "National Mission on Oilseeds and Oil Palm (NMOOP): A government scheme aimed at increasing the production of oilseeds and oil palm to reduce import dependence. Viability-gap funding: Financial support provided by the government to make economically unviable but socially desirable projects viable.",
+            "case_studies": "Focus on Southern and North Eastern states for increasing oilseed acreage. The mission aims to introduce high-yielding varieties, similar to the Green Revolution's impact on cereals.",
+            "mnemonics": "NMOOP's Role (PAHPM): **P**rivate players attracted, **A**creage increased, **H**igh yielding varieties, **P**rice support, **M**echanisation & technology."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture subsidy regime in its present form fuels economic inefficiency and creates ecological imbalance. In this perspective, examine various issues related to farm subsidies. Also, recommend measures to rationalise the same.",
+          "answer": "India's agriculture subsidy bill stands at more than **2% of its GDP**, which has increased further due to disruptions due to **Russia-Ukraine crisis**.\n\n### **Issues related to Farm Subsidies**\n1. **Electricity subsidy** -> Waste water (**Flood irrigation**)\n2. **Diesel subsidy** -> + Import Bill.\n3. **Urea subsidy** -> **Land degradation**, Urea diverted for non-agri uses, **Eutrophication**.\n4. Most subsidies appropriated by **large farmers**\n5. High **fiscal burden**.\n6. **Cereal-centricism & Regional bias**.\n7. Discourages investments in increasing efficiency.",
+          "fodder_material": {
+            "data_definitions": "Farm Subsidies: Financial assistance provided by the government to farmers to support agricultural production and income. Eutrophication: The process by which a body of water becomes overly enriched with nutrients, leading to excessive growth of algae and depletion of oxygen.",
+            "case_studies": "The Russia-Ukraine crisis highlighted the vulnerability of global supply chains and increased subsidy burdens. Flood irrigation, often encouraged by electricity subsidies, leads to water wastage. Diversion of urea for non-agricultural uses is a common issue.",
+            "mnemonics": "Issues with Farm Subsidies (EDULFCD): **E**lectricity waste, **D**iesel import, **U**rea degradation, **L**arge farmer appropriation, **F**iscal burden, **C**ereal-centricism, **D**iscourages efficiency."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture subsidy regime in its present form fuels economic inefficiency and creates ecological imbalance. In this perspective, examine various issues related to farm subsidies. Also, recommend measures to rationalise the same.",
+          "answer": "8. **WTO sanctions** due to trade distortion.\n\n### **Measures to tackle these issues:**\n• Moving from **Indirect subsidies to Direct subsidies**\n• Focusing on **non-cereal crops** as well.\n• Encouraging investments in **R&D and water-efficient irrigation**.\n• **Direct Benefit Transfer (through JAM)** to prevent leakages, misallocation.\n• **Deregulation of Fertiliser sector** (**Shanta Kumar Committee**)\n\nIn this regard, direct subsidies / cash transfers may help ensure **behavioural changes in farmers**, as espoused by **Shanta Kumar Committee**. This will ensure **fiscal prudence** as well as farmer welfare.",
+          "fodder_material": {
+            "data_definitions": "WTO sanctions: Penalties imposed by the World Trade Organization for trade-distorting subsidies. Direct Benefit Transfer (DBT): A system where subsidies are directly transferred to beneficiaries' bank accounts. JAM Trinity: Jan Dhan-Aadhaar-Mobile, a government initiative to link bank accounts, Aadhaar numbers, and mobile numbers for efficient DBT.",
+            "case_studies": "The Shanta Kumar Committee recommended deregulation of the fertilizer sector and a shift to direct cash transfers. The JAM trinity is a key mechanism for implementing DBT.",
+            "mnemonics": "Measures to Rationalise Subsidies (DNRDD): **D**irect subsidies, **N**on-cereal focus, **R**&D investment, **D**BT, **D**eregulation of fertilizer sector."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you mean by 'dark matter' and why is it difficult to detect? How has the search for 'dark matter' shaped modern pursuits in science?",
+          "answer": "**'Dark Matter'** refers to the **void that exists between (& within) galaxies**. Earlier, it was believed to be a total vacuum (an absence of any mass), however, calculations of existing gravity and accelerations of galaxies pointed to the presence of mass, which was termed **'Dark Matter'**.\n\n**Dark Matter is difficult to detect** because it does not interact with surrounding matter (particles such as **electrons, protons, neutrinos**) making its measurement in- -possible for the existing devices.",
+          "fodder_material": {
+            "data_definitions": "Dark Matter: A hypothetical form of matter that is thought to account for approximately 27% of the universe's mass. It does not emit, absorb, or reflect light, making it invisible and difficult to detect directly. Neutrinos: Subatomic particles that are very difficult to detect because they interact very weakly with other matter.",
+            "case_studies": "The 'missing mass problem' in galaxy rotation curves and gravitational lensing observations provided early evidence for dark matter. Experiments like the Large Hadron Collider (LHC) search for new particles that could be dark matter candidates.",
+            "mnemonics": "Dark Matter Detection Difficulty (NISM): **N**o **I**nteraction with **S**urrounding **M**atter."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you mean by 'dark matter' and why is it difficult to detect? How has the search for 'dark matter' shaped modern pursuits in science?",
+          "answer": "Search for dark matter has shaped modern science in the following ways:\n1. **Elaborate measuring devices** (such as **Gamma Ray telescopes, X-ray observatories**) have been created - **Eg. James Webb Telescope** (Infrared)\n2. Complimentary fields such as **Gravitational Waves, Black Holes, 'Dark energy'** have developed.\n3. Searches for new elementary particles (such as **'Graviton'**) have led to the discovery of other particles (such as **neutrinos in LHC, CERN**).\n4. Fuels curiosity regarding the unexplored & unexplained Universe.\n\nHence, it is evident that the conception of **'Dark Matter'** has broadened the horizons of modern day Physics.",
+          "fodder_material": {
+            "data_definitions": "Graviton: A hypothetical elementary particle that mediates the force of gravity. Dark Energy: A hypothetical form of energy that is thought to be responsible for the accelerating expansion of the universe.",
+            "case_studies": "The James Webb Space Telescope (JWST) is a prime example of advanced observational technology. The Large Hadron Collider (LHC) at CERN has been instrumental in discovering new particles, including the Higgs boson and contributing to neutrino research.",
+            "mnemonics": "Impact of Dark Matter Search (DFPC): **D**evices, **F**ields, **P**articles, **C**uriosity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "The future of digital technologies lies in blurring lines between physical and virtual worlds. In this context, discuss the ways in which Metaverse can alter our everyday lives.",
+          "answer": "**Michael Schwab of the World Economic Forum** has postulated that emerging tech- -nologies blurring the line between physical, digital & biological worlds are leading the world into **'Industrial Revolution 4.0'**. These technologies include: **Genetic Engineering, 3D Printing, Internet of Things, Autonomous Cars & Robots, Quantum computers**, etc.\nOne application of this is the **Metaverse** which can be defined as a **virtual universe where people can live a digital life while performing functions such as engaging in trade, creating content, establishing contacts with other people**, etc.",
+          "fodder_material": {
+            "data_definitions": "Metaverse: A virtual-reality space in which users can interact with a computer-generated environment and other users. Industrial Revolution 4.0: The ongoing automation of traditional manufacturing and industrial practices, using smart technology.",
+            "case_studies": "Examples of IR 4.0 technologies include Genetic Engineering, 3D Printing, Internet of Things, Autonomous Cars & Robots, and Quantum computers.",
+            "mnemonics": "Metaverse Definition (VUDL): **V**irtual **U**niverse for **D**igital **L**ife. IR 4.0 Technologies (GAIQ): **G**enetic Engineering, **A**utonomous Cars, **I**oT, **Q**uantum Computers."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "The future of digital technologies lies in blurring lines between physical and virtual worlds. In this context, discuss the ways in which Metaverse can alter our everyday lives.",
+          "answer": "### **Impact of Metaverse in altering our lives:**\n1. **Blurring of the virtual & real world**.\n2. **Lively human interactions** → people can become part of virtual communities.\n3. **Transactions in crypto currencies** → may challenge national currencies.\n4. **Unregulated space** → illegal activities may flourish (buying / selling of drugs, child pornography).\n5. Platform for people to showcase talent. **Eg. NFTs**.\n6. Devastating **health issues** due to lack of physical activity, screen-time.\n\nDespite the endless possibilities it offers, its impact on the individual & society need to be analysed beforehand.",
+          "fodder_material": {
+            "data_definitions": "Cryptocurrencies: Digital or virtual currencies that use cryptography for security and operate independently of a central bank. NFTs (Non-Fungible Tokens): Unique digital assets that represent ownership of real-world items like art, music, in-game items, and videos.",
+            "case_studies": "The rise of virtual communities and digital economies within platforms like Decentraland or The Sandbox. Concerns about illegal activities like drug sales and child pornography in unregulated online spaces have been raised by law enforcement agencies.",
+            "mnemonics": "Metaverse Impacts (BHCTUH): **B**lurring worlds, **H**uman interactions, **C**rypto transactions, **U**nregulated space, **T**alent platform, **H**ealth issues."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Underline factors responsible for poor solid waste management in Indian cities. In what ways can the trinity of citizens, businesses, and the governments tackle this hazard.",
+          "answer": "Pictures of giant landfills across major Indian cities & contamination of freshwater sources (**70% contaminated, as per NITI Aayog**) point to the poor solid waste management in Indian cities.\n\n### **FACTORS RESPONSIBLE**\n- **Waste collection machinery** - Fragmented, informal, unscientific.\n- **Lack of expertise, funds in Municipal Boards** (Urban bodies).\n- Lack of **waste-to-energy plants** as well as inadequate waste treatment plants.\n- **Segregation of waste not done** - Unsuitable for recycling.\n- Lack of awareness regarding the **5Rs of waste management**.",
+          "fodder_material": {
+            "data_definitions": "Solid Waste Management (SWM): The process of collecting, treating, and disposing of solid waste. NITI Aayog: National Institution for Transforming India, a policy think tank of the Government of India. 5Rs of Waste Management: Refuse, Reduce, Reuse, Repurpose, Recycle.",
+            "case_studies": "The Ghazipur landfill in Delhi or the Deonar landfill in Mumbai are examples of giant landfills. NITI Aayog reports highlight the severe contamination of freshwater sources due to poor waste management.",
+            "mnemonics": "Factors for Poor SWM (WLLSL): **W**aste collection machinery, **L**ack of expertise/funds, **L**ack of WTE plants, **S**egregation not done, **L**ack of awareness."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Underline factors responsible for poor solid waste management in Indian cities. In what ways can the trinity of citizens, businesses, and the governments tackle this hazard.",
+          "answer": "### **TACKLING SOLID WASTE MANAGEMENT**\n\n### **CITIZENS**\n• Awareness regarding:\n- **RECYCLING**\n- **REUSING**\n- **REFURBISHING**\n• **Segregation at source** itself can be done by citizens.\n• Refraining **Fast Fashion & Mindless Consumerism**.\n\n### **BUSINESSES**\n• Adoption of **CIRCULAR ECONOMY** approach.\n• **Reducing Waste** (**Zero-Liquid Discharge Strategy**)\n• **Remunerative business models** for wastes should be developed.\n\n### **GOVERNMENT**\n• Tackling the problem of\n- **FUNDS**\n- **FUNCTIONS**\n- **FUNCTIONARIES**\nin urban local bodies.\n• Engaging with private sector to install **WTE plants**.\n• Regularising **rag-pickers**.\n\nSynergy between the civil, political & economic society can usher India into an era of **\"Swachh Bharat, Swastha Bharat\"**.",
+          "fodder_material": {
+            "data_definitions": "Circular Economy: An economic system aimed at eliminating waste and the continual use of resources. Zero-Liquid Discharge (ZLD): A water treatment process in which all wastewater is purified and recycled, leaving zero liquid waste. Swachh Bharat, Swastha Bharat: A vision for a clean and healthy India.",
+            "case_studies": "Many cities are implementing source segregation programs. Companies like Hindustan Unilever have adopted ZLD strategies. The Swachh Bharat Abhiyan is a national campaign for cleanliness.",
+            "mnemonics": "Trinity for SWM (CBG): **C**itizens (Awareness, Segregation, Refrain), **B**usinesses (Circular Economy, Reduce Waste, Remunerative models), **G**overnment (Funds, Functions, Functionaries, WTE plants, Rag-pickers)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Ever-increasing competition to control land resources has not only led to environmental degradation but also fuelled social instability, poverty, and migration. Discuss the multidimensional effects of Land Degradation. How can we achieve Land Degradation Neutrality (LDN)?",
+          "answer": "According to the **Land Degradation Atlas of India, 30% of India's land has been degraded & faces desertification**.\n\n### **MULTIDIMENSIONAL EFFECTS OF LAND DEGRADATION**\n1. **Food inflation**.\n2. **Non-remunerative agriculture** (Rising input costs of fertilisers)\n3. **Vicious cycle**: Degraded Land → More Chemical Fertilisers put in soil → more degradation.\n4. **Fiscal burden** due to loan waivers, subsidies.\n5. **Reduced water table** (Less water holding capacity of soil).\n6. **Biodiversity loot**\n7. **Population pressures** → Food insecurity",
+          "fodder_material": {
+            "data_definitions": "Land Degradation: The deterioration in the quality of land, its productivity, and biodiversity. Desertification: A type of land degradation in drylands where biological productivity is lost due to natural processes or human activities. Land Degradation Atlas of India: A report by ISRO that maps and quantifies land degradation.",
+            "case_studies": "The vicious cycle of degraded land requiring more chemical fertilizers is evident in many agricultural regions. The fiscal burden of loan waivers and subsidies often arises from non-remunerative agriculture due to land degradation.",
+            "mnemonics": "Multidimensional Effects of Land Degradation (FNVFRBP): **F**ood inflation, **N**on-remunerative agriculture, **V**icious cycle, **F**iscal burden, **R**educed water table, **B**iodiversity loss, **P**opulation pressures."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Ever-increasing competition to control land resources has not only led to environmental degradation but also fuelled social instability, poverty, and migration. Discuss the multidimensional effects of Land Degradation. How can we achieve Land Degradation Neutrality (LDN)?",
+          "answer": "### **Steps to achieve Land degradation Neutrality :**\n1. **Micro-irrigation techniques**.\n2. **Integrated Farmland Management**.\n3. **Organic Farming, Natural Fertilisers**.\n4. Creation of **Shelter Belts** (to prevent topsoil erosion).\n5. Preventing **over-grazing by cattle**.\n6. **Rationalising Farm subsidies** (Diesel, Electricity, Urea).\n7. **Afforestation**.\n8. Techniques such as **Mulching, Inter-cropping, Agro Forestry**.\n9. **International cooperation**: **UNCCD, REDD+**\n10. **Civil society**: **#SAVE SOIL Campaign**.\n\nThese steps will put India on the path to achieve its **LDN targets under the Bonn Challenge**.",
+          "fodder_material": {
+            "data_definitions": "Land Degradation Neutrality (LDN): A state whereby the amount and quality of land resources necessary to support ecosystem functions and services and enhance food security remain stable or increase within specified spatial and temporal scales. UNCCD: United Nations Convention to Combat Desertification. REDD+: Reducing Emissions from Deforestation and Forest Degradation. Bonn Challenge: A global effort to bring 150 million hectares of the world’s deforested and degraded land into restoration by 2020 and 350 million hectares by 2030.",
+            "case_studies": "The #SAVE SOIL Campaign by Sadhguru is a prominent civil society initiative. India is a signatory to UNCCD and has committed to the Bonn Challenge.",
+            "mnemonics": "Steps for LDN (MIOOSRATICS): **M**icro-irrigation, **I**ntegrated management, **O**rganic farming, **S**helter belts, **O**ver-grazing prevention, **R**ationalising subsidies, **A**fforestation, **T**echniques (Mulching, Inter-cropping, Agro Forestry), **I**nternational cooperation, **C**ivil society."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "While addressing the broader challenges of national security the finer questions of human security are often overlooked. What do you understand by human security? Also, recommend measures to build a robust human security paradigm?",
+          "answer": "**Human Security** can be defined as the **protection of individuals against criminal activities** such as murder, rape, lone-wolf terrorist attacks, mob lynchings, cybercrimes, etc.\n\nVarious factors - such as issues with the **criminal justice system, judicial delays, police department inefficiencies, lack of coordination between centre & state** (**Law & Order state subject**), lack of combat training of the masses and a lack of security awareness has pushed **'Human security'** to the backseat.",
+          "fodder_material": {
+            "data_definitions": "Human Security: A paradigm that emphasizes the protection of individuals from various threats, including violence, poverty, and environmental degradation. Law & Order: A subject under the State List in the Seventh Schedule of the Indian Constitution.",
+            "case_studies": "Examples of threats to human security include mob lynchings, cybercrimes, and lone-wolf terrorist attacks. The challenges in the criminal justice system, such as judicial delays, directly impact individual security.",
+            "mnemonics": "Human Security Definition (PICA): **P**rotection of **I**ndividuals against **C**riminal **A**ctivities. Factors Overlooking Human Security (CJPLTL): **C**riminal justice issues, **J**udicial delays, **P**olice inefficiencies, **L**ack of coordination, **T**raining lack, **L**ack of awareness."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "While addressing the broader challenges of national security the finer questions of human security are often overlooked. What do you understand by human security? Also, recommend measures to build a robust human security paradigm?",
+          "answer": "Coordination between centre & state (**Law & Order can be brought under Concurrent List**)\n\n### **MEASURES TO BUILD A ROBUST HUMAN SECURITY PARADIGM**\n\n• **Security drills, Martial Arts Training** for students, adults.\n\n• Spreading **awareness regarding suspicious activity, cybercrimes**\n\n• Fixing the **Criminal Justice system** (**recommendations of Malimath Committee**)\n\n• Ensuring **coordination & information sharing** between the various military, paramilitary & police agencies.\n\nThus, a comprehensive interlinking of National & Human Security is required in order to fulfill the **social contract**.",
+          "fodder_material": {
+            "data_definitions": "Concurrent List: A list of 52 items in the Seventh Schedule to the Constitution of India, on which both the Union and State governments have legislative power. Social Contract: An implicit agreement among the members of a society to cooperate for social benefits.",
+            "case_studies": "The Malimath Committee (2003) provided extensive recommendations for reforms in the criminal justice system. Initiatives like 'Cyber Jaagrookta Diwas' aim to spread awareness about cybercrimes.",
+            "mnemonics": "Measures for Human Security (CSAFC): **C**oordination (Centre-State), **S**ecurity drills, **A**wareness, **F**ixing CJS, **C**oordination (Agencies)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Border management in the country is as much an endeavour in forging developmental partnerships with the locals as it is an exercise in managing cross-border threats. Elucidate.",
+          "answer": "**Border Management** refers to the putting in place of measures to ensure territorial sovereignty & prevent trespassing of foreign nefarious elements in the country. With a land border of **15,000 km+**, border management is of prime importance for India.\n\nAn underdeveloped border population leads to the following threats:\n1. May play **supporting role in exchange for monetary benefits**. **Eg. Drugs in Punjab**.\n2. **Disenchantment with government** -> may join militant secessionist groups. **Eg. North-East**.\n3. Act as **informants for smugglers, traffickers**.\n4. Hostile neighbours may try to attract",
+          "fodder_material": {
+            "data_definitions": "Border Management: The coordinated efforts by a state to control and regulate its borders, including preventing illegal activities and ensuring security. Territorial Sovereignty: The exclusive right of a state to exercise its powers within its territory.",
+            "case_studies": "The issue of drug trafficking in Punjab, often linked to cross-border activities. The historical context of militant secessionist groups in the North-East, sometimes fueled by local disenchantment.",
+            "mnemonics": "Threats from Underdeveloped Border Population (SDIH): **S**upporting role for illicit activities, **D**isenchantment with government, **I**nformants for smugglers, **H**ostile neighbours' influence."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Border management in the country is as much an endeavour in forging developmental partnerships with the locals as it is an exercise in managing cross-border threats. Elucidate.",
+          "answer": "them through economic might.\n**Eg. Chinese 5G in Arunachal Pradesh border**.\n5. **Illiteracy & lack of awareness** → makes them target of misinformation & radicalisation.\n**Eg. Kashmiri Youth crossing border**.\n\nIn light of this, forging **developmental partnerships with locals** becomes important. Various initiatives such as the creation of **DONER, Vibrant Village Program, Border Haats, Border infrastructure creation & setting up of Army Hospitals and schools** in border regions are a step in the right direction. Valuable lessons can be drawn from the **USA-Mexico Border Development model** as well.",
+          "fodder_material": {
+            "data_definitions": "DONER: Development of North Eastern Region, a ministry dedicated to the socio-economic development of the North Eastern states. Vibrant Village Program: A government scheme to develop villages along India's northern border. Border Haats: Traditional markets set up along international borders to facilitate local trade.",
+            "case_studies": "The influence of Chinese 5G infrastructure in border areas of Arunachal Pradesh. Radicalization of Kashmiri youth, sometimes involving cross-border elements. The USA-Mexico Border Development model offers insights into integrated border management.",
+            "mnemonics": "Developmental Partnerships (DVBAI): **D**ONER, **V**ibrant Village Program, **B**order Haats, **A**rmy Hospitals/Schools, **I**nfrastructure creation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "The much-cherished demographic dividend of India can be leveraged only if the twin challenges of unemployment and unemployability are addressed holistically. Comment.",
+          "answer": "With a **median age of 29** and around **62% of the population of working-age (15-59)**, India is in the middle of a **demographic dividend**, which is set to peak around **2041**.\n\n### **Leveraging the demographic dividend involves:**\n\n[**HEALTH & NUTRITIONAL OUTCOMES**] [**EDUCATIONAL OUTCOMES**] [**SKILL DEVELOPMENT**]\n\nWith only **2.3% of the workforce undergoing skilled training (UNDP India Skill Report)** & a dismal ranking of **106 on the Human Capital Index**, India's demographic dividend may turn into a **demographic disaster**.",
+          "fodder_material": {
+            "data_definitions": "Demographic Dividend: The accelerated economic growth that can result from a decline in a country's birth and death rates and the subsequent change in the age structure of the population. Human Capital Index: A measure of the human capital that a child born today can expect to attain by age 18.",
+            "case_studies": "UNDP India Skill Report highlights the low percentage of skilled workforce in India. India's low ranking on the Human Capital Index indicates a significant challenge in leveraging its demographic potential.",
+            "mnemonics": "Leveraging Demographic Dividend (HES): **H**ealth & Nutritional Outcomes, **E**ducational Outcomes, **S**kill Development."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "The much-cherished demographic dividend of India can be leveraged only if the twin challenges of unemployment and unemployability are addressed holistically. Comment.",
+          "answer": "### **Challenges of Unemployment & Unemployability**\n\n### *Reasons*\n1. Lack of **Industry-Academia linkage**.\n2. **Outdated curriculum** in the wake of **Industrial Revolution 4.0**.\n3. **Poverty** -> leads to poor health, nutrition, education.\n4. **Jobless Growth in India** (Service sector **55% of GDP but employs only 30%**.)\n5. Lack of a well-developed **Manufacturing & MSME sector** (Labour-Intensive).\n6. **Poor quality education** -> lack of a focus on vocational education.\n7. **Voluntary unemployment**.\n8. Problem of **Underemployment (NITI Aayog)**\n\nIf these challenges are not addressed, joblessness may lead to",
+          "fodder_material": {
+            "data_definitions": "Unemployment: The state of being without a job but actively seeking one. Unemployability: The state of being unable to find a job due to a lack of necessary skills or qualifications. Jobless Growth: Economic growth that does not lead to a significant increase in employment.",
+            "case_studies": "The impact of Industrial Revolution 4.0 necessitates a skilled workforce, which India currently lacks. The disparity between the service sector's contribution to GDP and its employment share highlights jobless growth.",
+            "mnemonics": "Reasons for Unemployment & Unemployability (IOPJLPUU): **I**ndustry-Academia linkage gap, **O**utdated curriculum, **P**overty, **J**obless growth, **L**ack of Mfg/MSME, **P**oor quality education, **V**oluntary unemployment, **U**nderemployment."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "The much-cherished demographic dividend of India can be leveraged only if the twin challenges of unemployment and unemployability are addressed holistically. Comment.",
+          "answer": "increased **social tensions (Agniveer protests), crime & delinquency** and disenchantment towards the government / public functionaries.\nIt may also lead to unhealthy rates of **migrations, economic downturn** (& rising rates of poverty) as well as rise in **economic inequalities**.\nHence, tackling these issues is paramount to leveraging our demographic dividend.\n**PMKVY 4.0 (Budget 2023)**, emphasis on the **tourism, manufacturing, textile, MSME & agriculture sector** are steps in the right direction to achieve **SDG 8 targets (Full & Productive Employment)**.",
+          "fodder_material": {
+            "data_definitions": "PMKVY 4.0: Pradhan Mantri Kaushal Vikas Yojana, a flagship skill development scheme of the Government of India. SDG 8: Decent Work and Economic Growth, aiming to promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all.",
+            "case_studies": "The Agniveer protests highlighted social tensions arising from employment concerns. PMKVY 4.0 in Budget 2023 signifies government's focus on skill development.",
+            "mnemonics": "Consequences of Unaddressed Challenges (SCDMEI): **S**ocial tensions, **C**rime & delinquency, **D**isenchantment, **M**igrations, **E**conomic downturn, **I**nequalities."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "While infrastructure can act as the force multiplier to achieve a 5 trillion USD economy, Gat-ishakti masterplan can play a similar role for the growth of infrastructure. Elaborate.",
+          "answer": "To achieve the ambitious target of **$5 Trillion economy**, India announced the **₹ 111 Lakh Crore National Infrastructure Pipeline (2021-25)**.\n\n### **INFRASTRUCTURE AS A FORCE MULTIPLIER:**\n→ Creates **demand in the economy**.\n→ Brings **efficiency in the economy** (Necessary for **Export Competitiveness**)\n→ Brings down **Logistics Cost (currently at 14%)**\n→ **Crowds-in private investment**.\n→ **Capital expenditure** → Counter-cyclical (leads to Economic Growth)\n→ Creation of **jobs in the economy**.",
+          "fodder_material": {
+            "data_definitions": "National Infrastructure Pipeline (NIP): A government initiative to provide world-class infrastructure across the country and improve the quality of life for all citizens. Logistics Cost: The total cost associated with the transportation, storage, and handling of goods.",
+            "case_studies": "India's target of a $5 trillion economy relies heavily on robust infrastructure. Reducing logistics costs is crucial for enhancing India's export competitiveness.",
+            "mnemonics": "Infrastructure as Force Multiplier (DELPCJ): **D**emand creation, **E**fficiency, **L**ogistics cost reduction, **P**rivate investment, **C**apital expenditure, **J**ob creation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "While infrastructure can act as the force multiplier to achieve a 5 trillion USD economy, Gat-ishakti masterplan can play a similar role for the growth of infrastructure. Elaborate.",
+          "answer": "In light of this, **Union Budget 2022-23** laid out **PM Gati Shakti** as one of its 4 main pillars.\n\n### **Role of Gati Shakti masterplan in Infrastructure growth:**\n\n1. Will bring **synergy & break silos** (**16 Ministries on one platform**).\n2. Will ensure **faster clearances** (land acquisition, environmental clearances).\n3. **7 Major pillars** have been highlighted:\n\n### **INDIA'S INFRASTRUCTURE GROWTH**\n[Diagram: A temple-style structure with 7 pillars labeled: **Waterways, Roads, Railways, Ports, Airways, Mass Transport, Logistics Infra**, resting on a base labeled **GATI SHAKTI**]\n\n4. One common **digital platform** -> will provide real time updates on progress.",
+          "fodder_material": {
+            "data_definitions": "PM Gati Shakti: A national master plan for multi-modal connectivity, aimed at integrated planning and coordinated implementation of infrastructure connectivity projects. Silos: Isolated systems or departments that do not communicate or collaborate effectively.",
+            "case_studies": "The integration of 16 ministries under one platform is a key feature of Gati Shakti. Faster clearances for land acquisition and environmental approvals are critical for project execution.",
+            "mnemonics": "Gati Shakti's Role (SFPD): **S**ynergy & breaking silos, **F**aster clearances, **P**illars (7), **D**igital platform."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "While infrastructure can act as the force multiplier to achieve a 5 trillion USD economy, Gat-ishakti masterplan can play a similar role for the growth of infrastructure. Elaborate.",
+          "answer": "5. **Cooperation with states & private sector** envisaged.\n6. **Gati Shakti vishwavidyalaya** to be established.\n\nAs part of the plan, record **highways construction, Bharat Mala, Parwat Mala, Sagarmala Projects, Multi-modal logistics parks, roll-out of Vande Bharat trains & record budget outlay for railways (₹ 2.4L Crore), expansion of airport networks & inland waterways** have been initiated.\n\nThus, **PM Gati Shakti** in consonance with the **National Logistics Policy 2022** can propel India towards achieving **SDG 9**.",
+          "fodder_material": {
+            "data_definitions": "Gati Shakti Vishwavidyalaya: A university focused on transport and logistics education. Bharat Mala Pariyojana: A centrally-sponsored and funded road and highways project. Sagarmala Project: A national program to accelerate port-led development. SDG 9: Industry, Innovation, and Infrastructure.",
+            "case_studies": "The establishment of Gati Shakti Vishwavidyalaya. Projects like Bharat Mala, Parwat Mala, and Sagarmala are key components. The introduction of Vande Bharat trains and the National Logistics Policy 2022 are significant steps.",
+            "mnemonics": "Gati Shakti Initiatives (CVHBP SMVRAI): **C**ooperation, **V**ishwavidyalaya, **H**ighways, **B**harat Mala, **P**arwat Mala, **S**agarmala, **M**ulti-modal parks, **V**ande Bharat, **R**ailway outlay, **A**irports, **I**nland waterways."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture is both the cause and a casualty of climate change. In what ways climate change affects agriculture? Suggest ways to make agriculture climate resilient.",
+          "answer": "**Economic Survey 2018** stated that with every **1°C rise in global temperature, agricultural income would reduce by 6%**. Agriculture & climate change share a complex & interrelated relationship.\n\n### **AGRICULTURE AS A CAUSE OF CLIMATE CHANGE**\n- **Clearing of land under forests**.\n- **Monoculture** → desertification\n- **Greenhouse gases released**. (**Eg. Methane in rice field flooding**)\n- **Stubble burning** releases greenhouse gases.\n- **Water-intensive** → changes micro-climate.",
+          "fodder_material": {
+            "data_definitions": "Climate Change: A long-term shift in global or regional climate patterns. Monoculture: The cultivation of a single crop in a given area. Stubble Burning: The practice of intentionally setting fire to the straw stubble that remains after grains have been harvested.",
+            "case_studies": "Economic Survey 2018 highlighted the economic impact of rising temperatures on agriculture. Methane emissions from rice paddies and greenhouse gases from stubble burning are significant contributors to climate change.",
+            "mnemonics": "Agriculture as a Cause of Climate Change (CMGSW): **C**learing forests, **M**onoculture, **G**reenhouse gases, **S**tubble burning, **W**ater-intensive practices."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture is both the cause and a casualty of climate change. In what ways climate change affects agriculture? Suggest ways to make agriculture climate resilient.",
+          "answer": "### **IMPACT OF CLIMATE CHANGE ON AGRICULTURE**\n1. **Reduced productivity**.\n2. Climate change-induced **Droughts & Floods** → destroys crops & livestock\n3. **Extreme weather events** → crop loss.\n4. **Sea level rise** → loss of farmland.\n5. **Reduced milk output** in livestock.\n6. **Smaller window for sowing, harvesting crops**.\n7. **New pests may emerge** (**Eg. Locust attack was attributed to Climate change**)\n\n### **WAYS TO MAKE AGRICULTURE CLIMATE-RESILIENT**\n1. Growing **climate resilient crops**. **Eg. Millets**.\n2. **Agricultural Insurance penetration** - use of remote sensing, drones, etc.",
+          "fodder_material": {
+            "data_definitions": "Climate-Resilient Agriculture: An approach that includes sustainable intensification of agriculture, adaptation to climate change, and mitigation of greenhouse gas emissions. Millets: A group of highly variable small-seeded grasses, widely grown around the world as cereal crops or grains for fodder and human food.",
+            "case_studies": "Recent locust attacks in India and East Africa have been linked to climate change. Millets are increasingly promoted as climate-resilient crops due to their ability to grow in harsh conditions.",
+            "mnemonics": "Impact of Climate Change on Agriculture (RDESRSN): **R**educed productivity, **D**roughts & floods, **E**xtreme weather, **S**ea level rise, **R**educed milk output, **S**maller sowing window, **N**ew pests. Ways to Make Agriculture Climate-Resilient (CRAI): **C**limate resilient crops, **R**emote sensing/drones, **A**gricultural **I**nsurance."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Agriculture is both the cause and a casualty of climate change. In what ways climate change affects agriculture? Suggest ways to make agriculture climate resilient.",
+          "answer": "3. Changing **cropping patterns & methods of irrigation**. **Eg. Intercropping, Alley cropping and Micro-irrigation**.\n4. Developing **early Warning Systems**.\n5. **Climate Smart Agri practices (FAO)**.\n6. **Nature based solutions**. **Eg. Zero-budget Natural Farming**.\n7. Growing **local species**.\n\nIn this regard, initiatives such as **Green Ag (Mizoram), National Institute of Climate Resilient Agriculture (ICAR), National Mission for Sustainable Agriculture & Soil Health Card Scheme** can help in achieving resilience.",
+          "fodder_material": {
+            "data_definitions": "Intercropping: Growing two or more crops in proximity. Alley Cropping: Planting rows of trees or shrubs at wide spacings with a companion crop cultivated in the alleyways. Micro-irrigation: A modern irrigation method that applies water directly to the plant root zone. Zero-budget Natural Farming (ZBNF): A method of farming that involves no credit and no use of chemical fertilizers.",
+            "case_studies": "FAO promotes Climate Smart Agriculture (CSA). Zero-budget Natural Farming is a prominent nature-based solution. Initiatives like Green Ag in Mizoram and the Soil Health Card Scheme contribute to climate resilience.",
+            "mnemonics": "Ways to Make Agriculture Climate-Resilient (CECNL): **C**ropping patterns, **E**arly warning systems, **C**limate Smart Agri practices, **N**ature based solutions, **L**ocal species."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "As an organization of the producers, by the producers and for the producers, Farmer Producer Organizations (FPOs) can resolve the multiple issues plaguing agriculture. Critically examine.",
+          "answer": "**Farmer Producer Organisations (FPOs)** refer to organisations formed by farmers on the lines of a **cooperative** - with the primary function of **aggregation of demands, needs and agricultural production**.\n\n### **Role of FPOs in resolving issues:**\n1. Issue of **Land Fragmentation** -> **Collective farming** can be done under an FPO.\n2. Lack of **political representation & voicing of demands** by small & marginal farmers -> FPOs can negotiate on their behalf.\n3. Help achieve **'Economies of Scale'** ->",
+          "fodder_material": {
+            "data_definitions": "Farmer Producer Organization (FPO): A legal entity formed by farmers, often on the lines of a cooperative, to collectively manage their agricultural activities. Economies of Scale: The cost advantages that enterprises obtain due to their scale of operation.",
+            "case_studies": "Collective farming through FPOs can address the challenges of land fragmentation. FPOs empower small and marginal farmers by providing a collective voice and negotiation power.",
+            "mnemonics": "Role of FPOs (LPE): **L**and fragmentation resolution, **P**olitical representation, **E**conomies of scale."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "As an organization of the producers, by the producers and for the producers, Farmer Producer Organizations (FPOs) can resolve the multiple issues plaguing agriculture. Critically examine.",
+          "answer": "enhanced agricultural productivity, lower input costs.\n\n4. FPOs can **negotiate with private players** in case of **contract farming**.\n\n5. Creation of **Social Capital, democratic decision-making, fair representation**.\n\n6. FPOs can perform the task of **marketing of produce** -> augment farm incomes.\n\n7. Access **institution based credit & agricultural insurance**.\n\n### **However, FPOs are plagued by issues such as:**\n1. **Not enough FPOs** in India.\n2. Lack of **expertise, Trained personnel**.\n3. **Politicisation**.\n4. Lack of access to **credit (NABARD)**.",
+          "fodder_material": {
+            "data_definitions": "Contract Farming: Agricultural production carried out according to an agreement between a farmer and a buyer. Social Capital: The networks of relationships among people who live and work in a particular society, enabling that society to function effectively. NABARD: National Bank for Agriculture and Rural Development, an apex development financial institution.",
+            "case_studies": "FPOs facilitate contract farming arrangements, benefiting both farmers and buyers. NABARD plays a crucial role in providing credit to FPOs, but access remains a challenge.",
+            "mnemonics": "FPO Benefits (NSMC): **N**egotiate with private players, **S**ocial capital, **M**arketing, **C**redit & insurance. FPO Issues (NLPL): **N**ot enough FPOs, **L**ack of expertise, **P**oliticisation, **L**ack of credit."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "As an organization of the producers, by the producers and for the producers, Farmer Producer Organizations (FPOs) can resolve the multiple issues plaguing agriculture. Critically examine.",
+          "answer": "5. Access to **markets hindered (APMC issue)**.\n6. **Internal divisions** in decision-making.\n7. **Modern modes of marketing** seldom employed.\n8. Lack of **warehousing, cold storage infrastructure** at the farm-gates.\n9. **Bureaucratic apathy & delays**.\n\nThe experience of collectives of **tulip farmers in Netherlands** can be adopted to revamp FPOs in India. **Union Budget 2021-22 announcement of creation of 10,000 new FPOs** is a good beginning to achieve the larger of **'Doubling Farmer's Income'**.",
+          "fodder_material": {
+            "data_definitions": "APMC (Agricultural Produce Market Committee): Marketing boards established by state governments in India to regulate agricultural markets. Doubling Farmer's Income: A government goal to increase farmers' income by 2022 (now extended).",
+            "case_studies": "The APMC system often creates barriers for FPOs to access markets directly. The success of tulip farmer collectives in the Netherlands provides a model for FPO development. The Union Budget 2021-22's focus on creating 10,000 new FPOs is a significant policy step.",
+            "mnemonics": "FPO Issues (MIMWB): **M**arket access, **I**nternal divisions, **M**odern marketing, **W**arehousing lack, **B**ureaucratic apathy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Vaccines have proven to be a vital tool in controlling the virulent effects of the SARS-CoV-2. Explaining various types of vaccines, enumerate steps involved in their development.",
+          "answer": "The elimination of deadly diseases like **Polio & Smallpox** have been made possible through the advent of vaccines. Vaccines work on the principle of **acquired immunity**. They introduce the disease-causing germ (**Antigen**) which makes the body manufacture **Antibodies** to kill the foreign particle. At the same time **memory cells** are produced which remember the antigen (its protein structure). Whenever the body comes in contact with the antigen (or its similar cousins), it initiates an immune response. This",
+          "fodder_material": {
+            "data_definitions": "Vaccine: A biological preparation that provides active acquired immunity to a particular infectious disease. Acquired Immunity: Immunity that develops after exposure to a specific antigen. Antigen: A substance that causes the immune system to produce antibodies against it. Antibody: A protein produced by the immune system in response to the presence of a foreign substance (antigen). Memory Cells: Long-lived lymphocytes that are responsible for the rapid and strong immune response to a pathogen upon re-exposure.",
+            "case_studies": "The successful eradication of Polio and Smallpox through global vaccination campaigns. SARS-CoV-2 (COVID-19) pandemic highlighted the critical role of vaccines.",
+            "mnemonics": "Vaccine Principle (AAM): **A**cquired immunity, **A**ntigen-**A**ntibody response, **M**emory cells."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Vaccines have proven to be a vital tool in controlling the virulent effects of the SARS-CoV-2. Explaining various types of vaccines, enumerate steps involved in their development.",
+          "answer": "either prevents infection altogether or makes the symptoms less intense.\n\n### **TYPES OF VACCINES**\n\nThe different types depend on the method of introduction of antigen in the body:\n\n1. **Attenuated Live Virus Vaccines**: Virus itself introduced, but after dampening its effects.\n2. **Inactivated (Dead) Vaccines**: Dead sample of the virus is introduced.\n3. **Viral vector vaccines**: Another harmless virus (usually **adenovirus**) used as carrier. **Eg. Covishield**\n4. **Subunit vaccines**: Not the whole virus, but subunits (**mRNA or DNA**) introduced -> body itself tricked into manufacturing the virus (through encoding **Eg. Pfizer**. of mRNA or DNA).",
+          "fodder_material": {
+            "data_definitions": "Attenuated Live Virus Vaccines: Use a weakened form of the virus. Inactivated (Dead) Vaccines: Use a killed version of the germ. Viral Vector Vaccines: Use a modified version of a different virus (the vector) to deliver important instructions to our cells. Subunit Vaccines: Use only specific pieces of the germ (e.g., its protein, sugar, or capsid). mRNA Vaccines: Deliver messenger RNA (mRNA) that instructs cells to make a protein, triggering an immune response.",
+            "case_studies": "Covishield (Oxford-AstraZeneca vaccine) is an example of a viral vector vaccine. Pfizer-BioNTech and Moderna vaccines are examples of mRNA subunit vaccines.",
+            "mnemonics": "Types of Vaccines (AIVS): **A**ttenuated Live, **I**nactivated (Dead), **V**iral Vector, **S**ubunit (mRNA/DNA)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Vaccines have proven to be a vital tool in controlling the virulent effects of the SARS-CoV-2. Explaining various types of vaccines, enumerate steps involved in their development.",
+          "answer": "Antigens (Proteins) - Introduced by Vaccine\nSARS\nCoV-2\nAntibody (Usually T-cells)\nproduced\n\n**Fig. Working of Vaccine**\n\nSteps involves in virus development includes Experimentation in **bio safety Labs** (after **genetic mapping of the virus** to determine its protein structure). This is then followed by **Stage 1 to Stage 4 administration on people** (from a handful to thousands in number).\n\nThe invention of vaccines & newer technologies (**mRNA, Nasal vaccines**) have invited both celebration & cynicism (**Anti-Vax Campaign in USA**). It is important to maintain **transparency in vaccine development** to ensure public trust.",
+          "fodder_material": {
+            "data_definitions": "T-cells: A type of lymphocyte (white blood cell) that plays a central role in cell-mediated immunity. Genetic Mapping: The process of determining the relative positions of genes on a chromosome. Vaccine Development Stages: Typically involve exploratory, preclinical, clinical development (Phases 1-3), regulatory review, manufacturing, and quality control (Phase 4).",
+            "case_studies": "The rapid development of mRNA and Nasal vaccines during the COVID-19 pandemic. The 'Anti-Vax Campaign' in the USA highlights public skepticism and the importance of transparency.",
+            "mnemonics": "Vaccine Development Steps (ES): **E**xperimentation (Biosafety Labs, Genetic Mapping), **S**tage 1-4 Trials."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Quantum computing can herald transformative changes in various fields of human engagements that are beyond the capacity of traditional computers. Describe quantum computing and list its advantages over traditional computers.",
+          "answer": "**Quantum Computing** refers to the use of **particle behaviour at the sub-atomic level, like quantum entanglement & superposition** – to achieve much higher levels of **speed & accuracy** compared to traditional computers.\n\nIt can herald transformative changes in the following fields:\n1. **Secured communication**. (**Quantum Key Distribution**).\n2. **Big Data Analysis** (Much faster).\n3. **Climate Modelling**.\n4. **Seismic Analysis / Disaster prediction**.\n5. Applications in **biotechnology** → drug testing, vaccine development.",
+          "fodder_material": {
+            "data_definitions": "Quantum Computing: A new type of computing that harnesses the phenomena of quantum mechanics, such as superposition and entanglement, to perform calculations. Quantum Entanglement: A phenomenon where two or more quantum particles become linked in such a way that they share the same fate, even when separated by vast distances. Superposition: A principle that states a quantum system can exist in multiple states simultaneously. Quantum Key Distribution (QKD): A secure communication method that uses quantum mechanics to encrypt and distribute cryptographic keys.",
+            "case_studies": "Drug discovery and vaccine development are areas where quantum computing could significantly accelerate research. Climate modeling and disaster prediction could benefit from its enhanced computational power.",
+            "mnemonics": "Quantum Computing Definition (PBSHSA): **P**article **B**ehaviour at **S**ub-atomic level for **H**igher **S**peed & **A**ccuracy. QC Applications (SBCSB): **S**ecured communication, **B**ig data analysis, **C**limate modelling, **S**eismic analysis, **B**iotechnology."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Quantum computing can herald transformative changes in various fields of human engagements that are beyond the capacity of traditional computers. Describe quantum computing and list its advantages over traditional computers.",
+          "answer": "6. **Defence** -> High-end weapon development.\n7. **Mathematical / Financial Modelling**.\n\n### **Advantages over traditional computers:**\n\n1. **Faster speeds of calculations**.\n2. **Accuracy**.\n3. Use of **Qubits instead of traditional bits (0 & 1)** -> Qubits can take **2n states** (due to entanglement) whereas bits can take only 2 values.\n4. Can perform much more **complex calculations** involving numerous variables.\n5. Not bound by **Moore's Law** (power of traditional computers will soon plateau).",
+          "fodder_material": {
+            "data_definitions": "Qubit: The basic unit of quantum information, analogous to a bit in classical computing, but can exist in a superposition of 0 and 1 simultaneously. Moore's Law: The observation that the number of transistors in an integrated circuit doubles approximately every two years.",
+            "case_studies": "High-end weapon development and advanced financial modeling are areas where quantum computing's capabilities could be revolutionary. The limitations of Moore's Law are pushing the boundaries of classical computing.",
+            "mnemonics": "QC Advantages (FAQCN): **F**aster speeds, **A**ccuracy, **Q**ubits, **C**omplex calculations, **N**ot bound by Moore's Law."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Quantum computing can herald transformative changes in various fields of human engagements that are beyond the capacity of traditional computers. Describe quantum computing and list its advantages over traditional computers.",
+          "answer": "**Sycamore** ) have begun experiments. India also launched **Quantum-enabled Science & Tech (QUEST) program** in this regard.\nHowever, lack of **skilled manpower, manufacturing capacity, brain drain, private investment** still act as road- blocks. It is essential to synergise **Quantum computing with the National Supercomputing Mission** to achieve desired outcomes.",
+          "fodder_material": {
+            "data_definitions": "QUEST Program: Quantum-Enabled Science & Technology program, an Indian initiative to develop quantum technologies. National Supercomputing Mission: An Indian initiative to empower national academic and R&D institutions with a supercomputing grid.",
+            "case_studies": "Google's Sycamore processor is a notable achievement in quantum computing. China's Micins satellite is involved in quantum communication research. India's QUEST program and National Supercomputing Mission are key national initiatives.",
+            "mnemonics": "QC Roadblocks (SMBP): **S**killed manpower, **M**anufacturing capacity, **B**rain drain, **P**rivate investment."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by cloud burst? Examine the reasons for high vulnerability of the mountainous regions to cloud bursts and discuss ways to mitigate its ill-effects.",
+          "answer": "**IMD (Indian Meteorological Department)** defines a **cloudburst as rainfall exceeding 4 inches within 1 hour**. It is an **extreme weather event** leading to **micro-flooding** of a region leading to huge loss of life & property.\n**Eg. Cloudbursts in Himachal Pradesh & Uttarakhand (Chamoli)**.\n\n[Diagram labels]:\n- **Rapid condensation**\n- **Homes & Cattle swept away**\n- **Fig. Cloudburst**",
+          "fodder_material": {
+            "data_definitions": "Cloudburst: A sudden, very heavy localized rainfall, often associated with thunderstorms, typically exceeding 100 mm (4 inches) per hour. IMD: Indian Meteorological Department, the principal agency responsible for meteorological observations, weather forecasting, and seismology in India. Micro-flooding: Localized flooding caused by intense rainfall over a small area.",
+            "case_studies": "The cloudbursts in Himachal Pradesh and Uttarakhand, including the Chamoli disaster, are recent examples of their devastating impact.",
+            "mnemonics": "Cloudburst Definition (IREM): **I**MD definition, **R**ainfall exceeding 4 inches/hour, **E**xtreme weather event, **M**icro-flooding."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by cloud burst? Examine the reasons for high vulnerability of the mountainous regions to cloud bursts and discuss ways to mitigate its ill-effects.",
+          "answer": "### **Reasons for High Vulnerability of Mountainous Regions**\n\n→ **Rapid Condensation** facilitated by **lifting up of air along the slope**.\n→ Water moves into the **valley → not dispersed**.\n→ **Houses & structures of temporary nature** → not as stable.\n→ Lack of **medical, quick evacuation facilities**.\n\n### **WAYS TO MITIGATE ITS ILL-EFFECTS**\n\n1. **Capacity building of locals, administration**.\n2. Devising **SOPs & Early Warning Systems** (through **SMS, WhatsApp**)\n3. **Monitoring of vulnerable areas** through satellite imagery, weather balloons.",
+          "fodder_material": {
+            "data_definitions": "SOPs (Standard Operating Procedures): A set of step-by-step instructions compiled by an organization to help workers carry out complex routine operations. Early Warning Systems (EWS): Integrated systems that monitor hazards, forecast events, assess risks, and disseminate warnings to enable timely action.",
+            "case_studies": "The specific geographical features of mountainous regions, such as slopes and valleys, contribute to rapid condensation and water accumulation. The use of SMS and WhatsApp for disseminating early warnings is a practical application of technology.",
+            "mnemonics": "Mountain Vulnerability (RWTL): **R**apid condensation, **W**ater in valley, **T**emporary structures, **L**ack of facilities. Mitigation Ways (CSM): **C**apacity building, **S**OPs & EWS, **M**onitoring."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by cloud burst? Examine the reasons for high vulnerability of the mountainous regions to cloud bursts and discuss ways to mitigate its ill-effects.",
+          "answer": "4. Accessing footage from **drones**. Can be operated remotely.\n5. Comprehensive **Risk Assessment through Geospatial data**.\n6. Developing **mathematical models using AI & Big Data** - to predict such events in advance.\n7. Construction of **helipads for evacuation & relief**.\n8. Stationing **NDRF teams** near vulnerable locations.\n9. Using **border armed forces personnel** -> have knowledge of terrain.\n10. **Sustainable development in hilly areas & use of traditional knowledge**. **Eg. Houses on stilts less affected**.\n\nA comprehensive approach as espoused by **2nd ARC report on Crisis Management & Sendai Framework** should be employed.",
+          "fodder_material": {
+            "data_definitions": "Geospatial Data: Data that describes the location and characteristics of natural or man-made features on Earth. AI (Artificial Intelligence): The simulation of human intelligence processes by machines. NDRF: National Disaster Response Force. Sendai Framework: A 15-year voluntary, non-binding agreement which recognizes that the State has the primary role to reduce disaster risk.",
+            "case_studies": "The use of drones for damage assessment and relief operations. The 2nd ARC report on Crisis Management and the Sendai Framework provide policy guidelines for disaster mitigation. Traditional knowledge, like building houses on stilts, offers practical solutions.",
+            "mnemonics": "Mitigation Ways (DRMHNBST): **D**rones, **R**isk assessment, **M**athematical models, **H**elipads, **N**DRF, **B**order forces, **S**ustainable development, **T**raditional knowledge."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "COVID-19 pandemic has highlighted the risk of infectious agents jumping the barriers of species, necessitating human, animal, and environmental health questions to be dealt in an integrated manner. In this light, discuss the concept of one health.",
+          "answer": "With the theory of **SARS-CoV2 (COVID-19)** originating in the **wet markets of China**, the issue of **One Health** has taken centre stage.\n\n[Diagram: Three intersecting circles labeled **\"HUMAN HEALTH\"**, **\"ANIMAL HEALTH\"**, and **\"ENVIRONMENTAL HEALTH\"**, with a shaded central intersection area. A box to the right labeled **\"ONE HEALTH APPROACH\"** points to the diagram.]\n\nThis new paradigm has been necessitated due to:\n1. **Rise of Zoonotic Diseases**.\n→ **COVID-19**\n→ **Monkeypox**\n→ **Scrub Typhus**\n→ **Swine Flu**\n→ **Bird Flu**\n→ **Rubella**\n\n2. **Changing food habits** → animal cuisines",
+          "fodder_material": {
+            "data_definitions": "One Health: A collaborative, multi-sectoral, and trans-disciplinary approach—working at the local, regional, national, and global levels—with the goal of achieving optimal health outcomes recognizing the interconnection between people, animals, plants, and their shared environment. Zoonotic Diseases: Diseases that can be transmitted from animals to humans.",
+            "case_studies": "The COVID-19 pandemic, believed to have originated from wet markets in China, is a prime example of a zoonotic disease. Other examples include Monkeypox, Swine Flu, and Bird Flu.",
+            "mnemonics": "Necessity of One Health (ZFEBA): **Z**oonotic diseases, **F**ood habits, **E**nvironmental changes, **B**iological warfare, **A**nti-Microbial Resistance."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "COVID-19 pandemic has highlighted the risk of infectious agents jumping the barriers of species, necessitating human, animal, and environmental health questions to be dealt in an integrated manner. In this light, discuss the concept of one health.",
+          "answer": "in Asian countries. (**Wuhan Wet Markets**)\n\n3. Impact of **changes in environment**. **Eg. Warming temperatures** may provide conditions for dangerous mutations & release of microbes in the **permafrost (Russia)**.\n\n4. **Biological warfare** (as part of **Hybrid Warfare**) & its possibilities.\n\n5. Developing of **Anti-Microbial resistance**.\n\nHence, an integrated approach is required. This might include :\n1. **International cooperation** on these issues (Information exchange).\n\n2. **Investments in R&D** regarding the deadly cocktail of changing climate & microorganisms.\n\n3. **Vaccine Development** → should be transparent & inclusive.",
+          "fodder_material": {
+            "data_definitions": "Hybrid Warfare: A military strategy that employs political warfare and blends conventional warfare, irregular warfare, and cyberwarfare with other influencing methods. Anti-Microbial Resistance (AMR): The ability of a microorganism (like bacteria, viruses, and some parasites) to stop an antimicrobial (like antibiotics, antivirals and antimalarials) from working.",
+            "case_studies": "The potential release of ancient microbes from melting permafrost in Russia due to warming temperatures. The Wuhan wet markets are often cited in discussions about zoonotic disease origins.",
+            "mnemonics": "Integrated Approach for One Health (IRV): **I**nternational cooperation, **R**&D investments, **V**accine development."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "COVID-19 pandemic has highlighted the risk of infectious agents jumping the barriers of species, necessitating human, animal, and environmental health questions to be dealt in an integrated manner. In this light, discuss the concept of one health.",
+          "answer": "4. **Cooperation of international fora / organisations — WHO, UNCBD, UNFCCC, World Bank, GAVI & Central Governments**.\n5. Developing **SOPs for pandemics/epidemics**\n6. Focusing on **animal & human nutrition**.\n\nA coordinated, comprehensive & calculated **One-Health Approach** can help prevent future pandemics as well as achieve **SDG 2** for India & the world.",
+          "fodder_material": {
+            "data_definitions": "WHO: World Health Organization. UNCBD: United Nations Convention on Biological Diversity. UNFCCC: United Nations Framework Convention on Climate Change. GAVI: The Vaccine Alliance. SDG 2: Zero Hunger, aiming to end hunger, achieve food security and improved nutrition and promote sustainable agriculture.",
+            "case_studies": "The global response to COVID-19 highlighted the need for coordinated efforts among international organizations like WHO and GAVI. Developing SOPs for pandemics is crucial for effective crisis management.",
+            "mnemonics": "Integrated Approach for One Health (CSN): **C**ooperation of international fora, **S**OPs for pandemics, **N**utrition focus."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Trafficking in the country has grown to become a grave internal security threat and persistent social bane. Identifying the factors behind various forms of trafficking, suggest measures to tackle the menace.",
+          "answer": "Put simply, **trafficking** refers to the **illegal smuggling or transport of humans or material goods, within or across national borders**. The seizure of **₹ 3,000 crore worth of contraband in the last year** as well as the **Kerala Gold smuggling case** has brought the issue to the limelight.\n\n### **Trafficking as security threat & social bane:**\n1. **Counterfeit currency** -> hits the financial system.\n2. **Drug trafficking** -> destroys families, individuals and finances terror.\n3. **Weapons smuggling** -> law & order situation.",
+          "fodder_material": {
+            "data_definitions": "Trafficking: The illegal movement of goods or people, often for illicit purposes. Contraband: Goods that are imported or exported illegally. Black Economy: Economic activities that are unrecorded and untaxed by the government.",
+            "case_studies": "The Kerala Gold smuggling case highlighted the nexus of organized crime and international trafficking. Drug trafficking often finances terror activities, as seen in various regions.",
+            "mnemonics": "Trafficking Threats (CDW): **C**ounterfeit currency, **D**rug trafficking, **W**eapons smuggling."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Trafficking in the country has grown to become a grave internal security threat and persistent social bane. Identifying the factors behind various forms of trafficking, suggest measures to tackle the menace.",
+          "answer": "4. **Cow smuggling** -> communal issues.\n5. **Human trafficking** -> of women, children -> violation of human rights.\n6. **Gold smuggling** -> creation of Black Economy.\n\n### **FACTORS BEHIND TRAFFICKING**\n\n1. **Poverty** (in case of child Trafficking)\n2. **Underdevelopment of border areas**.\n3. **Inadequacies as well as participation (cooperation) of law & order agencies**.\n4. **Political vested interests**. (In the case of **Punjab**).\n5. **Monetary Gains** (**Eg. Beef smuggling across Bangladesh border**)\n6. **Radicalisation | Secessionist tendencies** (**Eg. In North-East**) Chinese arms found",
+          "fodder_material": {
+            "data_definitions": "Human Rights: Fundamental rights inherent to all human beings, regardless of race, sex, nationality, ethnicity, language, religion, or any other status. Radicalisation: The process by which an individual or group comes to adopt increasingly extreme political, social, or religious ideals and aspirations.",
+            "case_studies": "Cow smuggling often leads to communal tensions. Human trafficking is a severe violation of human rights. The issue of drug trafficking in Punjab is often linked to political vested interests. Beef smuggling across the Bangladesh border is driven by monetary gains. Radicalization and secessionist tendencies in the North-East are sometimes fueled by cross-border arms trafficking.",
+            "mnemonics": "Trafficking Threats (CHG): **C**ow smuggling, **H**uman trafficking, **G**old smuggling. Factors Behind Trafficking (PUPIMR): **P**overty, **U**nderdevelopment of border areas, **I**nadequate/complicit agencies, **P**olitical vested interests, **M**onetary gains, **R**adicalisation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Trafficking in the country has grown to become a grave internal security threat and persistent social bane. Identifying the factors behind various forms of trafficking, suggest measures to tackle the menace.",
+          "answer": "### **MEASURES TO TACKLE TRAFFICKING**\n\n1. **Comprehensive border Management**:\n→ **CIBMS**\n→ **Border Patrolling & Posts**\n→ **Smart Fencing (Project BOLD-QIT)**\n\n2. **Specialised training of**:\n→ Armed forces personnel\n→ Police personnel\n→ Customs officials\n→ Port, Airport officials\n→ General Public\n\n3. **Development of border Regions**:\n→ **Vibrant Villages program**\n→ **Border Haats**\n→ **Empathetic outreach**\n\n4. **Stringent application of the law**.\n\nA comprehensive strategy involving administration (civil & police), diplomacy, centre & states is paramount to curbing this menace.",
+          "fodder_material": {
+            "data_definitions": "CIBMS (Comprehensive Integrated Border Management System): A system that integrates technology, manpower, and infrastructure for effective border management. Project BOLD-QIT: Border Electronically Dominated QRT Interception Technique, a smart fencing project. Vibrant Villages Program: A government scheme to develop villages along India's northern border.",
+            "case_studies": "CIBMS and Project BOLD-QIT are technological solutions for border security. The Vibrant Villages program and Border Haats are developmental initiatives for border regions.",
+            "mnemonics": "Measures to Tackle Trafficking (CSDS): **C**omprehensive border management, **S**pecialised training, **D**evelopment of border regions, **S**tringent law."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Though drones have multitude of enabling applications for the welfare of human kind, their proliferation has opened a new dimension of security threat for the country. Discuss.",
+          "answer": "\"A Drone is an Attacker's Delight, and a Defender's Nightmare\".\nDespite wide-ranging utilities & applications, **drones (UAVs)** are also emerging as a new security threat for India.\n\n### **APPLICATIONS FOR WELFARE**\n\n1. **Drug Delivery**. **Eg. Telangana during COVID-19**.\n2. **Agriculture** -> Crop inspection, pesticides, Insurance inspection.\n3. **Package deliveries** -> in difficult terrain.\n4. **Scientific data collection** -> from volcanoes, Ocean, glaciers.\n5. **Land titling**. **Eg. SVAMITVA Yojana**.\n6. **Geographic surveys / Disaster mappings**.",
+          "fodder_material": {
+            "data_definitions": "Drone (UAV): Unmanned Aerial Vehicle, an aircraft without a human pilot aboard. SVAMITVA Yojana: A scheme by the Ministry of Panchayati Raj for mapping land parcels using drone technology and providing 'Record of Rights' to village household owners.",
+            "case_studies": "Telangana used drones for drug delivery during the COVID-19 pandemic. The SVAMITVA Yojana utilizes drones for land titling in rural areas.",
+            "mnemonics": "Drone Welfare Applications (DAPS LG): **D**rug delivery, **A**griculture, **P**ackage deliveries, **S**cientific data collection, **L**and titling, **G**eographic surveys."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Though drones have multitude of enabling applications for the welfare of human kind, their proliferation has opened a new dimension of security threat for the country. Discuss.",
+          "answer": "### **DRONES AS A SECURITY THREAT**\n\n1. **Easy to operate & can be operated remotely**. **Eg. Houthi attacks on oil refineries**.\n2. **Easy to procure & low cost** as compared to other weaponry.\n3. Dangerous in the hands of **Non State Actor**. **Eg. Weapon, Drug dumping from across the Pakistan border**.\n4. **Drone Swarms** → can overwhelm air defence systems. **Eg. Azerbaijan - Armenia conflict**\n5. **Fly low** → can bypass radar systems.\n6. Application seen in **drug trafficking, arms smuggling, direct attacks (Eg. Jammu Airbase)**.\n7. **Regulation & awareness still at a nascent stage** worldwide.",
+          "fodder_material": {
+            "data_definitions": "Non-State Actor: An individual or organization that has a significant impact on international relations but is not allied to any particular state or nation. Drone Swarms: Multiple drones operating collaboratively to achieve a common objective.",
+            "case_studies": "Houthi attacks on oil refineries demonstrated the remote operational capability of drones. Weapon and drug dumping from across the Pakistan border highlights the use of drones by non-state actors. The Azerbaijan-Armenia conflict showcased the effectiveness of drone swarms. The Jammu Airbase attack was a direct drone attack.",
+            "mnemonics": "Drone Security Threats (EENSLTR): **E**asy operation, **E**asy procurement, **N**on-state actors, **S**warms, **L**ow flight, **T**rafficking/attacks, **R**egulation & awareness."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Mudit_Foujdar_Rank_353_2025_GS3_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Though drones have multitude of enabling applications for the welfare of human kind, their proliferation has opened a new dimension of security threat for the country. Discuss.",
+          "answer": "threat and has put in place measures to combat it. This includes **DRDO's Indigenous Anti Drone system, Drone Rules 2021, procurement of drones (Heron, Heron MkII, Predator) & Project Cheetah (weaponisation of Heron drones)**.\nDeveloping offensive as well as defensive capabilities will be paramount to ensure India's national security.",
+          "fodder_material": {
+            "data_definitions": "DRDO: Defence Research and Development Organisation. Drone Rules 2021: Regulations issued by the Indian government to govern the operation and use of drones. Project Cheetah: An Indian initiative for the weaponization of Heron drones.",
+            "case_studies": "DRDO's Indigenous Anti Drone system is a key defensive measure. The Drone Rules 2021 provide a regulatory framework. Procurement of advanced drones like Heron and Predator, along with Project Cheetah, enhance India's offensive and defensive capabilities.",
+            "mnemonics": "Drone Combat Measures (ARPW): **A**nti-drone system, **R**ules (Drone Rules 2021), **P**rocurement of drones, **W**eaponisation (Project Cheetah)."
+          }
+        }
+      ]
+    }
+  ]
+}

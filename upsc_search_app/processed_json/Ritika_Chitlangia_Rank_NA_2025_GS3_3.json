@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Ritika Chitlangia Rank Na 2025",
+  "candidate_rank": "",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 22:29:02",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Windfall tax? Do you think that windfall taxes can effectively redistribute wealth and promote greater economic equality?",
+          "answer": "### **Windfall Tax**\nWindfall Tax is an additional tax, applied on companies who make unanticipated profits due to external circumstances. Recently, crude oil suppliers were imposed with windfall tax.\n\n### **Role of windfall tax - Redistribution of wealth & economic equality**\n1. Combats profiteering ⇒ charges those corporates that have made unprecedented profits.\n**Example:** crude oil refiners during Russia-Ukraine war.\n2. During economic turmoil ⇒ helps the government to generate revenue.\n3. Acts as a subsidization of essential products ⇒ affordability.\n4. Balances the demand-supply equilibrium ⇒ controls unnecessary price shocks.",
+          "fodder_material": {
+            "data_definitions": "Windfall tax is a one-off tax levied by governments against certain industries when economic conditions allow those industries to experience above-average profits.",
+            "case_studies": "Windfall tax on domestic crude oil producers in India (2022) to manage domestic supply and price stability.",
+            "mnemonics": "C-R-A-B (Combats profiteering, Revenue generation, Affordability, Balancing demand-supply)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Windfall tax? Do you think that windfall taxes can effectively redistribute wealth and promote greater economic equality?",
+          "answer": "### **Constraints of windfall tax**\n1. The companies may increase the price of products to overcome windfall tax.\n2. The revenue generated from windfall tax may be used for revenue expenditure on populist policies.\n3. Many players/investors lose confidence in the industry due to retrospective application of tax.\n\n### **Way forward**\n1. Windfall tax should be sector-specific, rather than company specific.\n2. Well-defined criteria for application of windfall tax.\n3. Should not be applied retrospectively.\n\nTherefore, windfall tax is an effective tool to reduce inequalities in the economy, but should be used cautiously.",
+          "fodder_material": {
+            "data_definitions": "Retrospective taxation refers to the ability of a country to pass a law to tax certain products, items or services and deals and charge companies from a time behind the date on which the law is passed.",
+            "case_studies": "Vodafone retrospective tax case (though different, it highlights investor sentiment regarding retrospective changes).",
+            "mnemonics": "P-R-I (Price hikes, Revenue expenditure concerns, Investor confidence loss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Elaborate on the difference between Capital Account and Current Account as components of Balance of Payment (BOP). Suggest a few measures to balance the BOP deficit of India.",
+          "answer": "Balance of Payment refers to the difference between inflow and outflow of foreign exchange.\nAt present, the foreign exchange reserves of India stand at $ 322 billion (2023).\n\n### **2 components of BOP**\n| Current Account | Capital Account |\n| :--- | :--- |\n| (1) change in assets & liabilities of India, less then a year. | (1) change in assets & liabilities for more than a year. |\n| (2) components include: | (2) Components include: |\n| (i) Net export of goods | (i) FDI & FPI |\n| (ii) Net export of services | (ii) Foreign exchange reserves. |\n| (iii) Net Inflow of remittances | (iii) Net borrowings |\n| | (iv) Reserve Tranche with IMF |\n| | (v) special Drawing Rights. |",
+          "fodder_material": {
+            "data_definitions": "BOP is a statement of all transactions made between entities in one country and the rest of the world over a defined period.",
+            "case_studies": "India's current account deficit (CAD) trends in FY 2022-23 due to high oil import bills.",
+            "mnemonics": "C-A-P (Current: Assets/Liabilities < 1yr; Capital: Assets/Liabilities > 1yr)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Elaborate on the difference between Capital Account and Current Account as components of Balance of Payment (BOP). Suggest a few measures to balance the BOP deficit of India.",
+          "answer": "(3) current account records the sources of funds.\n(3) records the utilisation of funds.\n(4) usually, runs in deficit\n(4) Used as an alternative to balance the deficit of current account.\n\n### **Measures to balance BOP deficit**\n1. Promotion of exports ⇒ through schemes like **PLI**, **Rodtep**, **SEZ's** etc.\n2. Import substitution, especially of crude oil & gas.\n3. Boosting inflow of **FDI** & **FPI** by filling infrastructure deficit & ease of doing business.\n4. Promotion of rupee as an international currency through de-dollarisation.\n\nTherefore, at present, the **CAD** is over 2% of the GDP, which needs to be reduced to maintain macroeconomic stability.",
+          "fodder_material": {
+            "data_definitions": "CAD (Current Account Deficit) occurs when the value of goods and services imported exceeds the value of goods and services exported.",
+            "case_studies": "RoDTEP (Remission of Duties and Taxes on Exported Products) scheme implementation.",
+            "mnemonics": "E-I-B-P (Export promotion, Import substitution, Boosting FDI/FPI, Promotion of Rupee)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the perceived successes and challenges of implementing inflation targeting under the new Monetary Policy Committee (MPC) regime.",
+          "answer": "Under the **Reserve Bank of India Act, 1934**, the RBI's **Monetary Policy committee** has been made responsible for inflation targeting at 4% ± 2%.\n\n### **Successes of MPC in inflation targeting**\n1. In a developing country like India, MPC has been able to manage the inflation at around 7% on an average.\n2. After COVID-pandemic dovish monetary policy, most advanced economies like US & Europe experienced worst inflation of 90 years, but India, under MPC remained relatively stable.\n3. MPC is legally accountable to central govt for managing",
+          "fodder_material": {
+            "data_definitions": "Inflation targeting is a central banking policy that revolves around adjusting monetary policy to achieve a specified annual rate of inflation.",
+            "case_studies": "MPC's performance during the post-COVID global inflationary surge.",
+            "mnemonics": "A-S-A (Accountability, Stability, Average management)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the perceived successes and challenges of implementing inflation targeting under the new Monetary Policy Committee (MPC) regime.",
+          "answer": "inflation ⇒ balance of growth & curbing rise in prices.\n\n### **Challenges of MPC**\n1. Global headwinds - **Example:** Russia-Ukraine war, fall in demand, rise in interest rate globally ⇒ difficult to contain inflation.\n2. Management of balance between supporting economic growth, without inflation in face of supply chain bottlenecks, elections etc.\n3. Transparency issues - the report presented by MPC to central govt. for not being able to control inflation at 4% is not made public.\n4. coherence & sync b/w monetary & fiscal policy.\n\nTherefore, MPC needs to be more robust in efficient, transparent & managing 'triple dilemma'.",
+          "fodder_material": {
+            "data_definitions": "Triple Dilemma: Balancing growth, inflation, and exchange rate stability.",
+            "case_studies": "Impact of global supply chain disruptions on Indian inflation.",
+            "mnemonics": "G-M-T-C (Global headwinds, Management of growth/inflation, Transparency, Coherence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "The logistics sector is one of the important components of the growth of the manufacturing industry. Discuss. Also, mention various components of the recently announced National Logistics Policy 2022.",
+          "answer": "At present, the logistics cost accounts for 14% of the GDP, much higher than the world average of 8%. This acts as a constraint in the development of manufacturing sector.\n\n### **Importance of logistics sector**\n1. Streamlining production by transportation of raw materials & finished products.\n2. Boost to exports => seamless movement of goods in international markets.\n3. Lower logistics cost increases competitiveness & quality of products.\n4. seamless logistics boosts investor confidence, attracting **FPI** & **FDI** & **DII** => development of manufacturing.\n5. increases market demand due to greater profit margins & investment cycle.",
+          "fodder_material": {
+            "data_definitions": "Logistics cost: The total cost of transportation, warehousing, inventory management, and administration.",
+            "case_studies": "Comparison of India's logistics cost (14%) vs global average (8%).",
+            "mnemonics": "S-B-L-I-I (Streamlining, Boost exports, Lower costs, Investor confidence, Increases demand)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "The logistics sector is one of the important components of the growth of the manufacturing industry. Discuss. Also, mention various components of the recently announced National Logistics Policy 2022.",
+          "answer": "### **National logistics Policy - aims to create seamless movement of goods & services, by simplifying the logistics sector:**\n\n1. **Integrated Digital system (IDS)** - for centralised & simple portal => showing different modes of transport & respective cost.\n\n2. **Unified Logistics Interface Platform (ULIP)** - real time movement of goods on a single window channel.\n\n3. **E-logistics** => simplified grievance redressal.\n\n4. **Systems Improvement groups (SIG)**\n\n5. Skilling of people in logistics sector.\n\n6. Integration with **PM-Gati Shakti** for multi-modal transport planning.\n\nTherefore, the importance of logistics sector is undeniable in reaching $5 trillion economy.",
+          "fodder_material": {
+            "data_definitions": "PM Gati Shakti: A national master plan for multi-modal connectivity.",
+            "case_studies": "ULIP integration with various ministries for real-time tracking.",
+            "mnemonics": "I-U-E-S-S-I (IDS, ULIP, E-logistics, SIG, Skilling, Integration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between the Consumer Price Index (CPI) and the Wholesale Price Index (WPI). Do you think that CPI is a better measure of inflation as compared to WPI? Substantiate.",
+          "answer": "Inflation refers to the increase in prices of goods & services due to various internal & external factors, over a period of time.\nIt is measured through:\n\n### **Wholesale Price Index**\n1. Estimated by National statistical office.\n2. Measures inflation from supply side.\n3. Includes manufacturing raw material, fuel products etc. Excludes food & consumer-driven items.\n\n### **Consumer Price Index**\n1. Estimated by Ministry of commerce.\n2. Measures inflation from demand-side.\n3. Includes the prices of food and volatile items like vegetable, oil etc.",
+          "fodder_material": {
+            "data_definitions": "WPI measures the change in the prices of goods sold and traded in bulk by wholesale businesses to other businesses. CPI measures the change in prices paid by consumers for a basket of goods and services.",
+            "case_studies": "RBI's shift to CPI-based inflation targeting.",
+            "mnemonics": "W-S-M (WPI, Supply-side, Manufacturing focus)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between the Consumer Price Index (CPI) and the Wholesale Price Index (WPI). Do you think that CPI is a better measure of inflation as compared to WPI? Substantiate.",
+          "answer": "4. At present, used by RBI to estimate overall inflation.\n4. currently, not used by RBI to determine overall inflation.\n\n### **Advantages of CPI over WPI**\n1. CPI provides a better picture of market demand & supply directly dependent on consumer sentiment. (demand-side inflation).\n2. WPI does not include food products => one of the most volatile & important drivers of inflation.\n3. CPI is a more dynamic estimate than WPI. latter includes products like radio, DVD's etc. which weren't have now market demand :- CPI is more realistic image of market dynamics.\n\ninflation is a key determinant of macroeconomic stability & economic growth.",
+          "fodder_material": {
+            "data_definitions": "Headline inflation: The raw inflation figure reported through CPI or WPI.",
+            "case_studies": "Volatility of food prices in CPI basket.",
+            "mnemonics": "D-F-R (Demand-side, Food inclusion, Realistic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Jobless growth is an inherent feature of India's growth trajectory. What are the major reasons behind the high unemployment rate in India? Suggest remedial measures to improve the overall employment growth rate in India.",
+          "answer": "According to the centre for monitoring Indian Economy, the present unemployment rate stands near 8%, which is a limiting factor for our demographic dividend.\n\n### **Reasons for jobless growth**\n1. India's GDP growth post 1991, was led by service sector, employing only 17% of work force => could not create sufficient well-paying, high productivity jobs.\n2. Increasing automation of industry & mechanisation of agriculture => reduction in volume of labour-intensive jobs.\n3. Skill gap - only 50% are graduates with actual employable skills.\n4. Lack of human resource development in terms of technical education &",
+          "fodder_material": {
+            "data_definitions": "Jobless growth: An economic situation where a country produces more goods and services, but the number of people with jobs does not increase.",
+            "case_studies": "CMIE unemployment data reports.",
+            "mnemonics": "S-A-S-L (Service sector dominance, Automation, Skill gap, Lack of HRD)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Jobless growth is an inherent feature of India's growth trajectory. What are the major reasons behind the high unemployment rate in India? Suggest remedial measures to improve the overall employment growth rate in India.",
+          "answer": "health.\n\n### **Remedial measures**\n1. Addressing the skill gap to adapt the labour force to new-age jobs in industry 4.0.\n**Example:** **PM- Kaushal vikas yojana**\n2. Boost to start-ups to increase employment rate.\n3. Creation of labour-intensive consumer-oriented manufacturing jobs like clothes, footwear etc to absorb the semi-skilled agricultural labour.\n4. increasing productivity of agriculture to reduce disguised unemployment.\n\ntherefore, high unemployment rate is social, economic and demographic catastrophe, which needs to be fixed to ensure inclusive growth to reach $5 trillion by 2025.",
+          "fodder_material": {
+            "data_definitions": "Disguised unemployment: A phenomenon where more people are employed than actually needed.",
+            "case_studies": "PM Kaushal Vikas Yojana (PMKVY) impact.",
+            "mnemonics": "S-S-M-A (Skill gap, Start-ups, Manufacturing jobs, Agriculture productivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Government of India has started evaluating the prospects of developing salt-cavern-based strategic oil reserves to increase India's strategic oil capacity. Critically analyze the importance of strategic oil reserves in order to strengthen India's energy security and its capacity to mitigate supply disruptions in global markets.",
+          "answer": "Strategic oil reserves refers to the stock of oil acting as a buffer against supply and price shocks to maintain energy, economic and political stability.\n\n### **Importance of strategic oil reserves**\nsalt-cavern based oil reserves are found in marshy, off-shore areas, like Bassein, K-G Basin, Mumbai-High, Ratchch etc.\n1. Act as a buffer stock to balance the geopolitical fluctuations in the oil market.\n2. crucial to maintain energy security to avoid significant price fluctuations, ensuring affordability & accessibility of oil supply.\n3. boosts the energy security by reducing dependence of imports.",
+          "fodder_material": {
+            "data_definitions": "Strategic Petroleum Reserves (SPR): Large stockpiles of crude oil stored by countries to mitigate supply disruptions.",
+            "case_studies": "ISPRL (Indian Strategic Petroleum Reserves Limited) facilities in Visakhapatnam, Mangaluru, and Padur.",
+            "mnemonics": "B-A-R (Buffer, Affordability, Reducing dependence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Government of India has started evaluating the prospects of developing salt-cavern-based strategic oil reserves to increase India's strategic oil capacity. Critically analyze the importance of strategic oil reserves in order to strengthen India's energy security and its capacity to mitigate supply disruptions in global markets.",
+          "answer": "4. Ensure price-stability of oil in global market by boosting exports of oil in crisis situation.\n**Example:** India increased its supply of crude to Europe amid Russia - Ukraine war.\n\n### **Limitations of strategic oil reserves**\n1. Salt-cavern based SOR => difficulty in exploration and refining.\n2. Environmental pollution => reduces investment on renewables and decarbonisation.\n3. Use of strategic oil reserves indicates a greater geopolitical or domestic crisis.\n\nTherefore, strategic oil reserves are an important tool to maintain the buffer stock of supply, crucial for energy security of the country.",
+          "fodder_material": {
+            "data_definitions": "Salt caverns: Underground storage spaces created by dissolving salt deposits, used for storing oil/gas.",
+            "case_studies": "India's strategic oil release during the 2022 global energy crisis.",
+            "mnemonics": "P-E-C (Price stability, Environmental concerns, Crisis indicator)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "The aviation sector is infamously known as the graveyard of investments. What are the issues in the aviation sector? Suggest reforms to revitalize the aviation sector.",
+          "answer": "As per the Ministry of Civil Aviation, the aviation sector generates $50 million revenue, handling nearly 40 million passenger load, upto March 2023.\nHowever, there are several lacunae plaguing the aviation sector.\n\n### **Challenges:**\n1. High infrastructure cost of airport terminals due to technical facilities, modern amenities, gold plating, international competitiveness etc.\n2. Limited penetration of aviation sector in rural areas ⇒ less market demand due to high costs.\n3. High tax of 18% on Aviation Turbine fuel ⇒ outside the gambit of **GST**.\n4. Low passenger volume in tier 2 and tier 3 cities but inevitability of air facilities ⇒ less economic viability.",
+          "fodder_material": {
+            "data_definitions": "Aviation Turbine Fuel (ATF): The specialized fuel used to power aircraft.",
+            "case_studies": "RCS-UDAN (Regional Connectivity Scheme - Ude Desh ka Aam Naagrik).",
+            "mnemonics": "I-R-T-L (Infrastructure costs, Rural penetration, Tax on ATF, Low volume)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "The aviation sector is infamously known as the graveyard of investments. What are the issues in the aviation sector? Suggest reforms to revitalize the aviation sector.",
+          "answer": "### **Reforms in aviation sector**\n1. Introduction of **PPP** models in airport construction to allocate equitable risk sharing.\n2. Strict implementation of schemes like **RCS - UDAN** to generate demand in lesser urbanised areas.\n3. less expenditure on gold-plating of airports.\n4. Bringing **ATF** under **GST** to generate input tax credit.\n5. ensuring aviation safety to reduce accidents.\n\nTherefore, aviation sector provides the fastest mode of transportation, necessary for integrated & multi-modal transport planning.",
+          "fodder_material": {
+            "data_definitions": "Gold-plating: Excessive or unnecessary expenditure on infrastructure projects.",
+            "case_studies": "Success of UDAN in connecting remote airports.",
+            "mnemonics": "P-U-G-A-S (PPP, UDAN, GST on ATF, Aviation safety)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "What is Digital Public Infrastructure? What are the advantages of DPI development in India? What are the impediments to realizing the full potential of DPI in India? Substantiate.",
+          "answer": "Digital Public Infrastructure refers to 'India Stack', consisting of Aadhar, UPI and Digital payment infrastructure for the realization of 'Techade'.\n=> 3rd largest digital payment infrastructure, after USA & China\n=> 83 million UPI transactions every day on an average.\n\n### **Advantages of DPI**\n1. service delivery - portals like **UMANG**, **e-nam** help in seamless digital delivery of public goods.\n2. Financial inclusion - through **Jan Dhan Yojana**, the dream of banking the unbanked has become a reality with more than 67% opening up of rural accounts.\n3. reduces the flow of cash in the economy through digital payments => registration on **GST** portal => formalisation of the economy.",
+          "fodder_material": {
+            "data_definitions": "DPI: Open-source digital systems that provide essential services to the public, such as identity, payments, and data exchange.",
+            "case_studies": "UPI (Unified Payments Interface) success in India.",
+            "mnemonics": "S-F-F (Service delivery, Financial inclusion, Formalisation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "What is Digital Public Infrastructure? What are the advantages of DPI development in India? What are the impediments to realizing the full potential of DPI in India? Substantiate.",
+          "answer": "4. Women empowerment throught the registering of **SHG** products, **PBT** transfers etc. through online portals.\n\n### **Impediments to realising potential of DPI**\n1. Data privacy and security => the gathering of personal & non-personal data by government portals like **COWIN**, **Aarogya setu** etc.\n2. lack of digital penetration in rural areas => in rural areas, only 10% of females have access to internet.\n3. Delays in payment => the **NMMS** portal used by **MGNREGA** workers leads to several glitches => delay of payments.\n4. lack of awareness among users.\n5. Inefficient grievance redressal by the government => lack of skilled manpower => unable to address digital problems.\n\nTherefore, digital public infrastructure is a key pillar of digital empowerment goal of Amrit Kaal.",
+          "fodder_material": {
+            "data_definitions": "India Stack: A set of APIs that allows governments, businesses, startups, and developers to utilize a unique digital infrastructure.",
+            "case_studies": "Challenges in NMMS (National Mobile Monitoring System) for MGNREGA.",
+            "mnemonics": "D-P-D-A-G (Data privacy, Penetration issues, Delays, Awareness, Grievance redressal)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Evaluate the potential of the PLI scheme in fostering innovation and enhancing competitiveness in the targeted sectors, and suggest measures to ensure the sustainability and scalability of the scheme.",
+          "answer": "Production linked incentive scheme envisages tax rebates and monetary incentives for **MNC's** shifting production in India. It aims to boost domestic manufacturing in 14 sectors.\n\n### **Potential of PLI scheme**\n1. Fosters innovation => as the global **MNC's** will use their R&D works to develop products in India.\n2. Also employ Indian labour => job creation and boost to innovation.\n3. Enhance global competitiveness of India-made products due to abundance of cheap labour, government incentives => Boosting exports.\n4. Attracts **FDI** and **DII** in the indigenous manufacturing.",
+          "fodder_material": {
+            "data_definitions": "PLI Scheme: A scheme that provides incentives to companies on incremental sales from products manufactured in domestic units.",
+            "case_studies": "PLI for mobile manufacturing and electronics.",
+            "mnemonics": "I-J-C-A (Innovation, Job creation, Competitiveness, Attracting investment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Evaluate the potential of the PLI scheme in fostering innovation and enhancing competitiveness in the targeted sectors, and suggest measures to ensure the sustainability and scalability of the scheme.",
+          "answer": "### **Measures to sustain and scale the scheme**\n1. strict implementation of 'domestic production clause' ⇒ In smartphone manufacturing, it has been observed that parts are imported & merely assembled in india ⇒ No multiplier effect or significant job generation.\n2. Involving the private sector to fund the scheme in collaboration to ensure sustainability.\n3. timely checks on the impact of the scheme on different groups like manufacturers, labourers, public funds, debt burden etc.\n4. increase in **GDP** through manufacturing and export promotion of **PLI** manufactured products.\n\nHence, **PLI** scheme is a step in the welcome direction to push domestic manufacturing, but needs to be fiscally viable and scalable.",
+          "fodder_material": {
+            "data_definitions": "Multiplier effect: An effect in economics in which an increase in spending produces an increase in national income and consumption greater than the initial amount spent.",
+            "case_studies": "Issues in smartphone assembly vs. manufacturing under PLI.",
+            "mnemonics": "D-P-T-I (Domestic clause, Private funding, Timely checks, Increase GDP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Electricity Amendment Bill, 2022 brings several advantages for consumers, DISCOMs as well as the environment. Elaborate. Also, list out its shortcomings and suggest some measures to overcome them.",
+          "answer": "Electricity Amendment Bill, 2022 aims to revamp the organisational structure of electricity distribution to overcome losses in transmission & distribution.\n\n### **Advantages of Electricity Bill, 2022**\n(A) Consumers\n1. Non-discriminatory access to selection of **DISCOM'S** based on choice.\n2. Multiple **DISCOM'S** in one area => competitive electricity pricing.\n3. Renewable electricity access under **RRO** => access to renewable energy.",
+          "fodder_material": {
+            "data_definitions": "DISCOMs: Distribution companies responsible for distributing electricity to end-users.",
+            "case_studies": "Need for competition in power distribution to reduce AT&C losses.",
+            "mnemonics": "N-M-R (Non-discriminatory access, Multiple DISCOMs, Renewable access)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Electricity Amendment Bill, 2022 brings several advantages for consumers, DISCOMs as well as the environment. Elaborate. Also, list out its shortcomings and suggest some measures to overcome them.",
+          "answer": "(B) DISCOM'S - Distribution companies.\n1. Averts monopolistic control of one discom in one area ⇒ gives access to multiple areas to generate revenue.\n2. Tax exemption & rebates to reduce cost ⇒ betterment of service delivery.\n3. Reduces the debt burden of **DISCOM'S**.\n\n(C) Environment\n1. Renewable purchase obligation ⇒ integration of renewable energy into the main meter.\n2. Introduces smart metering and demand-supply management for better electricity efficiency.\n\n### **Shortcomings of the bill**\n1. central electricity commission becomes the apex authority",
+          "fodder_material": {
+            "data_definitions": "RPO (Renewable Purchase Obligation): A mandate that requires power distribution companies to purchase a certain percentage of their electricity from renewable energy sources.",
+            "case_studies": "Smart metering implementation in various states.",
+            "mnemonics": "A-T-R (Averts monopoly, Tax exemptions, Reduces debt)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Electricity Amendment Bill, 2022 brings several advantages for consumers, DISCOMs as well as the environment. Elaborate. Also, list out its shortcomings and suggest some measures to overcome them.",
+          "answer": "of designating price tariff structure ⇒ centralization.\n2. Electricity ⇒ part of concurrent list ⇒ less involvement of states.\n3. state electricity commission has been kept out of the decision-making process.\n\n### **Measures**\n1. Devolution of power to state Electricity commission as they are better suited to understand local energy demand.\n2. Increasing the **RPO** obligation ⇒ push to renewable energy.\n3. Improving infrastructure of **DISCOM's** to minimise **T&D** losses.\n\nAt present, **ATC** losses are around 20% of generation, much higher than the world average. need to overcome the legal loopholes to ensure 24x7 energy access.",
+          "fodder_material": {
+            "data_definitions": "AT&C Losses: Aggregate Technical and Commercial losses in power distribution.",
+            "case_studies": "State-level resistance to centralizing electricity regulation.",
+            "mnemonics": "D-I-I (Devolution, Increasing RPO, Improving infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "The Securities and Exchange Board of India (SEBI) plays an important role in the regulation of the share market and safeguarding the interests of investors. In light of the given statement, highlight the challenges faced by the SEBI and suggest reforms in this regard.",
+          "answer": "Securities and Exchange Board is a statutory body, established in 1992 as a regulatory body to oversee the long-term trading and Indian stock market.\n\n### **Role of SEBI**\n1. Primary role of **SEBI** revolves around regulatory oversight of the companies, merchant banks, traders etc. registered in the stock market.\n2. Conducts scrutiny of foreign portfolio investments to ensure identification of source (except for P-Notes)\n3. maintains check over stability of long-term capital market to avoid sudden crash or volatility.",
+          "fodder_material": {
+            "data_definitions": "SEBI: The regulator for the securities market in India, established under the SEBI Act, 1992.",
+            "case_studies": "SEBI's role in regulating IPOs and preventing market manipulation.",
+            "mnemonics": "R-S-S (Regulatory oversight, Scrutiny of FPI, Stability maintenance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "The Securities and Exchange Board of India (SEBI) plays an important role in the regulation of the share market and safeguarding the interests of investors. In light of the given statement, highlight the challenges faced by the SEBI and suggest reforms in this regard.",
+          "answer": "4. Examines the Red Herring prospectus of potential **IPO's** & **FPO's**.\n5. Prevents insider trading.\n6. Taken charge of dematerialisation of shares.\n\n### **Challenges faced by SEBI**\n1. Insider trading remains a significant challenge.\n2. Unable to prevent scams in indian capital market.\n**Example:** Vijay malya.\n3. Unable to control the capital flight in context of macro-economic instability.\n4. Recent Adani issue highlighted the regulatory lapse of **SEBI**.",
+          "fodder_material": {
+            "data_definitions": "Insider trading: The illegal practice of trading on the stock exchange to one's own advantage through having access to confidential information.",
+            "case_studies": "Adani-Hindenburg report and SEBI's regulatory response.",
+            "mnemonics": "I-S-C-R (Insider trading, Scams, Capital flight, Regulatory lapses)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "The Securities and Exchange Board of India (SEBI) plays an important role in the regulation of the share market and safeguarding the interests of investors. In light of the given statement, highlight the challenges faced by the SEBI and suggest reforms in this regard.",
+          "answer": "### **Reforms to strengthen SEBI**\n1. **SEBI** should be elevated to the status of constitutional body to receive powers of civil court.\n2. Use of technology like Artificial Intelligence & machine learning to detect insider trading.\n3. **SEBI** should be given the authority over securities Appellate tribunal to ensure just penalties.\n4. Convergence between **SEBI** and **RBI** to effectively sync money & capital market.\n\nTherefore, the role of **SEBI** is undisputed in Indian securities & exchange market, responsible for a robust bond ecosystem.",
+          "fodder_material": {
+            "data_definitions": "SAT (Securities Appellate Tribunal): A statutory body established to hear and dispose of appeals against orders passed by SEBI.",
+            "case_studies": "Use of AI in market surveillance.",
+            "mnemonics": "C-T-A-C (Constitutional status, Technology, Authority over SAT, Convergence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "International trade is centred on the dominant currency paradigm(DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism.",
+          "answer": "International trade is heavily dependent on hard currency i.e. the currency issued by an economically & politically stable country, used extensively for global settlements of payments.\n**Example:** Dollar, euro, yen, Renmibi etc.\n\n### **Importance of hard currency:**\n1. Used as the standard for measuring currency strength.\n**Example:** $1 = ₹80 => symbol of strength of ₹.\n2. Stable currency, on which global trade is pillared.\n3. The currency used in global stock markets and international trading.",
+          "fodder_material": {
+            "data_definitions": "Hard Currency: A globally traded currency that serves as a reliable and stable store of value.",
+            "case_studies": "Dominance of USD in global trade settlements.",
+            "mnemonics": "S-S-U (Standard for strength, Stable, Used in global markets)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "International trade is centred on the dominant currency paradigm(DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism.",
+          "answer": "4. Used as the currency for estimating the robustness of country's foreign exchange reserves.\n\n### **Limitations of hard currency**\n1. Monopoly of the issuing country in global trade ⇒ **Example:** hegemony of USA.\n2. Threatens de-stabilisation of entire world order in case of any price shocks in internal market.\n**Example:** 2008 economic crisis of USA.\n3. Prone to geopolitical fluctuation, hampers bilateral global trade.\n**Example:** sanctions on Russia by USA ⇒ no longer use of dollar for settling accounts.\n4. Cryptocurrency ⇒ Threatens the authority of hard currency.\n5. International competition from currencies like euro, yen, Renminbi etc.",
+          "fodder_material": {
+            "data_definitions": "Dollar Imperialism: The perceived dominance of the US dollar in global financial systems.",
+            "case_studies": "Impact of US sanctions on Russia's ability to use the dollar.",
+            "mnemonics": "M-T-P-C-I (Monopoly, Threat to stability, Prone to geopolitics, Crypto threat, International competition)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "International trade is centred on the dominant currency paradigm(DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism.",
+          "answer": "### **Potential of rupee**\n**Advantages**\n1. Increasing internationalisation of rupee => **Example:** Russia, currency swap arrangement with UAE.\n2. Stable currency => as seen during COVID pandemic.\n3. Robust export ecosystem => especially to African & Asian countries.\n4. Reducing reliance on dollar.\n\n**Limitations**\n1. Prone to shocks. **Example:** sliding of currency in the Fed Bank's rate rises.\n2. capital flight risk in case of supply / demand shocks.\n3. International competition with Chinese currency.\n\nTherefore, INR as an international currency is a significant opportunity with careful research & analysis.",
+          "fodder_material": {
+            "data_definitions": "Currency Swap: An agreement between two parties to exchange sequences of cash flows for a set period of time.",
+            "case_studies": "India-UAE Rupee-Dirham trade settlement mechanism.",
+            "mnemonics": "I-S-R-R (Internationalisation, Stable, Robust exports, Reducing reliance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition.",
+          "answer": "As per state of india working population Report, there are nearly 4.8 million working age population b/w 15-49 years, with median age at 28 years. This opens up a demographic window for economic growth.\n\n### **Potential of demographic Dividend**\n1. As per global economic monitor, by 2041, nearly 60% of India's population will be under 15-59 years => reduction in dependency ratio and increase in working age popn.\n2. Increase in consumption & savings due to increase in income-generating individuals.\n3. Increase in female & male labour force participation rate due to reduction in dependent population.",
+          "fodder_material": {
+            "data_definitions": "Demographic Dividend: The economic growth potential that can result from shifts in a population's age structure.",
+            "case_studies": "India's median age of 28 years compared to aging populations in Japan/Europe.",
+            "mnemonics": "R-I-I (Reduction in dependency, Increase in consumption, Increase in LFPR)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition.",
+          "answer": "### **Impediments to reaping the benefits of demographic dividend.**\n1. skill gap ⇒ only 50% of graduates have the necessary employable skills required in industry.\n2. Infrastructure deficit ⇒ low human resource development.\n**Example:** education, hospitals etc.\n3. Social impediments like gender & caste bias ⇒ marginalisation of certain groups from quality jobs.\n4. Jobless growth - employment elasticity is at 0.1% → for every 1% growth in GDP, only 0.1% increase in jobs.\n5. Informal nature of jobs.\n6. stagnation of agriculture &",
+          "fodder_material": {
+            "data_definitions": "Employment Elasticity: A measure of how employment changes with economic growth.",
+            "case_studies": "High informality in India's labor market.",
+            "mnemonics": "S-I-S-J-I-S (Skill gap, Infrastructure, Social bias, Jobless growth, Informal jobs, Stagnation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition.",
+          "answer": "manufacturing.\n\n### **Steps taken by Government**\n1. For addressing skill gap\n(i) **PM-Kaushal Vikas Yojana**\n(ii) Nai Manzil & Nai Roshni for skill deployment to males & females respectively.\n(iii) skill development certificates & vocational courses on AI, ML, Industry 4.0 etc.\n2. For addressing education & Health gaps\n(i) e-learning platforms like **SWAYAM**, **MOOC** etc.\n(ii) **Beti Bachao, Beti Padhao**\n(iii) Mid-day meals\n(iv) integrated women & child development schemes, **POSHAN Abhiyaan** etc.\n3. For job-creation\n(i) **PLI** scheme\n(ii) **DESH Bill**\n(iii) National Logistics Policy & Gati-shakti schemes.\n(iv) Renewable energy\nTherefore, Govt has taken several steps.",
+          "fodder_material": {
+            "data_definitions": "POSHAN Abhiyaan: Prime Minister's Overarching Scheme for Holistic Nourishment.",
+            "case_studies": "Success of SWAYAM in democratizing education.",
+            "mnemonics": "S-E-J (Skill gap, Education/Health, Job creation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Low tax buoyancy often translates into higher deficits and debt. Can a higher direct tax rate improve the overall tax-to-GDP ratio in India? What other steps can be undertaken to revamp the overall tax structure in India?",
+          "answer": "Tax buoyancy refers to the change in GDP due to increase or decrease in tax rates. It is expressed as:\nTax Buoyancy = Tax Rate / GDP\n\nLow tax buoyancy means that despite an increase in tax rate, GDP does not grow, due to low capital expenditure, job creation and infrastructure deficit. It leads to higher deficit & debt.\n\n### **Role of higher direct tax rate to improve overall tax to GDP ratio**\n\n**Positives**\n1. Higher direct tax rate will generate greater revenue for the",
+          "fodder_material": {
+            "data_definitions": "Tax Buoyancy: The responsiveness of tax revenue to changes in GDP.",
+            "case_studies": "India's tax-to-GDP ratio trends.",
+            "mnemonics": "T-B-G (Tax Buoyancy = Tax/GDP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Low tax buoyancy often translates into higher deficits and debt. Can a higher direct tax rate improve the overall tax-to-GDP ratio in India? What other steps can be undertaken to revamp the overall tax structure in India?",
+          "answer": "govt → expansion of **CAPEX** → growth of **GDP**.\n\n2. Progressive taxation (applicable through higher direct (income & corporate tax) → redistribution of wealth & reduction of economic inequality.\n\n3. Improve tax base due to creation of more jobs due to better tax buoyancy.\n\n**limitations**\n1. As per **NSO**, only 1-2% of the population pays direct tax → changes in direct tax rate → marginal impact on tax to GDP ratio.\n\n2. increase tax evasion due to higher tax rates → decrease in revenue to the govt.\n\n3. increased tax rate can also increase populist policies in name of welfare support → No change in tax to GDP ratio as there",
+          "fodder_material": {
+            "data_definitions": "CAPEX (Capital Expenditure): Money spent by the government on the acquisition of assets like roads, buildings, and machinery.",
+            "case_studies": "Low direct tax base in India.",
+            "mnemonics": "R-P-I (Revenue, Progressive taxation, Improve tax base)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Low tax buoyancy often translates into higher deficits and debt. Can a higher direct tax rate improve the overall tax-to-GDP ratio in India? What other steps can be undertaken to revamp the overall tax structure in India?",
+          "answer": "is no productive expenditure.\n\n### **Steps to be taken to revamp tax-structure**\n1. Progressive taxation an indirect taxes to ensure greater revenue & economic equality for inclusive growth.\n2. Tax compliance needs to be improved through use of technology like **AI** & **ML** to detect tax evaders.\n3. Increase in administrative capacity to better tax compliance.\n4. Increase in corporate taxes to ensure equitable growth.\n5. Combat the issue of inverted duty structure to boost manufacturing -> improvement of overall tax-to-GDP ratio.\n\nTherefore, tax is an effective tool of fiscal policy, creating a harmonious balance between economic growth & inclusive growth.",
+          "fodder_material": {
+            "data_definitions": "Inverted Duty Structure: A situation where the rate of tax on inputs is higher than the rate of tax on finished goods.",
+            "case_studies": "Use of AI/ML in GST compliance.",
+            "mnemonics": "P-T-A-C-I (Progressive, Technology, Administrative capacity, Corporate taxes, Inverted duty)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Startups are the driving engines of the fast-changing modern economy. Why have Indian startups failed to realize their potential? What steps can be undertaken to improve the profitability and performance of startups in India?",
+          "answer": "Startups are enterprises with a time age of 10 years and revenue less than 100 crore.\nPost digitalisation → tremendous growth in startup ecosystem, 3rd largest after USA & China.\n\n### **Importance of startups**\n1. Job creation → generate several formal & informal jobs.\n2. Boost exports due to globalisation & digitalisation.\n3. Attract investments, bringing in precious foreign exchange.\n4. Absorbs the deficit of infrastructure & manufacturing.\n∴ they are driving engines of fast-changing modern economy.",
+          "fodder_material": {
+            "data_definitions": "Startup: An entity recognized by DPIIT, up to 10 years from incorporation, with turnover not exceeding ₹100 crore.",
+            "case_studies": "Growth of India's unicorn ecosystem.",
+            "mnemonics": "J-B-A-A (Job creation, Boost exports, Attract investments, Absorbs deficit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Startups are the driving engines of the fast-changing modern economy. Why have Indian startups failed to realize their potential? What steps can be undertaken to improve the profitability and performance of startups in India?",
+          "answer": "### **Reasons for failure of startups to realise their potential**\n1. Lack of investments due to limited flow of cash, bootstrapped startups are especially vulnerable.\n2. Lack of global competitiveness due to inferior products, competition from imports, uncompetitive pricing in international markets.\n3. Lack of skilled labour force to effectively take up technological innovation & diffusion.\n4. low female **LFPR**.\n5. Infrastructure deficit => high logistics cost.\n6. Part of global value chains, vulnerable to external crises in supply chain & demand.",
+          "fodder_material": {
+            "data_definitions": "Bootstrapped: A startup funded by the founder's own savings.",
+            "case_studies": "Challenges faced by Indian startups in global markets.",
+            "mnemonics": "I-C-S-F-I-V (Investment, Competitiveness, Skilled labor, Female LFPR, Infrastructure, Vulnerability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Startups are the driving engines of the fast-changing modern economy. Why have Indian startups failed to realize their potential? What steps can be undertaken to improve the profitability and performance of startups in India?",
+          "answer": "### **steps taken to improve profitability & Performance of startups**\n1. Government support through viability gap funding, tax holidays, rebates, infrastructure and logistics support.\n2. Availability of cheap credit to ensure economic viability of start ups.\n3. Promoting greater ease of doing bussiness by allowing 100% **FDI** at full capital account convertability.\n4. Providing support in terms of streamline production channels, especially for export-oriented startups.\n\nTherefore, start ups are the ray of hope for India to leave the middle income trap and generate employment-induced **GDP** growth.",
+          "fodder_material": {
+            "data_definitions": "Viability Gap Funding (VGF): Grants to support projects that are economically justified but not financially viable.",
+            "case_studies": "Startup India initiative.",
+            "mnemonics": "G-C-E-S (Government support, Cheap credit, Ease of doing business, Streamline production)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the inherent challenges that the Indian telecom sector has faced in the recent time? How far does the draft Indian Telecommunication Bill, 2022 address such issues? Suggest measures to revamp the telecom sector.",
+          "answer": "Post 2016, the Indian telecom sector has grown multifold to reach $400 million in 2021-22, significant for the realisation of Digital India.\nHowever, the telecom sector still is plagued with several lacunae.\n\n### **Challenges of telecom sector**\n1. Telecom Regulatory Authority of India (**TRAI**) is a weak regulatory authority, with numerous institutional gaps.\n2. The coming of 'OTT' (over the top) platforms, their free platform services, without paying fees to **TRAI** has",
+          "fodder_material": {
+            "data_definitions": "OTT (Over-the-Top): Services provided over the internet, bypassing traditional distribution channels.",
+            "case_studies": "TRAI's role in regulating telecom tariffs.",
+            "mnemonics": "T-O-R-O (TRAI weakness, OTT platforms, Overlap of jurisdiction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the inherent challenges that the Indian telecom sector has faced in the recent time? How far does the draft Indian Telecommunication Bill, 2022 address such issues? Suggest measures to revamp the telecom sector.",
+          "answer": "led to uncompetitive market structure\n3. regulation of telecom has become difficult due to numerous market players.\n4. overlap of jurisdiction of **TRAI** with competition commission of India (**CCI**).\n\n### **Draft Indian Telecommunication Bill 2022**\n\n**Advantages**\n1. Gives greater powers to the central govt to ensure tight control & regulation of the telecom sector.\n2. mandates the **OTT** platforms to pay fees to the regulatory authority.\n3. strict penalties against uncompetitive market strategies like predatory pricing.",
+          "fodder_material": {
+            "data_definitions": "Predatory Pricing: Setting prices low to drive competitors out of the market.",
+            "case_studies": "Competition between telecom operators and OTT platforms.",
+            "mnemonics": "G-O-S (Government powers, OTT fees, Strict penalties)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the inherent challenges that the Indian telecom sector has faced in the recent time? How far does the draft Indian Telecommunication Bill, 2022 address such issues? Suggest measures to revamp the telecom sector.",
+          "answer": "### **Limitations**\n1. Further diminishes the role of **TRAI**.\n2. Increases regulatory oversight over telecom companies, leading to constraints on ease of doing business.\n\n### **Measures to revamp Telecom sector**\n1. Devolution of funds, functions & regulatory control to state & central authorities from central government.\n2. Ensure free & fair market practices.\n3. balance b/w ease of doing business & regulatory oversight of private players.\n\nTherefore, telecom sector is the growth of a global- digital economy, and needs to freed of its limitations.",
+          "fodder_material": {
+            "data_definitions": "Regulatory Oversight: The process of monitoring and enforcing rules within an industry.",
+            "case_studies": "Need for balancing regulation and ease of doing business in telecom.",
+            "mnemonics": "D-E-B (Devolution, Ensure fair market, Balance regulation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Investment models.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the advantages and disadvantages of various PPP models, in terms of financing, risk allocation, and service delivery.",
+          "answer": "Public- Private Partnership are investment models based on lease & monetisation of public assets and performance-linked remuneration of private profits.\n\n### **Various PPP model**\n(I) Build, Operate, Transfer (BOT)\n1. Financing risk - private\n2. service delivery - private\n3. revenue risk - private.\n→ usually used for green-field projects, with greater risk towards private sector.\n\n**Advantages**\n1. lesser involvement of government resources ⇒ more funds from welfare objectives.\n2. Greater reward to private sector ⇒ greater entrepreneurial spirit.",
+          "fodder_material": {
+            "data_definitions": "PPP (Public-Private Partnership): A long-term contract between a private party and a government entity for providing a public asset or service.",
+            "case_studies": "BOT model in highway construction.",
+            "mnemonics": "L-G (Lesser government involvement, Greater private reward)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Investment models.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the advantages and disadvantages of various PPP models, in terms of financing, risk allocation, and service delivery.",
+          "answer": "### **Disadvantages**\n1. Extreme risk towards private sector devers investment.\n2. Even land acquisition & environmental clearance burden is on private sector.\n⇒ Even Maintain. Operate. Transfer & Design. Built, Finance, Operate Transfer has similar structure.\n\n(II) Engineering Procurement & Maintenance (EPM)\n1. Financing risk\n2. Revenue Risk ⇒ Govt\n3. Maintainace risk\n4. service delivery\n\n**Advantages**\n1. Full involvement of government ⇒ cheap prices & welfare orientation\n2. Private sector has lesser control ⇒ more control with govt.",
+          "fodder_material": {
+            "data_definitions": "EPM: A model where the government retains most risks, and the private sector acts as a contractor.",
+            "case_studies": "Government-led infrastructure projects.",
+            "mnemonics": "F-P (Full government involvement, Private sector control limited)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Investment models.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the advantages and disadvantages of various PPP models, in terms of financing, risk allocation, and service delivery.",
+          "answer": "### **Disadvantage**\n1. Negligible involvement of private sector.\n2. If loss-making → entire burden on public sector.\n\n(III) Hybrid Annuity model (HAM)\n1. financing risk - Government (40%) & private sector (60%)\n2. Revenue risk - Govt. (60%) & private (40%)\n3. Maintainance risk - private\n**Example:** Delhi - Mumbai expressway\n\n**Advantages**\n1. Balanced risk sharing between public & private sector.\n2. Greater investment offers from private sector.\n\n**Disadvantages**\n1. Lesser managerial control with private sector → inefficiency of service delivery\n2. Greater investment (financing risk with private sector) → risk of price hike to recover costs & generate profits.",
+          "fodder_material": {
+            "data_definitions": "HAM (Hybrid Annuity Model): A mix of BOT and EPC models where the government pays a portion of the project cost.",
+            "case_studies": "Delhi-Mumbai Expressway project.",
+            "mnemonics": "B-G (Balanced risk, Greater investment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "The Indian EV industry is critically dependent on semiconductors for its sustainability. What are the challenges that the Indian semiconductor industry faces? Analyze and suggest measures to strengthen the supply chain of semiconductors in India.",
+          "answer": "Indian EV industry is critically dependent on the semi-conductor industry, as it constitutes an important raw material.\n\n### **Challenges faced by semi-conductor industry**\n1. shortage of raw materials required for manufacturing of semi-conductor chips. **Example:** lithium\n2. Geopolitical dynamics => supply chain bottlenecks as 90% of semiconductors are supplied by a Taiwanese MNC => china threat.\n3. lack of technical expertise to boost the indigenous manufacturing of semi-conductors.",
+          "fodder_material": {
+            "data_definitions": "Semiconductor: A material that has electrical conductivity between a conductor and an insulator, essential for modern electronics.",
+            "case_studies": "Global semiconductor shortage impact on Indian auto industry.",
+            "mnemonics": "S-G-L (Shortage of raw materials, Geopolitical dynamics, Lack of expertise)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "The Indian EV industry is critically dependent on semiconductors for its sustainability. What are the challenges that the Indian semiconductor industry faces? Analyze and suggest measures to strengthen the supply chain of semiconductors in India.",
+          "answer": "4. lack of investments in indian semi-conductor industry due to low manufacturing output reputation, especially in global market.\n\n### **Measures to strengthen supply of semiconductors**\n1. Global collaborations with countries like USA & Europe to reduce dependence on imports from china.\n2. The various summits & industry consortiums like semi-conn, needs to acts as channels of investment to boost indigenous manufacturing of semi-conductors.\n3. semi-conductor chips require lithium as a raw material ⇒ domestic resource exploration & increasing Li imports from Argenting & Australia.",
+          "fodder_material": {
+            "data_definitions": "Lithium: A critical mineral used in batteries for EVs and electronics.",
+            "case_studies": "India's semiconductor mission.",
+            "mnemonics": "G-S-D (Global collaborations, Summits/Consortiums, Domestic exploration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "The Indian EV industry is critically dependent on semiconductors for its sustainability. What are the challenges that the Indian semiconductor industry faces? Analyze and suggest measures to strengthen the supply chain of semiconductors in India.",
+          "answer": "4. Diversifying imports of semiconductors from Taiwan to reduce reliance on china threat.\n\n### **Policy steps**\n1. India semiconductor Policy, 2022 to outline mechanisms for boosting supply & production capacity of semiconductors.\n2. semi-conn to generate investment avenues & awareness among like-minded countries to boost partnerships.\n\nTherefore, EV industry, along with telecom sector are crucially dependent on semiconductors. Hence, the need to sustain the supply of semiconductors through indigenous manufacturing is inevitable.",
+          "fodder_material": {
+            "data_definitions": "Semiconductor Mission: A government initiative to build a semiconductor ecosystem in India.",
+            "case_studies": "Diversification of supply chains away from China.",
+            "mnemonics": "D-I-S (Diversification, India Semiconductor Policy, Semiconductor Mission)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Investment in infrastructure is essential for more rapid and inclusive economic growth.\" Discuss in the light of India's experience.",
+          "answer": "Infrastructure is the driver of fast-paced modernisation of any economy. The capital expenditure on infrastructure, as envisaged by Budget 2022 entails investment of 10 lakh crore => multiplier effect on the economy.\n\n### **Infrastructure: Rapid Economic growth**\n1. Post 1991 reforms, India invested in development of telecom, IT and other services => growth of service sector & increase in **GDP** growth from 3% in 1980's to 7% in 2000's.\n2. Similarly, investment in infrastructure, in terms of roads, railways, ports etc. led to growth of manufacturing sector from 10% to 17% from 1991 onwards.",
+          "fodder_material": {
+            "data_definitions": "Infrastructure: The basic physical and organizational structures and facilities needed for the operation of a society or enterprise.",
+            "case_studies": "Impact of telecom revolution on India's service sector growth.",
+            "mnemonics": "T-I-R-M (Telecom, IT, Roads, Manufacturing growth)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Investment in infrastructure is essential for more rapid and inclusive economic growth.\" Discuss in the light of India's experience.",
+          "answer": "3. Investment in digital Public infrastructure => growth of start ups & crowding in of private investors.\n\n### **Infrastructure = Inclusive growth**\n1. through schemes involving investment in irrigation, **HYV** seeds etc => green revolution => betterment of farmers.\n2. Access to digital public goods through investment in fiberisation (Bharat Net), common service centres etc.\n3. **MSME** support through development of policies envisaging infrastructure growth.",
+          "fodder_material": {
+            "data_definitions": "Inclusive Growth: Economic growth that creates opportunity for all segments of the population.",
+            "case_studies": "BharatNet project for rural connectivity.",
+            "mnemonics": "D-I-M (Digital infrastructure, Irrigation/Green Revolution, MSME support)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Ritika_Chitlangia_Rank_NA_2025_GS3_3.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "\"Investment in infrastructure is essential for more rapid and inclusive economic growth.\" Discuss in the light of India's experience.",
+          "answer": "### **Impediments to investment in infrastructure**\n1. Less involvement of private sector => excessive burden on public funds.\n2. Lack of manufacturing facilities => creates a virtuous cycle Infrastructure investment manufacturing\n3. Crowding out of private investments because of high revenue & fiscal deficits.\n4. lack of coherent policy making.\n\n### **way Forward**\n1. strict implementation of policies like **PM-Gati shakti**, National logistics policy etc. to address infrastructure deficit.\n2. Easing the regulatory environment to attract foreign investment in infrastructure.\n3. choosing **PPP** models for infra-creation.\n\ninfrastructure is the key to become a developed nation by 2047.",
+          "fodder_material": {
+            "data_definitions": "Crowding out: A situation where increased government spending reduces private sector investment.",
+            "case_studies": "PM Gati Shakti implementation.",
+            "mnemonics": "L-L-C-L (Less private involvement, Lack of manufacturing, Crowding out, Lack of policy)."
+          }
+        }
+      ]
+    }
+  ]
+}

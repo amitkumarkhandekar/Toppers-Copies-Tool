@@ -1,0 +1,908 @@
+{
+  "candidate_name": "Dsk Prachet",
+  "candidate_rank": "193",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 15:55:25",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) The Union Budget 2025-26 outlines a shift towards the 'debt-to-GDP ratio' as the fiscal anchor starting from FY 2026-27. Discuss the rationale behind this shift.",
+          "answer": "### **Rationale behind the shift**\n\n1. **Limited flexibility in Fiscal Deficit (FD) framework:** The current framework has a narrow budgetary focus, which reduces the scope for financial innovations or sectoral adjustments. Deficit in one sector cannot be easily supplemented in another.\n\n2. **Narrow scope of FD:** It places excessive emphasis on the balance sheet and does not effectively account for extra-budgetary measures.",
+          "fodder_material": {
+            "data_definitions": "FRBM Act 2003 outlines 4 indicators for fiscal health: Fiscal Deficit, Debt-to-GDP, Revenue Deficit, and Primary Deficit.",
+            "case_studies": "The shift from FD to Debt-to-GDP ratio as the primary fiscal anchor.",
+            "mnemonics": "F-L-A-S (Flexibility, Limited scope, Adaptability, Stability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) The Union Budget 2025-26 outlines a shift towards the 'debt-to-GDP ratio' as the fiscal anchor starting from FY 2026-27. Discuss the rationale behind this shift.",
+          "answer": "3. **Adaptability to global conditions:** FD is highly vulnerable to global shocks, as seen in the huge uptick during the COVID-19 pandemic.\n\n4. **Compliance paradox:** Monetary policy is often affected due to strict FD compliance.\n\nHowever, D2G norms are also counter-productive:\n\n1. **Reduced regulation:** Can lead to increased debt-servicing costs (already at 19%).\n2. **Target gap:** The new target of 52% Debt-to-GDP by 2030 is still higher than the original FRBM target of 40%.\n3. **Broad target:** Lack of specific action plans for different sectors or states.\n\n**Way Forward:** Adopt a mixed and sector-specific approach—FD regulations for specific ministries and overall Debt-to-GDP regulation.",
+          "fodder_material": {
+            "data_definitions": "Debt-servicing cost is currently 19% of the budget.",
+            "case_studies": "FRBM Act 2003 targets.",
+            "mnemonics": "C-A-R (Compliance, Adaptability, Regulation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Explain the concept of a nutrition-sensitive food system and suggest strategies to achieve it in the country.",
+          "answer": "A **nutrition-sensitive food system** refers to one which acknowledges the differential nutrition needs of a society according to the region, social group, and community, and aims at fulfilling these gaps through tapping into indigenous nutrition systems.\n\n**Strategies to achieve nutrition-sensitive food systems:**\n\n1. **Identification of nutritional inadequacies:** Focus on region-specific or gender/community-specific gaps.\n   **Example:** Iron deficiency among Indian women.\n\n2. **Capacity development:** Training frontline workers like ASHA and school teachers to incorporate and educate nutritional information.",
+          "fodder_material": {
+            "data_definitions": "Nutrition-sensitive systems integrate nutrition goals into agriculture, social protection, and education.",
+            "case_studies": "Provision of eggs and milk in Tamil Nadu mid-day meals.",
+            "mnemonics": "I-C-R-A-L (Identification, Capacity, Reorienting, Awareness, Local)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Explain the concept of a nutrition-sensitive food system and suggest strategies to achieve it in the country.",
+          "answer": "3. **Reorienting welfare:** Aligning PDS, ICDS, and Poshan Abhiyan to focus on enhancing dietary diversity.\n\n4. **Improving nutritional awareness:** Targeting the underprivileged.\n   **Example:** Tribals suffering from Vitamin D deficiency (Rickets).\n\n5. **Encouraging crop diversification:** Procurement via MSP, provision of seed material, and market linkages.\n   **Example:** Ashok Dalwai's suggestion of a 'farm to fork' model.\n\n6. **Local body empowerment:** Inculcating dietary diversity campaigns to ensure intra-household nutritional enrichment.\n\nEstablishing a nutrition-sensitive food system can enable India to achieve the goal of **Swasth Bharat / Suposhit Bharat**.",
+          "fodder_material": {
+            "data_definitions": "Dietary diversity is the number of different food groups consumed over a given reference period.",
+            "case_studies": "Ashok Dalwai Committee recommendations.",
+            "mnemonics": "D-I-E-T (Diversity, ICDS, Empowerment, Targeted)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Give a brief overview of Digital Agriculture Mission? How can it benefit the agriculture sector?",
+          "answer": "The **Digital Agriculture Mission (DAM)** refers to the complete digitalization of Indian agriculture, covering all activities from end-to-end. It was established in 2021.\n\n**Brief Overview of Digital Agriculture Mission (DAM):**\n\n1. **Agri-Stack:** A Digital Public Infrastructure (DPI) for agriculture including:\n   (a) **Farmer registry:** Digital database of all farmers with agri-details.\n   (b) **Geo-Referenced village maps:** Land cadastral map digitalization.\n   (c) **Crop-sown registry:** Digital registry of different crops sown.",
+          "fodder_material": {
+            "data_definitions": "Agri-Stack is a collection of technology-based interventions in agriculture.",
+            "case_studies": "Digital Agriculture Mission 2021.",
+            "mnemonics": "A-K-S (Agri-Stack, Krishi DSS, Soil Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Give a brief overview of Digital Agriculture Mission? How can it benefit the agriculture sector?",
+          "answer": "2. **Krishi Decision Support System (KDSS):** Includes agro-advisories, integration of weather/monsoon forecasts, and extension services.\n3. **Soil Health profile mapping:** To ensure soil fertility.\n\n**Benefits of DAM:**\n\n1. **Enhance crop productivity:** Via KDSS-enabled advisories.\n2. **Market stability:** Through the Crop-sown registry, preventing distress imports of pulses.\n3. **Remunerative pricing:** Effective MSP procurement through farmer and crop-sown registries.\n4. **Targeted interventions:** FPO formation based on crops and area.\n5. **Risk mitigation:** Forecasting monsoon variability.\n\nDAM helps realize the vision established by **Ashok Dalwai** in 2017 to double farmers' income.",
+          "fodder_material": {
+            "data_definitions": "DPI (Digital Public Infrastructure) for agriculture.",
+            "case_studies": "Ashok Dalwai Committee on Doubling Farmers' Income.",
+            "mnemonics": "P-M-R-T-R (Productivity, Market, Remunerative, Targeted, Risk)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Rare earths are not just elements; they are foundational inputs that act like 'seeds of technology'. Elaborate.",
+          "answer": "Rare Earth elements (REEs) are also called **Lanthanides**, starting from Atomic number 57 (Lanthanum). Significant REEs include Cerium, Neodymium, Samarium, and Europium. They are divided into light REEs and heavy REEs.\n\n**REEs as foundational inputs:**\n\n1. **Inputs for digitalization:** Hard disk drives, electromagnetic receptors, and semiconductor chips all use REEs (Europium, Terbium, Gadolinium). They enable the digitalization of the world economy.",
+          "fodder_material": {
+            "data_definitions": "Rare Earth Elements (REEs) are a group of 17 chemical elements in the periodic table.",
+            "case_studies": "Critical Mineral List of India (30 minerals).",
+            "mnemonics": "G-R-E-E-N (Green transition, REEs, Electronics, New-age tech)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Rare earths are not just elements; they are foundational inputs that act like 'seeds of technology'. Elaborate.",
+          "answer": "2. **Green transition:** Solar PV modules, semiconductors for energy transmission, and battery technology all use REEs.\n3. **AI, Quantum, and Supercomputing:** REEs like Yttrium and Scandium are essential.\n4. **New age technologies:** IoT, IR 4.0, and deep industrialization rely on REEs.\n\n**Challenges:**\n\n1. **Resource and technology nationalism:** 80% of REEs are sourced from China, making the supply chain vulnerable.\n2. **Limited refining technology:** India has Monazite sands but lacks the technology to refine them.\n3. **Strategic security:** The new 30-mineral Critical Mineral list includes many REEs essential for the **Bharat@2047** vision.",
+          "fodder_material": {
+            "data_definitions": "Lanthanides are the 15 metallic chemical elements with atomic numbers 57 through 71.",
+            "case_studies": "China's dominance in REE refining.",
+            "mnemonics": "C-R-I-S-P (China, Refining, Inputs, Strategic, Processing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Why retrofitting Electrostatic Precipitators (ESPs) in Indian thermal power plants is a more viable and effective option compared to the installation of flue gas desulfurization (FGD) systems?",
+          "answer": "Indian thermal power plants generate 60-70% of India's power. A recent Principal Scientific Advisor report advises against the mandatory installation of Flue Gas Desulfurization (FGD) in these plants.\n\n**Advantages of retrofitting ESPs:**\n\n1. **High cost of FGDs:** Reduces the financial viability of thermal power plants.\n2. **Low adoption:** Less than 10% adoption of FGDs over 10 years (since 2015).\n3. **Pollutant capture:** ESPs capture PM 2.5 and PM 10 pollutants effectively.",
+          "fodder_material": {
+            "data_definitions": "ESPs use electrostatic charges to remove fine particles from exhaust gases.",
+            "case_studies": "Principal Scientific Advisor report on FGDs.",
+            "mnemonics": "C-A-P (Cost, Adoption, Pollutant capture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Why retrofitting Electrostatic Precipitators (ESPs) in Indian thermal power plants is a more viable and effective option compared to the installation of flue gas desulfurization (FGD) systems?",
+          "answer": "4. **Simpler concept:** ESPs involve easier removal and limited processing of PM waste compared to the complicated processing required for FGDs.\n5. **Waste utilization:** ESP waste (fly ash) can be used for buildings or carbon capture.\n\n**Benefits of FGDs:**\n1. **Gypsum production:** Can reduce imports and save forex.\n2. **SO2 capture:** ESPs are criticized for not capturing SO2 and heavy metals.\n\n**Conclusion:** The government must push for reducing pollution through both ESPs and FGDs to meet NDCs of the Paris Agreement.",
+          "fodder_material": {
+            "data_definitions": "FGD removes sulfur dioxide from exhaust flue gases.",
+            "case_studies": "Paris Agreement NDCs.",
+            "mnemonics": "G-S-O (Gypsum, SO2, Optimization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) 'The Environmental Impact Assessment (EIA) regime in India remains weak and is often reduced to a procedural formality.' In light of this statement, examine the key challenges in EIA implementation and suggest reforms.",
+          "answer": "Environmental Impact Assessment (EIA), backed by the **EPA 1986**, was first officially notified by MoEFCC in 1994. It faces significant implementation challenges.\n\n**Challenges in EIA implementation:**\n\n1. **No independent authority:** Lack of a central body to monitor reports (Supreme Court noted this in the **Lafarge Umium mining case**).\n2. **Poor quality of reports:** Interdisciplinary knowledge is limited by State IAA boards.\n3. **Fraudulent EIAs:** Instances like the Dandeli and Kali River project frauds.",
+          "fodder_material": {
+            "data_definitions": "EIA is a process of evaluating the likely environmental impacts of a proposed project.",
+            "case_studies": "Lafarge Umium mining case, Dandeli fraud.",
+            "mnemonics": "A-P-F-L (Authority, Poor quality, Fraud, Limited engagement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) 'The Environmental Impact Assessment (EIA) regime in India remains weak and is often reduced to a procedural formality.' In light of this statement, examine the key challenges in EIA implementation and suggest reforms.",
+          "answer": "4. **Limited public engagement:** Many EIAs do not consult local public, instead consulting far-away NGOs.\n5. **Arbitrary executive actions:** Over 100+ notifications for EIAs in the last 5 years; the 2020 draft was criticized for executive overreach.\n\n**Reforms for EIA:**\n\n1. **Independent Central Authority:** For implementation.\n2. **Strategic Impact Assessments:** More expansive and early public engagement.\n3. **Institutionalizing EIAs:** A federal body like GST (Example: Canada). EIAs are fundamental to establish a culture of **Ecocentrism** and enable the inclusion of the **LiFE policy**.",
+          "fodder_material": {
+            "data_definitions": "Strategic Impact Assessment (SIA) is a systematic process for evaluating the environmental consequences of proposed policies.",
+            "case_studies": "EIA Draft 2020, LiFE Policy.",
+            "mnemonics": "I-S-I (Independent, Strategic, Institutional)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Plastic pollution is emerging as a serious environmental threat in India. Discuss the various mitigation measures to address this problem and government's initiatives in this regard.",
+          "answer": "India ranks very high on the plastic waste mismanagement index (about 98.5%), as released by **Conservation International**.\n\n**Mitigation measures:**\n\n1. **Environmental nudges:** Adoption of wooden cutlery, decreasing single-use plastic.\n2. **No-plastic zones:** Kodaikanal (TN), Sikkim, etc., at tourist places.\n3. **Strengthening collection:** Processing facilities in cities.\n   **Example:** Hyderabad's Swachh initiative, BMGS in Gujarat.",
+          "fodder_material": {
+            "data_definitions": "Plastic waste mismanagement index measures the failure to collect and process plastic waste.",
+            "case_studies": "Conservation International report on plastic waste.",
+            "mnemonics": "N-Z-C (Nudges, Zones, Collection)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Plastic pollution is emerging as a serious environmental threat in India. Discuss the various mitigation measures to address this problem and government's initiatives in this regard.",
+          "answer": "**Government initiatives:**\n\n1. **Plastic Waste Management Rules:**\n   (a) Extended Producer Responsibility (EPR) for producers, packagers, and importers.\n   (b) CPCB-based registration for plastic producers.\n   (c) Banning of 19 types of single-use plastics.\n\n**Challenges:**\n\n1. **Fraudulent certificates:** Posted on CPCB, affecting claim veracity.\n2. **Disputed claims:** CSE report shows only 12% recycling against the government's claim of 60%.\n\nPlastic waste management is imperative, especially due to reports of microplastic infiltration in the brain and foetus.",
+          "fodder_material": {
+            "data_definitions": "EPR (Extended Producer Responsibility) makes producers responsible for the entire lifecycle of their products.",
+            "case_studies": "CSE report on plastic recycling.",
+            "mnemonics": "E-C-B (EPR, CPCB, Banning)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Amid evolving threats, there is a need to blend private sector capabilities with India's current internal security architecture. In this context, elaborate on the ways in which the private sector can contribute to strengthening internal security.",
+          "answer": "The recent **Operation Sindhoor** showcased the blending of private sector capabilities into the internal security architecture.\n\n**Need for blending:**\n\n1. Decreasing the burden of armed forces in production, innovation, and maintenance.\n2. Promotion of innovation (entrepreneurship and scientific advancement).\n3. Promotion of the private defence sector and export potential.\n\n**Ways the private sector can contribute:**\n\n1. **Production:** Arms, drones, military equipment, clothing, etc.",
+          "fodder_material": {
+            "data_definitions": "Internal security architecture refers to the framework of agencies and policies protecting the nation from internal threats.",
+            "case_studies": "Operation Sindhoor.",
+            "mnemonics": "P-I-M-S (Production, Innovation, Maintenance, Surveillance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) Amid evolving threats, there is a need to blend private sector capabilities with India's current internal security architecture. In this context, elaborate on the ways in which the private sector can contribute to strengthening internal security.",
+          "answer": "2. **Scientific innovation:** iDEX, Aditi scheme for tech-based solutions (Example: IITB developed water purifier bottle).\n3. **Maintenance of equipment:** Howitzers, tanks, etc., decreasing external reliance.\n4. **Surveillance:** GIS, NRSC, drones (Example: Project Himshank on the China border).\n5. **Space-based support:** Space Situational Awareness by NETRA.\n\n**Reforms required:** Industry-defence linkage, DRDO-based tech transfer, and deregulating the defence sector to foster participation. Private partnership can help strengthen internal security, taking examples from the USA.",
+          "fodder_material": {
+            "data_definitions": "iDEX (Innovations for Defence Excellence) aims to foster innovation in the defence sector.",
+            "case_studies": "Project Himshank, NETRA.",
+            "mnemonics": "I-M-S-S (Innovation, Maintenance, Surveillance, Space)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) 'Radicalisation in Jammu and Kashmir is driven as much by socio-economic factors as by external influences.' Discuss how education and youth engagement can play a role in countering radicalisation in J&K.",
+          "answer": "Radicalisation in J&K refers to the conversion of youth and locals by terrorists, indoctrinating them into terror ideology.\n\n**Factors for Radicalisation:**\n\n*   **Internal:** Poor socio-economic development, lack of livelihood, stagnation of economy, neglect, and exclusion.\n*   **External:** Terror outfits (LeT), social media influence, and funding from outside.\n\n**Countering radicalisation in J&K:**\n\n1. **Education:** Enables higher literacy and employment opportunities. National schemes foster nationalism and counter radicalisation.",
+          "fodder_material": {
+            "data_definitions": "Radicalisation is the process by which an individual adopts extreme political, social, or religious ideals.",
+            "case_studies": "LeT influence in J&K.",
+            "mnemonics": "E-Y-E (Education, Youth engagement, Economic development)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) 'Radicalisation in Jammu and Kashmir is driven as much by socio-economic factors as by external influences.' Discuss how education and youth engagement can play a role in countering radicalisation in J&K.",
+          "answer": "1. **Adult education:** Project UMMEED enables employment opportunities.\n2. **Youth engagement:**\n   (a) **Demystifying indoctrination:** Operation Sahi Raasta (many youth applied for the army).\n   (b) **Countering narratives:** By terrorists.\n   (c) **Employment opportunities:** Operation Sadbhavana for socio-economic development.\n   (d) **Capacity development:** Digital skills, English awareness, and youth mobility (Op. Himayat).\n\nHowever, such operations are not enough; infrastructure development (bridges, etc.) and public engagement are needed to win the 'hearts and minds' of the people.",
+          "fodder_material": {
+            "data_definitions": "Hearts and Minds strategy aims to win the support of the local population in conflict zones.",
+            "case_studies": "Operation Sahi Raasta, Operation Sadbhavana, Operation Himayat.",
+            "mnemonics": "D-C-E (Demystifying, Capacity, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Outlining the key characteristics of the care economy, discuss how India can better integrate the value of unpaid and underpaid care work into its economic framework.",
+          "answer": "World Bank data reveals that unpaid and underpaid care work accounts for over 6% of India's GDP indirectly. There is an urgent need for direct inclusion.\n\n**Key characteristics of the care economy:**\n\n1. **Participants:** Mainly women. (2019 Time Use Survey NSO: 284 minutes spent by women for household care work vs 84 by men).\n2. **Remuneration:** None economically; social recognition is rare.\n3. **Aim:** Provision of care (geriatric, household, child, nutritional).",
+          "fodder_material": {
+            "data_definitions": "Care economy includes all unpaid and paid care work.",
+            "case_studies": "2019 Time Use Survey NSO.",
+            "mnemonics": "P-R-A-S-M (Participants, Remuneration, Aim, Skilling, Motivation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Outlining the key characteristics of the care economy, discuss how India can better integrate the value of unpaid and underpaid care work into its economic framework.",
+          "answer": "4. **Lack of upward mobility:** Limited skilling potential.\n5. **Motivation:** Social obligations and patriarchal norms.\n\n**Measures for integration:**\n\n1. **Financial empowerment:** Access to financial resources (PMJDY: 50% women accounts) and financial literacy campaigns.\n2. **Capacity development:** PMKVY skilling (60% women) and SHG-based mobilization.\n3. **Health and educational saturation:** Social security and literacy enabling equitable empowerment.",
+          "fodder_material": {
+            "data_definitions": "PMJDY (Pradhan Mantri Jan Dhan Yojana) promotes financial inclusion.",
+            "case_studies": "PMKVY (Pradhan Mantri Kaushal Vikas Yojana).",
+            "mnemonics": "F-C-H (Financial, Capacity, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Outlining the key characteristics of the care economy, discuss how India can better integrate the value of unpaid and underpaid care work into its economic framework.",
+          "answer": "4. **Recognition of care burden:** Maternity leave provisions.\n5. **Empowerment of care workers:** ASHA/Anganwadi workers (mostly female) to enable care economy formalization.\n6. **Privatization of care work:** Creches/Anganwadis and geriatric care for effective participation.\n\n**Challenges:** Persistence of patriarchal norms, mental/physical overexertion of women (dual carers), and poor quality of auxiliary care units.\n\nAs Swami Vivekananda said, 'A bird can't fly on one wing.' Women's empowerment is essential for the economy (World Bank: 1% increase in LFPR leads to 0.3% increase in GDP).",
+          "fodder_material": {
+            "data_definitions": "LFPR (Labour Force Participation Rate).",
+            "case_studies": "World Bank report on LFPR and GDP.",
+            "mnemonics": "R-E-P (Recognition, Empowerment, Privatization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) The rapid advancement of artificial intelligence (AI) presents both unprecedented opportunities and significant challenges for India's labour market. Examine. Also suggest strategies to align AI adoption with inclusive and resilient labour market outcomes.",
+          "answer": "AI advancement poses serious challenges for the labour market, as seen in the recent layoff of 10,000 workers at Intel. However, it also provides opportunities.\n\n**Opportunities:**\n\n1. **New jobs:** AI developers, technicians, maintenance experts.\n2. **Productivity:** Greater economic contribution leading to a rise in wages.",
+          "fodder_material": {
+            "data_definitions": "AI (Artificial Intelligence) is the simulation of human intelligence processes by machines.",
+            "case_studies": "Intel layoffs.",
+            "mnemonics": "O-P-E-N (Opportunities, Productivity, Employment, New jobs)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) The rapid advancement of artificial intelligence (AI) presents both unprecedented opportunities and significant challenges for India's labour market. Examine. Also suggest strategies to align AI adoption with inclusive and resilient labour market outcomes.",
+          "answer": "3. **Bridging social gaps:** Linguistic (multilingualism), gender (AI assistance), and POD gaps.\n4. **Expansion:** AI expands the scope and sector of organizations, leading to higher employment.\n\n**Challenges:**\n\n1. **Displacement:** Tech-based companies firing mid-level positions for freshers.\n2. **Skill gap:** Employment opportunities declining for AI-unfamiliar candidates.\n3. **Manufacturing replacement:** AI-led automation in driving.",
+          "fodder_material": {
+            "data_definitions": "Automation is the use of technology to perform tasks with minimal human intervention.",
+            "case_studies": "AI-led automation in manufacturing.",
+            "mnemonics": "D-S-M (Displacement, Skill gap, Manufacturing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) The rapid advancement of artificial intelligence (AI) presents both unprecedented opportunities and significant challenges for India's labour market. Examine. Also suggest strategies to align AI adoption with inclusive and resilient labour market outcomes.",
+          "answer": "4. **Productivity vs Wages:** Increased productivity does not always account for increased wages.\n\n**Strategies:**\n\n1. **Education:** Pedagogy and curriculum from secondary to university level to reflect industry demands.\n2. **Skilling:** MeitY's 'Future Skills' platform to ensure AI adaptability.\n3. **Retention:** Skilling programs for old employees.\n4. **Human-centric AI:** Public-aligned development (Paris Summit guidelines). AI development requires collaborative consensus.",
+          "fodder_material": {
+            "data_definitions": "Future Skills platform is an initiative by MeitY to upskill the workforce.",
+            "case_studies": "Paris Summit guidelines on AI.",
+            "mnemonics": "E-S-R-H (Education, Skilling, Retention, Human-centric)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) Why does India's agricultural export performance remain weak despite high production levels? What measures would you suggest to improve agri export competitiveness?",
+          "answer": "India is one of the largest agri-producers in the world, second only to China. Yet, agri exports are limited, with India leading only in rice exports.\n\n**Reasons for poor performance:**\n\n1. **Lack of export linkages:** 85% of farmers are small and marginal, lacking linkages to external markets (transportation, storage, market information).\n2. **Limited processing capacity:** Only 10% of agri-yield is processed. However, processed products account for over 13% of exports.",
+          "fodder_material": {
+            "data_definitions": "Agri-export competitiveness is the ability to sell agricultural products in international markets at competitive prices.",
+            "case_studies": "India's rice export dominance.",
+            "mnemonics": "L-P-C (Linkages, Processing, Certification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) Why does India's agricultural export performance remain weak despite high production levels? What measures would you suggest to improve agri export competitiveness?",
+          "answer": "3. **Lack of certification:** No backward tracing models required for exports by developed countries (e.g., organic exports).\n4. **Sanitary & Phyto-sanitary (SPS) measures:** Non-tariff barriers limiting exports and causing WTO disputes.\n5. **Low productivity:** 50% lower than China, leading to decreased production per capita.\n6. **Limited diversification:** Only rice is exported; fruits and vegetables have huge demand but limited exports.\n\n**Measures:**\n\n1. **Collectivization and FPOs:** Economies of scale and easier export linkages (Example: Araku coffee FPOs, Vizag, AP).",
+          "fodder_material": {
+            "data_definitions": "SPS measures are used to protect human, animal, or plant life from risks arising from additives, contaminants, or toxins.",
+            "case_studies": "Araku coffee FPOs.",
+            "mnemonics": "C-S-P-D (Collectivization, SPS, Productivity, Diversification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) Why does India's agricultural export performance remain weak despite high production levels? What measures would you suggest to improve agri export competitiveness?",
+          "answer": "2. **Commodity boards:** Turmeric board, Coconut board, etc., to enable export-oriented cultivation and certification.\n3. **Food processing industry:** Processed foods have greater shelf life and better profit realization (Example: Amul's Mozzarella cheese plants).\n4. **FTAs:** Resolve international disputes to eliminate non-tariff barriers (e.g., UK-FTA).\n5. **Certification programs:** NPOP support for organic certification.\n6. **Ashok Dalwai Committee:** Aggressively promoting external trade to double farmers' income.",
+          "fodder_material": {
+            "data_definitions": "NPOP (National Programme for Organic Production) provides standards for organic products.",
+            "case_studies": "Ashok Dalwai Committee, UK-FTA.",
+            "mnemonics": "C-F-F-A (Commodity boards, Food processing, FTAs, Ashok Dalwai)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) \"The agricultural subsidy regime in the country needs reforms to address the distortions it causes.\" Comment.",
+          "answer": "Agricultural subsidies in India account for over 16% of agricultural output, limiting the growth of the industry. It urgently requires reforms.\n\n**Distortions caused by subsidies:**\n\n1. **Market distortions:** MSP-led procurement (mainly rice and wheat) leads to artificial valuation and crowds out private investment.\n2. **Fiscal distortions:** Agri subsidies are ~2% of GDP, creating a significant fiscal burden.",
+          "fodder_material": {
+            "data_definitions": "Agricultural subsidies are government incentives paid to agribusinesses, agricultural organizations, and farms to supplement their income.",
+            "case_studies": "FCI procurement policies.",
+            "mnemonics": "M-F-A (Market, Fiscal, Agricultural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) \"The agricultural subsidy regime in the country needs reforms to address the distortions it causes.\" Comment.",
+          "answer": "3. **Agricultural distortions:**\n   (a) **Prevents crop-diversification:** Procurement policies favor cereals.\n   (b) **Limits innovation:** Power subsidies disincentivize irrigation reforms (borewell usage, flood irrigation).\n   (c) **Restrictions on policy:** Performance incentives and corporate incentives met with public backlash.\n   (d) **Environmental distortions:** Indiscriminate fertilizer usage, groundwater depletion, and salinization (Example: Punjab).\n   (e) **Economic mobility:** PM-Kisan subsidies changing the economic contributor role.",
+          "fodder_material": {
+            "data_definitions": "Salinization is the accumulation of water-soluble salts in the soil.",
+            "case_studies": "Groundwater depletion in Punjab.",
+            "mnemonics": "C-I-R-E (Crop diversification, Innovation, Restrictions, Environmental)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) \"The agricultural subsidy regime in the country needs reforms to address the distortions it causes.\" Comment.",
+          "answer": "**Measures to reform subsidies:**\n\n1. **Targeted subsidies:** Only for small and marginal (SAM) farmers.\n2. **Rationalization:** Fertilizer (43%), Power (46%), and Irrigation (7%) subsidies (MoA&FW). Must increase irrigation subsidies through PMKSY.\n3. **Incentives:** Link PM-Kisan to modernization and sustainable farming.\n4. **Ashok Dalwai Committee:** 14% annual growth in agricultural infrastructure investment required.\n5. **Alternative income:** Promote livestock, agroforestry, etc., for risk mitigation. As Thirukkural says, 'If the farmer's hands slacken, the ascetic state shall fall.'",
+          "fodder_material": {
+            "data_definitions": "PMKSY (Pradhan Mantri Krishi Sinchayee Yojana) focuses on irrigation.",
+            "case_studies": "Ashok Dalwai Committee, Thirukkural.",
+            "mnemonics": "T-R-I-A (Targeted, Rationalization, Incentives, Alternative income)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) How can biomanufacturing transform today's consumptive manufacturing paradigm to the one based on regenerative principles? Also discuss how BioE3 Policy (Biotechnology for Economy, Environment, and Employment) aims to foster biomanufacturing in the country.",
+          "answer": "Biomanufacturing refers to focusing on manufacturing processes inspired by biological systems, incorporating them to expand manufacturing potential.\n\n**Role in transforming the paradigm:**\n\n1. **Circular economy:** Emphasis on enabling a shift from current consumption trends to regenerative trends.\n2. **Waste utilization:** Waste-to-energy framework, biorecycling, etc., to enable waste reduction.",
+          "fodder_material": {
+            "data_definitions": "Biomanufacturing is the production of goods using biological systems.",
+            "case_studies": "GobarDhan scheme.",
+            "mnemonics": "C-W-P-R (Circular, Waste, Plastic, Regenerative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) How can biomanufacturing transform today's consumptive manufacturing paradigm to the one based on regenerative principles? Also discuss how BioE3 Policy (Biotechnology for Economy, Environment, and Employment) aims to foster biomanufacturing in the country.",
+          "answer": "3. **Plastic waste management:** Bacteria like *Ideonella* for recycling and breakdown of plastic waste.\n4. **Waste reduction:** Sustainable designing through enzyme-based biomanufacturing principles (Example: Bookmark that transforms into a tree).\n5. **Regenerative products:** Self-sustaining designs through mimicking biological processes (Example: Electronics design on satellites using self-repair technology).",
+          "fodder_material": {
+            "data_definitions": "Ideonella sakaiensis is a bacterium capable of breaking down and consuming plastic.",
+            "case_studies": "Self-repair technology in satellites.",
+            "mnemonics": "B-P-E (Bacteria, Plastic, Enzyme)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) How can biomanufacturing transform today's consumptive manufacturing paradigm to the one based on regenerative principles? Also discuss how BioE3 Policy (Biotechnology for Economy, Environment, and Employment) aims to foster biomanufacturing in the country.",
+          "answer": "The **BioE3 Policy** has been announced by the Department of Biotechnology to ensure biotechnology-fuelled manufacturing.\n\n**How BioE3 aims to foster biomanufacturing:**\n\n1. **Components:** Smart foods, functional proteins, therapeutic medicines, bioenzymes, etc., catering to different industry sectors.\n2. **Export-led:** International pioneering to boost the Indian economy.\n3. **Innovation:** Industry-academic linkages, fostering biotechnology startups.\n\nBiomanufacturing can contribute to achieving the Aravind Panagariya draft committee (2016) recommendation on competitive, tech-fuelled manufacturing.",
+          "fodder_material": {
+            "data_definitions": "BioE3 Policy focuses on Biotechnology for Economy, Environment, and Employment.",
+            "case_studies": "Aravind Panagariya Committee (2016).",
+            "mnemonics": "C-E-I (Components, Export, Innovation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) The future of digital innovation depends on self-reliant, domain-specific AI capabilities. In this context, bring out the key considerations in developing indigenous AI models and tools. Suggest measures to build an enabling ecosystem for AI innovation in India.",
+          "answer": "Artificial intelligence has revolutionized the digital sector. It kicked off with the introduction of ChatGPT by OpenAI and was recently revolutionized by DeepSeek's emergence.\n\n**Key considerations for AI development:**\n\n1. **Availability of data:** Structured, disaggregated, expansive data for processing.\n2. **Privacy:** Ensuring data privacy (Example: UK Open Safely initiative for anonymous public health records).",
+          "fodder_material": {
+            "data_definitions": "Indigenous AI models are developed locally to address specific domain needs.",
+            "case_studies": "ChatGPT, DeepSeek, UK Open Safely.",
+            "mnemonics": "D-P-S-C-S (Data, Privacy, Skills, Compute, Societal)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) The future of digital innovation depends on self-reliant, domain-specific AI capabilities. In this context, bring out the key considerations in developing indigenous AI models and tools. Suggest measures to build an enabling ecosystem for AI innovation in India.",
+          "answer": "3. **AI skills:** Proficiency to ensure effective model design.\n4. **Compute capacity:** For training and deploying LLMs.\n5. **Societal linkages:** Effective application of AI to solve socio-economic problems.\n\n**Measures to build AI ecosystem:**\n\n1. **Educational changes:** Curriculum to include AI from high school; skilling in relevant AI development.\n2. **Data accessibility:** Easy availability of anonymous, structured data from government websites.",
+          "fodder_material": {
+            "data_definitions": "LLMs (Large Language Models) are AI systems trained on vast amounts of text data.",
+            "case_studies": "National Data Management Policy 2022.",
+            "mnemonics": "E-D-C (Education, Data, Compute)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) The future of digital innovation depends on self-reliant, domain-specific AI capabilities. In this context, bring out the key considerations in developing indigenous AI models and tools. Suggest measures to build an enabling ecosystem for AI innovation in India.",
+          "answer": "3. **Collaborative research:** International university linkages, NGO linkages, and human-centric AI deployment.\n4. **Public compute capacity:** Provision for AI development.\n5. **Ethical and legal rights:** Commission to ensure transparent and responsible AI development.\n\n**Government initiatives:** National Data Management Policy 2022, India AI Mission (14,000 GPUs compute capacity, International AI Kosh, skilling programs, GPAI Delhi Summit 2024).",
+          "fodder_material": {
+            "data_definitions": "GPAI (Global Partnership on Artificial Intelligence) is an international initiative to support responsible AI.",
+            "case_studies": "India AI Mission, GPAI Delhi Summit 2024.",
+            "mnemonics": "C-P-E-I (Collaborative, Public compute, Ethical, Initiatives)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Marine oil spills are a form of environmental disaster, with far-reaching consequences for biodiversity and coastal livelihoods; however, India's preparedness to prevent such incidents and mitigate their impact has significant gaps. Analyze.",
+          "answer": "Recent shipping accidents in the Arabian Sea (MSC ELA 3, Hanoi) indicate a significant gap in India's marine oil spill prevention framework.\n\n**Consequences of marine oil spills:**\n\n1. **Biodiversity impact:**\n   (a) Bioaccumulation and toxic ingestion leading to mass mortality.\n   (b) Food chain disturbances (biomagnification).\n   (c) Sunlight penetration affected, harming corals, aquatic plants, and fish.",
+          "fodder_material": {
+            "data_definitions": "Marine oil spill is the release of liquid petroleum hydrocarbon into the marine environment.",
+            "case_studies": "MSC ELA 3, Hanoi shipping accidents.",
+            "mnemonics": "B-F-S (Biodiversity, Food chain, Sunlight)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Marine oil spills are a form of environmental disaster, with far-reaching consequences for biodiversity and coastal livelihoods; however, India's preparedness to prevent such incidents and mitigate their impact has significant gaps. Analyze.",
+          "answer": "2. **Coastal livelihood impact:**\n   (a) Fishery industry affected (restrictions on fishing, decline in fish stocks in Kerala).\n   (b) Coastal ingress (Tamil Nadu, Chennai coastal agriculture affected).\n   (c) Water contamination.\n\n**Significant gaps in India's framework:**\n\n1. **Limited capacity:** Lack of ships large enough to collect oil (MSC ELA 3 case).",
+          "fodder_material": {
+            "data_definitions": "Coastal ingress is the intrusion of seawater into coastal land.",
+            "case_studies": "Kerala fish stock decline, Chennai coastal agriculture.",
+            "mnemonics": "F-C-W (Fishery, Coastal ingress, Water)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Marine oil spills are a form of environmental disaster, with far-reaching consequences for biodiversity and coastal livelihoods; however, India's preparedness to prevent such incidents and mitigate their impact has significant gaps. Analyze.",
+          "answer": "2. **Delayed response:** Hanoi case (limited inter-agency coordination, delayed mobilization).\n3. **Liability mechanisms:** Cross-border mechanisms lacking.\n4. **Safety checks:** Two incidents in one month off the coast of Kerala.\n5. **International agreements:** India has not signed international liability agreements to enforce measures on ship owners.\n\n**Way forward:** Integrate oil spills into DMA (2005), demarcate responsibilities, and strengthen the Coast Guard. India must establish a marine disaster framework in accordance with the **Sendai Framework**.",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework for Disaster Risk Reduction (2015-2030).",
+            "case_studies": "DMA (Disaster Management Act) 2005.",
+            "mnemonics": "D-L-S-I (Delayed response, Liability, Safety, International agreements)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) What are the determinants of insurgency in the north-eastern region of India? What strategy should the Government of India, civil administration and security forces adopt to counter the threat in the affected areas?",
+          "answer": "The North Eastern Region (NER) of India has historically witnessed insurgency, from the Nagalim movement of the 1950s to the recent Meitei-Kuki conflict.\n\n**Determinants of insurgency in NER:**\n\n1. **Multiple ethnicities:** Many tribes leading to inter-ethnic conflict (Example: Meitei-Kuki).\n2. **Political alienation:** Demands for autonomy (NSCN-IM, Nagaland/Nagalim).",
+          "fodder_material": {
+            "data_definitions": "Insurgency is an armed rebellion against a constituted authority.",
+            "case_studies": "Meitei-Kuki conflict, NSCN-IM.",
+            "mnemonics": "E-P-G (Ethnicity, Political alienation, Governance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) What are the determinants of insurgency in the north-eastern region of India? What strategy should the Government of India, civil administration and security forces adopt to counter the threat in the affected areas?",
+          "answer": "3. **Governance neglect:** Development deficiency, exploitation by outsiders, and limited service delivery (water, electricity).\n4. **Outsider influx:** Bengali immigrants and Bangladeshi illegal immigration (ULFA protested in Assam).\n5. **Politics of recognition:** Bodos (NDFB) fighting for a separate state.\n6. **Cultural imposition:** Protection of cultural autonomy.\n7. **External factors:** Shared sovereignty from Myanmar, conflict spillover (drugs, arms, weapons), and Chinese support to insurgents.",
+          "fodder_material": {
+            "data_definitions": "Politics of recognition refers to the struggle for the acknowledgment of cultural or ethnic identity.",
+            "case_studies": "ULFA, NDFB.",
+            "mnemonics": "G-O-P-C-E (Governance, Outsider influx, Politics, Cultural, External)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) What are the determinants of insurgency in the north-eastern region of India? What strategy should the Government of India, civil administration and security forces adopt to counter the threat in the affected areas?",
+          "answer": "**Strategy to counter insurgency:**\n\n1. **Government of India:** Extension of development (roads, Sela tunnel) and protection of cultural identity.\n2. **Civil administration:** Eradication of social ills like bonded labor and effective service delivery to prevent socio-economic distress.\n3. **Security forces:** Prompt response, targeted operations (Op. Brahme in Myanmar), civic action programs, and lenient AFSPA usage.\n\nInsurgency must not be treated with force alone; citizen protection and promotion of development are crucial (Hoode Committee).",
+          "fodder_material": {
+            "data_definitions": "AFSPA (Armed Forces Special Powers Act) grants special powers to the armed forces in disturbed areas.",
+            "case_studies": "Operation Brahme, Hoode Committee.",
+            "mnemonics": "G-C-S (Government, Civil administration, Security forces)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Unmanned Aerial Vehicles (UAVs) have become an integral aspect of modern conflict and warfare, employed by both state and non-state actors. Discuss its implications for India's security architecture and state the measures being taken to address them. Also suggest other steps to tackle the threats emanating from UAVs.",
+          "answer": "UAVs, recently seen in Operation Sindhoor, have emerged as an integral aspect of modern warfare, as observed in the Russia-Ukraine and Israel-Iran wars.\n\n**Implications for India's security architecture:**\n\n1. **Volume of attacks:** UAVs are more expendable (close to 500 shot down in Operation Sindhoor).\n2. **Easier availability:** Used by non-state actors (terror outfits like LeT, Humayut).",
+          "fodder_material": {
+            "data_definitions": "UAVs (Unmanned Aerial Vehicles) are aircraft without a human pilot on board.",
+            "case_studies": "Operation Sindhoor, Russia-Ukraine war.",
+            "mnemonics": "V-A-S-L-S (Volume, Availability, Surveillance, Logistical, Smuggling)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Unmanned Aerial Vehicles (UAVs) have become an integral aspect of modern conflict and warfare, employed by both state and non-state actors. Discuss its implications for India's security architecture and state the measures being taken to address them. Also suggest other steps to tackle the threats emanating from UAVs.",
+          "answer": "3. **Surveillance threat:** HAPS (High Altitude Pseudo Satellites) in the atmosphere.\n4. **Logistical support:** Across Pakistan and Myanmar borders (arms, funds to insurgents).\n5. **Smuggling:** Drugs undetected across usual fences.\n\n**Measures taken:**\n\n1. **Anti-UAV air defence:** Project Kusha (Russian S400), directed energy weapons systems.\n2. **Surveillance:** Enhanced aerial surveillance and radars for detection.",
+          "fodder_material": {
+            "data_definitions": "HAPS (High Altitude Pseudo Satellites) operate in the stratosphere for long-endurance surveillance.",
+            "case_studies": "Project Kusha, S400.",
+            "mnemonics": "A-S-E (Anti-UAV, Surveillance, Electromagnetic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Dsk_Prachet_Rank_193_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Unmanned Aerial Vehicles (UAVs) have become an integral aspect of modern conflict and warfare, employed by both state and non-state actors. Discuss its implications for India's security architecture and state the measures being taken to address them. Also suggest other steps to tackle the threats emanating from UAVs.",
+          "answer": "3. **Electromagnetic warfare:** Jamming signals across borders.\n4. **Deployment:** UAVs like Lakshya, MQ-9B are also deployed.\n\n**Other reforms:**\n\n1. **Border modernization:** Home Minister's announcement to replace territorial border concepts with aerial-naval integration.\n2. **CIBMS:** Expand application to drones.\n3. **AI-based intelligence:** To track drone movement.\n\nDefinitions of warfare have changed (CDS General Chauhan), and India must adapt its internal security architecture to the evolving threat.",
+          "fodder_material": {
+            "data_definitions": "CIBMS (Comprehensive Integrated Border Management System) uses technology to secure borders.",
+            "case_studies": "MQ-9B, Lakshya.",
+            "mnemonics": "B-C-A (Border modernization, CIBMS, AI)."
+          }
+        }
+      ]
+    }
+  ]
+}

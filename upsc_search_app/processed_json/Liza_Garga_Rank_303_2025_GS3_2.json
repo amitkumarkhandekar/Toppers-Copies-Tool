@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Liza Garga",
+  "candidate_rank": "303",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 19:05:13",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1 While the Employment Linked Incentive (ELI) scheme and the Production Linked Incentive (PLI) scheme are both designed to boost economic growth, they employ different approaches and focus on distinct outcomes. Elaborate.",
+          "answer": "### **Employment Linked Incentive (ELI) vs Production Linked Incentive (PLI)**\n\n**Employment linked incentive scheme** refers to government promotion of manufacturers that generate high employment elasticity jobs.\n\n**Production linked incentive** gives additional fiscal benefits to producers across sectors like automobile, electronics, pharma etc.\n\n### **ELI in boosting economic growth:**\n- Generate jobs (India needs to create 1M jobs by 2025)\n- Promote labour intensive growth\n- Labour productivity increased\n- Tackle jobless growth\n\n### **PLI in boosting economic growth:**\n- Reduce import dependence (**Example:** 60% API import from China)\n- Boost to **Make in India** (Vocal for local)\n- EODB\n- Promote MSMEs",
+          "fodder_material": {
+            "data_definitions": "ELI focuses on employment elasticity; PLI focuses on capital-intensive manufacturing and import substitution.",
+            "case_studies": "PLI sectors: Automobile, Electronics, Pharma.",
+            "mnemonics": "ELI-J (Jobs), PLI-I (Import reduction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1 While the Employment Linked Incentive (ELI) scheme and the Production Linked Incentive (PLI) scheme are both designed to boost economic growth, they employ different approaches and focus on distinct outcomes. Elaborate.",
+          "answer": "### **Differences in Approaches**\n\n| ELI | PLI |\n| :--- | :--- |\n| (1) Create labour demand | (1) Create Capital led demand |\n| (2) Focus on labour productivity upgradation | (2) Focus on ICOR (current ICOR = 4.5% GDP) |\n| (3) Bottom-up, supply driven | (3) Top down, demand driven. |\n\n### **Focus on outcomes**\n\n| ELI outcome | PLI outcome |\n| :--- | :--- |\n| Labour intensive growth | productivity and capital intensive growth |\n| create job market | create export market |\n| employment elasticity improvement (e = 0.5%) | GDP growth (present = 7.2%) |\n\nThus, India needs to leverage both ELI & PLI to achieve dream of $ 35 trillion economy by 2047.",
+          "fodder_material": {
+            "data_definitions": "ICOR: Incremental Capital Output Ratio.",
+            "case_studies": "N/A",
+            "mnemonics": "ELI-S (Supply), PLI-D (Demand)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) What do you understand by 'Reverse Brain Drain'? Identify the key drivers of the rising trend of this phenomenon in the country.",
+          "answer": "**Reverse brain drain** is defined as the phenomena of bringing back the talent pool back into the country by offering high quality education, premium jobs and promotion to R&D.\n\n### **Key drivers of this rising trend**\n\n(1) **Education** -> PPP in education to create Institutes of Eminence.\n-> clearance to 5 foreign Universities to set up campus in India (**Example:** University of Southampton)\n\n(2) **Skill** -> PM Internship Scheme (12 month at Fortune 500 companies @ ₹5000 pm Stipend)\n-> Skill India Mission\n-> promotion of ITIs",
+          "fodder_material": {
+            "data_definitions": "Reverse Brain Drain: Return of skilled professionals to their home country.",
+            "case_studies": "University of Southampton campus in India.",
+            "mnemonics": "E-S-R-P-E-H (Education, Skill, Research, Promotion, Entrepreneurship, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) What do you understand by 'Reverse Brain Drain'? Identify the key drivers of the rising trend of this phenomenon in the country.",
+          "answer": "(3) **Research**\n→ PM Research Fund\n→ Research Fellowships in IITs, IISc etc.\n\n(4) **Promotion to CET**\n→ India AI Mission (AI Kosh)\n→ Semiconductor Mission\n\n(5) **Promotion to entrepreneurship**\n→ Rs 10000 cr Fund of Funds for Startup India\n→ Exemption of Angel Tax\n\n(6) **Health and DPI**\n→ Ayushman Bharat\n→ Aarogya Setu, Adhaar, Digilocker etc.\n\nBut challenges remain:\nTraditional teaching pedagogy\n\n### **Challenges**\n→ Low R&D (0.69% GDP)\n→ Implementation gaps\n→ collusive corruption\n→ Industry-skill gap\n\nBut if India wants to become Viksit by 2047, it needs to capitalize on its demographic dividend through systemic social-economic engineering.",
+          "fodder_material": {
+            "data_definitions": "R&D expenditure in India is ~0.7% of GDP.",
+            "case_studies": "Startup India, Ayushman Bharat.",
+            "mnemonics": "R-C-E-H (Research, CET, Entrepreneurship, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) The Dedicated Freight Corridor (DFC) not only enhances logistics efficiency but also represents a pivotal milestone in the country's infrastructure development and economic growth. In this context, describe the significance of the Dedicated Freight Corridor.",
+          "answer": "**DFC** are conceptualized to improve logistics for better trade and economic growth.\n\n### **DFC's on logistics efficiency**\n- lower costs\n- faster travel time\n- Integration with major economic hubs\n\n### **DFC's on infra development & eco-growth**\n- Exchange of goods & Mobility of factors of production\n- promote Gati Shakti\n- connect to MMLP\n- prevent post-harvest losses (Rs 92000cr)\n- promote MSMEs",
+          "fodder_material": {
+            "data_definitions": "DFC: Dedicated Freight Corridor for exclusive movement of goods.",
+            "case_studies": "Gati Shakti, MMLP (Multi-Modal Logistics Parks).",
+            "mnemonics": "L-I-G-H-T (Logistics, Infra, Growth, Hubs, Trade)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) The Dedicated Freight Corridor (DFC) not only enhances logistics efficiency but also represents a pivotal milestone in the country's infrastructure development and economic growth. In this context, describe the significance of the Dedicated Freight Corridor.",
+          "answer": "### **Significance of Dedicated Freight corridor**\n\n(1) Represents India's commitment to bring down logistics cost (present 18% GDP)\n\n(2) Boost to infrastructure development -> virtuous economic cycle\n\n(3) Creation of employment\n\n(4) Boost to **Make in India** -> increase share of manufacturing from 17% (2024) to 25% (2030).\n\nThus DFC help in building a Viksit Bharat @ 2047 by leveraging on building a resilient logistics sector that augment economic growth.",
+          "fodder_material": {
+            "data_definitions": "Logistics cost in India is ~18% of GDP compared to global average of 8-10%.",
+            "case_studies": "Make in India initiative.",
+            "mnemonics": "C-I-E-M (Cost, Infra, Employment, Manufacturing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Define precision agriculture. How can it help in optimizing crop production and resource management?",
+          "answer": "**Precision agriculture** is defined as micro management in application of inputs such as irrigation, fertilizers & pesticides etc through remote sensors and industry 4.0 technologies.\n\n### **Role of precision agriculture in crop production optimization**\n\n① Promote efficient water usage.\n(present only 21.6% microirrigation)\n\n② Reduce weed growth (flood irrigation increases weeds by 15-20%)\n\n③ Improve crop yields (FAO says precision agri improves yield by 31.7% ).\n\n④ Improve soil quality → prevent top soil erosion",
+          "fodder_material": {
+            "data_definitions": "Precision Agriculture: Using IT and sensors to optimize input application.",
+            "case_studies": "FAO data on yield improvement.",
+            "mnemonics": "W-W-Y-S (Water, Weeds, Yield, Soil)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Define precision agriculture. How can it help in optimizing crop production and resource management?",
+          "answer": "### **Role of precision agriculture in resource management**\n\n(1) Lower virtual water export (3000-5000L of water is exported)\n(2) Requisite fertilizer application\n↓\nprevent soil pollution and eutrophication (**Example:** Nitrate pollution in Alluvial plains)\n(3) optimum use of pesticides → lower toxicity and carcinogenity\n(4) Promote soil health → SHC\n(5) Boost to horticulture\nSave on subsidy Bill (2% of GDP)\n\nThus, precision agriculture helds in boosting agri productivity from current 18%. It helps to achieve food security and holistic development of agricultural sector (Dalwai Committee)",
+          "fodder_material": {
+            "data_definitions": "Virtual water: Water embedded in agricultural products.",
+            "case_studies": "Dalwai Committee on doubling farmers' income.",
+            "mnemonics": "W-F-P-S-H (Water, Fertilizer, Pesticides, Soil, Horticulture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Why has rice not seen similar innovation in processed food products compared to wheat, despite being a staple in many regions of the country?",
+          "answer": "Rice is a staple food product for many states such as Assam, West Bengal, Andhra etc.\n\nBut it has seen less success vic-a-vis wheat in food processing sector.\n\n### **Reason for low success of rice compared to wheat in processed food : —**\n\n① Environmental concerns → Rice emits methane, wheat does not.\n② More water requirement → Paddy needs 2000-3000L for 1kg compared to wheat 1300-1500L.\n③ Rice robs the soil away from essential micro nutrients → In depletion hence less market demand among FPIs.",
+          "fodder_material": {
+            "data_definitions": "Rice-Wheat cropping system issues.",
+            "case_studies": "Regional staple consumption patterns.",
+            "mnemonics": "E-W-S (Environment, Water, Soil)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Why has rice not seen similar innovation in processed food products compared to wheat, despite being a staple in many regions of the country?",
+          "answer": "(4) Wheat can be made into different products, rice has less value addition scope.\n\n(5) Paddy has more post-harvest losses vis-a-vis wheat (Rabi crop)\n(6) stubble burning issue\n\nThus popularity of rice is comparatively less than wheat in food processing .but with adequate measures like biofortification, crop residue management, post harvest management, FPI in rice can be improved.",
+          "fodder_material": {
+            "data_definitions": "Value addition potential of wheat vs rice.",
+            "case_studies": "N/A",
+            "mnemonics": "V-P-S (Value, Post-harvest, Stubble)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Explain the working principle of the pumped storage hydropower system. What are the key advantages it offers compared to other power storage technologies?",
+          "answer": "Pumped storage hydropower system operate against gravity to pump water from a lower hydro-geological level to an upper level reservoir for storage.\n(**Example:** Mullaperiyar Dam, Parambikulam Dam)\n\n### **Working principle:**\n[Diagram description: Dam structure, Reservoir, pumped hydro, River]",
+          "fodder_material": {
+            "data_definitions": "Pumped Storage: Energy storage using gravitational potential energy of water.",
+            "case_studies": "Mullaperiyar Dam, Parambikulam Dam.",
+            "mnemonics": "G-P-S (Gravity, Pump, Storage)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Explain the working principle of the pumped storage hydropower system. What are the key advantages it offers compared to other power storage technologies?",
+          "answer": "### **Advantages compared to conventional source :-**\n\n(1) Environment friendly construction\n(2) More reliant reservoir source during lean period.\n(3) Tacke problem of flooding",
+          "fodder_material": {
+            "data_definitions": "N/A",
+            "case_studies": "N/A",
+            "mnemonics": "E-R-F (Environment, Reliable, Flooding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Describe the major outcomes of the 29th session of the Conference of Parties (COP) to the United Nations Framework Convention on Climate Change (UNFCCC).",
+          "answer": "UNFCCC COP 29 was held in Baku, Azerbaijan to meet climate change targets and enforce Paris Agreement provisions.\n\n### **Major outcomes of COP 29 UNFCCC:**\n(1) Tripling climate finance → $100bn (COP15) to $300bn by 2035.\n(2) Baku Adaptation Road map.\n(3) Mobilize additional $1.3 trillion by 2035.\n(4) Carbon Market Mechanisms.\n(5) Enforce Enhanced Transparency Framework.\n(6) Baku Workplan → involve indigenous communities.",
+          "fodder_material": {
+            "data_definitions": "COP29: Climate finance goal setting.",
+            "case_studies": "Baku Adaptation Roadmap.",
+            "mnemonics": "F-A-M-C-T-W (Finance, Adaptation, Mobilization, Carbon, Transparency, Workplan)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Describe the major outcomes of the 29th session of the Conference of Parties (COP) to the United Nations Framework Convention on Climate Change (UNFCCC).",
+          "answer": "⑦ promote gender inclusivity in climate change (lima work framework)\n\nThus COP29 UNFCCC have provided a roadmap to further Paris Agreement provisions and achieve SDGs by 2030",
+          "fodder_material": {
+            "data_definitions": "Lima Work Programme on Gender.",
+            "case_studies": "N/A",
+            "mnemonics": "G-S (Gender, SDGs)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) How can emerging solar technologies address the twin challenges of resource scarcity and environmental degradation? Illustrate your answer with recent innovations in the field.",
+          "answer": "India is a high solar energy potential state with 330/365 solar insolation days. India currently has 110 GW of solar energy capacity. In this regard emerging solar technologies play a vital role.\n\n### **Solar technology → address resource scarcity**\n\n(1) It is an unlimited energy supply (since India is a sub-tropical country)\n(2) Easy recharge → (**Example:** solar batteries in devices like calculators etc.)\n(3) Adequate capacity factor → (**Example:** solar panels for trapping sunlight and converting it to electricity.)\n(4) Solar wafers are easily assembled → cost effective energy.",
+          "fodder_material": {
+            "data_definitions": "Solar insolation: Solar radiation energy received on a given surface area.",
+            "case_studies": "110 GW solar capacity.",
+            "mnemonics": "U-R-C-A (Unlimited, Recharge, Capacity, Assembly)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) How can emerging solar technologies address the twin challenges of resource scarcity and environmental degradation? Illustrate your answer with recent innovations in the field.",
+          "answer": "### **Solar energy to address environmental degradation**\n\n(1) No release of toxic wastes unlike thermal and nuclear plants\n\n(2) Sustainable agriculture (**Example:** PM-KUSUM solarization of grid connected pumps)\n\n(3) Excess energy can be stored during use for deficit days (inclement weather) → circular economy\n\n(4) Seamless grid connection across continents (**Example:** OSOWOG) → phase down fossil fuels.\n\nThus emerging solar technologies can propel india towards a $7 trillion economy by 2030 and also achieve Net zero 2070 and green economy.",
+          "fodder_material": {
+            "data_definitions": "OSOWOG: One Sun One World One Grid.",
+            "case_studies": "PM-KUSUM.",
+            "mnemonics": "T-A-S-G (Toxic-free, Agriculture, Storage, Grid)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) What is 'research security'? What are the key hurdles in ensuring research security in India?",
+          "answer": "**Research security** refers to IPR regime and protection of intellectual capital to preserve originality of innovation and upheld due rights of the researcher.\n\n### **Key hurdles in ensuring research security in India:**\n\n(1) [legal]\n- multiplicities of laws\n(**Example:** Patent Act, Copyright Act, GI tag . etc.)\n- collusive corruption\n- Redtapism -> too much paper work.",
+          "fodder_material": {
+            "data_definitions": "Research Security: Protecting IPR and intellectual capital.",
+            "case_studies": "Patent Act, Copyright Act.",
+            "mnemonics": "M-C-R (Multiplicity, Corruption, Redtapism)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) What is 'research security'? What are the key hurdles in ensuring research security in India?",
+          "answer": "### **Administrative** → lack of understanding of officials to tackle sensitive research work\n\n### **Citizen** → Blurred lines between traditional knowledge v. innovation\n→ lack of awareness → complex patent regime\n\n### **Technical** → low R&D infrastructure (0.69% GDP)\n→ stealing of secrets →\n**Example:** honey trapping of ISRO/DRDO scientists.\n\nThus, if India wants to become a knowledge economy, it needs to strengthen its R&D infrastructure to about 2-2.5% GDP in line with developed nations to ensure research security.",
+          "fodder_material": {
+            "data_definitions": "Knowledge Economy: Economy based on intellectual capital.",
+            "case_studies": "ISRO/DRDO security incidents.",
+            "mnemonics": "A-C-T (Administrative, Citizen, Technical)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) The Armed Forces (Special Powers) Act, 1958 (AFSPA) is necessary for maintaining peace and stability in the 'disturbed areas'. Critically examine.",
+          "answer": "**AFSPA 1958** is a draconian law that gives sweeping powers to armed forces to conduct pre-emptive operations (Art 4) with full immunity (Art 6, AFSPA) in disturbed areas (Art 3, AFSPA).\n\n### **Arguments in favour of AFSPA**\n\n(1) Maintain law and order and curb home-grown terrorism (**Example:** J&K, Manipur)\n(2) Preserve territorial integrity and sovereignty (Art 355, Indian Constitution)\n(3) To show zero tolerance on violence\n(4) Doval doctrine -> offensive defence for national interest",
+          "fodder_material": {
+            "data_definitions": "AFSPA: Special powers to armed forces in disturbed areas.",
+            "case_studies": "J&K, Manipur.",
+            "mnemonics": "L-I-Z-O (Law, Integrity, Zero-tolerance, Offensive)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) The Armed Forces (Special Powers) Act, 1958 (AFSPA) is necessary for maintaining peace and stability in the 'disturbed areas'. Critically examine.",
+          "answer": "### **Arguments against AFSPA**\n\n(1) Trigger alienation towards Indian government\n(**Example:** From sharmila's hunger protest to end AFSPA)\n\n(2) Promote further insurgent tendencies\n(political vacuum)\nlegitimize militancy\n\n(3) Atrocities committed by army personnel in name of security\n(**Example:** killing on mere suspicion, Rape of women (**Example:** Mothers Nude protest in Manipur.)\n\nThus by implementation of B.R Jeevan Reddy Committee recommendations and practising Sumit Ganguly's winning hearts and minds strategy AFSPA can be tinkered with compassion to enforce justice as well as law & order.",
+          "fodder_material": {
+            "data_definitions": "B.R. Jeevan Reddy Committee: Recommended repeal/amendment of AFSPA.",
+            "case_studies": "Irom Sharmila, Manipur Mothers' protest.",
+            "mnemonics": "A-I-A (Alienation, Insurgency, Atrocities)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) How has inadequate progress on factor market reforms impacted India's double-digit growth aspirations? What measures has the government taken in this regard?",
+          "answer": "India's present GDP growth rate is at 7.2%.\nIndia aspires to grow at 10-11% to achieve debt-to-GDP ratio at 50±1 (2030) and a $7 trillion economy by 2030.\n\n### **Ways how inadequate market reforms has impacted growth**\n\n(1) **LABOUR MARKET**\n(a) low skill set of labour (only 2% in vocation; USA -> 98%)\n(b) lack Industry 4.0 knowledge on AI/Blockchain/Big Data etc.\n(c) Stringent labour laws -> promote Dwarfism and casualization of industries of labour\n(**Example:** Industries Dispute Act)",
+          "fodder_material": {
+            "data_definitions": "Factor Markets: Land, Labour, Capital, Entrepreneurship.",
+            "case_studies": "Industries Dispute Act.",
+            "mnemonics": "L-C-L-E (Labour, Capital, Land, Entrepreneurship)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) How has inadequate progress on factor market reforms impacted India's double-digit growth aspirations? What measures has the government taken in this regard?",
+          "answer": "(2) **CAPITAL MARKET**\n(a) High ICOR = 4.5%, global avg 2.5-3.5%.\n(b) Import dependency -> (**Example:** 60% APIs imported from China.)\n(c) Dependence on fossil fuels (49.1% energy on coals).\n(d) supply side inflation -> vulnerable to global supply chain disruptions\n\n(3) **LAND MARKET**\n(a) Fragmented land holding (avg size = 1.08 ha)\n(b) Inconclusive land titles.\n\n(4) **ENTREPRENEUR MARKET**\n(a) low R&D (0.69% GDP)\n(b) Risk averse (**Example:** Dukandaari approach to startups. (**Example:** Zomato, Nykaa)",
+          "fodder_material": {
+            "data_definitions": "ICOR: Incremental Capital Output Ratio.",
+            "case_studies": "Zomato, Nykaa.",
+            "mnemonics": "C-L-E (Capital, Land, Entrepreneurship)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) How has inadequate progress on factor market reforms impacted India's double-digit growth aspirations? What measures has the government taken in this regard?",
+          "answer": "### **Measures taken by government**\n\n**Labour**\n- Skill India Mission\n- PM Internship Scheme\n- India AI Mission\n- Codification of labour laws.\n\n**Capital**\n- Infrastructure: PM Gati shakti\n- logistics: MMLP (35), National logistics policy, DFC, Kisan Rail\n- PM Mudra\n- Stand up India\n- Slashing Repo rate (5.5%)\n\n**Land**\n- Digitization of land records (DILRMP)\n- Bhu-Adhaar\n\n**Entrepreneur**\n- Start up India Mahakumbh\n- GIFT city\n- PM Research Fund\n\nThus India needs to leverage on its market reforms to become Viksit Economy by 2047.",
+          "fodder_material": {
+            "data_definitions": "DILRMP: Digital India Land Records Modernization Programme.",
+            "case_studies": "GIFT City, PM Gati Shakti.",
+            "mnemonics": "L-C-L-E (Labour, Capital, Land, Entrepreneurship)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) What are the factors responsible for the recent depreciation of the Indian Rupee? Discuss its implications for the economy and suggest policy measures to stabilize the currency.",
+          "answer": "Indian currency witnessed a depreciation of Rs 88/$1 in recent times fuelled by global supply chain disruption and USA-china trade war.\n\n### **Factors responsible for currency depreciation**\n(1) Increased supply of ₹ in the economy (Repo down to 5.5%)\n(2) Capital flight to USA due to Federal rate hike\n(3) Outflow of FPI -> India is witnesing a maturing bond market phase\n(4) Loan repayments of External Commercial borrowings (current debt-to-GDP ratio is 83%)",
+          "fodder_material": {
+            "data_definitions": "Currency Depreciation: Decrease in value of currency relative to others.",
+            "case_studies": "USA-China trade war.",
+            "mnemonics": "S-C-O-L (Supply, Capital flight, Outflow, Loan)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) What are the factors responsible for the recent depreciation of the Indian Rupee? Discuss its implications for the economy and suggest policy measures to stabilize the currency.",
+          "answer": "(5) Reluctance of FDI to visit India owing to global recession (IMF data → global economic growth sluggish at 3.2%)\n\n### **Implications of depreciation on the economy**\n\n(1) Costlier imports → India depends on import of crude, edible oil, coal etc → Higher import bill\n\n(2) Supply side cost-push inflation\n\n(3) Tendency of vicious cycle\n\n[Diagram: Cost of inputs increase -> Inc cost of production -> Inc prices -> Low consumer demand -> Job cuts]",
+          "fodder_material": {
+            "data_definitions": "Cost-push inflation: Inflation caused by rising input costs.",
+            "case_studies": "IMF global growth data.",
+            "mnemonics": "I-I-C (Imports, Inflation, Cycle)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) What are the factors responsible for the recent depreciation of the Indian Rupee? Discuss its implications for the economy and suggest policy measures to stabilize the currency.",
+          "answer": "(4) However, exports may see rise\n(**Example:** India touched $778bn exports in 2023-24.)\n\n### **Policy measures to stabilize the economy.**\n\n(1) RBI to suck out rupee by issuing G-sec (Reverse Repo)\n\n(2) Go for Market stabilization scheme.\n\n(3) Hike CRR rates, increase MSF, SLR, LAF, SDF\n\n(4) Reforms in tax-slabs (fiscal)\n\nThus, India's fiscal and monetary policies should work in them to create opportunities in absurdities to propel India towards economic growth.",
+          "fodder_material": {
+            "data_definitions": "Monetary policy tools: CRR, SLR, Repo, Reverse Repo.",
+            "case_studies": "N/A",
+            "mnemonics": "R-M-H-T (RBI, Market, Hike, Tax)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) While Farmer Producer Organizations (FPOs) can resolve the issues of small farmers and boost agrarian economy, the realization of their potential is hindered by a multitude of factors. Analyze.",
+          "answer": "**FPO** are groups of farmers and farmer associations that come together to collectively pool their resources to increase agricultural output, better price recovery and secure better forward (market) linkages.\n\n### **Ways FPO resolves issue of small farmers and boost agrarian economy**\n\n① India has 89% of small and marginal farmers -> FPO strengthen their producing and bargaining ability.\n\n② Leverage Farm to Fork linkages.\n**Example:** connection to food processing industries.\n\n③ Increase farmer income -> boost rural consumption demand.",
+          "fodder_material": {
+            "data_definitions": "FPO: Farmer Producer Organization for collective bargaining.",
+            "case_studies": "Farm to Fork linkages.",
+            "mnemonics": "B-L-I (Bargaining, Linkages, Income)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) While Farmer Producer Organizations (FPOs) can resolve the issues of small farmers and boost agrarian economy, the realization of their potential is hindered by a multitude of factors. Analyze.",
+          "answer": "(4) Diversify to ancillary sectors\n**Example:** dairy, horticulture, poultry, fishery etc.\n(5) pooling resources → scope of mechanized farming, precision agriculture.\n\n### **Factors hindering potential of FPOs**\n(1) social cleavages of caste and religion.\n(2) traditional credit from moneylenders\n(3) Lack of modernization → no technology disbursed by common service centres / custom hiring centres\n(4) Political interference backed by Arhats (middlemen)\n(5) Land title issues / patta issues",
+          "fodder_material": {
+            "data_definitions": "Ancillary sectors: Dairy, poultry, fishery.",
+            "case_studies": "Arhats (middlemen) influence.",
+            "mnemonics": "S-C-M-P-L (Social, Credit, Modernization, Political, Land)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) While Farmer Producer Organizations (FPOs) can resolve the issues of small farmers and boost agrarian economy, the realization of their potential is hindered by a multitude of factors. Analyze.",
+          "answer": "### **Steps that should be taken:**\n\n① Linkings FPOs to PACs and Agri Infrastructure Fund\n② Computerization of Custom hiring centres\n③ subsidy for technology adoption by FPOs **Example:** Remote sensing etc.\n④ Digital agriculture mission (AGRISTACK and Krishi DSS)\n⑤ Promote farm mechanization (SMAM)\n⑥ Land Record Modernization (DILRMP)\n\nThus incorporation Ashok Dalwai Committee recommendations FPOs can be strengthened to boost agriculture productivity and double farmers income.",
+          "fodder_material": {
+            "data_definitions": "AGRISTACK: Digital infrastructure for agriculture.",
+            "case_studies": "Ashok Dalwai Committee.",
+            "mnemonics": "L-C-S-D-M-L (Linkages, Computerization, Subsidy, Digital, Mechanization, Land)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Discuss the significance of aquaculture towards nutrition security, livelihood generation, and economic growth. Also mention various initiatives taken by the government to promote sustainable aquaculture in the country.",
+          "answer": "**Aquaculture** is defined as the practice of cultivating plants in aquatic conditions along with rearing of fisheries, shrimps etc.\n\n### **Significance of aquaculture for nutrition security**\n\n(1) Navigate extreme weather events (Droughts) -> ensure food supply.\n(2) Fisheries give omega 3 fatty acid and important proteins to body.\n(3) Tackle problem of hidden hunger (nutrient deficiency) by ensuring balanced diet supply.",
+          "fodder_material": {
+            "data_definitions": "Aquaculture: Farming of aquatic organisms.",
+            "case_studies": "Omega-3 fatty acids.",
+            "mnemonics": "N-L-E (Nutrition, Livelihood, Economic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Discuss the significance of aquaculture towards nutrition security, livelihood generation, and economic growth. Also mention various initiatives taken by the government to promote sustainable aquaculture in the country.",
+          "answer": "### **Significance in livelihood generation**\n(1) Alternate source of income by fisheries/shrimp\n(2) Create jobs -> tackle disguised unemployment in agriculture.\n(3) SHGs in blue-green economy -> financial empowerment of women\n\n### **Significance in economic growth**\n(1) Promote Blue economy.\n(2) Boost agri exports (Target to reach $100bn by 2030)\n(3) Create forward linkages -> boost Food processing industries\n(4) Boost consumption demand (**Example:** canned fish.)\n(5) Increased income -> help raise per capita income -> on path to overcome Middle income trap.",
+          "fodder_material": {
+            "data_definitions": "Blue Economy: Sustainable use of ocean resources.",
+            "case_studies": "SHGs in blue-green economy.",
+            "mnemonics": "A-C-F-C-I (Alternate, Create, Blue, Boost, Income)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Discuss the significance of aquaculture towards nutrition security, livelihood generation, and economic growth. Also mention various initiatives taken by the government to promote sustainable aquaculture in the country.",
+          "answer": "(6) Inclusive growth\n(7) promote labour intensive, holistic agro-food sector.\n\n### **Initiatives taken by Government**\n(1) PM Matsya Sampada Yojana\n(Fish production to 22 MMT)\n55 lakh jobs\n(2) Mega Food Park scheme.\n(3) MISHTI -> for mangrove and shrimp cultivation\n(4) Horticulture Mission\n(5) Agriculture infrastructure Fund\n(6) Digital Agriculture Mission\n\nThus, through aquaculture, govt seeks to leverage on blue-green economy to achieve $ 7 trillion target by 2030.",
+          "fodder_material": {
+            "data_definitions": "PM Matsya Sampada Yojana: Scheme for fisheries development.",
+            "case_studies": "MISHTI scheme.",
+            "mnemonics": "P-M-M-H-A-D (PM Matsya, Mega Food, MISHTI, Horticulture, Agri Fund, Digital)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) What is gene therapy? What makes it a better treatment option than the conventional approaches?",
+          "answer": "The gene therapy is $ 30bn market (2024-25).\n**Gene therapy** refers to the use of human genome code to alter specific codons using molecular scissors (Cas9) to treat Non-communicable diseases (palliative care).\n\n### **Drawbacks of conventional approaches**\n(1) lack precision -> probability of degradation of healthy body cells.",
+          "fodder_material": {
+            "data_definitions": "Gene Therapy: Modifying genes to treat disease.",
+            "case_studies": "Cas9 molecular scissors.",
+            "mnemonics": "G-C-P (Gene, Cas9, Precision)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) What is gene therapy? What makes it a better treatment option than the conventional approaches?",
+          "answer": "(2) cytotoxicity due to recurrent drug use.\n(3) High relapse rate (**Example:** cancer)\n(4) Longer duration of treatment\n(5) Weaken B and T lymphocytes -> affect on immunity.\n(6) often painful interventions\n\n### **Reasons why gene therapy is a better option**\n\n(1) Targetted and precise intervention\n(2) alters gene code -> hence no chances of relapse (**Example:** CAR-T cell cancer therapy).\n(3) more permanence of treatment affect.",
+          "fodder_material": {
+            "data_definitions": "CAR-T cell therapy: Immunotherapy for cancer.",
+            "case_studies": "CAR-T cell therapy.",
+            "mnemonics": "C-R-L-W-P (Cytotoxicity, Relapse, Long-duration, Weak-immunity, Painful)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) What is gene therapy? What makes it a better treatment option than the conventional approaches?",
+          "answer": "(4) no less chances of mother - child transmission → put an effective check on congenital diseases.\n(5) less chances of septic shock\n\n### **Drawbacks of gene therapy:**\n\n(1) costly procedure\n(2) still in experimental stage.\n(3) less awareness\n(4) ethical issues → privacy of patients genetic information\n\nHowever, with adequate adoption of technology tinkered with compassion gene therapy can serve as a boon to palliative care.",
+          "fodder_material": {
+            "data_definitions": "Congenital diseases: Diseases present from birth.",
+            "case_studies": "N/A",
+            "mnemonics": "C-E-A-E (Cost, Experimental, Awareness, Ethical)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Why are countries keen on developing their own space stations? What obstacles do they face in the process, and how can these be overcome?",
+          "answer": "India plans to construct its indigenous Bharat Antariksh station (BAS), a 20 tonne space module by 2028.\n\n### **Reasons for having own space station**\n\n(1) Leverage supremacy in space research - such as micro gravity studies.\n\n(2) Send human space missions effectively (**Example:** Gaganyaan planned).\n\n(3) Keep research secrets safe -> no data sharing / technology transfer obligation.\n\n(4) Explore critical minerals in space and bring them to",
+          "fodder_material": {
+            "data_definitions": "Space Station: Habitable artificial satellite.",
+            "case_studies": "Gaganyaan, Bharat Antariksh Station (BAS).",
+            "mnemonics": "S-H-S-M (Supremacy, Human-missions, Secrets, Minerals)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Why are countries keen on developing their own space stations? What obstacles do they face in the process, and how can these be overcome?",
+          "answer": "home country.\n(5) In line with emerging needs of semiconductor chips, EV etc.\n(6) Integrate Deep Tech (AI etc) with space research without fear of data breach / cyber attacks.\n\n### **Obstacles faced in the process.**\n\n(1) Lack of Holistic technical expertise about space.\n(2) Fund Crunch (**Example:** India spent Axiom 4 astronaut rs 500cr for one training) .\n(3) Over-crowding of space\n(4) Lack of international regulation and laws.\n(5) Issue of space debris (Kessler syndrome) and space waste management.",
+          "fodder_material": {
+            "data_definitions": "Kessler Syndrome: Cascade of space debris collisions.",
+            "case_studies": "Axiom 4 training.",
+            "mnemonics": "E-D-O-F-L (Expertise, Debris, Overcrowding, Funds, Laws)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Why are countries keen on developing their own space stations? What obstacles do they face in the process, and how can these be overcome?",
+          "answer": "(6) Lack comprehensive crisis and evacuation protocols.\n(8) Developing countries also lack strong capacity building infrastructure for astronauts.\n\n### **ways to overcome these:**\n(1) Enough of space simulations mock drills.\n(2) Bring private sector for PPP in space station.\n(3) Global treaties on \"space\" use\n(4) Docking Experiment (SPADEX)\n(5) Promotion to space R&D\n\nThus as countries flex their space strength, India must harness its potential to become a global space power.",
+          "fodder_material": {
+            "data_definitions": "SPADEX: Space Docking Experiment.",
+            "case_studies": "SPADEX.",
+            "mnemonics": "S-P-T-D-R (Simulations, PPP, Treaties, Docking, R&D)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Climate change is causing profound alterations in ecosystems, triggering cascading impacts on biodiversity, ecosystem services and human livelihoods which demands integrated approaches to conservation and climate adaptation. Analyse.",
+          "answer": "2024 as recorded temperature 1.6°C above pre industrial levels (above IPCC 1.5°C target) indicating climate change and its profound impact across ecosystems.\n\n### **Impact of climate change on ecosystems:**\n- Extreme weather events -> Disasters\n- Human life loss\n- Ocean acidification\n- Rigged geological cycles (e.g. ENSO, AMOC, IOD)\n- Sea level rise 3.2mm\n- Biodiversity loss (94% in South America)\n\n### **Impact of climate change on biodiversity**\n(1) Bleaching of coral reefs due to ocean acidification.\n(2) Pollinators have reduced by 68% due to climate change (WWF).",
+          "fodder_material": {
+            "data_definitions": "IPCC 1.5°C target.",
+            "case_studies": "ENSO, AMOC, IOD.",
+            "mnemonics": "E-O-G-S-B (Extreme, Ocean, Geological, Sea-level, Biodiversity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Climate change is causing profound alterations in ecosystems, triggering cascading impacts on biodiversity, ecosystem services and human livelihoods which demands integrated approaches to conservation and climate adaptation. Analyse.",
+          "answer": "(3) Species extinction\n**Example:** Dugong.\n(4) Rise of invasive alien species due to altered habitats\n**Example:** Prosopis Juliflora.\n(5) Habitat destruction (**Example:** Snow leopards\n(6) Increased man-animal conflict\n(elephant killed 36 in 2023-24, Tigers killed 82 in India)\n(7) Disappearance of biodiversity hotspots.\n**Example:** since 1950, 60% reduction of western ghat hotspot (Gadgil report)\n\n### **Impact on ecosystem services**\n(1) Disrupt biogeochemical nutrient cycles like carbon, nitrogen etc.\n(2) Disrupt regulation of water cycle\n(**Example:** Unexpected glacial melt)\n(3) Decreased availability of minor forest produce\n(4) Increased pest attack (**Example:** Locust swarms in Horn of Africa)",
+          "fodder_material": {
+            "data_definitions": "Gadgil Report: Western Ghats conservation.",
+            "case_studies": "Dugong, Prosopis Juliflora, Locust swarms.",
+            "mnemonics": "S-I-H-M-D (Species, Invasive, Habitat, Man-animal, Disappearance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Climate change is causing profound alterations in ecosystems, triggering cascading impacts on biodiversity, ecosystem services and human livelihoods which demands integrated approaches to conservation and climate adaptation. Analyse.",
+          "answer": "### **Impact on human livelihood**\n① Jeopardize agriculture → affect farmer's income\n② Death of fisheries → affect coastal communities and rise of sea level\n③ Cyclones etc → damage to life and property.\n(**Example:** Cyclone Amphan $ 14bn loss)\n\n### **Need for integrated approach to conservation & climate adaptation**\n① Integrated farming system + climate resilient agriculture.\n② Capacity building of people.\n③ Climate safe practices like \"LiFE\", circular economy\n④ promote Bio manufacturing (**Example:** BioE3 policy)\n⑤ CDRI (⑥) Renewable energy (**Example:** OSOWOG).\n\nThus by adopting climate resilient practices, India can achieve inter-generational equity along with sustainable growth.",
+          "fodder_material": {
+            "data_definitions": "LiFE: Lifestyle for Environment.",
+            "case_studies": "Cyclone Amphan, BioE3 policy.",
+            "mnemonics": "A-F-C-I-C (Agriculture, Fisheries, Cyclones, Integrated, Capacity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Often referred to as the 'cradle of civilization' and 'growth engines', urban areas are increasingly experiencing various natural and man-made disasters. Discuss in the Indian context. Also, suggest suitable mitigation and management strategies.",
+          "answer": "NITI Aayog say by 2030, 40% of India's population will live in cities. Union Budget 2025-26 too focuses cities as growth hubs.\n\n### **[cities]**\n\n| Natural Disasters | Man Made Disasters |\n| :--- | :--- |\n| (1) Earthquake | (1) Flash flood & Urban flooding |\n| (2) Cyclone (**Example:** Chennai 2023) | (2) Heat Island effect |\n| | (3) Fire accidents |\n| | (4) Industrial disasters (**Example:** Toothkundi SO2 leak Vedanta) |\n| | (5) Stampede |",
+          "fodder_material": {
+            "data_definitions": "Urban Disaster: Disasters occurring in densely populated urban areas.",
+            "case_studies": "Chennai floods, Vedanta SO2 leak.",
+            "mnemonics": "E-C-F-H-F-I-S (Earthquake, Cyclone, Flash-flood, Heat, Fire, Industrial, Stampede)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Often referred to as the 'cradle of civilization' and 'growth engines', urban areas are increasingly experiencing various natural and man-made disasters. Discuss in the Indian context. Also, suggest suitable mitigation and management strategies.",
+          "answer": "EQ -> (**Example:** Bhuj earth quake.\nCyclone -> (**Example:** cyclone Amphan caused $ 14 bn loss.\ncyclone Biparjoy caused $ 2.5 bn los.\n\nUrban -> due to inadequate storm water drainage\n-> Destruction of wetlands.\n(**Example:** Chennai floods (2023)\n\nHeat waves -> concretization of cities.\n(**Example:** Rajasthan recorded 48°C in April-May 2024.\n\nStampede -> over-crowding\n-> lack of adequate emergency exits.\n(**Example:** 18 killed in Chinnamaswamy stadium (IPL match 2025)\n\nIndustrial -> (**Example:** Toothkudi SO2 Disaster leak from Vedanta plant.",
+          "fodder_material": {
+            "data_definitions": "N/A",
+            "case_studies": "Bhuj earthquake, Cyclone Biparjoy, Chennai floods.",
+            "mnemonics": "E-C-U-H-S-I (Earthquake, Cyclone, Urban, Heat, Stampede, Industrial)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Often referred to as the 'cradle of civilization' and 'growth engines', urban areas are increasingly experiencing various natural and man-made disasters. Discuss in the Indian context. Also, suggest suitable mitigation and management strategies.",
+          "answer": "### **Mitigation and Management strategies.**\n\n(1) Understand Disaster Risk\n(a) Hazard zonation mapping\n(b) Risk vulnerability assessment.\n\n(2) Structural measures\n(a) Seismic Retrofit buildings\n(b) Create biowells, retention pools (flash flood / urban flood)\n(c) Create Bioshields (**Example:** mikawaki method)\n\n(3) Non-structural\nUrban Disaster Management plans\n\n(4) Capacity building\n(a) mock drill\n(b) Aapada Mitra\n\n(5) Inter agency collab.\nNDMA + SDMA + DDMA\n\n(6) International cooperation (**Example:** CDRI).\n\nthus, we can make our cities disaster resilient for a sustainable future.",
+          "fodder_material": {
+            "data_definitions": "Aapada Mitra: Community volunteers for disaster management.",
+            "case_studies": "Miyawaki method, CDRI.",
+            "mnemonics": "U-S-N-C-I-I (Understand, Structural, Non-structural, Capacity, Inter-agency, International)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) How does India's geographical location heighten its vulnerability to drug trafficking? Also, analyze various internal security risks linked to drug trafficking.",
+          "answer": "India's proximity to Death crescent (Pak + Iran + Afghanistan) and Death triangle (Burma + Thailand + Cambodia & Laos) heighten its vulnerability to drug trafficking.\n\n### **Various internal security risks related to drug trafficking:**\n\n(1) Proliferation of organized crimes.\n(**Example:** Kidnapping, political assassination by D-company in Bombay.)\n\n(2) Complement with arms smuggling.\n(**Example:** Myanmar supplying arms to Kuki militias in Manipur. (Indium satellite phones discoured)",
+          "fodder_material": {
+            "data_definitions": "Golden Crescent/Triangle: Major drug producing regions.",
+            "case_studies": "D-company, Kuki militias.",
+            "mnemonics": "C-T-O-A (Crescent, Triangle, Organized-crime, Arms)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) How does India's geographical location heighten its vulnerability to drug trafficking? Also, analyze various internal security risks linked to drug trafficking.",
+          "answer": "(3) leads to human trafficking for organ and sex trade.\n(**Example:** sex workers trafficked from Nepal to GB Road, delhi\n\n(4) Money laundering and terror financing.\n(**Example:** Taliban using Heroin trade money to train militias.\n\n(5) Indoctrination propaganda through social media\n(**Example:** ISIS using Telegram for recruitment.\n\n(6) Rise of cyber warfare through Deep web\n\n(7) Fuelling of Naxalism & NE insurgency through drug trade",
+          "fodder_material": {
+            "data_definitions": "Money Laundering: Converting illegal money to legal.",
+            "case_studies": "Taliban, ISIS, Naxalism.",
+            "mnemonics": "H-M-I-C-F (Human-trafficking, Money-laundering, Indoctrination, Cyber, Fuelling)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) How does India's geographical location heighten its vulnerability to drug trafficking? Also, analyze various internal security risks linked to drug trafficking.",
+          "answer": "(8) Problem of substance abuse/addiction among youth.\n(**Example:** Punjab's rampant drug abuse.\n\n(9) Rise of non-state actors/drug trade → creating parallel economy.\n\nThus drug trafficking has myriad security dilemmas for the country.\nNCB needs to crack down heavily on drug trade to achieve goals of Nasha Mukt Bharat and Surakshit Bharat.",
+          "fodder_material": {
+            "data_definitions": "Nasha Mukt Bharat: Drug-free India campaign.",
+            "case_studies": "Punjab drug abuse.",
+            "mnemonics": "S-R (Substance-abuse, Rise-of-non-state)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) The increasing frequency and sophistication of cyberattacks pose a significant threat to national security. Discuss the major challenges in ensuring cybersecurity in the country and enumerate the measures taken by the government in this regard.",
+          "answer": "Post operation Sindoor, numerous DDOS attacks were launched against Indian websites. This gives a reality check on increased instances of cybercrime.\n\n### **Cyberattacks as threat to national security: -**\n(1) Affect critical infrastructure\n**Example:** attack on Kundankulam nuclear power plant.\n(2) Hacking of important servers\n**Example:** AIIMS server attack.\n(3) Stealing crucial information and secrets\n**Example:** Pegasus attack on top officials smartphones.\n(4) Compromise / Neutralize second strike capabilities.",
+          "fodder_material": {
+            "data_definitions": "Cyberattack: Malicious attempt to damage or disrupt computer networks.",
+            "case_studies": "Kundankulam, AIIMS, Pegasus.",
+            "mnemonics": "I-S-S-C (Infrastructure, Servers, Secrets, Capabilities)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) The increasing frequency and sophistication of cyberattacks pose a significant threat to national security. Discuss the major challenges in ensuring cybersecurity in the country and enumerate the measures taken by the government in this regard.",
+          "answer": "(5) Indoctrination / radicalization → proliferation of home grown terrorism\n\n### **Challenges in ensuring cyber security**\n\n① Anonymous and highly de-centralized\n\n② Complex layering of source of attack.\n(**Example:** spoofing, fake domain names.\n\n③ low cost (hardly ₹ 30,000 capex to launch a phishing attack - CERT In)\n\n④ Difficult to track in dark web.\n\n⑤ Beyond jurisdiction → transboundary in nature",
+          "fodder_material": {
+            "data_definitions": "CERT-In: Indian Computer Emergency Response Team.",
+            "case_studies": "Dark web, Phishing.",
+            "mnemonics": "A-C-L-D-B (Anonymous, Complex, Low-cost, Difficult-track, Beyond-jurisdiction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Liza_Garga_Rank_303_2025_GS3_2.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) The increasing frequency and sophistication of cyberattacks pose a significant threat to national security. Discuss the major challenges in ensuring cybersecurity in the country and enumerate the measures taken by the government in this regard.",
+          "answer": "### **Measures taken by government in this regard**\n\n(1) National Cyber security policy 2018.\n(2) Cyber Warrior\n(3) Cyber Surakshit Bharat Initiative\n(4) Cyber helpline -1903\n(5) Cyber volunteers to flag off unlawful content.\n\nState govt -> (**Example:** Cyber dome (Kerala)\n\nThus government with the help of Tech companies and civil society should strive to create a cyber safe-Bharat for all. (Gulshan Rai Mehta Committee)",
+          "fodder_material": {
+            "data_definitions": "Cyber Surakshit Bharat: Initiative for cyber safety.",
+            "case_studies": "Cyber Dome (Kerala), Gulshan Rai Mehta Committee.",
+            "mnemonics": "P-W-S-H-V (Policy, Warrior, Surakshit, Helpline, Volunteers)."
+          }
+        }
+      ]
+    }
+  ]
+}

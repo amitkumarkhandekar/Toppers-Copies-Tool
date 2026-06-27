@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Wasim Ur Rahman",
+  "candidate_rank": "157",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 10:55:17",
+  "processed_documents": [
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "The Indian Constitution does not embody a strict separation of powers rather it introduces a system of checks and balances, with overlapping functions and interdependencies among the legislature, executive, and judiciary. Elaborate.",
+          "answer": "### **Unique character of SOP in India**\n\nSupreme court in **Keshavananda Bharti vs UoI Case, 1973** held Separation of Power (SOP) as a part of **Basic structure** however India's model of SOP is not the replica of Montesquieu's conception of SOP.\n\n1) **Parliamentary form of government** where executive is drawn from the legislature itself.\n\n### **Constitutional provision of SOP**\n- Article 50\n- Article 121, 211\n- Article 122, 212\n\n2) **Delegated Legislation** showcase overlapping functions between legislature and executive.\n\n3) concept of **Basic structure** restricts the power of legislature (checks & balances)\n\n4) Removal of Judges (**Article 124**) by legislature showcases checks on Judiciary by legislature.",
+          "fodder_material": {
+            "data_definitions": "Separation of Powers (SOP) in India is not absolute but functional, characterized by checks and balances.",
+            "case_studies": "Keshavananda Bharti vs UoI (1973) - SOP as Basic Structure.",
+            "mnemonics": "SOP-India: P-D-B-R (Parliamentary, Delegated, Basic Structure, Removal of Judges)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "The Indian Constitution does not embody a strict separation of powers rather it introduces a system of checks and balances, with overlapping functions and interdependencies among the legislature, executive, and judiciary. Elaborate.",
+          "answer": "5) **Article 85**: Summoning of legislature by council of Minister through President\n\n6) **Article 105, 194**: Parliamentary privileges showcase overlapping judicial powers\n\n7) **Article 174 & 201**: Reservation of bills by the President & Governor respectively highlight checks over Legislature.\n\nHowever, at multiple instances Separation of power is enforced as 'strict' Separation,\n1) **Article 129, 215**: contempt of court.\n2) **Article 121, 211**: conduct of judges can't be discussed in legislature.\n\nHence, India's model of SOP is based on its unique historical experiences and preference of mutual cooperation between different wings of state over strict separation.",
+          "fodder_material": {
+            "data_definitions": "Strict separation vs. Functional separation.",
+            "case_studies": "Articles 129, 215 (Contempt of Court).",
+            "mnemonics": "SOP-Checks: S-P-R (Summoning, Privileges, Reservation of Bills)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Supreme Court has expanded the scope of Articles 14 and 21 to include the \"right against the adverse effects of climate change\". In this context, citing relevant case laws, discuss the role played by Indian judiciary in \"constitutionalization\" of environmental issues.",
+          "answer": "Supreme court recently in **MK Ranjitsingh case** held right against adverse effect of climate change to be part of Right to life under **Article 21**.\n\n### **Judiciary constitutionalising Environmental Issues**\n\n1) Restricting river pollution. **Example:** In **MC Mehta vs UOI case, 1987**, Supreme court directed to curb river pollution in Ganga.\n\n2) Right against Noise Pollution\n**Example:** SC in **Church of God Association case** held that right against noise pollution is part of Right to life under **Article 21**\n\n3) Protection of biodiversity and Forest ecosystem\n**Example:** SC in **TN Godavarman case** expanded",
+          "fodder_material": {
+            "data_definitions": "Constitutionalization of environmental issues: Integrating environmental protection into fundamental rights.",
+            "case_studies": "MK Ranjitsingh case (Climate Change), MC Mehta vs UOI (Ganga), Church of God Association (Noise).",
+            "mnemonics": "R-N-B (River, Noise, Biodiversity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, the Supreme Court has expanded the scope of Articles 14 and 21 to include the \"right against the adverse effects of climate change\". In this context, citing relevant case laws, discuss the role played by Indian judiciary in \"constitutionalization\" of environmental issues.",
+          "answer": "The definition of forest as understood under dictionary meaning of forest.\n\n4) Protection of Sacred Groves\n**Example:** SC in **Niyamgiri Hills case**, upheld the rights of Gram Panchayat to protect Niyamgiri hills in Odisha.\n\n5) Right against Air Pollution\n**Example:** SC in **MC Mehta vs UOI, 1996** directed closure of polluting industries in the Taj Trapezium zone.\n\n### **Challenges**\n-> Judicial overreach\n**Example:** Banning diesel vehicles in Delhi\n-> Lack of Environmental finesse with Judiciary\n\nNevertheless, Judicial pro-active intervention to protect environment and **NGT** role in environment protection has deepened the **DEMOCRACY** in India.",
+          "fodder_material": {
+            "data_definitions": "Judicial activism in environmental law.",
+            "case_studies": "Niyamgiri Hills case, MC Mehta (Taj Trapezium).",
+            "mnemonics": "S-A-O (Sacred, Air, Overreach)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "The Speaker's inclination to cater to party loyalties often undermines the dignity and impartiality of the office, eroding public trust in the legislative process. Analyse with the help of recent examples.",
+          "answer": "**Article 93** provides for the position of Speaker who is supposed to be impartial facilitator in the functioning of the house. However, at various instances, office of speaker is said to be undermined.\n\n### **Issues with the functioning of speaker**\n\n1) Decisions on holding a bill as Money Bill\n**Example:** Aadhaar Bill\n\n2) Voice votes being used more frequently to pass bills.\n\n3) Harsh punishment against the opposition legislators. **Example:** 146 MPs suspended in 2023 winter session.\n\n4) Allocation of time to ruling party and\n\n### **Role of Speaker:**\n- Principle Spokesperson of House\n- Maintain decorum\n- Appoint chairman of committees\n- Decide on Money Bill\n- Interpreter of Constitution\n- Decide on defection",
+          "fodder_material": {
+            "data_definitions": "Speaker's impartiality is the bedrock of parliamentary democracy.",
+            "case_studies": "Aadhaar Bill (Money Bill), 2023 Winter Session (Suspensions).",
+            "mnemonics": "M-V-P-A (Money Bill, Voice vote, Punishment, Allocation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "The Speaker's inclination to cater to party loyalties often undermines the dignity and impartiality of the office, eroding public trust in the legislative process. Analyse with the help of recent examples.",
+          "answer": "opposition members : Accusation of biases\n\n5) delay in making decisions on Anti-Defection\n**Example:** SC in **Meghchandra case** ordered for decision taking on anti-Defection within reasonable time.\n\n6) Unparliamentary words list being expanded and accusation of being unfair.\n\n7) Passing of bills in haste rather referring to parliamentary committees **Example:** only 11% of bills sent to parliamentary committees in 17th LS\n\nReasons -> Speaker continues to be member of ruling party.\n-> Poor behaviour shown by MPs on the floor of house.\n\nHence, UK's model of resignation of Speaker from political party need to be adopted to make the office of speaker truly Independent and make parliament **VIBRANT**",
+          "fodder_material": {
+            "data_definitions": "Anti-defection law and Speaker's role.",
+            "case_studies": "Meghchandra case (Anti-defection timeline).",
+            "mnemonics": "D-U-H (Delay, Unparliamentary, Haste)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the effectiveness of SEBI in fulfilling its envisaged role of regulating the securities market, ensuring transparency, and protecting investors' interests.",
+          "answer": "**SEBI** is an statutory body under **SEBI Act 1992** tasked to be the regulator of securities market. Despite its efficient functioning, various controversies have raised questions on its effectiveness.\n\n### **SEBI's effectiveness in regulating securities market**\n\n1) Creating a level playing field for investors to enter securities market **Example:** SCORES 2.0\n\n2) Investor Education to protect rights of investors **Example:** Investor Protection & Education Fund\n\n3) Transparency in listing of companies **Example:** Red Herring Prospectus\n\n4) Exemplary Growth of Indian share market **Example:** $5 trillion market size of capitalisation of Indian share market.",
+          "fodder_material": {
+            "data_definitions": "SEBI: Statutory regulator for securities market.",
+            "case_studies": "SCORES 2.0, Red Herring Prospectus.",
+            "mnemonics": "L-I-T-G (Level playing, Investor education, Transparency, Growth)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Constitutional & Administrative Bodies",
+      "syllabus_point": "Statutory, regulatory and various quasi-judicial bodies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Assess the effectiveness of SEBI in fulfilling its envisaged role of regulating the securities market, ensuring transparency, and protecting investors' interests.",
+          "answer": "5) Effective resolution and control over malpractices **Example:** Dabba Trading.\n6) Ease of investment being facilitated. **Example:** T+1 trading.\n\nHowever, SEBI faces multiple challenges,\n1) Ineffective in preventing Misappropriation and manipulation of market. **Example:** Harshad Mehta scam.\n2) Poor oversight over offices of NSE & BSE **Example:** Chitra Ramakrishna NSE case\n3) Allegations of Conflict of interest on officeholders. **Example:** Madhabi Buch - Hindenburg report\n4) Ineffectiveness to address evolving challenges. **Example:** Algo-Trading.\n\nNevertheless, SEBI needs to be made a robust regulator by effective Parliamentary control to accelerate India's economic growth and becoming **VIKSIT BHARAT** by 2047.",
+          "fodder_material": {
+            "data_definitions": "Regulatory challenges: Market manipulation, conflict of interest.",
+            "case_studies": "Harshad Mehta scam, Chitra Ramakrishna case, Hindenburg report.",
+            "mnemonics": "M-O-C-A (Misappropriation, Oversight, Conflict, Algo-trading)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "The foundational strength of the Indian Constitution stems from its ability to integrate diverse socio-political perspectives. Elucidate.",
+          "answer": "Indian constitution is a beautiful mosaic of interests and aspirations of diverse cultures & voices of India. Its continued adaptation to becoming more inclusive reaffirm its foundational strength.\n\n### **Constitution integrating diverse perspectives**\n\n1. Social Perspectives\n1) Secularism (part of preamble) as the Basic Structure intends to promote religious freedom with Gandhian vision of Sarva Dharma Sambhav.\n2) Affirmative action for the marginalised sections. **Example:** Article 15(4), 16(4), 330, 332, 335\n3) Gender Justice for women-led development\n**Example:** Nari Shakti Vandan Adhiniyam added Article 330A, 332 A",
+          "fodder_material": {
+            "data_definitions": "Constitutional integration: Balancing diverse socio-political interests.",
+            "case_studies": "Nari Shakti Vandan Adhiniyam.",
+            "mnemonics": "S-A-G (Secularism, Affirmative action, Gender justice)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "The foundational strength of the Indian Constitution stems from its ability to integrate diverse socio-political perspectives. Elucidate.",
+          "answer": "4) Autonomy: to various groups to protect indigenous culture. **Example:** Schedule V, VI.\n\n5) Linguistic diversity being guaranted by constitution. **Example:** Schedule VIII.\n\nII. Political Perspectives\n\n1) Socialist State (Part of preamable) to craft a middle-path between Capitalism & communism.\n\n2) Federal Polity (State of Rajasthan case) for coexistence of multiple polities.\n\n3) Asymmetric Federalism to protect interest of diverse groups. **Example:** Article 371.\n\n4) Universal Adult Franchise (Article 326) to allow expression of entire spectrum of political voices.\n\nHence, JL Nehru assertion to keep constitution 'organic' is necessary to make constitution more inclusive with the evolving society.",
+          "fodder_material": {
+            "data_definitions": "Asymmetric federalism: Special provisions for diverse regions.",
+            "case_studies": "State of Rajasthan case (Federalism).",
+            "mnemonics": "A-L-S-F-A-U (Autonomy, Linguistic, Socialist, Federal, Asymmetric, Universal Franchise)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Parliamentary committees serve as vital tools for legislative oversight, ensuring accountability and transparency in governance processes. In light of the statement, examine the role of the Public Accounts Committee in establishing financial accountability of the executive.",
+          "answer": "**Article 105** and **118** provides power for setting up of parliamentary committees. Public Account committee is one of the stand permanent Financial Committees of the parliament.\n\n### **Role of Public Account Committee**\n\n1) Audit of reports of CAG on the financial propriety of the government\n\n2) work in collaboration with CAG who act as \"Friend and guide of PAC\"\n\n3) Highlight misappropriation, misallocation and diversion of funds\n\n4) Detailed Scrutiny of the expenditure of the government.\n\n[Box Diagram]\nPublic Account\nCommittee (PAC)\n-> 22 Members\n   (15 from LS\n    7 from RS)\n-> Proportional\n   representati",
+          "fodder_material": {
+            "data_definitions": "PAC: Financial committee for post-expenditure scrutiny.",
+            "case_studies": "CAG as friend, philosopher, and guide.",
+            "mnemonics": "A-C-H-S (Audit, Collaboration, Highlight, Scrutiny)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Parliamentary committees serve as vital tools for legislative oversight, ensuring accountability and transparency in governance processes. In light of the statement, examine the role of the Public Accounts Committee in establishing financial accountability of the executive.",
+          "answer": "However, PAC faces several issues which restricts its effectiveness.\n\n1) Post-PACO Audit is conducted by PAC which reduces the effectiveness to ensure financial accountability.\n\n2) PAC cant summon Ministers hence restricting the oversight role.\n\n3) One-year Membership restricts the ability of members to specialise.\n\n4) Politically Partisan role played by the members restricts its effective functioning.\n\nHence, **NCRWC** recommendations to extend tenure of members and providing them more autonomy, need to be adopted to streythren PAC and embolden the **SPIRIT OF DEMOCRACY**.",
+          "fodder_material": {
+            "data_definitions": "PAC limitations: Post-mortem nature, lack of power to summon ministers.",
+            "case_studies": "NCRWC recommendations.",
+            "mnemonics": "P-S-O-P (Post-audit, Summoning, One-year, Partisan)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Without addressing the issues that hinder the full and effective participation of persons with disabilities in political and public life, the goal of achieving inclusiveness and their empowerment will remain unattainable. Analyze.",
+          "answer": "As per Census 2011, PwDs (Persons with Disability) constitute 2.2% of Indian population. However, PwDs continue to be marginalised in access to their rights and dignified life.\n\n### **Issues faced by PwDs:**\n\n1) Dependency on others in performing basic life activities. **Example:** Travelling.\n\n2) Inaccessibility to public offices and forums\n**Example:** Inaccessible building designs, lack of ramps.\n\n3) High healthcare cost burden for rehabilitation or treatment. **Example:** Auditory implants.\n\n4) Stigmatisation due to poor societal attitude.\n\n5) Marginalisation in access to education, financial services etc.",
+          "fodder_material": {
+            "data_definitions": "PwDs: 2.2% of population (Census 2011).",
+            "case_studies": "Accessible India Program.",
+            "mnemonics": "D-I-H-S-M (Dependency, Inaccessibility, Healthcare, Stigma, Marginalisation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Without addressing the issues that hinder the full and effective participation of persons with disabilities in political and public life, the goal of achieving inclusiveness and their empowerment will remain unattainable. Analyze.",
+          "answer": "Steps Taken\n-> PwD Act, 2016\n-> UN convention on the rights of PwDs.\n-> Accessible India program\n-> Marakesh Treaty for Blind people\n\nHowever, to achieve inclusiveness and empowerment of PwDs, following steps are required,\n1) Prevention : Neonatal screening, Road safety\n2) Treatment : Coverage under Ayushman Bharat\n3) Participation in public life through Reservation under PwD Act, 2016\n4) Destigmatization campaign\n\n[Best Practice\nComprehensive\nNeonatal screening\nby Kerala to\nreduce disabilities]\n\nHence, a holistic empowerment of Divyangjans is required through multi-stakeholder approach for effective inclusion of them into \"we the People of India\"",
+          "fodder_material": {
+            "data_definitions": "PwD Act 2016, UNCRPD.",
+            "case_studies": "Kerala Neonatal screening.",
+            "mnemonics": "P-T-P-D (Prevention, Treatment, Participation, Destigmatization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "What roles do community-based interventions play in enhancing access to preventive and promotive healthcare services in India?",
+          "answer": "National Health Policy (2017) emphasises on community based interventions to enhance healthcare through [Continuum] [of care] approach.\n\n### **[Role of community based interventions]**\n\n1) Physical and emotional well-being\n   **Example:** Yoga, mindfulness sessions led by community.\n\n2) Healthcare [Awareness] and health-literacy.\n   **Example:** ASHA workers participating in Village Health & Nutrition Day\n\n3) [Nutritional security] led by community efforts. **Example:** Jhangara Ladoo based on Millets in Mid-Day Meals.",
+          "fodder_material": {
+            "data_definitions": "Preventive and promotive healthcare: Focus on community-led wellness.",
+            "case_studies": "ASHA workers, Village Health & Nutrition Day.",
+            "mnemonics": "P-A-N (Physical, Awareness, Nutritional)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "What roles do community-based interventions play in enhancing access to preventive and promotive healthcare services in India?",
+          "answer": "4) [Community coalition] to promote healthy environment. (**Example:**) Afforestation drives.\n5) Improving Health-SEEKING Behavior\n(**Example:**) Covid-vaccination drive.\n\nHowever, community led interventions face various challenges,\n1) Lack of SOCIAL CAPITAL (**Example:**) caste divide, class divide.\n2) Curative aspect focussed instead of preventive and promotive health.\n3) Attitudinal issues with regard to interventions from outside.\n(**Example:**) vaccine-Hesitancy\n\nSteps Taken -> National Health Policy\n-> National Health Mission - ASHA, AWW\n-> National Ayush Mission\n\nHence, ALMA-ATA Declaration need to be implemented by focussing on community led interventions to achieve SDG 3 and **SUKHAD BHARAT, SAMRIDHA BHARAT**",
+          "fodder_material": {
+            "data_definitions": "Social Capital: Trust and networks in community.",
+            "case_studies": "ALMA-ATA Declaration.",
+            "mnemonics": "C-H-L-C-A (Coalition, Health-seeking, Capital, Curative, Attitudinal)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "The current composition of the UNSC with under-representation and un-representation of key regions is detrimental to its legitimacy and effectiveness, underscoring the urgent need for reforms. Elaborate. Also, present a case for India’s permanent membership in the UNSC.",
+          "answer": "UNSC structure crafted in post-world war geodynamics has failed to evolve with the needs of 21st century.\n\n### **Geopolitical realities**\n\n### **Need for UNSC Reforms**\n\n1) Dominance of P-5 goes against democratic framework of UN system.\n\n2) Non-representation of Global south\n\n3) Misuse of veto-power by P-5. for **Example:** USA for Israel, China against India's interest.\n\n4) Exclusionary nature of decision making. **Example:** Global south interests are marginalised.\n\n5) Legitimacy crises: **Example:** emerging powers like India excluded.",
+          "fodder_material": {
+            "data_definitions": "UNSC: Principal organ for international peace and security.",
+            "case_studies": "P-5 veto misuse.",
+            "mnemonics": "D-N-M-E-L (Dominance, Non-representation, Misuse, Exclusion, Legitimacy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "The current composition of the UNSC with under-representation and un-representation of key regions is detrimental to its legitimacy and effectiveness, underscoring the urgent need for reforms. Elaborate. Also, present a case for India’s permanent membership in the UNSC.",
+          "answer": "➔ India is largest Liberal Democracy\n\n➔ 5th largest economy - Significant Economic Heft\n\n➔ Responsible Nuclear power\n@ No first use policy\n\n### **Case for India's permanent Membership**\n\n➔ Demonstrated ability to shoulder responsibility\n@ vaccine Maitri, ISA\n\n➔ Largest one of largest contributer to peacekeeping force.\nvoicing concerns of global south\n\nS. Jaishankar has rightly said, \"A civilisation state is again rising to regain its place in comity of nations\". Hence, India must get its place in reformed UNSC.",
+          "fodder_material": {
+            "data_definitions": "India's credentials for UNSC: Democracy, Economy, Peacekeeping.",
+            "case_studies": "Vaccine Maitri, ISA.",
+            "mnemonics": "D-E-N-R-P (Democracy, Economy, Nuclear, Responsibility, Peacekeeping)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The ongoing internal crisis in Myanmar is impeding India's Act East Policy.\" In light of the statement, discuss the measures taken by India to deal with the crisis and associated challenges.",
+          "answer": "Myanmar is a key player which lies at the intersection of India's Act East Policy and Neighbourhood policy.\n\nHowever, military coup in Myanmar has posed significant Diplomatic Dilemma for India.\n\n[Diagram: An outline map of India and Myanmar with arrows connecting them, labeled \"India-Myanmar.\"]\n\n### **Measures Taken**\n\n-> Wait and watch policy\n-> Expanding diplomatic channels with the ruling Junta.\n-> Absenteeism on resolution against Myanmar in UN.\n-> Diplomatic Deftness in handling criticism.",
+          "fodder_material": {
+            "data_definitions": "Act East Policy: India's strategic engagement with Southeast Asia.",
+            "case_studies": "Myanmar military coup.",
+            "mnemonics": "W-E-A-D (Wait, Expanding, Absenteeism, Deftness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "India and its neighborhood- relations.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The ongoing internal crisis in Myanmar is impeding India's Act East Policy.\" In light of the statement, discuss the measures taken by India to deal with the crisis and associated challenges.",
+          "answer": "→ Dory away with [Free Movement] [Regime] to tackle refugee influx.\n→ cooperation between military.\n\n              → Democracy Deficit per Myanmar\n    Challenges  → Refugee influx in North East especially Manipur\n\n              → Border security Issues. & Trafficking\n→ Spillover effect of instability in Myanmar.\n\nHence, [Gujral Doctrine's principle of NON-RECIPROCAL MAGNANIMOUS] need to be followed to manage the challenges in the neighborhood.",
+          "fodder_material": {
+            "data_definitions": "Free Movement Regime (FMR): Border management policy.",
+            "case_studies": "Gujral Doctrine.",
+            "mnemonics": "D-D-R-B-S (Democracy, Deficit, Refugee, Border, Spillover)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Basic Structure Doctrine, lauded for safeguarding the core principles of the Constitution against majoritarian impulses, is also criticized for enabling judicial overreach and disturbing the balance of power as envisioned by the Constitution.\" Elaborate.",
+          "answer": "Basic Structure Doctrine was evolved by Supreme court in **Keshavananda Bharti case** (1973) which safeguards certain principles of Constitution from amendment by legislature\n\n### **[Basic Structure safeguarding Constitution]**\n\n1) [Federalism] and the structure of polity is protected by Basic structure. (**Example:**)\n\n2) [Free and Fair elections] as the cornerstone of democratic polity is protected. (**Example:**) Indira Gandhi vs Raj Narain case, 1975\n\n3) [Secular] character of Indian polity as envisioned by Constitution makers. (**Example:**) SR Bommai Case, 1994\n\n4) [Welfare State] character is protected",
+          "fodder_material": {
+            "data_definitions": "Basic Structure Doctrine: Limits on amending power.",
+            "case_studies": "Keshavananda Bharti (1973), SR Bommai (1994).",
+            "mnemonics": "F-F-S-W (Federalism, Free elections, Secular, Welfare)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Basic Structure Doctrine, lauded for safeguarding the core principles of the Constitution against majoritarian impulses, is also criticized for enabling judicial overreach and disturbing the balance of power as envisioned by the Constitution.\" Elaborate.",
+          "answer": "by Basic Structure. **Example:** Bhimsinghji case.\n5) Separation of power to protect from Tyranny of Majority. **Example:** Keshavanda Bharti case.\n6) Protects Indian Polity from being hijacked by Majoritarian governments.\n**Example:** Minerva Mills case affirmed balance between Fundamental rights & DPs.\n\nHowever Basic structure doctrine is criticised for judiciary overstepping its role,\n1) Guardian of the constitution becoming guardian over the constitution.\n2) Popular sovereignty which is the core of democratic polity is being undermined by Basic Structure.\n3) Restricts evolution of politico-social structure with the needs of time",
+          "fodder_material": {
+            "data_definitions": "Criticism: Judicial overreach vs. Constitutional protection.",
+            "case_studies": "Minerva Mills case.",
+            "mnemonics": "G-P-R (Guardian, Popular sovereignty, Restricts evolution)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "\"The Basic Structure Doctrine, lauded for safeguarding the core principles of the Constitution against majoritarian impulses, is also criticized for enabling judicial overreach and disturbing the balance of power as envisioned by the Constitution.\" Elaborate.",
+          "answer": "**Example:** Socialism being part of basic structure.\n\n4) Judicial overreach and judicial adventurism in encroaching on the legislative domain of the parliament.\n\nCase Study: Bangladesh Supreme court also adopted a doctrine similar to Basic structure.\n\n5) Undermines power of legislature to evolve framework for greater inclusion.\n**Example:** Striking down Bihar's 65% reservation law.\n\nNevertheless, Basic structure Doctrine as a Judicial **INNOVATION** has protected the character of Indian polity and preserved the vision of the Constitution **FOREFATHERS**.",
+          "fodder_material": {
+            "data_definitions": "Judicial adventurism: Overstepping legislative domain.",
+            "case_studies": "Bangladesh Supreme Court (Basic Structure).",
+            "mnemonics": "J-U (Judicial overreach, Undermines legislature)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the salient features of Representation of People's Act, 1951. In your opinion, what amendments are needed in the Act to further the cause of free and fair elections in light of contemporary challenges.",
+          "answer": "Representation of People's Act, 1951 (RPA) was brought by the parliament in pursuance of **Article 324** and **327** to lay down detailed provisions on Actual conduct of elections.\n\n### **Salient features of RPA (1951)**\n\n1) Sec. 3 : Qualifications to become member of Rajya Sabha.\n\n2) Sec. 4 : Qualifications to become member of Lok Sabha.\n\n3) Sec. 8, 9, 10 : Provisions on criteria for disqualification of candidates.\n\n4) Sec. 33 : Provision for fighting elections from not more than 2 constituencies.\n\n5) Sec. 29A : Registration of Political parties.",
+          "fodder_material": {
+            "data_definitions": "RPA 1951: Conduct of elections, disqualification, registration.",
+            "case_studies": "Article 324 (ECI powers).",
+            "mnemonics": "Q-Q-D-C-R (Qualifications, Disqualification, Constituencies, Registration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the salient features of Representation of People's Act, 1951. In your opinion, what amendments are needed in the Act to further the cause of free and fair elections in light of contemporary challenges.",
+          "answer": "6) [Sec.77] : Financial account of political parties to be submitted to election commission.\n7) [Sec.123] : Malpractices in election reluding Bribery, hatred etc.\n8) [Sec.58] : Bans using muscle power, booth capturing.\n9) [Sec.129A] : Ban on opinion polls.\n\nHowever, RPA (1951) faces various issues that restricts its potential, Hence, following amendments are needed.\n1) [Election Commission of India] recommended (ECI) to amend [Sec.58] to include Money power in electoral malpractices.\n2) [Sec.33] need to be amended to restrict nomination from one constituency.\n3) [Sec.29A] should be amended to expand control of ECI over",
+          "fodder_material": {
+            "data_definitions": "Electoral malpractices: Bribery, muscle power.",
+            "case_studies": "ECI recommendations.",
+            "mnemonics": "F-M-B-O (Financial, Malpractices, Booth capturing, Opinion polls)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Salient features of the Representation of People’s Act.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Enumerate the salient features of Representation of People's Act, 1951. In your opinion, what amendments are needed in the Act to further the cause of free and fair elections in light of contemporary challenges.",
+          "answer": "political parties.\n4) [ECI] recommended amendment of [Sec. 129A] to ban exit polls too\n5) [Sec. 77] should be amended to [set limit on expenditure by the political parties] instead of just candidates.\n6) [Sec. 123] should be amended to expand list of electoral malpractices.\n7) [Parliamentary Standing Committee] recommended to give legal backing to [Model code of conduct].\n\nHence, [Dinesh Goswami Committee] recommendations need to be adopted for holistic electoral reforms and enhance effectiveness of RPA 1951 in achieving [FREE AND FAIR ELECTIONS].",
+          "fodder_material": {
+            "data_definitions": "Electoral reforms: Expenditure limits, Model Code of Conduct.",
+            "case_studies": "Dinesh Goswami Committee.",
+            "mnemonics": "E-E-L-M (Exit polls, Expenditure, List of malpractices, Model code)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "The cooperative nature of Indian federalism is being increasingly challenged by emerging differences in Centre-State relations. Discuss. What steps can be taken to strengthen the cooperative spirit of Indian federalism?",
+          "answer": "Granville Austin called Indian federal structure as 'Cooperative Federalism'. Supreme Court in State of Rajasthan vs UOI also held that Cooperative Federalism is core of India's polity.\n\n[Diagram]\nCooperative Federalism Mechanisms:\n-> Rajya Sabha\n-> GST council - Fiscal Federalism\n-> NITI Ayog - Team India\n-> Interstate Council and Zonal Councils\n-> Annual Meetings of Chief Secretaries, DGPs etc\n\n### **Challenges to Cooperative Federalism**\n\n(I) Legislative Issues\n1) Union government legislating on State list subjects. **Example:** Petitions against Farm laws (2020)\n2) Governor refusing to summon assembly (Article 174) - **Example:** Rajasthan (2020)",
+          "fodder_material": {
+            "data_definitions": "Cooperative Federalism: Union-State collaboration.",
+            "case_studies": "State of Rajasthan vs UOI, GST Council.",
+            "mnemonics": "R-G-N-I-A (Rajya Sabha, GST, NITI, Interstate, Annual meetings)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "The cooperative nature of Indian federalism is being increasingly challenged by emerging differences in Centre-State relations. Discuss. What steps can be taken to strengthen the cooperative spirit of Indian federalism?",
+          "answer": "II. Fiscal issues\n1) Reducing share of taxes of states in Gross Tax Revenue (GTR) due to cess & surcharges.\n[Diagram showing a bar chart with 36% and 32% on the y-axis, 2014 and 2022 on the x-axis, labeled \"States share in GTR\"]\n2) Delay in GST compensation transfers.\n3) Article 292, 293 restricting state's autonomy to borrow.\n\nIII. Administrative Issues\n1) Partisan behaviour of governors.\n(**Example:**) Tussle between Tamil Nadu CM & governor\n2) Extension of jurisdiction of security forces.\n(**Example:**) BSF in Punjab.\n3) Opposition to All India Exams.\n(**Example:**) NEET by Tamil Nadu.\n4) Allegations of using All India services officers by Union to coerce states.\n(**Example:**) Alapan Bandopadhyay case.",
+          "fodder_material": {
+            "data_definitions": "Fiscal federalism: Cess/Surcharge issues, borrowing limits.",
+            "case_studies": "Alapan Bandopadhyay case, BSF jurisdiction.",
+            "mnemonics": "F-A-T (Fiscal, Administrative, Tussle)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "The cooperative nature of Indian federalism is being increasingly challenged by emerging differences in Centre-State relations. Discuss. What steps can be taken to strengthen the cooperative spirit of Indian federalism?",
+          "answer": "### **Steps required to strengthen Cooperative Federalism**\n\n1) Sarkaria Commission recommended to make Inter-state council permanent.\n\n2) Punchhi Commission recommended for at least 3 meetings/per year of Inter-state council.\n\n3) Vijay Kelkar suggested to reform NITI Aayog to make it NITI 2.0 and facilitate cooperative federalism.\n\n4) Trust building and credible responsibility framework to facilitate cooperation.\n\nTherefore, various federal institutions need to be strengthened to harness the true potential of cooperative federalism with the spirit of **SABKA SAATH, SABKA VIKAS, SABKA PRAYAAS**.",
+          "fodder_material": {
+            "data_definitions": "Federal reforms: Sarkaria, Punchhi commissions.",
+            "case_studies": "NITI Aayog 2.0.",
+            "mnemonics": "S-P-V-T (Sarkaria, Punchhi, Vijay Kelkar, Trust)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Parliamentary privileges are fundamental for lawmakers to discharge their duties without undue influence. However, ensuring the responsible exercise of these privileges is crucial for fostering public trust and ensuring the accountability of public institutions. Analyse.",
+          "answer": "**Article 105** and **194** provides for the basis of parliamentary privileges. India adopted UK's convention on parliamentary privileges (Right to free speech & publication) to ensure separation of power.\n\n### **Significance of Parliamentary Privileges**\n\n1) Separation of power is ensured by restricting judicial enquiry into parliamentary functioning (Article 122).\n2) Free speech on the floor of house enable legislators to voice the concerns of their constituency.\n3) Punishing for the contempt of House act as deterrent force against",
+          "fodder_material": {
+            "data_definitions": "Parliamentary Privileges: Immunity for legislative functions.",
+            "case_studies": "Article 105, 194.",
+            "mnemonics": "S-F-P (Separation, Free speech, Punishing contempt)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Parliamentary privileges are fundamental for lawmakers to discharge their duties without undue influence. However, ensuring the responsible exercise of these privileges is crucial for fostering public trust and ensuring the accountability of public institutions. Analyse.",
+          "answer": "spread of false information & scandalisation\n\n4) Privileges for members of house allow their effective participation and attendance in the house. **Example:** Rights to defy summons.\n\n5) Speaker independence allow for critical debates on floor of house.\n\nHowever, parliamentary privileges suffer from various challenges to democratic spirit,\n\n1) Aguist Constitutionalism because of high discretion and wide powers.\n\n2) Conflict of interest where house becomes judge in their own case.\n\n3) Chilling effect on Media by initiating enquiries. **Example:** The Hindu case in Tamil Nadu Assembly.\n\n4) Checks & balances is eroded as the",
+          "fodder_material": {
+            "data_definitions": "Challenges: Conflict of interest, chilling effect on media.",
+            "case_studies": "The Hindu case (TN Assembly).",
+            "mnemonics": "A-C-C (Against constitutionalism, Conflict, Chilling effect)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Parliamentary privileges are fundamental for lawmakers to discharge their duties without undue influence. However, ensuring the responsible exercise of these privileges is crucial for fostering public trust and ensuring the accountability of public institutions. Analyse.",
+          "answer": "parliament exercise huge discretion.\n5) Fundamental Rights of citizen are violated. **Example:** Karnataka Assembly case against 2 journalists.\n\nNCRWC called for codification of privileges.\n\nIndependent Tribunals\n\n### **Steps Required**\n\nShould be constituted for enquiry into breach of privileges\n\nBest practise\nAustralia has codified parliament privileges\n\nArticle 19(2) need to be amended in live with Parliamentary privileges.\n\nHence, Parliamentary privileges should be guided by Spirit of democracy and spirit of Constitutionalism (Limited power) to truly imbibe the **CULTURE OF DEMOCRACY** in India",
+          "fodder_material": {
+            "data_definitions": "Codification of privileges: NCRWC recommendation.",
+            "case_studies": "Karnataka Assembly case.",
+            "mnemonics": "C-I-A (Codification, Independent tribunals, Article 19(2))."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "The Constitution of India provides several rights that empower the individual, yet it balances these freedoms with reasonable restrictions in the larger public interest. Discuss how constitutional restrictions on fundamental rights strike a fine balance between individual interests and societal interests. Also, mention the principles that are considered in evaluating the reasonableness of restrictions with reference case laws.",
+          "answer": "Supreme court in **KS Puttaswamy case, 2016** held that Right to privacy could be infringed based on Triple-Test criteria, highlighting that freedoms come with reasonable restrictions.\n\n### **Fine Balance between Individual & Societal Interest**\n\n1) Article 15(4), 15(5), 15(6) provides for affirmative action for reservation in educational institutes, balancing Right to Equality under Article 14.\n\n2) Article 16(4), 16(5), 16(6) provides for reservation in public employment for marginalised sections balancing principle of Merit & right to equality under Article 14",
+          "fodder_material": {
+            "data_definitions": "Reasonable restrictions: Balancing individual rights with public interest.",
+            "case_studies": "KS Puttaswamy case (Privacy).",
+            "mnemonics": "A-A-R (Affirmative action, Article 15/16, Reasonable restrictions)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "The Constitution of India provides several rights that empower the individual, yet it balances these freedoms with reasonable restrictions in the larger public interest. Discuss how constitutional restrictions on fundamental rights strike a fine balance between individual interests and societal interests. Also, mention the principles that are considered in evaluating the reasonableness of restrictions with reference case laws.",
+          "answer": "3) Article 19(2) list down several restrictions on Right to free speech.\n**Example:** Public order, Friendly relations with foreign countries, Contempt of court.\n\n4) Article 19(5) restricts Right to free Movement (Article 19) to protect the interests of Tribal communities\n\n5) Article 25 on one hand provides right to religious freedom but any such practices must not violate public order, morality and Health.\nHence, the balance is maintained by various principles to assess reasonableness of restrictions.\n1) KS Puttaswamy case: SC held that",
+          "fodder_material": {
+            "data_definitions": "Article 19(2) restrictions: Public order, morality, etc.",
+            "case_studies": "Article 25 (Religious freedom).",
+            "mnemonics": "S-M-R (Speech, Movement, Religion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Indian Constitution & Polity",
+      "syllabus_point": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "The Constitution of India provides several rights that empower the individual, yet it balances these freedoms with reasonable restrictions in the larger public interest. Discuss how constitutional restrictions on fundamental rights strike a fine balance between individual interests and societal interests. Also, mention the principles that are considered in evaluating the reasonableness of restrictions with reference case laws.",
+          "answer": "right to privacy can only be breached\nbased on -> principle of Proportionality\n-> principle of Legality\n-> principle of Need\n\n2) Shirur Mutt Case (1954): SC evolved Essential Religious Doctrine to facilitate social practices reform and Gender Justice, balancing with Right to freedom of religion.\n\n3) Nagraj case: SC laid down three criteria to ascertain whether a community could be provided reservation under Article 15, 16.\n\nHence, Constitution of India strikes a fine balance between individual and Societal interests. Restrictions on Freedom should only be to the extent that ability to enjoy Collective freedom is maximised.",
+          "fodder_material": {
+            "data_definitions": "Proportionality test: Legality, Need, Proportionality.",
+            "case_studies": "Shirur Mutt case (Essential Religious Practice), Nagraj case.",
+            "mnemonics": "P-L-N (Proportionality, Legality, Need)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Self-Help Groups (SHGs) can play a crucial role in alleviating rural poverty by providing women with access to microfinance, enabling them to start small businesses and improve their livelihoods. Examine.",
+          "answer": "As per Economic Survey, there are 12 million SHGs in India with 88% being women owned. This highlights transformational potential SHGs have in rural development and women empowerment.\n\n### **Role of SHGs**\n\n1) Access to microfinance and formal credit.\n**Example:** NABARD Bank linkage programme.\n\n2) Collective bargaining power to make prudent business decisions.\n**Example:** Procurement of raw materials.\n\n3) Promotion of entrepreneurship.\n\n[Map of India indicating SHGs in India: Jeevika, Jagriti, Denby, SEWA, WWF, Kudumbashree]",
+          "fodder_material": {
+            "data_definitions": "SHGs: Microfinance and women empowerment.",
+            "case_studies": "NABARD Bank linkage, Kudumbashree.",
+            "mnemonics": "M-C-E (Microfinance, Collective bargaining, Entrepreneurship)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Self-Help Groups (SHGs) can play a crucial role in alleviating rural poverty by providing women with access to microfinance, enabling them to start small businesses and improve their livelihoods. Examine.",
+          "answer": "Job seekers Entrepreneurship Job creators\n**Example:** Kudumbshree cafe.\n\n4) Access to market for produce.\n**Example:** GeM portal\nBase study\n5) Demonstration effect and expansion of the enterprise.\n**Example:** Lijjat Papad success story.\nWomen in Teliya village (Jharkhand) leveraged SHG to kickstart business and collective economic empowerment.\n\n6) Access to capacity building avenues, skill development and Financial Inclusion\n**Example:** e-Shakti project of NABARD\n\nHowever, SHGs suffer from various bottlenecks that restricts its potential in playing transformational role,\n1) Proxy loans taken by male members in the name of SHG members.",
+          "fodder_material": {
+            "data_definitions": "SHG bottlenecks: Proxy loans, lack of capacity.",
+            "case_studies": "Lijjat Papad, e-Shakti.",
+            "mnemonics": "M-D-C (Market, Demonstration, Capacity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Self-Help Groups (SHGs) can play a crucial role in alleviating rural poverty by providing women with access to microfinance, enabling them to start small businesses and improve their livelihoods. Examine.",
+          "answer": "2) [Migration] due to marriage of women makes group vulnerable.\n\n3) [Capacity enhancement] of SHG members is not focussed.\n\n4) [Bureaucratic hassles] in accessing formal credit.\n\nway forward\n-> Expedite [digitisation] efforts\n-> Extend [MUDRA] loans.\n-> Leverage [Bank Sakhi's] for [financial literacy].\n\n[Hence], as envisioned by [PM Modi], SHGs need to be transformed into [Nation] [Help Groups (NHGs)] to achieve [SANGATHAN SE SAMRIDDHI]",
+          "fodder_material": {
+            "data_definitions": "SHG reforms: Digitization, MUDRA loans.",
+            "case_studies": "Sangathan se Samriddhi.",
+            "mnemonics": "M-C-B (Migration, Capacity, Bureaucracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite the implementation of numerous policies and schemes aimed at combating hunger and malnutrition in the country, their effectiveness remains limited. Analyse.",
+          "answer": "NFHS-5 found that 35% children are stunted, 32% are underweight and 19% are wasted. This points towards poor status of hunger and malnutrition in India.\n\n### **[Policies and schemes for combating Hunger & Malnutrition]**\n\n1) National Food Security Act, 2013\n2) PM- Garib Kalyan Anna Yojana for free-distribution of grains through PDS\n3) Mid-Day Meal scheme to provide nutritious supplementary meals.\n4) Integrated Child Development Scheme (ICDS)\n5) PM-POSHAN 2.0 as multi-ministerial convergence mission to tackle malnutrition in [Life-Cycle Approach]",
+          "fodder_material": {
+            "data_definitions": "Malnutrition: Stunting, wasting, underweight (NFHS-5).",
+            "case_studies": "NFHS-5 data, PM-POSHAN 2.0.",
+            "mnemonics": "N-P-M-I-P (NFHS, PDS, Mid-day meal, ICDS, PM-POSHAN)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite the implementation of numerous policies and schemes aimed at combating hunger and malnutrition in the country, their effectiveness remains limited. Analyse.",
+          "answer": "6) Anemia Mukt Bharat Abhiyaan\n7) Institutional Delivery through Janni Suraksha Yojana and PMMVY - Matru Vandana Yojana.\nHowever, the effectiveness of above measures remain limited due to,\n1) Diet Diversification being ignored leading to problem of Hidden Hunger.\n2) Exclusion from PDS due to Aadhar based authentication failure.\n**Example:** 25% people reported exclusion.\n3) Communicable Diseases still has high prevalence which restrict accentuate problem of hunger.\n\n[Diagram]\nDiarrhea\n  |\n  v\nNutrition loss\n  |\n  v\nPoor Health -> Reduced Immunity -> (Arrow pointing back to Diarrhea)",
+          "fodder_material": {
+            "data_definitions": "Hidden Hunger: Micronutrient deficiency.",
+            "case_studies": "PDS exclusion errors.",
+            "mnemonics": "D-E-C (Diet, Exclusion, Communicable diseases)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Issues relating to poverty and hunger.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite the implementation of numerous policies and schemes aimed at combating hunger and malnutrition in the country, their effectiveness remains limited. Analyse.",
+          "answer": "4) Limited efforts on [Deworming] and Biofortification.\n\n5) [Social Factors] : Early marriage → Intergenerational Malnutrition.\n\n6) Poor implementation of PM-POSHAN, Matru Vandana Yojana etc.\n\n[Best practice]\nPDS model of Chhattisgarh focused on universalisation to achieve very significant outcomes.\n\n### **Steps Required**\n→ Universal vaccination coverage\n→ Biofortification of food\n→ Delayed Cord clamping\n→ Diet diversification\n→ Universal institutional delivery\n\nTherefore, A [whole of the nation] approach is required to tackle malnutrition problem to achieve [SDG 2 & 3] and the vision of [SWASTHA BHARAT, SAMRIDHA BHARAT]",
+          "fodder_material": {
+            "data_definitions": "Biofortification: Enhancing nutritional value.",
+            "case_studies": "Chhattisgarh PDS model.",
+            "mnemonics": "D-S-P (Deworming, Social factors, Poor implementation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "The true test of good governance is the degree to which it ensures accountability towards citizens and delivers on the promise of sustainable and inclusive human development. Discuss in the context of challenges to good governance in India.",
+          "answer": "As per (UNESCAP), Good governance is the processes and institutions that works to achieve the goals of governance by making (best use) of the resources at disposal.\n\n### **True Test of Governance**\n\nI. (Ensuring Accountability)\n1) Making public officials answerable to acts of ommission & commission.\n**Example:** Social Audit in MGNREGA.\n\n2) (Grievance redressal) by enforcing accountability of officials.\n**Example:** CPGRAMS, e-Dakhil.\n\n3) (Transparent) and efficient delivery\n\n[Diagram]\n[An arrow pointing from \"Governance\" up to \"Good Governance\" then up to \"Effective governance\"]",
+          "fodder_material": {
+            "data_definitions": "Good Governance: Accountability, transparency, efficiency.",
+            "case_studies": "MGNREGA Social Audit, CPGRAMS.",
+            "mnemonics": "A-G-T (Accountability, Grievance, Transparency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "The true test of good governance is the degree to which it ensures accountability towards citizens and delivers on the promise of sustainable and inclusive human development. Discuss in the context of challenges to good governance in India.",
+          "answer": "of services. (**Example:**) citizen Charter by Indes Post\n#) Delivery on sustainable inclusive Development\n1) Marginalised sections interests are prioritised.\n(**Example:**) Shakti Project for women.\n2) Capability enhancement of various sections. (**Example:**) GeM portal, eNAM etc.\n3) Balancing interests of various stakeholders\n(**Example:**) EIA in Bullet Train project.\nHowever, various challenges are faced in achieving good governance,\n1) 2nd ARC highlighted lack of grievance redressal mechanism\n2) Santhanam committee highlighted prevailing corruption in public life\n3) CAG highlighted diversion of funds and exclusion errors. (**Example:**) CAG report on Ayushman Bharat Scheme.",
+          "fodder_material": {
+            "data_definitions": "Governance challenges: Corruption, exclusion errors.",
+            "case_studies": "2nd ARC, Santhanam Committee, CAG reports.",
+            "mnemonics": "M-C-B (Marginalised, Capability, Balancing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "Governance & Social Justice",
+      "syllabus_point": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "The true test of good governance is the degree to which it ensures accountability towards citizens and delivers on the promise of sustainable and inclusive human development. Discuss in the context of challenges to good governance in India.",
+          "answer": "4) Lack of digital literacy and prevailing Digital Divide restrict access to public services.\n\n[Diagram]\ny-axis: 70%, 40%\nx-axis: rural, urban\nLines showing growth for rural and urban\n\n5) Parding Bureaucratic Digital Divide. reforms.\n\nWay Forward:\n-> Sevottam Model of Governance (2nd ARC)\n-> e-Governance should be expedited\n-> Reduce exclusion errors\n-> Promote Transparency (**Example:** e-Auctions)\n-> Enhance Accessibility (**Example:** e-courts)\n\nHence, PM Modi's vision of Effective Governance could be achieved by collaborative efforts of each stakeholder to achieve **SAMPOORNA SAMRIDHI IN AMRIT KAAL**.",
+          "fodder_material": {
+            "data_definitions": "Digital Divide: Barrier to e-governance.",
+            "case_studies": "Sevottam Model.",
+            "mnemonics": "D-B-S (Digital divide, Bureaucratic, Sevottam)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "As the principal judicial organ of the United Nations, the International Court of Justice (ICJ) provides a judicial mechanism for the peaceful resolution of international disputes. In this context, throw light on the structure and mandate of ICJ. Also, highlight the challenges it faces in fulfilling its mandate.",
+          "answer": "International Court of Justice (ICJ) is one of the 6 organs of United Nations created with a mandate to promote **RULE-BASED** global order.\n\n### **Structure of ICJ**\n-> Comprise of 15 judges\n-> Tenure of 9 years to each judge\n-> Sits in The Hague (Netherlands)\n\n### **Mandate of ICJ**\n1) Adjudicate dispute between the states referred to it. **Example:** South African government case against Israel on Gaza atrocities.",
+          "fodder_material": {
+            "data_definitions": "ICJ: Principal judicial organ of UN.",
+            "case_studies": "South Africa vs Israel (Gaza).",
+            "mnemonics": "J-T-H (Judges, Tenure, Hague)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "As the principal judicial organ of the United Nations, the International Court of Justice (ICJ) provides a judicial mechanism for the peaceful resolution of international disputes. In this context, throw light on the structure and mandate of ICJ. Also, highlight the challenges it faces in fulfilling its mandate.",
+          "answer": "2) Do not take up cases between the Individuals.\n\n3) Refer to International Laws and conventions to adjudicate matters - @ UNCLOS\n4) Take up case of Crimes against Humanity, Genocide, Border disputes etc\nHowever, ICJ faces many challenges,\n1) Non-availability of mechanism to enforce its rulings.\n@ China's non-compliance with ICJ ruling on South China Sea dispute\n2) Only State could be made a party\n3) Delayed justice delivery.\n4) No definition of what constitutes International Law'",
+          "fodder_material": {
+            "data_definitions": "ICJ limitations: Enforcement, state-centric.",
+            "case_studies": "South China Sea dispute.",
+            "mnemonics": "E-S-D (Enforcement, State-centric, Delayed justice)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Important International institutions, agencies and fora - their structure, mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "As the principal judicial organ of the United Nations, the International Court of Justice (ICJ) provides a judicial mechanism for the peaceful resolution of international disputes. In this context, throw light on the structure and mandate of ICJ. Also, highlight the challenges it faces in fulfilling its mandate.",
+          "answer": "5) Inability to take action on Non-compliance.\n(**Example:**) ICJ ruling against Myanmar Military Junte for crimes against Rohingyas.\n\nWay Forward -> Reform entire structure of ICJ.\n(-> Better representation)\n-> Better codification of laws.\n-> Int'l Criminal Court should be made part of UN organ.\n\nTherefore, ICJ reforms should be a part of wider UN system reforms in line with India's advocacy for **NORMS** approach, to achieve a **RULE BASED GLOBAL ORDER**",
+          "fodder_material": {
+            "data_definitions": "ICJ reforms: Codification, UN integration.",
+            "case_studies": "Myanmar Rohingya case.",
+            "mnemonics": "R-C-I (Reform, Codification, Integration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Geopolitical shifts pose challenges to India-Russia relations, yet the relationship remains robust, driven by deep-rooted trust and a shared commitment to sustain a multifaceted strategic partnership. Analyse.",
+          "answer": "India-Russia shared unique bond of friendship where two have been proved to be [TIME-TESTED] friends. Despite geopolitical pressures, India-Russia relationship continues to flourish.\n\n### **[Relationship between India-Russia]**\n\n1) [Economic relations]\n→ $45bn of bilateral trade\n→ Oil imports by India from Russia despite west's accusation of [OIL LAUNDERING]\n→ Connectivity projects\n    @ INSTC, Chennai-Vladivostok corridor.\n\n2) [Strategic relations]\n→ Russia's support for India's UNSC membership",
+          "fodder_material": {
+            "data_definitions": "India-Russia: Time-tested strategic partnership.",
+            "case_studies": "INSTC, Chennai-Vladivostok corridor.",
+            "mnemonics": "E-S (Economic, Strategic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Geopolitical shifts pose challenges to India-Russia relations, yet the relationship remains robust, driven by deep-rooted trust and a shared commitment to sustain a multifaceted strategic partnership. Analyse.",
+          "answer": "↳ Collaboration & cooperation at SCO, BRIES, UNGA etc.\n\n3) Defence relationship\n→ Over 50% of Military arsenal of India is procured from Russia\n→ Co-development of Brahmos.\n→ Procurement of T-90 tanks, Su-30\n→ Co-production of AK-203 rifles.\n\nHowever, recent geopolitical events attempted to challenge India-Russia relationship,\n1) West accused India of Subsidising Ukraine war.\n2) Accusation of Oil Laundering\n3) India criticised for not taking a stand\n4) CAATSA threats on procurement of S-400 by India.",
+          "fodder_material": {
+            "data_definitions": "Defence ties: Brahmos, S-400, AK-203.",
+            "case_studies": "CAATSA threats.",
+            "mnemonics": "D-C (Defence, Challenges)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 2",
+      "syllabus_section": "International Relations",
+      "syllabus_point": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 2\\2025\\Wasim_Ur_Rahman_Rank_157_2025_GS2_1.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Geopolitical shifts pose challenges to India-Russia relations, yet the relationship remains robust, driven by deep-rooted trust and a shared commitment to sustain a multifaceted strategic partnership. Analyse.",
+          "answer": "Nevertheless, India continued to stand with its 'old friend'. Following steps are required,\n\n### **Steps Required**\n-> Expedite INSTC project connectivity\n-> Expedite delivery of S-400 defence system\n-> Collaborate on Green Transition projects. **Example:** ISA\n-> Enhance cooperation in Russia's Far East\n\nHence, Shivshankar Menon approach that Foreign Policy is **MINIMAXING** need to be followed.\nMinimize the harm,\nMaximize the gains",
+          "fodder_material": {
+            "data_definitions": "Minimaxing: Minimizing harm, maximizing gains.",
+            "case_studies": "ISA (Green transition).",
+            "mnemonics": "I-S-G-F (INSTC, S-400, Green, Far East)."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "candidate_name": "Maurvie Tiwari",
+  "candidate_rank": "90",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-27 19:15:51",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security; Public Distribution System-objectives, functioning, limitations, revamping",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "How would you explain the anomaly of chronic hunger and malnutrition coexisting with surplus food grain production in the country? How can this anomaly be resolved?",
+          "answer": "Niti Aayog noted that food wastage in the country is to the tune of Rs. 92,000 crore which amounts to nearly 33% of food grains under PDS.\n\n### **ANAMOLY OF MALNOURISHMENT AND SURPLUS FOOD GRAIN PRODUCTION**\n\n1. High food wastage\n2. Lack of adequate storage facilities with FCI\n3. Cereal-centric approach of TDPS leading to \"hidden hunger\".\n4. Lack of adequate food processing facilities\n**Example:** India is the 2nd largest producer of fruits and vegetables but only 1% is processed.\n5. Poor supply chain integration\n6. Poor quality of food. **Example:** death of ~ 20 children in Bihar in 2013 due to food consumed under MDM scheme.\n\nThis has resulted in\n1. 46% women being anaemic\n2. 36% children being wasted and,",
+          "fodder_material": {
+            "data_definitions": "Niti Aayog: Food wastage ~Rs 92,000 crore (33% of PDS grains). NFHS-5: 46% women anaemic, 36% children wasted.",
+            "case_studies": "Bihar MDM scheme incident (2013).",
+            "mnemonics": "W-S-C-P-S-Q (Wastage, Storage, Cereal-centric, Processing, Supply chain, Quality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security; Public Distribution System-objectives, functioning, limitations, revamping",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "How would you explain the anomaly of chronic hunger and malnutrition coexisting with surplus food grain production in the country? How can this anomaly be resolved?",
+          "answer": "3. 34% children being stunted\nas per NFHS-5\n\n### **REFORMS NEEDED**\n1. Scale up of food processing to ↑ shelflife of food items & ↓ wastage\n\n2. Include processed foods into TDPS, MDM scheme for NUTRITIONAL SECURITY.\n\n**Example:** [Low shelf life MILK] → FPI → [Long shelf life Butter, cheese etc]\n\n3. Scale up food fortification and biofortification\n**Example:** Vitamin D fortified Milk.\n\n4. End-to-end computerisation of TDPS to avoid black marketing, inclusion errors.\n\n5. Thrust to millets under TDPS\n[→ nutritionally richer\n[→ cheaper\n\nIndia needs to focus on infrastructural development, food processing and technological upgradation to achieve the goal of SDG 2",
+          "fodder_material": {
+            "data_definitions": "SDG 2: Zero Hunger.",
+            "case_studies": "Fortification of milk with Vitamin D.",
+            "mnemonics": "P-I-F-C-M (Processing, Inclusion, Fortification, Computerisation, Millets)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Animal husbandry is the key to supplement farm income, make agriculture sustainable and enhance value addition in food processing chain. Discuss and evaluate the various government measures to boost animal husbandry sector.",
+          "answer": "With a CAGR of 8% (vs 2% of crop farming), animal husbandary employs 70% women and contributes 4% to India's GDP.\n\n### **IMPORTANCE OF ANIMAL HUSBANDRY**\n\n1. NSSO (70th survey) Report noted that ~23% of extremely marginal farmers directly dependent on this sector for income.\n\n2. De-crowding of agriculture -> employment generation\n3. women empowerment.\n4. Nutritional security. **Example:** milk, eggs etc:\n5. Facilitate integrated farming - remains of animals acting as MANURE while plant remains -> fodder. Thus, ⬇ expenditure and ⬆ sustainability.\n\n6. Nutritional security and not just food security.\nPoultry -> eggs -> protein",
+          "fodder_material": {
+            "data_definitions": "Animal Husbandry CAGR: 8%; Contribution to GDP: 4%; Employs 70% women.",
+            "case_studies": "NSSO 70th Survey on marginal farmers.",
+            "mnemonics": "E-D-W-N-I (Employment, De-crowding, Women, Nutrition, Integrated farming)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Animal husbandry is the key to supplement farm income, make agriculture sustainable and enhance value addition in food processing chain. Discuss and evaluate the various government measures to boost animal husbandry sector.",
+          "answer": "### **GOVERNMENT MEASURES**\n1. National Livestock Policy\n2. Rashtriya Gokul Mission to ↑ bovine productivity → ↑ milk production\n3. National Programme for Bovine productivity & Dairy development → infrastructure development for processing, marketing, doorstep artificial insemination service (MAITRI) for genetic upgradation of bovines.\n4. Modernisation of abattoirs programme.\n5. Food Processing Fund (₹ 2000 cr)\n\n### **EVALUATION**\n1. Need to focus on improvement of quality of vaccines, paramets. **Example:** leverage biotechnology.\n2. Boost awareness among farmers.\n3. Broader focus needed on integrated farming approach.\n4. Increased focus should be on leveraging technology. **Example:** integrated & automated dairy farms.\n5. Need for women-centric approach in schemes.\n\nAnimal husbandry is critical to doubling farmer's income and increase their resilience against both climate & market shocks.",
+          "fodder_material": {
+            "data_definitions": "MAITRI: Doorstep artificial insemination service.",
+            "case_studies": "Rashtriya Gokul Mission.",
+            "mnemonics": "L-G-B-A-F (Livestock, Gokul, Bovine, Abattoirs, Food Processing Fund)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite their flaws in limiting access to larger market and poor price realization for agricultural produce, APMCs have their utility. Analyse the statement and suggest reforms in agriculture marketing in the country.",
+          "answer": "There are over 70,000 agricultural produce Marketing committees (APMCs) constituted under APMC Acts of respective states.\n\n### **UTILITY OF APMCS**\n\n1. Regulate the market to ensure fair price realisation for farmers.\n2. Protecting consumer interests by ensuring prices of goods are within limits.\n**Example:** Timely delivery of produce\n3. Check intermediaries and effectively regulate markets.\n\n### **HOWEVER, MANY ISSUES ARE ASSOCIATED WITH APMCs, SEVERELY LIMITING THEIR UTILITY**\n\n1. Inherent contradiction in role of both regulating and promoting market\n2. Controlled by cartels of licensed traders -> leads to high commissions & payment delays.\n3. Force farmers to sell at low prices. (On average get only ~23% of their produce's value)",
+          "fodder_material": {
+            "data_definitions": "APMC: Agricultural Produce Marketing Committee.",
+            "case_studies": "Farmers receive only ~23% of produce value.",
+            "mnemonics": "R-P-C (Regulate, Protect, Check intermediaries)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite their flaws in limiting access to larger market and poor price realization for agricultural produce, APMCs have their utility. Analyse the statement and suggest reforms in agriculture marketing in the country.",
+          "answer": "4. Goods then sold at a higher value defeating the whole purpose of APMCS.\n\n5. High licence fee/market fee\n6. Fragmented market leading to cost multiplication\n7. High mandi tax makes exports expensive → ↓ competitiveness.\n8. Lack of infrastructure [→ cold storage → sorting/grading facilities.\n\n### **REFORMS NEEDED**\n1. Cap market fee at 2% of produce (NITI Aayog)\n2. Single window for licenses.\n3. Perishables should be out of APMC's purview\n4. Market integration → enable a single national market for better price realisation. **Example:** eNAM.\n\n5. Enable farmers to sell directly to consumers.\n**Example:** RYTHU BAZARS of A.P\n6. Implement Model Agricultural & Livestock (Promotion & Facilitation) Act.\n\nStrengthening FPOs, leveraging technology and creation of an integrated national market along with APMC reforms are crucial at this time.",
+          "fodder_material": {
+            "data_definitions": "NITI Aayog recommendation: Cap market fee at 2%.",
+            "case_studies": "eNAM, Rythu Bazars (A.P.).",
+            "mnemonics": "C-S-P-M-D-I (Cap fee, Single window, Perishables, Market integration, Direct sale, Implement Act)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Cropping pattern in the country does not concur with the agro-climatic reality, leading to unintended and undesirable consequences. Comment.",
+          "answer": "India's cropping pattern is cereal-centric i.e. dominated by wheat & rice which has reduced area under production of coarse grains, pulses, edible oil etc.\n\n### **Cropping pattern not as per agronomic conditions**\n\n1. Green Revolution of 1960s promoted wheat and rice.\n**Example:** Pesticides, fertilizers, HYV seeds etc. gave a major push to their production.\n2. MSP highest for wheat and rice.\n3. cereals included under TDPS\n4. Higher input cost / risk of crop failure for production of horticultural crops etc:\n5. 90% of landholdings are small or marginal (1.08 ha or lesser) unfit for producing high value crops.\n6. Poor access to credit (only ~ 45% farmers as per RBI)\n7. Lack of farmer awareness\nThus, for eg., cultivating sugarcane in arid regions.",
+          "fodder_material": {
+            "data_definitions": "90% landholdings are small/marginal (<1.08 ha).",
+            "case_studies": "Sugarcane in arid regions.",
+            "mnemonics": "G-M-T-H-L-C-A (Green Revolution, MSP, TDPS, High cost, Landholdings, Credit, Awareness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Cropping pattern in the country does not concur with the agro-climatic reality, leading to unintended and undesirable consequences. Comment.",
+          "answer": "### **CONSEQUENCES**\n1. Poor productivity of soil\n2. Higher use of pesticides & fertilizers leading to bioaccumulation, biomagnification\n3. Higher risk of crop failure\n4. Increased incidence of pest attacks\n5. Threatens food & nutritional security\n\n### **WAY FORWARD**\n1. Agro-climatic mapping along with increased thrust on awareness campaigns **Example:** through KVKs\n2. Promote crop diversification\n3. Thrust on INTEGRATED farming for ↑ productivity, sustainability & income all year round.\n4. widening procurement basket of TDPS.\n5. increase MSP for millets, pulses etc:\n\nAlignment of cropping pattern is essential to agro-climatic zones to increase CLIMATE RESILIENCE of agriculture and double farmer's income.",
+          "fodder_material": {
+            "data_definitions": "Bioaccumulation and Biomagnification.",
+            "case_studies": "KVKs (Krishi Vigyan Kendras).",
+            "mnemonics": "P-H-R-I-T (Productivity, High chemicals, Risk, Incidence of pests, Threat)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Digital technologies can transform agriculture into an enterprise. Examine and identify various constraints in application of ICT in agricultural sector.",
+          "answer": "Convergence of ICT and farming has culminated into \"e-agriculture\". Various initiatives like AGMARKNET, e-GRAMS, e-NAM, Agristack are harmonizing technology and agriculture.\n\n### **TRANSFORMATION OF AGRICULTURE BY ICT**\n\n1. Faster and better decision making. **Example:** support from SMS-based advisories.\n2. Better market linkages. **Example:** directly selling through e-commerce platforms.\n3. Addressing information asymmetry through better market integration. **Example:** e-NAM.\n[→ Facilitates crop diversification\n4. Precision agriculture. **Example:** satellite farming or computerised machinery to automate functions. **Example:** SOIL HEALTH CARD SCHEME\n5. Access to credit. **Example:** online applications at RRBs.\n6. GIS tagging of farms for location specific accurate weather forecasts.",
+          "fodder_material": {
+            "data_definitions": "e-Agriculture: Convergence of ICT and farming.",
+            "case_studies": "e-NAM, Soil Health Card Scheme.",
+            "mnemonics": "D-M-I-P-C-G (Decision, Market, Information, Precision, Credit, GIS)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Digital technologies can transform agriculture into an enterprise. Examine and identify various constraints in application of ICT in agricultural sector.",
+          "answer": "### **CONSTRAINTS**\n1. Power gaps, fluctuations and outages.\n2. Lack of infrastructure of ICT technologies.\n3. Farmer illiteracy and digital divide\n[→ NSSO (75th survey) Report - only 20% Indians know how to use the internet.\n[→ Women worse placed than men in terms of access to technology, internet and mobiles - especially problematic as 14% of all farmers are women (Agricensus 2015-16)\n4. Poor connectivity\n\n### **WAY FORWARD**\n1. Leverage KVKs to train and capacity build farmers\n2. Use of local languages in digital technologies.\n3. Increase private sector participation to build infrastructure.\n4. Integrate 5G with LEO satellites for satellite based broadband services with wider reach.\n\nGovernment initiatives like PMGDISHA and BharatNet are steps in the right direction.",
+          "fodder_material": {
+            "data_definitions": "NSSO 75th Survey: Only 20% Indians know how to use internet.",
+            "case_studies": "PMGDISHA, BharatNet.",
+            "mnemonics": "P-I-L-C (Power, Infrastructure, Literacy, Connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Reforms in Public distribution system (PDS) and Food Corporation of India (FCI) are two sides of the same coin. Discuss the statement along with suitable reforms in PDS and FCI.",
+          "answer": "Right to Food guaranteed under National Food Security Act 2013 and Article 21 has been turned into a reality through Public Distribution System covering 67% of the population.\n\nFood Corporation of India (FCI) is a statutory body which procures foodgrains from farmers at MSP to maintain BUFFER STOCKS supply them to consumers at a reasonable cost.\n\n[DIAGRAM]\nFarmers -> [gains] -> FCI\nFCI -> [allocates grains] -> State Government\nState Government -> [Distribution to Fair Price Shops (FPS)] -> FPS\nFPS -> [consumers]\n[MSP] (from FCI to Farmers)\n[Central Issue Prices] (from State Govt to FCI)\nMECHANISM OF PUBLIC DISTRIBUTION SYSTEM\n\n### **NEED FOR REFORMS**\n\n1. PDS :-\n-> Identification issues - Inclusion errors (~23%) **Example:** ghost ration cards. Exclusion",
+          "fodder_material": {
+            "data_definitions": "NFSA 2013: Covers 67% of population.",
+            "case_studies": "FCI procurement mechanism.",
+            "mnemonics": "P-F-I (PDS, FCI, Identification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Reforms in Public distribution system (PDS) and Food Corporation of India (FCI) are two sides of the same coin. Discuss the statement along with suitable reforms in PDS and FCI.",
+          "answer": "errors (tribals etc.)\n[→ Leakages and black marketing of food grains\n[→ Heavy fiscal burden. **Example:** cost of PDS is ~ Rs. 1.70 lakh crore\n[→ Other issues like lack of revision of central issue prices, inflation, lack of computerisation etc:\n\n2. FCI\n[→ Lack of storage capacity such that grains ~ Rs. 90,000 crore getting wasted (NITI Aayog)\n[→ Which account for ~ 33% grains under PDS\n[→ Debt of ~ Rs. 3 lakh crore on FCI for maintenance of grains.\n[→ Lack of a robust LIQUIDATION POLICY\n[→ overall impact is poor quality of foodgrains under PDS and even shortage in some cases.\n\nThus, both the FCI and PDS need to be reformed to ensure long term food security -\n\n(1) Procurement Side -\n(1) Reduce entitlement of foodgrains to 60:40 (rural-urban) ratio under NFSA 2013 (Niti Aayog)",
+          "fodder_material": {
+            "data_definitions": "PDS cost: ~Rs 1.70 lakh crore. FCI debt: ~Rs 3 lakh crore.",
+            "case_studies": "NITI Aayog report on food wastage.",
+            "mnemonics": "L-F-B-S-Q (Leakages, Fiscal burden, Buffer stocks, Storage, Quality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Reforms in Public distribution system (PDS) and Food Corporation of India (FCI) are two sides of the same coin. Discuss the statement along with suitable reforms in PDS and FCI.",
+          "answer": "(2) Automatic liquidation policy of FCI - kick in whenever buffer stocks overflow.\n(3) Outsourcing procurement (to CWC, SWC, private sector) and exploring National warehousing Receipt System on a large scale → Shanta Kumar committee\n\nII Supply side\n(4) Technology based solutions (Wadhwa committee)\n[→ **Example:** Biometric authentication for sale at FPSs as in Kerala\n[→ end-to-end computerisation of FPSs.\n(5) Involvement of cooperatives, SHGs in management of FPSs\n\nIII Consumer side\n(6) Robust grievance redressal mechanism\n(7) \"Give up\" option in PDS to nudge households not in need of subsidised grains to relinquish entitlement.\n\nReforms in FCI and PDS will ensure affordability & accessibility of good quality foodgrains to achieve goal of SDG 2.",
+          "fodder_material": {
+            "data_definitions": "Shanta Kumar Committee: Procurement outsourcing. Wadhwa Committee: Technology solutions.",
+            "case_studies": "Biometric authentication in Kerala.",
+            "mnemonics": "L-O-T-C-G (Liquidation, Outsourcing, Technology, Cooperatives, Grievance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "India is one of the largest producers of food, yet Food Processing Industry (FPI) is not well developed in the country. Examine the inhibiting factors and recommend some remedial actions to promote FPIs.",
+          "answer": "Food Processing Industry contributes to 1.6% of GDP and has clocked in 6%-7% of CAGR (vs. 2% of crop farming) for several years now.\n\nIndia is the second largest producer of fruits & vegetables, largest producer of milk and achieved self sufficiency in food production by 1970s.\n\n### **ISSUES WITH FPI**\n\n(I) ON FARM ISSUES\n1. Poor yield and very small marketable surplus\n2. High use of pesticides & fertilizers → poor quality\n\n(II) FARM TO FORK\n1. Lack of cold storage facilities (only ~10%)\n2. Inadequate sorting, grading, packaging facilities.\n3. Bureaucratic hurdles in inter-state movement of goods.",
+          "fodder_material": {
+            "data_definitions": "FPI contribution to GDP: 1.6%. CAGR: 6-7%.",
+            "case_studies": "India's rank in fruit/vegetable/milk production.",
+            "mnemonics": "Y-P-C-S-B (Yield, Pesticides, Cold storage, Sorting, Bureaucracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "India is one of the largest producers of food, yet Food Processing Industry (FPI) is not well developed in the country. Examine the inhibiting factors and recommend some remedial actions to promote FPIs.",
+          "answer": "III ISSUES AT INDUSTRY LEVEL\n\n1. 75% FPIs in unorganized sector. Thus, difficult to regulate.\n\n2. Food standards not aligned to international needs\n[→ FPI constitutes only 2% of global trade\n\n3. Sanitary and phytosanitary measures by countries of EU, US etc.\n\n4. Low value addition. **Example:** of total exports, only 15% is processed and rest is raw/semi-processed.\n\n5. Lack of quality testing labs.\n\n### **REMEDIAL MEASURES**\n\n1. Establish a bank along lines of NABARD to ensure smooth credit flow.\n\n2. Improve infrastructure\n[→ Involve private sector to establish state of the art cold storage facilities.\n[→ Develop DEDICATED FREIGHT CORRIDORS.\n\n3. Improve backward linkages. **Example:** promote CONTRACT FARMING.",
+          "fodder_material": {
+            "data_definitions": "75% FPIs in unorganized sector. 2% share in global trade.",
+            "case_studies": "Sanitary/Phytosanitary measures (EU/US).",
+            "mnemonics": "U-S-S-V-L (Unorganized, Standards, Sanitary, Value addition, Labs)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "India is one of the largest producers of food, yet Food Processing Industry (FPI) is not well developed in the country. Examine the inhibiting factors and recommend some remedial actions to promote FPIs.",
+          "answer": "4. Build quality testing labs and undertake training of food inspectors under FSSAI Act.\n\n5. Diversify export basket of processed foods and establish an AGRI - START UP FUND (Agriculture Export Policy 2020)\n\n6. Greater coordination between centre and state.\n\n### **WAY FORWARD**\n\nSchemes like Pradhan Mantri Krishi Sampada Yojana, establishment of Food Processing Fund (₹ 2000 cr) and initiatives like TRIFOOD are steps in the right direction.\n\nFPI holds the key to reduce India's food waste, generate employment, double farmers income and turn India into the FOOD BASKET OF THE WORLD.",
+          "fodder_material": {
+            "data_definitions": "Agriculture Export Policy 2020.",
+            "case_studies": "Pradhan Mantri Krishi Sampada Yojana, TRIFOOD.",
+            "mnemonics": "L-T-D-C (Labs, Training, Diversify, Coordination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Direct income transfer to farmers can improve production, increase resilience to market volatility and encourage adoption of new farming techniques. Analyze the various benefits and bottlenecks of the PM-Kisan Yojana.",
+          "answer": "Sharad Pawar Committee recommended \"DBTization\" of support to farmers to increase agency, ensure optimal resource utilization and prevent leakages.\n\n### **BENEFITS OF DBT**\n1. Supplement farmer income & ↑ investment in agriculture.\n2. More economy in use of fertilizers, water etc.\n3. Fix the price distorting impact of MSP.\n4. Promote crop diversification.\n5. ↓ administrative cost for state & thus ↑ investment.\n[→ At present, price support accounts for ~8.6% of agri GDP while investment is only ~2.2% of agri GDP.\n\n### **PM KISAN YOJANA**\nAims to provide Rs. 6,000 in 3 installments to all landowing families (irrespective of size of landholding).\n\n### **BENEFITS**\n1. Increased liquidity with farmers will resolve",
+          "fodder_material": {
+            "data_definitions": "Price support: 8.6% of agri GDP; Investment: 2.2% of agri GDP.",
+            "case_studies": "Sharad Pawar Committee recommendation.",
+            "mnemonics": "I-E-P-C-A (Income, Economy, Price distortion, Crop diversification, Admin cost)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Direct income transfer to farmers can improve production, increase resilience to market volatility and encourage adoption of new farming techniques. Analyze the various benefits and bottlenecks of the PM-Kisan Yojana.",
+          "answer": "issue of upfront payments.\n2. Multiplier effect by ↑ investment in agriculture leading to better productivity.\n3. Reduce dependence on extortionist moneylenders and thus ↓ agricultural indebtedness.\n4. Increased agency especially for female farmers (14% of total) who struggle to avail loans otherwise.\n\n### **BOTTLENECKS**\n1. High chance of diversion to non-farm activities.\n2. Amount is very small, constitutes only 6% - 8% of farmer income.\n3. Does not account for LANDLESS farmers- (Nearly 35% cropped area cultivated by tenant farmers)\n4. Backlog of ~ Rs. 300 core in payments since 2019.\n5. Low level of financial inclusion\n[→ ~ 1.35 lakh bank branches vs. 6 lakh villages\n[→ Financial illiteracy & digital divide.",
+          "fodder_material": {
+            "data_definitions": "14% of farmers are women. 35% cropped area by tenant farmers.",
+            "case_studies": "PM-Kisan payment backlog.",
+            "mnemonics": "L-M-I-A-D (Liquidity, Multiplier, Indebtedness, Agency, Diversion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Direct income transfer to farmers can improve production, increase resilience to market volatility and encourage adoption of new farming techniques. Analyze the various benefits and bottlenecks of the PM-Kisan Yojana.",
+          "answer": "### **WAY FORWARD**\n\n1. Release payments during SOWING season. It will nudge farmers to use them for farming purpose only (ICAR study)\n\n2. Increase awareness through KVKs.\n\n3. Train & capacity build farmers to use it for productive purposes only.\n\n4. Strictly ensure benefit ONLY accrues to needy farmers.\n\n5. Increased access to INSTITUTIONAL credit.\n\nThe long term solution lies in an integrated farming approach which combines farming with animal husbandary | fishing | poultry to ensure income all year round and focuses on sustainability and reuse.\n\nImplementing suggestions of Ashok Dalwai committee to turn farmers into \"agripreneurs\" is need of the hour.",
+          "fodder_material": {
+            "data_definitions": "Ashok Dalwai Committee: Agripreneurs.",
+            "case_studies": "ICAR study on sowing season payments.",
+            "mnemonics": "S-A-T-N-I (Sowing, Awareness, Training, Needy, Institutional credit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the rationale behind declaring Minimum Support Price (MSP) and various issues related to MSP regime in the country. Do you think that providing legal backing to MSP is necessary and sufficient for making farming financially sustainable?",
+          "answer": "Minimum support Price (MSP) is a price support intervention of the government under which MSP is declared for 23 commodities. It is usually declared before sowing and commodities are procured at prices higher than market rates.\n\n### **RATIONALE**\n1. To make farming remunerative for farmers.\n2. To procure grains to maintain BUFFER STOCKS.\n3. To provide food grains at affordable rates under TPDS.\n4. Transfer foodgrains to deficit states, stabilise prices & increase investment in agriculture.\n\n### **ISSUES WITH MSP REGIME-**\n1. Shanta Kumar Committee noted that ~94% farmers have not benefited from MSP.\n2. Benefits constitutes only ~23% of farmers income but ~3% of GDP -> heavy fiscal burden.\n3. Largely responsible for a cereal-centric",
+          "fodder_material": {
+            "data_definitions": "MSP: 23 commodities. Shanta Kumar Committee: 94% farmers not benefited.",
+            "case_studies": "Buffer stock maintenance.",
+            "mnemonics": "R-B-A-T (Remunerative, Buffer, Affordable, Transfer)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the rationale behind declaring Minimum Support Price (MSP) and various issues related to MSP regime in the country. Do you think that providing legal backing to MSP is necessary and sufficient for making farming financially sustainable?",
+          "answer": "cropping pattern.\n[→ Low procurement for millets, pulses.\n[→ No MSP for fisheries, horticultural crops.\n\n4. Created regional imbalance and benefited large farmers -\n[→ Procurement from surplus states like Punjab, Haryana, UP constitutes largest share.\n\n5. Causes inflation\n6. Regular demands for MSP hike\n[→ 10% ↑ in MSP = 0.33% ↓ in GDP.\n\nThus, there is a need for reforms to ensure benefits of MSP are LONG-TERM and equitable-\n\n1. Providing a legal backing to MSP will ensure timely payments, announcements, maximum efforts for equitable procurement from all states.\n\n[→ It will also remove ambiguity on MSP calculation. **Example:** government declared 1.50 times hike in budget 2019-20 but no clarity on cost on which it will be calculated.\n\n[→ Thus, other reforms are needed.\n\n2. Widen the procurement basket.",
+          "fodder_material": {
+            "data_definitions": "10% MSP hike = 0.33% GDP drop.",
+            "case_studies": "Regional imbalance (Punjab/Haryana/UP).",
+            "mnemonics": "C-R-I-H (Cereal-centric, Regional, Inflation, Hike)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of direct and indirect farm subsidies and minimum support prices",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the rationale behind declaring Minimum Support Price (MSP) and various issues related to MSP regime in the country. Do you think that providing legal backing to MSP is necessary and sufficient for making farming financially sustainable?",
+          "answer": "3. Strengthen FPOs to increase their bargaining power and facilitate more investment in agriculture.\n4. Robust market intelligence & integration of farmers.\n[→ Strong efforts to make e-NAM a success.\n5. Scale up National warehousing and Receipt-System to prevent distress sales.\n6. Promote food processing industry. **Example:** PMKSY.\n7. Alternatives to MSP -\n[→ **Example:** PRICE DEFICIENCY PAYMENTS as being done in M.P. under Bhavantar Bhugtan Yojana.\n\nThe need is to shift towards \"MAXIMUM SUPPORT POLICY\" focused on technology upgradation, infrastructural development and sustainable agriculture to double farmers income as envisioned by ASHOK DALWAI COMMITTEE.",
+          "fodder_material": {
+            "data_definitions": "Price Deficiency Payments: Bhavantar Bhugtan Yojana (M.P.).",
+            "case_studies": "e-NAM, PMKSY.",
+            "mnemonics": "F-M-W-P-A (FPOs, Market, Warehousing, Processing, Alternatives)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you agree that green revolution has made the present generation food sufficient at the cost of nutritional security of future generations? Also, recommend measures to transform green revolution into evergreen revolution.",
+          "answer": "Green Revolution refers to the period between 1967-77 when production of wheat & rice quadrupled resulting in India emerging as a self-sufficient country in food production.\n\n### **FOOD SUFFICIENCY WITHOUT NUTRITIONAL SECURITY**\n\n1. Use of HYV seeds, fertilizers & pesticides, modern farming techniques resulted into a boom in food production.\n\n2. But, focus only on wheat & rice led to neglect of other food crops such as millets, pulses.\n\n3. Between 1970 - 2015, production of coarse food grains ↓ from ~ 48% to 25%.\n\n4. GR pushed production of pulses, millets to marginal, low fertility and rainfed lands.\n\n5. Further, cereal-centric approach under TDPS has led to caloric sufficiency but with HIDDEN",
+          "fodder_material": {
+            "data_definitions": "Green Revolution: 1967-77. Coarse grains production: 48% to 25% (1970-2015).",
+            "case_studies": "Hidden hunger.",
+            "mnemonics": "H-F-P-M-C (HYV, Focus, Production, Marginal lands, Cereal-centric)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you agree that green revolution has made the present generation food sufficient at the cost of nutritional security of future generations? Also, recommend measures to transform green revolution into evergreen revolution.",
+          "answer": "HUNGER.\n\n### **TOWARDS AN EVERGREEN REVOLUTION**\n\n1. Widen procurement basket under TDPS. It will encourage farmers to undertake CROP DIVERSIFICATION.\n\n2. Crop insurance cover under schemes like Pradhan Mantri Fasal Bima Yojana should be increased- it will promote farmers to cultivate high risk crops like pulses, horticultural crops.\n\n3. Establish seed banks, leverage technology and improve food processing capacity.\n\n4. Better market integration of farmers. **Example:** e-NAM.\n\n5. Explore and scale up zero budget farming, conservation agriculture, integrated farming to increase CLIMATE RESILIENCE OF AGRICULTURE.\n\n6. Deregulate urea fertilizers (Shanta kumar Committee) for optimal use and promote organic & biofertilizers.\n\n7. Promote precision irrigation like micro irrigation techniques.",
+          "fodder_material": {
+            "data_definitions": "Evergreen Revolution: Sustainable agriculture.",
+            "case_studies": "Pradhan Mantri Fasal Bima Yojana, e-NAM.",
+            "mnemonics": "W-C-S-M-Z-D-P (Widen, Crop insurance, Seed banks, Market, Zero budget, Deregulate, Precision)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Maurvie_Tiwari_Rank_90_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you agree that green revolution has made the present generation food sufficient at the cost of nutritional security of future generations? Also, recommend measures to transform green revolution into evergreen revolution.",
+          "answer": "### **WAY FORWARD**\n\n1. Implement recommendations of\n[→ crop diversification\n[→ Implement Model Land Leasing Act\n[→ Ashok Dalwai committee\n[→ Increase cropping intensity\n[→ Turning farming into an enterprise by using best business practices\n\n2. Create and popularize an agro-climate map of India via KVKs.\n\n3. Leverage ICT\n\nFuture of India's agriculture lies in an evergreen revolution based on above suggestions to make agriculture economically viable, environmentally sustainable and socially inclusive",
+          "fodder_material": {
+            "data_definitions": "Model Land Leasing Act.",
+            "case_studies": "Ashok Dalwai Committee.",
+            "mnemonics": "C-L-A-I-T (Crop, Land, Ashok Dalwai, Intensity, Turning enterprise)."
+          }
+        }
+      ]
+    }
+  ]
+}
