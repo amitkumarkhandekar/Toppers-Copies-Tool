@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Srishti Mishra",
+  "candidate_rank": "95",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-28 14:07:35",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between Consumer Price Index (CPI) and Wholesale Price Index (WPI). Do you think that CPI is a better measure of inflation as compared to WPI? Substantiate.",
+          "answer": "### **Differences between CPI and WPI**\n\n**CPI (Consumer Price Index):**\n1) Demand-side measure of inflation.\n2) Basket consists of:\n   - **Food** (largest component)\n   - Clothing\n   - Fuel\n3) Includes services that are consumed by lay people.\n4) Compiled by the Ministry of Labour.\n\n**WPI (Wholesale Price Index):**\n1) Supply-side measure of inflation.\n2) Basket consists of products sold in bulk like:\n   - Fuel\n   - Electricity\n3) Does not include services.\n4) Compiled by **NSO**.",
+          "fodder_material": {
+            "data_definitions": "CPI measures retail inflation; WPI measures wholesale inflation.",
+            "case_studies": "RBI uses CPI as its target data for monetary policy.",
+            "mnemonics": "CPI-Demand, WPI-Supply."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Differentiate between Consumer Price Index (CPI) and Wholesale Price Index (WPI). Do you think that CPI is a better measure of inflation as compared to WPI? Substantiate.",
+          "answer": "### **Is CPI better than WPI?**\n\n① It is a more \"relatable\" measure as it captures the price conditions as felt by the people.\n\n② **RBI** uses CPI as its target data to purpose its monetary policy.\n\n③ However, CPI is also highly fluctuating due to high weightage of food which makes it an unreliable figure for overall economic health. Also, CPI often follows WPI, so WPI gives a direction. Both CPI and WPI are thus important for accounting for overall inflation levels in the country.",
+          "fodder_material": {
+            "data_definitions": "CPI is the headline inflation measure for RBI.",
+            "case_studies": "None.",
+            "mnemonics": "None."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Jobless growth is an inherent feature of India's growth trajectory. What are the major reasons behind the high unemployment rate in India? Suggest remedial measures to improve the overall employment growth rate in India.",
+          "answer": "Despite growth rates being around 6-8%, job growth has not been satisfactory, leading to unemployment rates of 4.2% in India.\n\n### **Reasons for high unemployment**\n\n① \"Missing middle\" crisis. There are approximately 6.5 cr **MSMEs** which employ 11 crore people. This averages to approximately 2 people per MSME. India suffers from many small and many large industries with few medium-sized industries.\n\n② Informal labor - more than 50% of the new jobs being created are part of the **gig economy** leading to informal employment, casual labor & contractual work.",
+          "fodder_material": {
+            "data_definitions": "Jobless growth: Economic growth without a corresponding increase in employment.",
+            "case_studies": "MSME sector employment statistics.",
+            "mnemonics": "M-I-S-S (Missing middle, Informal labor, Structural, Skill gap)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Jobless growth is an inherent feature of India's growth trajectory. What are the major reasons behind the high unemployment rate in India? Suggest remedial measures to improve the overall employment growth rate in India.",
+          "answer": "(3) Skill gap: only about 1/4th of the graduates from colleges are \"employable\". This leads to high levels of frictional unemployment.\n\n(4) Seasonal unemployment due to 45.1% population dependent on agriculture with an off-season crisis.\n\n(5) Structural reasons: \"sons of soil policy\" and capital-intensive industries like iron & steel.\n\n### **Remedial measures**\n\n- Forward & backward linkages to agriculture (**Example:** PMFME, food parks, PM MITRA, textile hubs, SF scheme).\n- Skilling initiatives (**Example:** PMKVY).\n- Labour-intensive industrial growth (textiles, footwear).\n- Formalization of labour through implementation of labour code.\n\nUnemployment can be resolved through structural and policy change so that India's dream of $5 trillion economy is achieved.",
+          "fodder_material": {
+            "data_definitions": "Frictional unemployment: Unemployment resulting from people moving between jobs.",
+            "case_studies": "PMKVY, PM MITRA.",
+            "mnemonics": "S-L-I-F (Skilling, Labour-intensive, Informal to formal, Forward linkages)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Bringing urea under the NBS Scheme is seen as the panacea for all the issues related to fertiliser subsidies in India as well as for the environmental problems of agriculture. Highlighting the issues related to urea management, suggest reforms are required to improve the usage of urea in a sustainable manner in India.",
+          "answer": "Recently, the government has called for inclusion of urea in the **Nutrient Based Subsidy (NBS)** scheme as a means to reverse the adverse impact of the perverse subsidy on urea.\n\n### **Issues Related to Urea**\n\n(1) Excessive subsidization of urea has led to its overuse by Indian farmers, leading to low soil quality.\n(2) Adverse NPK ratio from the ideal 4:2:1 to ~ 13:2:0.5 (as urea is heavy in nitrogen).\n(3) High fiscal burden on the government due to import and provision of urea has undermined financial prudence.\n(4) Overdependence on fertilizers has led to downstream issues like **eutrophication** due to runoff.",
+          "fodder_material": {
+            "data_definitions": "NBS: Nutrient Based Subsidy; NPK: Nitrogen, Phosphorus, Potassium.",
+            "case_studies": "PM PRANAM scheme.",
+            "mnemonics": "E-A-H-O (Excessive use, Adverse NPK, High fiscal burden, Overdependence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Bringing urea under the NBS Scheme is seen as the panacea for all the issues related to fertiliser subsidies in India as well as for the environmental problems of agriculture. Highlighting the issues related to urea management, suggest reforms are required to improve the usage of urea in a sustainable manner in India.",
+          "answer": "### **Reforms for sustainable use of urea**\n\n↳ Adding urea to NBS scheme can positively impact agriculture:\n- Reduced use due to lower subsidy offered.\n- Balanced NPK through price incentive.\n- Reduced soil quality erosion.\n\n↳ Better market incentives: Now urea manufacturers will have to add micro & macro nutrients to receive subsidy benefit.\n\n↳ Structural changes in Agriculture like Natural farming, multi-cropping, organic farming via **PM PRANAM** scheme.\n\nThus, urea use must be synchronized with the need for sustainable agriculture through Nature-based solutions.",
+          "fodder_material": {
+            "data_definitions": "Nature-based solutions: Sustainable management of natural ecosystems.",
+            "case_studies": "PM PRANAM.",
+            "mnemonics": "B-B-S (Balanced NPK, Better incentives, Structural changes)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "India's food security faces challenges from not just domestic factors but also global factors. Comment. Discuss some ways to strengthen India's food security.",
+          "answer": "Since the Green Revolution, India has made significant strides in its foodgrain capacities, buffer stocks & food security in the nation. Still, challenges remain.\n\n### **Domestic Factors**\n(i) Meteorological factor: monsoon dependency of majority agriculture makes food production volatile.\n(ii) Institutional factor: procurement, post-harvest facilities, storage and distribution (through **NFSA 2013**) affect food security in India.\n\n### **Global Factors**\n(i) Wars like Russia-Ukraine limit grain trade, putting pressure on India's export units.\n(ii) Inflation at global level puts pressure on **FOREX** reserves, limiting scope of import of food into India.",
+          "fodder_material": {
+            "data_definitions": "Food Security: Availability, Accessibility, and Affordability of food.",
+            "case_studies": "NFSA 2013.",
+            "mnemonics": "M-I-W-I (Meteorological, Institutional, War, Inflation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "India's food security faces challenges from not just domestic factors but also global factors. Comment. Discuss some ways to strengthen India's food security.",
+          "answer": "### **Strengthening India's food security**\n\n① Reduced dependency on monsoon through irrigation facilities, **Example:** **PM Krishi Sinchai Yojna**.\n\n② Precision agriculture for higher output per field. **Example:** drip/sprinkler irrigation/use of drone/geospatial technology and AI for better crop recommendation.\n\n③ Direct Benefit Transfer to the poor so they can avail food during distress times.\n\n④ Controlled inflation (recent tomato prices have caused concern).\n\n⑤ Insurance for crop failure so that incomes of poor are not cause for food inaccessibility. **Example:** **PM Fasal Bima Yojna**.\n\nFood security along with nutritional security can lift India from the dismal rank of 132 on the Global Hunger Index.",
+          "fodder_material": {
+            "data_definitions": "Precision Agriculture: Using technology to optimize crop yields.",
+            "case_studies": "PM Krishi Sinchai Yojna, PM Fasal Bima Yojna.",
+            "mnemonics": "I-P-D-C-I (Irrigation, Precision, DBT, Control inflation, Insurance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, India became the 27th signatory to the Artemis Accord led by NASA. Critically analyse its implications for the space exploration programmes in India.",
+          "answer": "The **Artemis Accord** is NASA's mission to send humans on the moon. With the successful landing of **Chandrayaan 3**'s rover on the South Pole of the moon, India is an inevitable partner in this programme.\n\n### **Artemis Accord Goals:**\n- Landing the first woman on the moon.\n- Conducting experiments in space for the purpose of human prosperity and advancement.\n\n### **Implications for Space Exploration Programmes in India:**\n① Greater support for missions like **Gaganyaan** that seeks to take people to outer space and conduct zero-gravity experiments.",
+          "fodder_material": {
+            "data_definitions": "Artemis Accord: A non-binding set of principles for space exploration.",
+            "case_studies": "Chandrayaan 3, Gaganyaan.",
+            "mnemonics": "G-E-P (Gaganyaan, Exploration, Partnership)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Recently, India became the 27th signatory to the Artemis Accord led by NASA. Critically analyse its implications for the space exploration programmes in India.",
+          "answer": "② Greater exploration and information sharing on aspects of the moon. **Example:** Chandrayaan 3 rover can provide information for Artemis mission experiments - thereby contribute to the overall knowledge base.\n\n③ Further partnership on outer space missions like **Aditya L1**, Mars orbiter mission 2 and Venus mission.\n\nJoining the Artemis Accord is a step towards \"the use of global commons\" in a sustainable and collaborative manner, as ordained by PM Modi.",
+          "fodder_material": {
+            "data_definitions": "Global Commons: Resources outside the jurisdiction of any one state.",
+            "case_studies": "Aditya L1.",
+            "mnemonics": "None."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the decomposition of organic matter in the soil contribute to the carbon cycle, and what are the key factors that influence this process?",
+          "answer": "The carbon cycle refers to the circular movement of carbon from the soil to the atmosphere, through animals and plants and back into the soil.\n\nDecomposition of organic matter adds to carbon in the soil. Decomposition by bacteria and enzymes breaks down the organic matter into C and H.\n\n### **Diagram**\nDECOMPOSITION\ndead leaves & animals (arrow pointing to decomposition)\nCarbon added to soil\nC - C - C\n\nFragmentation and breakdown by animals like earthworms speed up the process.",
+          "fodder_material": {
+            "data_definitions": "Decomposition: The process by which organic substances are broken down into simpler organic matter.",
+            "case_studies": "None.",
+            "mnemonics": "D-B-E (Decomposition, Bacteria, Enzymes)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "How does the decomposition of organic matter in the soil contribute to the carbon cycle, and what are the key factors that influence this process?",
+          "answer": "### **Factors that influence the process**\n\n① Temperature of the soil: warmer conditions lead to faster decomposition due to high bacterial activity. Colder biomes have low decomposition rates **Example:** tundra → poor soils.\n\n② High precipitation - moisture aids fast decomposition & hence more carbon in soil.\n\n③ Organic matter availability: the more organic matter there is, the higher the level of carbon released in soil.\n\n④ Animals - burrowing animals stir the soil and allow bacteria to do its work.\n\nThus, organic decomposition supports soil health and pushes the carbon cycle, acting as the transfer channel of carbon from living things to the soil.",
+          "fodder_material": {
+            "data_definitions": "Carbon Cycle: The biogeochemical cycle by which carbon is exchanged among the biosphere, pedosphere, geosphere, hydrosphere, and atmosphere.",
+            "case_studies": "None.",
+            "mnemonics": "T-P-O-A (Temperature, Precipitation, Organic matter, Animals)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Climate change mitigation and adaptation strategy is not only about reducing future emissions but also involves active removal of already released carbon into the atmosphere. In this context what do you understand by the concept of Carbon Capture, Utilisation and Storage (CCUS) and discuss the progress of the international community in this regard.",
+          "answer": "Carbon Capture, Utilisation and storage (**CCUS**) is a method by which released carbon is \"caught\" and used through recycling or \"stored\" geologically to reduce the level of carbon in the atmosphere.\n\n### **Diagrammatic Representation of CCUS**\n**Example:**\n       carbon is\n       released \n[FACTORY] ----> [captured] --------> Utilization: used for diamond construction\n                  carbon:           \n                  [ // ]            \n    \nThus, carbon levels in the atmosphere are reduced. Storage: carbon is stored in rocks [Rock] [Rock] [Rock] | | permeable rocks Store carbon",
+          "fodder_material": {
+            "data_definitions": "CCUS: Technologies that capture carbon dioxide emissions from sources like power plants.",
+            "case_studies": "None.",
+            "mnemonics": "C-U-S (Capture, Utilisation, Storage)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Climate change mitigation and adaptation strategy is not only about reducing future emissions but also involves active removal of already released carbon into the atmosphere. In this context what do you understand by the concept of Carbon Capture, Utilisation and Storage (CCUS) and discuss the progress of the international community in this regard.",
+          "answer": "### **Progress of International Community in CCUS**\n\n① Increased use of technology of CCUS. **Example:** China has built carbon capturing devices to be installed in cities.\n\n② However, \"storage\" is still relatively unexplored due to fears of release of carbon from unknown leakages. Thus, no foolproof method of storage has been conceived so far.\n\n③ Technology is still expensive - usable for developing nations.\n\n④ Carbon markets & emissions trading makes carbon a commodity and encourages use of carbon.\n\nThus, CCUS can revolutionize emissions reduction and more research and development is required to make it a stronger mechanism.",
+          "fodder_material": {
+            "data_definitions": "Carbon Markets: Trading systems in which carbon credits are sold and bought.",
+            "case_studies": "China's carbon capturing devices.",
+            "mnemonics": "I-S-E-C (Increased use, Storage issues, Expensive, Carbon markets)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Poor building design, flagrant violations of building codes and fire safety norms and overcrowding of spaces are responsible for the rising risk of fires in urban areas. Discuss.",
+          "answer": "Recent fires in Vishakhapatnam firms as well as Delhi buildings has raised the concern of fire hazard in urban areas.\n\n### **Reasons for Rising fire risk in Urban Areas**\n\n**Poor building design:**\n- Building code is not followed.\n- Limited exit routes in emergency.\n- Faulty planning makes fires more probable. **Example:** kitchens are congested, allowing fast spread of fire.\n- Compact buildings blocking escape in case of fire.\n\n**Violation of rules:**\n- No monitoring by **DDMA** allows builders to take cheaper way out.\n- Lack of awareness of building code.\n- Builders go unpenalized.\n- Apathy for fire safety norms.\n\n**Overcrowding of spaces:**\n- Slum areas, highly populated.\n- Buildings built close to each other.\n- Crowded paths deter fire-truck from reaching victims on time.",
+          "fodder_material": {
+            "data_definitions": "Fire Hazard: The potential for fire to cause damage to life and property.",
+            "case_studies": "Delhi building fires.",
+            "mnemonics": "P-V-O (Poor design, Violation, Overcrowding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Poor building design, flagrant violations of building codes and fire safety norms and overcrowding of spaces are responsible for the rising risk of fires in urban areas. Discuss.",
+          "answer": "### **Reducing Risk of fires in Urban Areas**\n\n(1) Need to follow **NDMA** guidelines for what to do in case of fire.\n\n(2) Better surveillance by **DDMA** to ensure building code is followed.\n\n(3) Making builders liable for damages, taking responsibility for negligence.\n\nFires are an unfortunate but avoidable hazard and must be limited through legislative & structural reforms.",
+          "fodder_material": {
+            "data_definitions": "NDMA: National Disaster Management Authority.",
+            "case_studies": "None.",
+            "mnemonics": "N-S-L (NDMA guidelines, Surveillance, Liability)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Ethnic conflicts and cross-border migration along India-Myanmar and India-Bangladesh borders impact India's internal security. Comment.",
+          "answer": "India's internal security is often a factor of external variables like neighboring countries' ethnic and migratory issues.\n\n### **India's North Eastern Borders**\n**Myanmar**\n**Bangladesh**\n\n### **Ethnic Conflicts**\n(i) Naga insurgency involved demands from neighboring Myanmar province for a separate Naga state.",
+          "fodder_material": {
+            "data_definitions": "Ethnic Conflict: Conflict between ethnic groups often due to political, social, economic, or religious factors.",
+            "case_studies": "Naga insurgency.",
+            "mnemonics": "E-M (Ethnic, Migration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Ethnic conflicts and cross-border migration along India-Myanmar and India-Bangladesh borders impact India's internal security. Comment.",
+          "answer": "① Even recent Kuki-meitei conflict in Manipur is spurred by ethnic tension sourced in Myanmar.\n\n② Ethnic demands for statehood/identity land and autonomy create a burden on India's internal security due to ethnic clashes and rising crime.\n\n### **Cross border migration**\n\n③ Creates pressure on limited lands in the North East - conflict over land issues.\n\n④ Conflict over limited employment leads to poverty and more crisis.\n\n⑤ Drugs [Golden triangle], organs and weapons trade creates terrorist and Naxalist elements -> boosts Red Corridor Strength.\n\nThus, there is a need for **Shekatkar Committee** recommendation like Combined Comprehensive Integrated Border Management System for safer borders and reduced internal insecurity.",
+          "fodder_material": {
+            "data_definitions": "Golden Triangle: Region of Southeast Asia (Laos, Thailand, Myanmar) known for drug production.",
+            "case_studies": "Kuki-Meitei conflict, Shekatkar Committee.",
+            "mnemonics": "E-C-D (Ethnic, Cross-border migration, Drugs)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the main challenges faced by law enforcement agencies in investigating and prosecuting cases of money laundering, and how can they be overcome?",
+          "answer": "Money laundering is the act of illegally obtaining and storing money for often illegal purposes like drug trade, organ trade and terrorism.\n\n### **Challenges faced by law Enforcement Agencies in money laundering Cases.**\n\n① Inadequate tracking and surveillance of the cases due to lack of networking.\n\n② Inability to prosecute the cases as some offenders flee to countries like the UK to avoid judicial action.\n\n③ Unable to hit the root cause of money laundering due to deep-rooted nexus of launderers.\n\n④ Unable to deter common people from taking part in illegal action.",
+          "fodder_material": {
+            "data_definitions": "Money Laundering: The process of making illegally-gained proceeds appear legal.",
+            "case_studies": "None.",
+            "mnemonics": "T-P-R-D (Tracking, Prosecution, Root cause, Deterrence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "What are the main challenges faced by law enforcement agencies in investigating and prosecuting cases of money laundering, and how can they be overcome?",
+          "answer": "### **Overcoming the issues.**\n\n① **SMART** policing with **NATGRID** to combine intelligence information and use networking to track down hostile launderers. **Example:** **Malimath Committee** Reforms, using facial recognition technology.\n\n② **Fugitive Economic Offenders Act (FEOA)** and targeting bilateral relations to ensure expatriation of offenders from foreign nations.\n\n③ Enhancing powers of **Enforcement Directorate**, **CBI**, **IB** through independence and reduced political interference.\n\n④ Incentives-based mechanism to reduce partnership of ordinary citizen in money laundering.\n\nThus, stronger networking & inter-operability can reduce the impact & occurrence of money laundering.",
+          "fodder_material": {
+            "data_definitions": "NATGRID: National Intelligence Grid.",
+            "case_studies": "Malimath Committee, FEOA.",
+            "mnemonics": "S-F-E-I (SMART, FEOA, ED/CBI/IB, Incentives)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Low tax buoyancy often translates into higher deficits and debt. Can a higher direct tax rate improve the overall tax-to-GDP ratio in India? What other steps can be undertaken to revamp the overall tax structure in India?",
+          "answer": "India's tax buoyancy has stagnated at around 10-11% for the past few years while India's current fiscal deficit lies at 6.4% and debt to GDP ratio is at 80%.\n\nLow tax buoyancy means that with increase in GDP, tax revenues are not rising at the same rate. Since the government is obliged to continue expenditure in the nation, this results in higher deficit and debt measures.\n\n### **Can A Higher direct tax improve tax-to-GDP in India? -> Yes & No**\n\n① Higher direct tax would mean that a higher amount of tax will be paid by private and firms. This will logically raise tax revenue and thus tax to GDP ratio.",
+          "fodder_material": {
+            "data_definitions": "Tax Buoyancy: The responsiveness of tax revenue to changes in GDP.",
+            "case_studies": "None.",
+            "mnemonics": "T-B-D (Tax, Buoyancy, Deficit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Low tax buoyancy often translates into higher deficits and debt. Can a higher direct tax rate improve the overall tax-to-GDP ratio in India? What other steps can be undertaken to revamp the overall tax structure in India?",
+          "answer": "② However, a higher tax, as per **Laffer Curve** theory, leads to greater tax evasion and even discourages work because wage earners feel that government takes away all they earn - so why work?\n\n③ Thus, increasing direct tax is beneficial only up to a point, after which it may even be a perverse policy & reduce tax to GDP ratio.\n\n### **Steps to Revamp the Tax Structure**\n\n① Increasing tax cover. In India, agricultural incomes are still not taxed, this makes it a channel for black money. Big profit earners can be taxed while safeguarding the majority small farmers. This can also make tax equitable while raising tax revenue.\n\n② Reducing tax evasion through deeper penetration of **GST** trail and tracking of tax payments & obligation.",
+          "fodder_material": {
+            "data_definitions": "Laffer Curve: Relationship between tax rates and tax revenue.",
+            "case_studies": "None.",
+            "mnemonics": "L-E-T (Laffer, Evasion, Tax cover)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Low tax buoyancy often translates into higher deficits and debt. Can a higher direct tax rate improve the overall tax-to-GDP ratio in India? What other steps can be undertaken to revamp the overall tax structure in India?",
+          "answer": "(3) Introducing tax incentives for filing taxes. **Example:** remission of taxes for timely filing, this will bring more people into the tax fold.\n\n(4) Rationalizing slabs: **Example:** **GST** has 5 slabs these can be reduced to 3 to simplify tax procedures.\n\n(5) Taxing petroleum and alcohol can raise revenues of the government within ambit of **GST**.\n\nThus, tax reforms can help raise tax revenue while reducing fiscal deficit & debt burdens as per **Fiscal Responsibility & Budget Management Act of 2003**.",
+          "fodder_material": {
+            "data_definitions": "FRBM Act: Fiscal Responsibility and Budget Management Act.",
+            "case_studies": "None.",
+            "mnemonics": "I-R-T (Incentives, Rationalizing, Taxing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Startups are the driving engines of the fast-changing modern economy. Why have Indian startups failed to realise their potential? What steps can be undertaken to improve the profitability and performance of startups in India?",
+          "answer": "India introduced startup 20 alongside B20 (Business 20) as part of G20 forum, calling the global attention to the startup community. India is currently the 3rd largest startup economy in the world.\n\n### **Startups As Driving Engines of Economy** ~ Said by Nirmala Sitharaman in Budget 2023-24\n→ Drive innovation through research & development\n→ Fuel employment\n→ Fuel agri-industry linkages\n→ Contribute to GDP growth and exports.\n→ Add to skilled population (currently at a dismal 7%)\n\nHowever, Indian startups have failed to realise their potential due to the following structural absences:",
+          "fodder_material": {
+            "data_definitions": "Startup: A young company founded to develop a unique product or service.",
+            "case_studies": "Startup 20, B20.",
+            "mnemonics": "I-E-A-G (Innovation, Employment, Agri-linkages, GDP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Startups are the driving engines of the fast-changing modern economy. Why have Indian startups failed to realise their potential? What steps can be undertaken to improve the profitability and performance of startups in India?",
+          "answer": "① Labour law implementation has been inadequate leading to confusion and high labour costs.\n\n② Land acquisition and procurement laws are weak and plagued with administrative lethargy.\n\n③ Credit provision mechanisms are still inadequate and slow.\n\n④ Unskilled labour force creates a skill gap.\n\n⑤ Low focus on R&D by government as well as inadequate Intellectual Property Rights discourages innovation.\n\nAs a result, there is a need to take reformative steps:\n\n① Increase profitability:\n   • Credit provision through priority sector lending as per **RBI**.",
+          "fodder_material": {
+            "data_definitions": "Priority Sector Lending: Loans given to sectors that the government considers important.",
+            "case_studies": "None.",
+            "mnemonics": "L-L-C-S-R (Labour, Land, Credit, Skill, R&D)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Startups are the driving engines of the fast-changing modern economy. Why have Indian startups failed to realise their potential? What steps can be undertaken to improve the profitability and performance of startups in India?",
+          "answer": "• Implement **Open Network for Digital Commerce (ONDC)** to increase marketability of goods.\n\n@ Funding to startups. **Example:** Budget 2023-24 introduced Agriculture accelerator Fund to influence agripreneurship.\n\n(2) Increase performance\n@ Enhance skilling/training of labour force.\n\n@ Implement labour and land codes.\n\n@ Enhance R&D and remove compulsory licensing clause for some unstrategic businesses to expand innovation. **Example:** Atal Innovation Labs, etc.\n\nStartups are the \"engines of India's growth.\" their promotion & facilitation can transform India into an \"Atmanirbhar Bharat\".",
+          "fodder_material": {
+            "data_definitions": "ONDC: Open Network for Digital Commerce.",
+            "case_studies": "Atal Innovation Labs.",
+            "mnemonics": "O-F-S-L-R (ONDC, Funding, Skilling, Labour/Land, R&D)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Import of edible oils forms a major part of India's import bill. In this context, evaluate the importance of the recently launched National Mission on Edible Oils and Oil Palm (NMEO-OP). What are the environmental concerns related to increasing palm oil production in India?",
+          "answer": "India is the largest edible oil importer in the world with more than 90% of its major edible oil coming through foreign trade. As part of the idea of a self-reliant India, the **NMEO-OP** scheme was launched to reduce import dependence.\n\n### **Importance of NMEO-OP**\n\n① Production of Edible Oil in India:\n\nMajor regions outlined for plantation of edible oil: North East India and Andaman & Nicobar Islands.\n\n② This will increase bulk output of edible oil within India thereby reduce need for imports and save foreign exchange reserves.",
+          "fodder_material": {
+            "data_definitions": "NMEO-OP: National Mission on Edible Oils and Oil Palm.",
+            "case_studies": "None.",
+            "mnemonics": "P-I-S (Production, Import reduction, Self-reliance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Import of edible oils forms a major part of India's import bill. In this context, evaluate the importance of the recently launched National Mission on Edible Oils and Oil Palm (NMEO-OP). What are the environmental concerns related to increasing palm oil production in India?",
+          "answer": "(3) This will also create employment for locals.\n\n(4) Increase involvement of north east & Indian islands in overall internal trade and their contribution to Indian GDP.\n\n(5) Greater assimilation of and capitalization of resources of the fareast in India.\n\n### **Environmental Concerns of Increasing Palm Oil Production:**\n\n(1) Land use changes: land that was earlier used for edible food production will now be converted to edible oil use creating pressure on other land.\n\n(2) Plantation agriculture hurts the biodiversity of the region and impacts bio-stock due to intensive agriculture.\n\n(3) Shifting away from traditional methods like jhumming can affect stability & quality of the ecosystem which was earlier maintained by the tribal societies.",
+          "fodder_material": {
+            "data_definitions": "Jhumming: Shifting cultivation.",
+            "case_studies": "None.",
+            "mnemonics": "E-I-A-L-B (Employment, Internal trade, Assimilation, Land use, Biodiversity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Import of edible oils forms a major part of India's import bill. In this context, evaluate the importance of the recently launched National Mission on Edible Oils and Oil Palm (NMEO-OP). What are the environmental concerns related to increasing palm oil production in India?",
+          "answer": "4. Invasive species (new crops introduced) may affect local environmental stability.\n\nThus, import bill and environmental sustainability must be balanced through effective **Environmental Impact Assessment (EIA)** to ensure sustainable growth of India's edible oil output.",
+          "fodder_material": {
+            "data_definitions": "EIA: Environmental Impact Assessment.",
+            "case_studies": "None.",
+            "mnemonics": "I-E (Invasive, EIA)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "A robust livestock economy can act as a parallel source of farmers' income. Highlighting the role of the livestock economy in the agriculture sector in India discuss the challenges faced by the livestock sector in India. Suggest interventions that can strengthen the livestock sector to contribute to the overall well-being of the farmers.",
+          "answer": "India is the largest producer of milk in the world. This is a testimony to the **White Revolution**. A similar revolution is required in all other forms of livestock to transform the agricultural economy of India.\n\n### **Role of livestock Economy**\n① Acts as a parallel source of farmers' income, contributing to the goal of doubling farmers' income as per **Dalwai Committee**.\n② Reduces instability due to fluctuating monsoons and dependent nature of farming by giving assured incomes to farmers.\n③ Brings farmers out of poverty trap & income contributes to health, education & reduced dependency on moneylenders.",
+          "fodder_material": {
+            "data_definitions": "Livestock Economy: The sector involving the rearing of animals for food and other products.",
+            "case_studies": "White Revolution, Dalwai Committee.",
+            "mnemonics": "P-I-P (Parallel income, Instability reduction, Poverty reduction)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "A robust livestock economy can act as a parallel source of farmers' income. Highlighting the role of the livestock economy in the agriculture sector in India discuss the challenges faced by the livestock sector in India. Suggest interventions that can strengthen the livestock sector to contribute to the overall well-being of the farmers.",
+          "answer": "④ Strong livestock economy acts as buffer in case of emergency.\n\n⑤ Linkage to sustainable agriculture & circular economy. **Example:** livestock waste becomes fertilizer for organic farmers in India.\n\n### **Challenges of livestock sector**\n① Infrastructural gap. **Example:** in Switzerland there are milking machines which allows the dairy industry to flourish. In India, the sector lacks capital and hence leads to low output.\n② Health of livestock: low veterinary service penetration and asymmetric information leads to livestock death and low productivity.\n③ Farmers lack knowledge and skill for better output.\n④ Markets are lacking & inefficient/unexplored due to inadequate support by government.\n⑤ High carbon footprint. **Example:** cows are methane stores.",
+          "fodder_material": {
+            "data_definitions": "Circular Economy: An economic system aimed at eliminating waste and the continual use of resources.",
+            "case_studies": "None.",
+            "mnemonics": "B-L-I-H-K-M-C (Buffer, Linkage, Infrastructure, Health, Knowledge, Markets, Carbon)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "A robust livestock economy can act as a parallel source of farmers' income. Highlighting the role of the livestock economy in the agriculture sector in India discuss the challenges faced by the livestock sector in India. Suggest interventions that can strengthen the livestock sector to contribute to the overall well-being of the farmers.",
+          "answer": "### **Interventions to strengthen the sector**\n\n① **National livestock mission** to be implemented by equal focus on:\n(i) National livestock health mission, veterinary service provision and monitoring of livestock health.\n(ii) National feedstock development for better quality and low priced feed to increase productivity.\n\n② Training and skilling of farmers, especially women through **SHG** programme & recently introduced **Lakhpati Didi** scheme to create self-employed businesses.\n\n③ Encouraging cooperatization like dairy (**AMUL**) and pooling of resources to expand incomes.\n\n④ Marketing and branding support as well as linkages to allow export of Indian livestock products.\n\nLivestock can revolutionize agriculture in India and uplift 45% of the population that is directly dependent on it.",
+          "fodder_material": {
+            "data_definitions": "SHG: Self-Help Group.",
+            "case_studies": "National Livestock Mission, Lakhpati Didi, AMUL.",
+            "mnemonics": "N-T-C-M (National mission, Training, Cooperatization, Marketing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Nuclear fusion has been hailed as the energy source of the future, with the potential to provide clean, safe, and virtually limitless energy. Discuss the scientific principles behind nuclear fusion and the challenges and opportunities in harnessing this technology for practical applications.",
+          "answer": "Nuclear fusion is a new age technology being explored by all countries as a source of sustainable energy. Recent developments like **Tokamak reactor** & China's New Sun Project show an increasing trend towards this technology.\n\n### **Scientific Principles of Nuclear Fusion**\n* Found naturally in the Sun: Stars produce light through fusion.\n* Carried out under high pressure & extremely high temperature.\n* Procedure involves combining two light nuclei to create a heavier nucleus which releases energy:\n  light nucleus O H+ -----------------------------> He Heavy nucleus\n  light nucleus O H+ -----------------------------\n  + [Energy] → captured & stored for further use.",
+          "fodder_material": {
+            "data_definitions": "Nuclear Fusion: A reaction in which two or more atomic nuclei are combined to form one or more different atomic nuclei and subatomic particles.",
+            "case_studies": "Tokamak reactor, China's New Sun Project.",
+            "mnemonics": "H-P-T (High Pressure, Temperature)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Nuclear fusion has been hailed as the energy source of the future, with the potential to provide clean, safe, and virtually limitless energy. Discuss the scientific principles behind nuclear fusion and the challenges and opportunities in harnessing this technology for practical applications.",
+          "answer": "### **Challenges in Harnessing the Fusion tech**\n\n① It involves creating conditions of very high pressure & temperature - this creates infrastructural costs, energy costs. If costs outweigh benefits, then this technology will not be feasible.\n\n② Technology for sun-like conditions is still in nascent stage.\n\n③ Safety and reliability of fusion reactors. These may become targets for terrorist outfits and lead to human loss.\n\n④ Continued dependence on coal based energy as well as ecocentric more towards Nature-based-solutions may take attention away from fusion technology.\n\nHowever, opportunities also exist for this technology:\n\n① Research & development countries to take place in this direction.",
+          "fodder_material": {
+            "data_definitions": "None.",
+            "case_studies": "None.",
+            "mnemonics": "C-N-S-D (Costs, Nascent stage, Safety, Dependence)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Nuclear fusion has been hailed as the energy source of the future, with the potential to provide clean, safe, and virtually limitless energy. Discuss the scientific principles behind nuclear fusion and the challenges and opportunities in harnessing this technology for practical applications.",
+          "answer": "② Safety & hazard monitoring is also under way.\n\n③ Fusion will reduce the dependence on limited resources like coal and even uranium/thorium.\n\n④ Also aids research in the direction of semiconductor and superconductor industries - encouraging innovation and industrial growth.\n\nThus, although not immediately feasible, fusion technology has the potential to become a futuristic source of sustainable and controllable energy.",
+          "fodder_material": {
+            "data_definitions": "None.",
+            "case_studies": "None.",
+            "mnemonics": "S-R-A (Safety, Resource reduction, Aids research)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What have been the difficulties in the administration of IPRs in India? Suggest measures to improve the administration of IPRs in order to encourage an innovation-led economy in India.",
+          "answer": "The World Trade Organization's **TRIPS** has often had concerns with India's Intellectual Property Regulation administration. However, this hasn't stopped India from becoming an innovation hub.\n\n### **Difficulties in Administration of IPRs**\n\n① Legislative concerns:\n→ India's \"compulsory licensing\" clause creates fears in innovators that the government will overtake their IPR for \"public benefit\". This stifles innovation.\n→ India does not have an \"evergreening\" clause. This means India does not promise an endless IPR which also deters innovation.",
+          "fodder_material": {
+            "data_definitions": "IPR: Intellectual Property Rights; TRIPS: Trade-Related Aspects of Intellectual Property Rights.",
+            "case_studies": "None.",
+            "mnemonics": "L-C-E (Legislative, Compulsory licensing, Evergreening)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What have been the difficulties in the administration of IPRs in India? Suggest measures to improve the administration of IPRs in order to encourage an innovation-led economy in India.",
+          "answer": "(2) Procedural Difficulties:\n→ administrative lethargy and delays with excessive red tape makes the process slow and impact even slower.\n→ bureaucratic apathy creates even more latency.\n\n(3) Product based vs Process based patents. India used to follow product based patent meaning innovators were not willing to design new processes for the same drugs/innovations due to lack of incentive. These raised costs & reduced impact of patenting.\n\n### **Improved IPR Administration**\n\n(4) There is a need for both a demand side & supply side approach.\n\n(1) Administrative proactiveness through stronger surveillance/monitoring/reduced delays.\n\n(2) Legislative reforms like minimizing use of compulsory licensing clause can encourage innovation.",
+          "fodder_material": {
+            "data_definitions": "None.",
+            "case_studies": "None.",
+            "mnemonics": "P-B-A (Procedural, Based patents, Administrative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What have been the difficulties in the administration of IPRs in India? Suggest measures to improve the administration of IPRs in order to encourage an innovation-led economy in India.",
+          "answer": "③ **Atal Tinkering Labs** for innovation and greater R&D investment (at least 3% of GDP) can fuel innovation led growth.\n\n④ Startups and greater private sector investment can spur innovation alongside greater educational focus on **STEM** subjects.\n\n⑤ Shifting to process-based patenting to enhance growth in pharma, bio-pharma and related industries.\n\nIPR reforms can create an innovation-led economy and block the brain drain from India.",
+          "fodder_material": {
+            "data_definitions": "STEM: Science, Technology, Engineering, and Mathematics.",
+            "case_studies": "Atal Tinkering Labs.",
+            "mnemonics": "A-S-P (Atal, Startups, Process-based)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "The recent amendments in the Wildlife Protection Act provide a framework to prevent illegal trade in wild animals and plants to ensure that their survival is not threatened. In this regard, mention the implications of illegal wildlife trade in India and analyse the effectiveness of the recent amendments to address the issue.",
+          "answer": "Recently, the **Wildlife Protection Act** was amended to streamline its objectives and adopt an outcome-based approach to biodiversity preservation.\n\n### **Amendments to WPA 1972:**\n\n① 6 schedules have now been rationalized to 4 [First two have been grouped together for equal protection clause].\n\n② Introduction of **CITES** animals in need of protection as Schedule 4 of the Act to give the Act a global character and link with international conservation goals.\n\n③ Stronger penalties for illegal wildlife trade and violation of laws.",
+          "fodder_material": {
+            "data_definitions": "WPA: Wildlife Protection Act; CITES: Convention on International Trade in Endangered Species.",
+            "case_studies": "None.",
+            "mnemonics": "S-C-P (Schedules, CITES, Penalties)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "The recent amendments in the Wildlife Protection Act provide a framework to prevent illegal trade in wild animals and plants to ensure that their survival is not threatened. In this regard, mention the implications of illegal wildlife trade in India and analyse the effectiveness of the recent amendments to address the issue.",
+          "answer": "### **Implications of Illegal Wildlife Trade**\n\n- Becomes a channel for money laundering.\n- Endangers biodiversity of flora and fauna in the nation.\n- Affects biorights and raises concerns of animal rights in the country.\n- Affects internal security due to linkages with other forms of crime **Example:** drug trade, etc.\n- Undermines wildlife/forest administration [**Indian Forest Services** - All India Service].\n\n### **Effectiveness of Recent Amendments:**\n\nThe recent amendments are effective in the following ways:\n\n1) Greater international linkage due to addition of **CITES** schedule can signal better interoperability of national mechanism and **CITES** for wildlife preservation.",
+          "fodder_material": {
+            "data_definitions": "Biorights: The rights of living organisms to exist and thrive.",
+            "case_studies": "None.",
+            "mnemonics": "M-B-A-I-U (Money laundering, Biodiversity, Animal rights, Internal security, Undermines administration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "The recent amendments in the Wildlife Protection Act provide a framework to prevent illegal trade in wild animals and plants to ensure that their survival is not threatened. In this regard, mention the implications of illegal wildlife trade in India and analyse the effectiveness of the recent amendments to address the issue.",
+          "answer": "2) Schedules are rationalized which reduces confusion and offers greater protection to more fauna and flora.\n\n3) Stronger penalties act as deterrent to illegal trade.\n\nHowever, more is needed:\n\n1) Increasing training/modernization of forest official investigative wings.\n\n2) Targeting the nexus of wildlife trade with other illegal mechanism like money laundering.\n\n3) Working on better surveillance systems and early warning.\n\nWPA amendments are necessary but not sufficient conditions for reducing illegal wildlife trade in India.",
+          "fodder_material": {
+            "data_definitions": "None.",
+            "case_studies": "None.",
+            "mnemonics": "S-P-T-N-S (Schedules, Penalties, Training, Nexus, Surveillance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the factors that contribute to the increased incidence and severity of floods in urban areas and the measures that can be taken to reduce the risk and enhance the resilience of the population.",
+          "answer": "Recently, Yamuna river waters crossed the 205.33 meters mark (upper limit) and flooded all of Delhi, creating a socio-economic crisis in the region.\n\n### **Factors Behind Increased Incidence & Severity of Floods:**\n\n① Climate Change induced by anthropocentric changes like higher **GHG** emissions creates changing weather patterns like severe climate events due to **El Niño**, etc.\n\n② Unplanned Urbanization:\n  ⦿ Congested cities, overcrowded slum areas.\n  ⦿ Concrete roads leading to run off and reduced percolation of water.\n  ⦿ Encroachment of the sea (Mumbai) and of natural lakes in the region (Bengaluru)",
+          "fodder_material": {
+            "data_definitions": "Urban Flooding: The inundation of land or property in a built environment, particularly in more densely populated areas.",
+            "case_studies": "Delhi Yamuna floods.",
+            "mnemonics": "C-U (Climate change, Urbanization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the factors that contribute to the increased incidence and severity of floods in urban areas and the measures that can be taken to reduce the risk and enhance the resilience of the population.",
+          "answer": "(3) Unsustainable River Administration makes the rivers incapable of absorbing rains and thereby cause flash floods.\n\n### **Measures to Reduce Risk of Floods**\n\n(1) Short Run Measures:\n\n- **NDMA** and **DDMA** action through National disaster Response Force.\n\n- Targeted support through food/aid provision through use of geospatial technology and universal basic income.\n\n- Rehabilitation and relief with special focus on women and children.\n\n- Involvement of health sector to reduce disease risk.\n\n(2) Long Run Measures:\n\n- Blue-green infrastructure through sponge-city development, rainwater harvesting and miyawaki method.",
+          "fodder_material": {
+            "data_definitions": "Sponge City: A city designed to absorb and reuse rainwater.",
+            "case_studies": "None.",
+            "mnemonics": "R-S-L (River administration, Short-run, Long-run)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyse the factors that contribute to the increased incidence and severity of floods in urban areas and the measures that can be taken to reduce the risk and enhance the resilience of the population.",
+          "answer": "- **River Cities Alliance** for planned infrastructure and ecosystem-based urbanization and disaster management.\n\n- Early warning systems (**Example:** ifloods in mumbai) for better planning and adaptation to changing landscapes.\n\n- Reduced **GHG** emission and nature based solutions for sustainable development to reduce extreme climatic events causing floods.\n\n- International support through Common But Differentiated Responsibilities, **CDRI** and climate justice pacts.\n\nThus, an integrated & holistic approach is required to reduce the risk & severity of urban flood crises in India.",
+          "fodder_material": {
+            "data_definitions": "CDRI: Coalition for Disaster Resilient Infrastructure.",
+            "case_studies": "River Cities Alliance, CDRI.",
+            "mnemonics": "R-E-R-I (River alliance, Early warning, Reduced GHG, International support)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you think that intelligence and law enforcement agencies in India have the necessary resources and capabilities to effectively tackle the link between organised crime and terrorism?",
+          "answer": "There is an increasingly entrenched link between organized crimes like drug trafficking, sex/slave trafficking, child labour and terrorism. It poses a severe challenge to intelligence & law enforcement agencies in India.\n\n### **Link Between Organized Crime & Terrorism**\n(1) One fuels the other through fund provision through money laundering.\n(2) Channels of illegal trade become channels for terrorism. **Example:** Indo-Pak border.\n(3) Movement of personnel, weapons and information are mastered through similar channels thereby providing resources to fuel terror.",
+          "fodder_material": {
+            "data_definitions": "Organized Crime: Criminal activities that are planned and controlled by powerful groups.",
+            "case_studies": "None.",
+            "mnemonics": "F-C-M (Funds, Channels, Movement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you think that intelligence and law enforcement agencies in India have the necessary resources and capabilities to effectively tackle the link between organised crime and terrorism?",
+          "answer": "Intelligence agencies and law enforcement in India have been relatively successful in tackling this linkage seen in the reduced terror crimes since 2008 mumbai attack, as per **UAPA** records.\n\nHowever, more resources & capabilities are required:\n- **SMART** policing as per **Malimath committee** recommendations.\n- Need to target hybrid terrorists - men and women that act as channels for movement of info/weapons but do not perform terror themselves.\n- New scope of terrorism in the form of greyzone warfare needs to be targeted through cybersecurity like **Techsagar** and **IC4**.\n- **Shekatkar Committee** for **CIBMS** implementation to reduce cross-border illegal trade.",
+          "fodder_material": {
+            "data_definitions": "UAPA: Unlawful Activities (Prevention) Act; CIBMS: Comprehensive Integrated Border Management System.",
+            "case_studies": "Malimath Committee, Shekatkar Committee, Techsagar.",
+            "mnemonics": "S-H-G-S (SMART, Hybrid, Greyzone, Shekatkar)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Do you think that intelligence and law enforcement agencies in India have the necessary resources and capabilities to effectively tackle the link between organised crime and terrorism?",
+          "answer": "- Linking of agencies through **NATGRID** to increase synergy of law enforcement and investigative agencies.\n\nThus, the linkage of organized crime & terrorism poses new challenges to the system of investigation & law enforcement. Nevertheless, augmenting these agencies can curb such crimes and enhance India's security.",
+          "fodder_material": {
+            "data_definitions": "NATGRID: National Intelligence Grid.",
+            "case_studies": "None.",
+            "mnemonics": "L-A (Linking, Augmenting)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "India needs to update its Information Technology Act, of 2000 to deal with emerging internal and external communication security and to make the cyber ecosystem more safe and secure. Discuss.",
+          "answer": "The **Information Technology Act 2000** is a legislation that seeks to regulate ICT services in the country.\n\n### **Emerging Challenges in internal & External Communication Security**\n\n① Rising cases of grey zone warfare in which cyberthreat is used to threaten nations/people.\n\n② Data becoming a target for terror. **Example:** China's Log4j, Israeli Pegasus.\n\n③ Emerging crisis of data privacy and surveillance raising concerns of democratic rights to personal liberty.\n\n④ Rise in social media creating fake news, sensationalism. **Example:** deepfakes, LockerBoys crisis.",
+          "fodder_material": {
+            "data_definitions": "IT Act 2000: The primary law in India dealing with cybercrime and electronic commerce.",
+            "case_studies": "Pegasus, Log4j.",
+            "mnemonics": "G-D-P-S (Grey zone, Data target, Privacy, Social media)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "India needs to update its Information Technology Act, of 2000 to deal with emerging internal and external communication security and to make the cyber ecosystem more safe and secure. Discuss.",
+          "answer": "### **Need for Safer Cyber Security Ecosystem through ITA 2000**\n\n① The new **Digital Personal Data Protection Bill** needs to be considered and IT Act must be aligned with the bill for adequate administrative functioning.\n\n② Need for data localization clarity so that industrial misuse of data does not take place while businesses are not discouraged to invest in India. **Example:** Google and facebook demands for data use.\n\n③ Interoperability with Right to Information such that misuse of data by the government does not take place and accountability is ensured.\n\n④ Need to introduce clause for better security for critical information infrastructure to safeguard nationally strategic data centres.",
+          "fodder_material": {
+            "data_definitions": "Data Localization: Storing data within the borders of the country where it was generated.",
+            "case_studies": "Digital Personal Data Protection Bill.",
+            "mnemonics": "D-D-I-C (DPDP Bill, Data localization, Interoperability, Critical infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_95_2025_GS3_2.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "India needs to update its Information Technology Act, of 2000 to deal with emerging internal and external communication security and to make the cyber ecosystem more safe and secure. Discuss.",
+          "answer": "Thus, there is a need to adhere to the **Puttaswamy Judgement** that privacy is part of the fundamental right to life and personal liberty (Article 21) while ensuring India's internal & external communication security.",
+          "fodder_material": {
+            "data_definitions": "Puttaswamy Judgement: Landmark Supreme Court ruling declaring privacy a fundamental right.",
+            "case_studies": "Puttaswamy Judgement.",
+            "mnemonics": "P-A (Privacy, Article 21)."
+          }
+        }
+      ]
+    }
+  ]
+}

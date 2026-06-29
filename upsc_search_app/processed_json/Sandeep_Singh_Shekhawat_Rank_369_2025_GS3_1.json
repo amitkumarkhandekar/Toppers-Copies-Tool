@@ -1,0 +1,828 @@
+{
+  "candidate_name": "Sandeep Singh Shekhawat",
+  "candidate_rank": "369",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-28 12:02:01",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Foreign trade is an important milestone on the path of becoming a 5 trillion USD economy. In this context, analyse the potential of the recently released Foreign Trade Policy, 2023 in revamping India's participation in global trade.",
+          "answer": "Recently, **New Foreign Trade policy** of India was unveiled by the ministry of commerce.\n\n### **Foreign trade's role in $5 trillion Economy**\n\n1. **Boost exports of India**\n   - Increase in GDP\n   - Increase in incomes of small producers and exporters ⇒ Consumption increases\n2. **Latest technologies and developments**\n3. **Spur FDI in India**\n\n### **Potential of Foreign Trade policy, 2023**\n\n1. **Reduction in costs of Indian exports** (by RODTEP, other remissions)\n2. **Broad Prospects of TEE - Towns of Export Excellence**\n   - Towns as export powerhouses by forming on favourable conditions",
+          "fodder_material": {
+            "data_definitions": "Foreign Trade Policy 2023 aims to increase India's exports to $2 trillion by 2030.",
+            "case_studies": "Varanasi and Moradabad recognized as Towns of Export Excellence (TEE).",
+            "mnemonics": "S-E-E (Support, Excellence, Export)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Foreign trade is an important milestone on the path of becoming a 5 trillion USD economy. In this context, analyse the potential of the recently released Foreign Trade Policy, 2023 in revamping India's participation in global trade.",
+          "answer": "Varanasi, Moradabad are recognized as TEE\n\n3. **Focus on emerging sectors (Sunrise sectors)**\n   - SCOMET (Speciality chemicals, Organic products, Engineering and Technological goods)\n4. **Special focus on Districts** to improve their export potential\n5. **Amnesty clauses** for helping Startups and earlier complication of company.\n6. **Diversification of export products** + export destinations\n\nHowever few areas remain such as -\n\n1. **Lack of impetus on FTAs**\n2. **WTO disputes** over RODTEP and other remission\n\nForeign Trade policy 2023 will go a long way in boosting Indian trade and helping in realization of $5 Trillion economy.",
+          "fodder_material": {
+            "data_definitions": "SCOMET: Special Chemicals, Organisms, Materials, Equipment, and Technologies.",
+            "case_studies": "Focus on district-level export hubs (ODOP - One District One Product).",
+            "mnemonics": "D-A-S-H (Diversification, Amnesty, SCOMET, Hubs)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Social protection schemes are an integral aspect of a welfare economy; however, the principles of fiscal prudence cannot be ignored. Discuss, with special reference to Old Pension Scheme (OPS).",
+          "answer": "Various social protection schemes are run by government in accordance with **DPSPs** in article 38, 39, 41, etc. to ensure the welfare of all.\n\n### **Social protection schemes**\n\n- Minimum state support to vulnerables\n- Hedge against uncertainties by insurance\n- Minimum wages\n- Maternity benefits\n\n### **Welfare Economy**\n\nHowever, in recent times there have been controversies surrounding the prudentiality of social protection measures.\n\n-> Burden on state resources\n-> Funding social protection by burdening taxpayers\n-> Taking the form of freebies\n-> Lack of long term vision\n\nOld pension scheme is one such controversial and relevant issue in India.",
+          "fodder_material": {
+            "data_definitions": "Fiscal Prudence: Maintaining a balance between government revenue and expenditure to ensure long-term sustainability.",
+            "case_studies": "Debate over OPS vs NPS in various Indian states.",
+            "mnemonics": "W-E-L-F-A-R-E (Wages, Equity, Long-term, Fiscal, Accountability, Resources, Empowerment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Social protection schemes are an integral aspect of a welfare economy; however, the principles of fiscal prudence cannot be ignored. Discuss, with special reference to Old Pension Scheme (OPS).",
+          "answer": "### **Old pension system: An unwise economic affair**\n\n- Guarantees 50% of last drawn pay as pension\n\n↳ Burden on exchequer\n↳ Cornering of state revenues by government employees pension\n↳ Rajasthan -> 53% of state revenue goes for funding salary & pension of govt employees families [and] 61% of families\n↳ Huge debt loads -> Contrary to **FRBM Act**\n↳ Unprudent use of taxpayers' money\n\nWhat can state enacted **New Pension Scheme (NPS)** which relies upon voluntary contributions from state and employee which compound to give pension corpus.\n\nHowever, many states like HP, Rajasthan, Chhattisgarh have reverted to OPS.\n\n### **What can be done?**\n\n-> Finding the middle ground\n↳ AP's modified pension scheme is a model to call upon\n↳ guarantees 40% of last drawn salary as per\n↳ also has contributions from employees\n\nBoth welfarism and economic prudence are essential aspects of a state and a balance must be struck.",
+          "fodder_material": {
+            "data_definitions": "FRBM Act: Fiscal Responsibility and Budget Management Act, 2003.",
+            "case_studies": "Andhra Pradesh's Guaranteed Pension System (GPS) as a middle ground.",
+            "mnemonics": "B-A-L-A-N-C-E (Budget, Accountability, Long-term, AP-model, NPS, Contribution, Equity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) What do you understand from Agristack? To what extent can it become a panacea for the problems plaguing the farm sector.",
+          "answer": "**Agristack** - the repository of various agricultural data, statistics, trends about various factors of production in agriculture.\n\n[soil] -> has soil data records (salinity, moisture, level, etc)\n[Land] -> Land records, productivity etc\n[Labour] -> Labour availability and rates\n[Capital] -> (Schemes, Credit etc.)\n\n### **Agristack as Panacea for farm sector issue**\n\n(1) **Issues in Agriculture**\n- soil related issues\n-> Salinity Ingress\n-> over-irrigation\n-> soil health data unavailability\n\n**Agristack as panacea**\n- Comprehensive region-wise, soil-type wise data on [micronutrients] [Salinity, Conductivity]\n-> [Suitable crops and irrigation methods]\n\n(2) **Water Availability**\nWater misuse\nGround water depletion\n\nData on Groundwater levels\nwater use efficiency\n[Rainfall data] + standards",
+          "fodder_material": {
+            "data_definitions": "Agristack: A digital infrastructure for agriculture, creating a unified platform for farmers' data.",
+            "case_studies": "Use of geo-tagging in PM-KISAN.",
+            "mnemonics": "S-L-L-C (Soil, Land, Labour, Capital)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) What do you understand from Agristack? To what extent can it become a panacea for the problems plaguing the farm sector.",
+          "answer": "(3) **Monoculture and lack of diversification** | Agristack provides range of crops that can be grown + Best practices and extension services\n\n(4) **Market access** | Geo-tagged sale and procurement centres and better price discovery\n\nAgristack will lead to\n↳ Data-driven agriculture, digital agriculture\n↳ Precision agriculture\n↳ Reduce post harvest losses\n↳ Increase income of farmers\n\nHowever some issues such as -\n↳ lack of awareness\n↳ digital divide\n↳ Lack of regional solutions (language, etc.)\n\n### **What can be done?**\n\n↳ Roping in Panchayats for implementation & awareness\n↳ Local-based solutions\n↳ Regular updation\n↳ Campaigning by State\n\nAgristack has potential to digitize Indian agriculture and enhance agri-productivity",
+          "fodder_material": {
+            "data_definitions": "Precision Agriculture: Farming management concept based on observing, measuring, and responding to inter- and intra-field variability in crops.",
+            "case_studies": "Digital Agriculture Mission.",
+            "mnemonics": "D-P-R (Data, Precision, Reach)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) The objective of the World Trade Organisation (WTO) to provide a long term and equitable solution to the dilemma between free trade and food security has remained unfulfilled. Comment.",
+          "answer": "**World Trade Organisation (WTO)** is a related agency of UN to ensure free and fair trade away member nations.\n\nIn recent years, it has also taken active steps to strike balance between free trade and food security such as -\n\n(1) **Peace Clause at Bali summit**\ntemporary waiver to developing world on food subsidies limit\n\n(2) **Colour coded subsidies in agri production and foodgrain**\nGreen box | Blue box | Amber box\nNo limit on subsidy | [limit of 10% for developing and 5% for developed nation]\n\n(3) **Exempting World Food Programme (WFP) purchases from duties** at MC12 of WTO, Geneva",
+          "fodder_material": {
+            "data_definitions": "Peace Clause: Protects developing countries from legal challenges if they breach subsidy limits for public stockholding.",
+            "case_studies": "Bali Ministerial Conference (2013).",
+            "mnemonics": "P-C-E (Peace, Colour-coded, Exemptions)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues of buffer stocks and food security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) The objective of the World Trade Organisation (WTO) to provide a long term and equitable solution to the dilemma between free trade and food security has remained unfulfilled. Comment.",
+          "answer": "However, such efforts have yield limited benefits\n↳ Disputes between countries over subsidy limit\n↳ Regular breach of Amber box limit\nand\nincessant use of PEACE CLAUSE\n↳ India invoked Peace Clause in 2022\n↳ export restrictions on foodgrains export\n↳ India banning rice export\n\n### **What can be done?**\n\n↳ Evolving consensus and dispute resolution\n↳ rational use of Peace clause.\n\nWTO has added responsibilities to ensure food security in addition to free trade especially after pandemic years and global geopolitical uncertainties in global order.",
+          "fodder_material": {
+            "data_definitions": "Amber Box: Subsidies that distort trade and are subject to reduction commitments.",
+            "case_studies": "India's invocation of the Peace Clause due to rice procurement.",
+            "mnemonics": "D-R-E (Disputes, Restrictions, Evolving)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Even after five decades of the Stockholm conference, narrowing the gaps between the targets and actions remains one of the biggest challenges towards reversing climate change. Discuss. Also, recommend measures for building a coherent actionable strategy to tackle climate change.",
+          "answer": "Conference was held in 1973 and was called as **UN conference on human environment (UNCHE)**\n\n[UNCHE] -> first major international convention for environment\nlaid foundation for future agreements like **UNFCCC** etc.\n\n### **Gaps between targets and actions remain**\n\n- Reasons\n(1) Over commitment, under-delivery by developed nations\n(2) Lack of climate justice\ndeveloped countries should take lead\n[1] **Paris deal** target of $100bn finance is unmet\n(3) IPR protection rights and lack of technology transfer to 3rd world countries\n(4) Carbon imperialism\n(5) Energy needs of developing nations by India, China, Africa",
+          "fodder_material": {
+            "data_definitions": "Stockholm Conference (1972): First global conference on the environment.",
+            "case_studies": "Failure to meet the $100 billion annual climate finance goal.",
+            "mnemonics": "C-L-I-M-A-T-E (Commitment, Lack, IPR, Money, Action, Targets, Energy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Even after five decades of the Stockholm conference, narrowing the gaps between the targets and actions remains one of the biggest challenges towards reversing climate change. Discuss. Also, recommend measures for building a coherent actionable strategy to tackle climate change.",
+          "answer": "### **Measures for building a Coherent strategy**\n\n(1) **Climate Equity** based on Common but differentiated responsibilities due to historical emissions\n(2) **Dialogue and diplomacy** between developed and developing world\n**UNFCCC COP** summit\n(3) **Technology transfer and Climate finance**\n(4) **Climate bonds** by world Bank can be thought\n\nReversing Climate Change requires Coherent approach by world where ideals of justice and equity take forefront in fighting Climate change.",
+          "fodder_material": {
+            "data_definitions": "CBDR: Common But Differentiated Responsibilities principle.",
+            "case_studies": "COP summits as platforms for climate diplomacy.",
+            "mnemonics": "E-D-T-B (Equity, Dialogue, Technology, Bonds)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) How does nuclear fusion differ from nuclear fission? Assess the relevance of nuclear energy in resolving the global energy security dilemma?",
+          "answer": "Nuclear Fission and Nuclear Fusion are both the mechanisms of mass energy production through use of nuclear reactions in matter. However, both have considerably different mechanisms -\n\n| Nuclear Fission | Nuclear Fusion |\n| :--- | :--- |\n| (1) Energy is released by breakdown of heavy unstable nuclei into stable light nuclei | In fusion, two small, light nuclei merge under certain extreme conditions to release energy |\n| Eg: Uranium-235 decaying into Lead | Eg: Fusion of Hydrogen in sun |\n| (2) Energy released per reaction (Q-value) is relatively smaller than fusion | Immense amount of energy is released (can be even 10³ times larger than fission) |\n| (3) Can be initiated easily in reactors through neutrons at lower temps than fusion | Needs extremely large temperatures (~10⁷ K) |\n| (4) Possible in laboratories and reactors | Such high temp are achieved only in outer space |",
+          "fodder_material": {
+            "data_definitions": "Nuclear Fission: Splitting of an atom's nucleus. Nuclear Fusion: Combining of two light nuclei.",
+            "case_studies": "ITER project in France.",
+            "mnemonics": "F-F (Fission-Fragment, Fusion-Fuse)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Science and Technology- developments and their applications and effects in everyday life.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) How does nuclear fusion differ from nuclear fission? Assess the relevance of nuclear energy in resolving the global energy security dilemma?",
+          "answer": "(5) nuclear waste and radioactivity after reaction\n(6) It has been commercialized\n   Zaporizhzhia in Ukraine\n   Kakrapar in India\n\n(5) Clean nuclear reaction with no radioactive product\n\nEfforts to achieve sustainable fusion on earth are under development\n   ITER in France by cooperation of 10 countries.\n\n### **Relevance of Nuclear Energy in Global energy security**\n\n↳ Supplement energy capacities of countries\n↳ reducing dependence on Coal, petroleum\n↳ low environmental footprint if waste managed properly\n\n**Issues** → Disastrous if it leaks (Chernobyl)\n\nNuclear energy may open pandora's box in energy paradigm. However safe nuclear projects after effective measures are good to start with.",
+          "fodder_material": {
+            "data_definitions": "ITER: International Thermonuclear Experimental Reactor.",
+            "case_studies": "Kakrapar Atomic Power Station (India).",
+            "mnemonics": "S-A-F-E (Supplement, Alternatives, Footprint, Energy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) What are run of the river hydroelectric projects? How far can run of the river hydroelectric projects balance ecological conservation with socio-economic development?",
+          "answer": "Run of river hydroelectric projects refer to Hydel power projects that generate power from the river's water flow, without storing it in dams and reservoirs.\n\n### **Socio-economic development**\n\n↳ Increased energy security, power generation\n↳ Employment generation\n↳ Upliftment of nearby villages\n\n### **Ecological Concerns**\n\n↳ destruction of river Biodiversity\n↳ Displacement of river course\n  ↓\n  low sedimentation\n  ↓\n  disturbs natural flow",
+          "fodder_material": {
+            "data_definitions": "Run-of-the-river: Hydroelectric generation that uses the natural flow of a river rather than a large reservoir.",
+            "case_studies": "Various projects in the Himalayas.",
+            "mnemonics": "R-O-R (River, Output, Resilience)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) A robust border infrastructure is the surest way to counter multifarious threats emanating from inimical actors. Discuss, in light of Vibrant Village Programme.",
+          "answer": "Recently, in budget 2023 as well as in Independence day speech by PM, **vibrant villages programme** was highlighted - to ensure border security and development.\n\n### **Multifarious threats at Borders**\n\n↳ Ingress by inimical actors\n    ☞ Kargil intrusion in 1999\n    ☞ Galwan valley intrusion by Chinese\n↳ Lack of robust border infrastructure (roads, communication, etc)\n    ↓\n    Slow mobilization of forces\n↳ Increasing drone and UAV usage ⇒ need monitoring and action.\n\n### **Role of vibrant villages programme**\n\n↳ Infrastructure development in border areas\n    ↓\n    Road development (₹2500 crore for 5 years alloted)\n    ↓\n    Mobile towers\n    ↓\n    Social infrastructure (schools, hospitals etc)\n    ↓\n    Communication centres",
+          "fodder_material": {
+            "data_definitions": "Vibrant Village Programme: A centrally sponsored scheme to develop border villages.",
+            "case_studies": "Galwan Valley incident.",
+            "mnemonics": "V-I-B-E (Villages, Infrastructure, Border, Economy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) A robust border infrastructure is the surest way to counter multifarious threats emanating from inimical actors. Discuss, in light of Vibrant Village Programme.",
+          "answer": "Saturation of essential services in border areas (eyes and ears of earning forces)\n\n↳ Promote Border Tourism\n↳ promote Border Economy\n\n↳ resolve issues of Ghost villages and interior migration\n\nIn addition, other measures such as - smart fencing, increased surveillance (BAD-QIT) are also needed.\n\nVibrant villages programme will help in development of Border villages, making them \"first villages\" instead of \"last villages\" in development and ensure national security in long term",
+          "fodder_material": {
+            "data_definitions": "BAD-QIT: Border Area Development - Quick Intervention Team.",
+            "case_studies": "Border tourism initiatives in Ladakh.",
+            "mnemonics": "S-E-A (Services, Economy, Awareness)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) How far can a clearly articulated National Security Strategy help in tackling challenges to national security?",
+          "answer": "\"National security today is a very complicated task and no single enterprise - be it army, bureaucracy or even diplomats can do it alone.\" - Lt Gen Raj Shukla (Retd)\n\nToday, we face diversity of threats from different actors such as -\n\n① |Terrestrial boundary|\n↳ ~ 5000km in length\n↳ disputes with Pakistan and China\n↳ hostile, nuclear armed neighbours\n\n② |Maritime threats| → 7500 km long Coastline\n      ↓          ↘\nNarco-terrorism    terrorist infiltration by sea\n↳ East coast near Holden fray\n\n③ Emerging threats from |Drones, UAV, etc|\n\n④ cyber warfare and cyber espionage\n↳ AIIMS cyber attack\nEPFO data leak",
+          "fodder_material": {
+            "data_definitions": "National Security Strategy: A comprehensive document outlining a nation's security goals and the means to achieve them.",
+            "case_studies": "AIIMS cyber attack.",
+            "mnemonics": "T-M-D-C (Terrestrial, Maritime, Drones, Cyber)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Various Security forces and agencies and their mandate.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) How far can a clearly articulated National Security Strategy help in tackling challenges to national security?",
+          "answer": "information warfare due to social media penetration\n6) Chances of Hybrid warfare; 4th generation warfare\n7) Internal security threats -> Naxalism; LWE etc\n8) Prospect of 1.5 front war (Late Gen. Bipin Rawat)\n\n### **[National security Policy]**\n\n↳ clear direction on command of forces, incharge of resources, Theatre Command\n↳ Coordination among different forces\n   ↳ Jointness, integration in operations (state police & IB)\n↳ Clarity on roles of different forces and agency\n\nHowever, any national security policy has to be complemented by other aspects such as threat mitigation: Civil services, Scientific, etc",
+          "fodder_material": {
+            "data_definitions": "Theatre Command: A military structure that integrates the three services (Army, Navy, Air Force) under a single commander.",
+            "case_studies": "Concept of 1.5 front war.",
+            "mnemonics": "J-I-C (Jointness, Integration, Coordination)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) What are the factors that influence the inflation trends in the country? Highlighting the impacts, discuss the institutional measures in place to check inflation.",
+          "answer": "Inflation is the general rise in prices of goods, services and commodities in an economy.\n\nGrowing economy -> Inflation is natural and healthy -> If it goes out of limits, then various issues arise\n\n### **Inflation trends in country**\n\nRecently, in July 2023, the retail inflation (CPI) was 7.9% on YoY basis which is double the mean target range of RBI's MPC (4%)\n\n### **Various factors that influence inflation**\n\n(I) **SUPPLY SIDE FACTORS**\n(i) Fluctuating Agricultural production\n\nRainfed nature -> Geographical Uncertainties -> Rainshadow effect in deccan peninsula.\n\nIndian Ocean Dipole -> El Nino -> La Nina (MJO)",
+          "fodder_material": {
+            "data_definitions": "CPI: Consumer Price Index, the primary measure of retail inflation.",
+            "case_studies": "Impact of El Nino on Indian monsoon and inflation.",
+            "mnemonics": "S-D-G (Supply, Demand, Geopolitical)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) What are the factors that influence the inflation trends in the country? Highlighting the impacts, discuss the institutional measures in place to check inflation.",
+          "answer": "(ii) Post harvest losses due to inefficient supply chains\n\n(iii) Lack of cold storage facilities\n$\\downarrow$\nLarge wastage $\rightarrow$ Supply gap\n$\\downarrow$\nInflation\n\n(iv) Bumper production in some years $\rightarrow$ leads to (COBWEB cycle) (price fall) in agriculture $\\downarrow$ low cultivation\nInflation $\\leftarrow$ next year\n\n(II) **Demand side factors**\n$\rightarrow$ Increase in disposable incomes of Middle class\n$\rightarrow$ Rise of consumerist culture\n\n$\rightarrow$ Freebies and social security\n$\\downarrow$\nCreates large demand\n\n(III) **Geopolitical uncertainties**\n$\rightarrow$ leads to supply chain disruption\n$\\downarrow$ Russia-Ukraine war $\rightarrow$ Fertilizer prices $\\uparrow$\n\n(IV) **Imported inflation**\n$\rightarrow$ Crude oil prices",
+          "fodder_material": {
+            "data_definitions": "Cobweb Cycle: A model that explains why prices might be subject to periodic fluctuations in certain markets.",
+            "case_studies": "Russia-Ukraine war impact on global fertilizer prices.",
+            "mnemonics": "C-O-B-W-E-B (Cold storage, Output, Bumper, Wastage, Economic, Barriers)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) What are the factors that influence the inflation trends in the country? Highlighting the impacts, discuss the institutional measures in place to check inflation.",
+          "answer": "### **Measures to check inflation**\n\n(1) **Monetary policy committee (MPC)** under RBI Act is the primary inflation targeting mechanism through Repo and Reverse Repo rates\n(2) **Fiscal policy** -> by taxes rationalisation\n                    -> by sos\n                    -> by budgetary support\n(3) schemes like **TOP (Operation Greens)**, TOTAL\n(4) Measures like **PDS, NFSA 2013** to ensure cheap foodgrains delivery to poor popular\n(5) Measures like Kisan rail; kisan drones etc for supply side fixes\n(6) Importing Cheap Russian Crude to tackle imported inflation.\n\nInflation is the real tester of economic resilience. keeping it in check is most necessity to ensure sustainable growth.",
+          "fodder_material": {
+            "data_definitions": "MPC: Monetary Policy Committee, responsible for fixing the benchmark interest rate in India.",
+            "case_studies": "Operation Greens (TOP - Tomato, Onion, Potato).",
+            "mnemonics": "M-F-O (Monetary, Fiscal, Operation Greens)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Though a cornerstone of Atmanirbhar Bharat, Production Linked Incentive (PLI) scheme is not without its own challenges. Comment.",
+          "answer": "PLI schemes have been cornerstone of **Atmanirbhar Bharat Initiative**.\n\nPLI → 12 sectors\n    → Incremental and production based incentives\n    → promote Increased manufacturing.\n\n### **Achievements of PLI scheme**\n\n(1) **Increased manufacturing output**\n    → mobile phone manufacturing value in ₹\n      |   |  |250kcr\n      |   |  |\n      |18kcr|  |\n      |___|__|___\n      2017 2022\n\n(2) **Development of sunrise sectors**\n    → solar modules manufacturing\n    large scale Electronics manufacturing",
+          "fodder_material": {
+            "data_definitions": "PLI Scheme: A scheme to provide incentives to companies on incremental sales from products manufactured in domestic units.",
+            "case_studies": "Growth in mobile phone manufacturing in India.",
+            "mnemonics": "P-L-I (Production, Linkage, Incentive)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Though a cornerstone of Atmanirbhar Bharat, Production Linked Incentive (PLI) scheme is not without its own challenges. Comment.",
+          "answer": "### **Limitations**\n\n- Cover only Limited sectors\n- Lower incentives compared to other developing countries",
+          "fodder_material": {
+            "data_definitions": "Sunrise Sectors: Industries that are in their infancy but have high growth potential.",
+            "case_studies": "Challenges in semiconductor manufacturing.",
+            "mnemonics": "L-I-M-I-T (Limited, Incentives, Manufacturing, Industrial, Targets)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) How is internationalisation of rupee different from De-Dollarisation? Highlighting the benefits of internationalisation of rupee, discuss the challenges associated with the same.",
+          "answer": "In recent times, there has been increasing debate about vulnerability of financial systems due to centrality of dollar in international transactions.\n\nInternationalization of Rupee and Dedollarization are two proposed solutions in Indian context.\n\n| Internationalization of Rupee | De-dollarization |\n| :--- | :--- |\n| (1) Increase in acceptance of Indian rupee in international transactions | (1) Shifting away from dollar to other currencies |\n| (2) It focuses upon enhancing the inclusion of rupee | (2) Based on exclusion of dollar |\n| (3) Is a sub-part of dedollarization in Indian context | (3) It is a concept propounded by Russia and China |",
+          "fodder_material": {
+            "data_definitions": "Internationalization of Rupee: The process of increasing the use of the Indian Rupee in cross-border transactions.",
+            "case_studies": "India-UAE Rupee-Dirham trade agreement.",
+            "mnemonics": "I-D (Internationalization, De-dollarization)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) How is internationalisation of rupee different from De-Dollarisation? Highlighting the benefits of internationalisation of rupee, discuss the challenges associated with the same.",
+          "answer": "### **Benefits of internationalization of rupee**\n\n(1) **Forex stability**\n↳ India = Import dependent for crude, fertilizer\n↳ promotes strength of Country's\n\n(2) **Reduced cost of transactions**\n↳ because rupee will not have to be converted to dollar\n\n(3) **Decrease Currency risks**\n↳ of Indian businesses\n\n(4) **Help in funds mobilization** and raising external debt becomes easier if rupee is internationalised\n\n(5) **Shielding from global uncertainties**\n\nHowever there are certain challenges such as -\n\n(1) only 2% of global trade is done in ₹\n\n(2) may be Restricted capital account convertibility in India\n↳ limit of $ 750 mn",
+          "fodder_material": {
+            "data_definitions": "Capital Account Convertibility: The freedom to convert local financial assets into foreign financial assets and vice versa.",
+            "case_studies": "RBI panel recommendations on internationalization of the rupee.",
+            "mnemonics": "F-R-E-E (Forex, Reduced-cost, External-debt, Economic-shield)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) How is internationalisation of rupee different from De-Dollarisation? Highlighting the benefits of internationalisation of rupee, discuss the challenges associated with the same.",
+          "answer": "(3) suspicion in US and other partners.\n\n### **Steps that can be taken**\n\n(1) Diversify export basket\n(2) Local Currency trade agreements [eg UAE - India (Rupee-Dirham trade)]\n(3) Incentive Indian businesses to conduct trade in ₹\n(4) 24x5 global rupee market\n(5) Rationalization of interest rate on masala bonds (are ₹ denominated)\n(6) Encouraging NRIs and NROs accounts in India and overseas [RBI panel recommendation]\n\nThough dollarization is an exclusionary concept Internationalization of rupee is an empowering thought that will serve long term national interests.",
+          "fodder_material": {
+            "data_definitions": "Masala Bonds: Rupee-denominated bonds issued outside India by Indian entities.",
+            "case_studies": "Rupee-Dirham trade mechanism.",
+            "mnemonics": "D-L-I-M-A-T-E (Diversify, Local-currency, Incentive, Market, Accounts, Trade, Empowerment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) What are Primary Agricultural Credit Societies? Can the cooperative push alone help in achieving the twin targets of boosting rural economy and mainstreaming small and marginal farmers?",
+          "answer": "**PACS (Primary Agricultural Credit Society)** are the 3rd tier decentralised institutions of Cooperative credit disbursal in rural India.\n\nThere are over 1 lakh PACS in India with around 13 crore farmers as their members.\nPACS are important for the Cooperative movement in India.\n\n### **Cooperative push helping rural Economy**\n\n(1) **Lifeline of core rural activities**\n\tDairying - Amul, Nandini\n(2) **Encouraging rural business based on social terms**\n\tFertilizer business by IFFCO\n(3) **Rural centric solutions**\n\tNano - Urea by IFFCO",
+          "fodder_material": {
+            "data_definitions": "PACS: Village-level cooperative credit societies that form the base of the cooperative credit structure in India.",
+            "case_studies": "Amul (Dairying), IFFCO (Fertilizers).",
+            "mnemonics": "P-A-C-S (Primary, Agricultural, Credit, Societies)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) What are Primary Agricultural Credit Societies? Can the cooperative push alone help in achieving the twin targets of boosting rural economy and mainstreaming small and marginal farmers?",
+          "answer": "④ Bring together rural stakeholders\n⑤ By Rural associations\nA) Producers' Cooperatives\nB) Marketing Cooperative\n⑥ Lobbying of rural interests\n\n### **Cooperatives for small and marginal farmers**\n\n(1) Increase Bargaining power\n(2) Access to resources -> Land, Water, Market\n(3) Mode of overcoming challenges like land fragmentation.\n(4) Promote pooling of resources\n(5) Promote Agricultural mechanization\n(6) Reduced cost of inputs\n(7) Better market access and price discovery.",
+          "fodder_material": {
+            "data_definitions": "Small and Marginal Farmers: Farmers with landholdings of less than 2 hectares.",
+            "case_studies": "Cooperative marketing societies.",
+            "mnemonics": "B-A-R-G-A-I-N (Bargaining, Access, Resources, Growth, Agricultural, Inputs, Networking)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) What are Primary Agricultural Credit Societies? Can the cooperative push alone help in achieving the twin targets of boosting rural economy and mainstreaming small and marginal farmers?",
+          "answer": "However only cooperative push might be insufficient due to -\n\n(I) **Challenges within cooperatives**\n↳ politicization of board\n↳ inexperienced board members\n\n(II) **Lack of Land records ownership and tenancy reforms**\n\n(III) **Lack of Institutional credit** to small and marginal farmers\n\n(IV) **Dispowered female farmers.**\n\n### **What else has India done?**\n\n(1) Target of ₹ 20 lakh cr of agricredit in 2023\n(2) Model Cooperatives Act, Multi state Cooperative Act\n(3) Largest food grain storage plans through PACS (1 lakh crore plan)\n(4) National Cooperative database\n(5) **SWAMITVA Mission** (land records modernization)\n\nCooperatives are agencies of rural empowerment and upliftment of small and marginal farmers, however, other supplementary steps should follow.",
+          "fodder_material": {
+            "data_definitions": "SWAMITVA: Survey of Villages and Mapping with Improvised Technology in Village Areas.",
+            "case_studies": "National Cooperative Database.",
+            "mnemonics": "C-L-I-D (Challenges, Land, Institutional-credit, Dispowered-farmers)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Farm policies in the country have inadvertently led to undesirable consequences. Do you agree? Giving emphasis on PM PRANAM, discuss ways to enhance soil health and farm productivity.",
+          "answer": "Indian agriculture acts with different problems, some of which are attributed to faulty farm policies.\n\n| Farm policies | Undesirable Consequences |\n| :--- | :--- |\n| (1) selective MSP regime procures only rice and wheat in major areas | Monoculture practices and Centralisation of cropping pattern towards rice and wheat |\n| (2) Subsidized fertilizer, especially Urea, to farmers | Urea overuse <br> ↓ <br> Salinification of soil (eg Punjab, Haryana soils) <br> Nutricnt imbalanc |\n| (3) Free electricity and subsidized electricity to all farms | Over-exploitation of Groundwater <br> ↓ <br> Depleting water table |\n| (4) APMC acts of states | Leads to exploitation of small and marginal farmers + multiple fees -> Profit Cartelization |",
+          "fodder_material": {
+            "data_definitions": "MSP: Minimum Support Price, the price at which the government buys crops from farmers.",
+            "case_studies": "Groundwater depletion in Punjab and Haryana.",
+            "mnemonics": "M-U-F-A (MSP, Urea, Free-electricity, APMC)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Farm policies in the country have inadvertently led to undesirable consequences. Do you agree? Giving emphasis on PM PRANAM, discuss ways to enhance soil health and farm productivity.",
+          "answer": "All farm policies can be termed as bad leading to bad consequences. Good policies too are there\n\n(1) **Operation Greens (TOP, TOTAL)**\n(2) **National Mission for Sustainable Agriculture**\n→ sub mission on agri-mechanisation\n(3) **Paramparagat Krishi Vikas Yojana** to promote organic farming to improve soil health.\n(4) **Nutrient based subsidy** for DAP\n\nSoil health has direct correlation with productivity and yield of farmland.\nSoil → salinisation\n→ nutrient imbalance\n→ lack of microbes.\n\nGovernment launched **PM Pranam** to address this.\n\n### **PM-PRANAM**\n\n→ aimed to ensure sustainable usage of fertilizer inputs and pesticides\n→ improving soil health",
+          "fodder_material": {
+            "data_definitions": "PM-PRANAM: PM Programme for Restoration, Awareness, Nourishment and Amelioration of Mother Earth.",
+            "case_studies": "Paramparagat Krishi Vikas Yojana (PKVY).",
+            "mnemonics": "P-O-N-P (PM-PRANAM, Operation-Greens, National-Mission, PKVY)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Farm policies in the country have inadvertently led to undesirable consequences. Do you agree? Giving emphasis on PM PRANAM, discuss ways to enhance soil health and farm productivity.",
+          "answer": "↳ Promote Natural farming, organic farming and chemical free farming\n↳ Reducing the import bill of Urea.\n\n### **What more can be done?**\n\n(1) Rationalization of Urea subsidy\n(2) Promote inhibiting enzymes like Nitase that slow down urea absorption\n(3) Nutrient Based subsidy for Urea.\n(4) Use of digital technologies\n[Soil Health Card] advisory and [extension services]\n\nFarm policies need to align with larger goals of Life mission and UNSDG for sustainable farming",
+          "fodder_material": {
+            "data_definitions": "Soil Health Card: A scheme to provide farmers with soil nutrient status and fertilizer recommendations.",
+            "case_studies": "Use of Nitase inhibitors.",
+            "mnemonics": "R-P-N-U (Rationalization, Promote, Nutrient-based, Use-of-tech)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) What do you understand by heat waves? Highlight the reasons and impact of the rising frequency of heat waves across India. Also, recommend some measures to mitigate its impact.",
+          "answer": "According to IMD, heat waves refers to atmospheric conditions when temperature is (4.5° - 6.4°C) higher than long term mean temperature.\n\nAccording to a Down to Earth report, there were over 230 incidents of Heatwaves across country in first half of 2022.\n\n### **Reasons for increased frequency of Heatwaves**\n\n(1) **Natural factors**\nEl-Nino\nImpact\nBreaks in monsoon\nNegative IOD\nHeat Dome\n\nHowever, Heat waves are more anthropogenic than natural.\n\n(2) **Anthropogenic factors**\n(2.1) **Climate change**\nIncreased Greenhouse gases trap warm air and cause heating.",
+          "fodder_material": {
+            "data_definitions": "Heat Wave: A period of abnormally high temperatures, more than the normal maximum temperature.",
+            "case_studies": "Heatwave incidents in 2022.",
+            "mnemonics": "E-L-H (El-Nino, Long-term-mean, Heat-dome)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) What do you understand by heat waves? Highlight the reasons and impact of the rising frequency of heat waves across India. Also, recommend some measures to mitigate its impact.",
+          "answer": "(2.2) **Urban Planning measures**\n↳ Concrete surfaces ⇒ Higher heat absorption\n↳ Lack of escape routes of heat due to high rise buildings\n↳ Lack of Green roofs\n(Heatwave trapped)\n[Urban Heat Island effect]\n\n### **Impact of Increased heat wave frequency**\n\n(1) **on Agriculture**\nReduced productivity and yield\n[low wheat production in 2022]\n↳ Early ripping\nPoor harvest\n↳ Endangering Food security\n\n(2) **Reduced labour productivity** in hot environments\n(3) **Rise in wet-Bulb temperature** may lead to death in extreme cases",
+          "fodder_material": {
+            "data_definitions": "Urban Heat Island: An urban area that is significantly warmer than its surrounding rural areas due to human activities.",
+            "case_studies": "Impact on wheat production in 2022.",
+            "mnemonics": "U-H-I (Urban, Heat, Island)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) What do you understand by heat waves? Highlight the reasons and impact of the rising frequency of heat waves across India. Also, recommend some measures to mitigate its impact.",
+          "answer": "### **Measures to mitigate**\n\n(1) Climate proofing and Green proofing of urban structures\n(2) Using high albedo material for construction\n(3) Reducing Greenhouse gases emission\n→ Clean energy\n→ EV\n(4) Proper ventilation\n(5) Behavioural aspects → Regularly Hydrating body\n→ Adaptation.\n\nHeatwaves need priority attention to mitigate its wide ranging impacts on humans, environment and agriculture.",
+          "fodder_material": {
+            "data_definitions": "Albedo: The measure of the diffuse reflection of solar radiation out of the total solar radiation received by a body.",
+            "case_studies": "Heat Action Plans (HAPs) in various cities.",
+            "mnemonics": "C-A-R-E (Climate-proofing, Adaptation, Reducing-emissions, Education)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Research and Development is the key to unlock the potential of 'knowledge economy.' In this perspective, analyse the role of the National Research Foundation Bill, 2023 in democratizing the research ecosystem in India.",
+          "answer": "Knowledge economy refers to the production systems based on intellectual capacities of people.\n\n[Research and Development] -> [New ideas, innovations and efficiency] -> [Demand for products]\n                                                                          |\n                                                                [Knowledge economy]\n\nR&D is key to unlock potential of digital economy.\n\n(1) Needed to create disruptive changes.\nAre needed to have demand in competitive world.\n\n(2) New discoveries -> [Trait fees, Patent fees, Copyrights]\n                         |\n                 [Digital economy]",
+          "fodder_material": {
+            "data_definitions": "Knowledge Economy: An economy where growth is dependent on the quantity, quality, and accessibility of information.",
+            "case_studies": "Role of R&D in digital transformation.",
+            "mnemonics": "K-E-Y (Knowledge, Efficiency, Yield)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Research and Development is the key to unlock the potential of 'knowledge economy.' In this perspective, analyse the role of the National Research Foundation Bill, 2023 in democratizing the research ecosystem in India.",
+          "answer": "Recently, **NRF Bill, 2023** was passed by parliament to bolster research ecosystem in India.\n\n### **Components of NRF Bill**\n\n(1) Establishment of National Research Foundation under Chairmanship of PM\n(2) outlay of 50,000 crore for next 5 years\n(3) will fund research projects across country\n\n### **NRF democratizing research ecosystem in India**\n\n(1) **Equity in funds allocation**\n   State universities will get adequate funding\n   uniformity in parameters for fund allocation\n\n(2) **Establishing collaboration** among Research institutes, Industry, Academia and society.",
+          "fodder_material": {
+            "data_definitions": "NRF: National Research Foundation, a proposed body to fund and promote research in India.",
+            "case_studies": "Funding allocation for state universities.",
+            "mnemonics": "E-C-O (Equity, Collaboration, Outlay)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Research and Development is the key to unlock the potential of 'knowledge economy.' In this perspective, analyse the role of the National Research Foundation Bill, 2023 in democratizing the research ecosystem in India.",
+          "answer": "(3) Enhance collective projects\n(4) multi-disciplinary and Inter-disciplinary projects\n(5) will increase the research base (because serving as well as retired researchers can take professorship under NRF)\n(6) Find international Collaborative projects (ITER, CERN, etc)\n\nRobust Research and development ecosystem is imperative for knowledge economy and is aligned with India's vision of India being \"Vishwaguon\" for world.",
+          "fodder_material": {
+            "data_definitions": "Multi-disciplinary: Involving several academic disciplines or professional specializations.",
+            "case_studies": "International collaborations like CERN.",
+            "mnemonics": "C-O-R-E (Collective, Open, Research, Ecosystem)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) What do you understand by the term 'Hybrid warfare.' Highlighting its implications for India, recommend measures to develop a comprehensive ecosystem to counter the same.",
+          "answer": "**Hybrid warfare** refers to the multidimensional, multi-theatre attack on any country, including both hard and hidden weapons and enemies.\n\nIt is an emerging concept wherein the vested civil society organizations play a counter productive role in endangering security.\n\n### **Hybrid warfare**\n\n-> Civil society subversion\n-> Internal rifts and divisions\n-> Use of internal actors\n-> Naxalism, Insurgency etc.",
+          "fodder_material": {
+            "data_definitions": "Hybrid Warfare: A military strategy that blends conventional warfare, irregular warfare, and cyber warfare.",
+            "case_studies": "Use of social media for internal subversion.",
+            "mnemonics": "H-Y-B-R-I-D (Hard, Yielding, Borderless, Rifts, Internal, Disinformation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) How are internal security challenges related to peace in neighboring countries? Explain with special reference to instability on India's eastern frontier.",
+          "answer": "Recently, with military coups and economic instability in neighbouring countries of India, the spill-over effects on internal security were in highlight.\n\n### **Internal security challenges and peace in neighbouring countries**\n\n(1) **Refugee influx** due to exodus and suppression of different groups\n-> Rohingya exodus from Myanmar\n\n(2) **Drug menace and narco-terrorism** due to unstable regime\n-> Pakistan funded drugs in Punjab\n-> Poppy from Afghanistan smuggled into India, under Taliban.\n\n(3) **Insurgent groups** take advantage of riots, conflicts.",
+          "fodder_material": {
+            "data_definitions": "Narco-terrorism: The use of drug trafficking to advance the objectives of terrorist organizations.",
+            "case_studies": "Rohingya refugee crisis.",
+            "mnemonics": "R-D-I (Refugees, Drugs, Insurgency)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) How are internal security challenges related to peace in neighboring countries? Explain with special reference to instability on India's eastern frontier.",
+          "answer": "India has host of unstable regimes in the west as well as East.\nWest → Political instability in Pakistan (a military state)\n→ Rise of Taliban in Afghanistan.\n\n### **Eastern frontiers of India**\n\n(1) **Myanmar** → Porous border\nMilitary junta rule\n→ Rohingya exodus\n→ North East insurgents take shelter there\n→ Narco terrorism (Golden triangle)\n\n(2) **Bangladesh**\n→ radical ideology about India + effects on demographic stability of states like Assam\n↓\nFriction in India\n\n(3) **China** → reports of support by PLA to insurgent group",
+          "fodder_material": {
+            "data_definitions": "Golden Triangle: The area where the borders of Thailand, Laos, and Myanmar meet, a major opium-producing region.",
+            "case_studies": "Insurgency in North East India.",
+            "mnemonics": "M-B-C (Myanmar, Bangladesh, China)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Sandeep_Singh_Shekhawat_Rank_369_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) How are internal security challenges related to peace in neighboring countries? Explain with special reference to instability on India's eastern frontier.",
+          "answer": "India has taken various steps to navigate this threat :-\n(1) Cooperation with Myanmar army for anti-insurgency operations.\n(2) Deployment of Border forces like Assam rifles; Seema Suraksha Bal, etc.\n(3) Rightful deportation in possible case\n(4) Crackdown on insurgents\n(5) Truce and SoO agreements with insurgent groups\n(6) 3Ds -> Democracy, Dialogue and Diplomacy\n(7) Aid for development\n\n### **What more is needed?**\n\n↳ National security strategy\n↳ Cooperation with other countries\n↳ Coordination among forces.\n\nIndian security interest demand multifaceted-nuanced approach based on national security strategy",
+          "fodder_material": {
+            "data_definitions": "SoO: Suspension of Operations agreement.",
+            "case_studies": "3Ds (Democracy, Dialogue, Diplomacy) approach.",
+            "mnemonics": "C-A-D-D (Cooperation, Aid, Democracy, Dialogue)"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "candidate_name": "Shubhra Roy",
+  "candidate_rank": "147",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-28 13:47:19",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 2
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Employment problems of rural and urban areas differ in nature, but their solutions are interdependent and interrelated. Analyze.",
+          "answer": "As per **periodic labour force survey**, unemployment in India was 6.1% in 2017-18 (45 year high).\nThis has raised concerns over achieving demographic dividend for growth.\n\n### **Problems of employment**\n\n#### *Rural*\n1) Slow down in **Agriculture sector**\n2) Lack of growth of **Manufacturing sector** (Share in GDP 17% stagnant since 1991)\n3) Presence of **Disguised employment** in farms\n4) Feminization of agriculture and poverty\n\n#### *Urban*\n1) Presence of huge **informal sector** (90% of employment)\n2) Skill deficit prevents absorption in formal sector\n3) High Rate of unemployment in Youth - 20%\n4) **Gig and Platform workers** lack social security.",
+          "fodder_material": {
+            "data_definitions": "PLFS 2017-18: 6.1% unemployment rate; 90% of urban employment is informal.",
+            "case_studies": "One District One Product (ODOP) scheme for cluster-based manufacturing.",
+            "mnemonics": "S-I-D-F (Slowdown, Informal, Disguised, Feminization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Employment problems of rural and urban areas differ in nature, but their solutions are interdependent and interrelated. Analyze.",
+          "answer": "### **Solutions**\n1) As per **Dalwai Panel** boost secondary agriculture to absorb rural workforce and prevent distress migration to urban areas.\n2) Cluster based manufacturing to provide fillip to industrial sector.\n**Example:** One District One product scheme.\n3) Vocational training & skill enhancement for better employment opportunities.\n4) Industry-academia linkages to design curriculums in line with job-market needs.\n5) Infrastructure push to create multiplier effects throughout economy.\nTherefore urgent action required before the demographic window closes.",
+          "fodder_material": {
+            "data_definitions": "Dalwai Panel: Focus on secondary agriculture to double farmers' income.",
+            "case_studies": "One District One Product (ODOP) scheme.",
+            "mnemonics": "C-V-I-I (Cluster, Vocational, Industry-academia, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Investment models.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Why has Hybrid Annuity Model (HAM), which was earlier proposed as a game-changer in Public Private Partnerships (PPP), received lukewarm response from private developers? What are the alternate PPP models that can be pursued for encouraging private investments?",
+          "answer": "Recent efforts of Railway ministry for PPP in running trains received lukewarm response from private sector.\n**Hybrid Annuity Model** promotes equal sharing of costs between public and private sector but is fraught with challenges as ->\n1) Burden on private sector\n- 60% of the project cost to be met by them.\n2) Regulatory uncertainty provisions\n- Payment by government based on outcome -> no objective criteria",
+          "fodder_material": {
+            "data_definitions": "HAM: 60% project cost by private, 40% by government; payment based on performance.",
+            "case_studies": "Railway ministry's failed PPP attempts in train operations.",
+            "mnemonics": "B-R (Burden, Regulatory uncertainty)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Investment models.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Why has Hybrid Annuity Model (HAM), which was earlier proposed as a game-changer in Public Private Partnerships (PPP), received lukewarm response from private developers? What are the alternate PPP models that can be pursued for encouraging private investments?",
+          "answer": "3) Long-term contracts fail to factor changed demand conditions -> loss to private sector\n4) Higher revenue demands from government\n**Example:** Haulage + share in revenue running changes trains\n\n### **Alternate Models**\n1) **EPC model** -> In uncertain economic situations, Government to shoulder higher burden.\n2) Supplier management contract\n- here Private sector shoulders responsibility of maintenance of assets.\n\nTherefore, **Kelkar committee** recommendations can be implemented for better response",
+          "fodder_material": {
+            "data_definitions": "EPC (Engineering, Procurement, Construction): Government bears the risk.",
+            "case_studies": "Kelkar Committee on PPP reforms.",
+            "mnemonics": "E-S (EPC, Supplier management)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Imported inflation is compounding the challenges of post-pandemic recovery for the Indian economy. Discuss.",
+          "answer": "Recent **COVID-19 pandemic** shocks, **Russia-Ukraine war** and resultant supply disruption has resultant in imported inflation.\n\n### **Challenges posed to recovery**\n1) Dilemma of Growth v/s controlling inflation\n-> spike in interest rate to control money supply crowds out investment and growth.\n\n2) Breach in **RBI's Monetary Policy** target -> credibility issue\n**Example:** CPI inflation above 7%\n\n3) Spillover effects on export sector\n- due to rise in input prices.\n\n4) Constraint on Fiscal Policy\n- as increased government spending fuels inflation.",
+          "fodder_material": {
+            "data_definitions": "Imported Inflation: Rise in prices due to costlier imports (oil, raw materials).",
+            "case_studies": "Russia-Ukraine war impact on global supply chains.",
+            "mnemonics": "D-B-S-C (Dilemma, Breach, Spillover, Constraint)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Imported inflation is compounding the challenges of post-pandemic recovery for the Indian economy. Discuss.",
+          "answer": "5) Lower real income and purchasing power\n-> Consumption ↓ -> Aggregate demand ↓ -> Growth ↓\n\n### **Steps to fight Imported inflation**\n1) RBI to target soft-landing to balance growth and inflation\n2) Exports to be diverted to cater to domestic demand first\n3) Promote usage of **Rupee** for trade transaction to prevent slide of Rupee\n\nAs factors responsible for current issues are global in nature. Precautionary approach to shield Indian economy.",
+          "fodder_material": {
+            "data_definitions": "Soft-landing: Monetary policy tightening without causing recession.",
+            "case_studies": "Rupee internationalization efforts.",
+            "mnemonics": "R-E-P (RBI, Exports, Promote Rupee)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Inclusive growth is both a process and an outcome. Discuss in Indian context.",
+          "answer": "Inclusive growth refers to growth which is broad-based in nature.\n**Growth + Social Justice = Inclusive growth**\n\n### **Inclusive growth as a process**\n1) Structural transformation in economy better pay, higher standard of living\nAgriculture Manufacturing services\n2) Skill development\n-> upskill + Reskill for better employment and social mobility\n3) Increased level of Awareness\n-> for raising female labour force participation (currently 20%, ILO)",
+          "fodder_material": {
+            "data_definitions": "Inclusive Growth: Growth that is equitable and sustainable.",
+            "case_studies": "ILO data on female labour force participation.",
+            "mnemonics": "S-S-A (Structural, Skill, Awareness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Inclusive growth is both a process and an outcome. Discuss in Indian context.",
+          "answer": "- For Preserving Natural Capital\n\n### **Inclusive growth as an outcome**\n1) Increased spending in education\n**Example:** Currently 3% of GDP\n2) Increased spending in health\n- healthy -> higher -> increased\nworkforce productivity GDP\n3) Recognizing Multidimensional\nnature of Poverty\n**Example:** Land as an asset\n-> access to electricity and\nsanitation\n4) Ethical wealth creation\n- improved distribution -> equality\nFurther **Amartya Sen's**\nCapabilities approach to be\nadopted for development",
+          "fodder_material": {
+            "data_definitions": "Amartya Sen's Capability Approach: Development as expansion of human freedoms.",
+            "case_studies": "Multidimensional Poverty Index (MPI).",
+            "mnemonics": "E-H-P-E (Education, Health, Poverty, Ethical)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) A very small fraction of the adult population files tax returns and an even smaller portion pays taxes. In light of this observation, examine reasons for poor tax compliance in India. Also, suggest measures to improve income tax code in the country.",
+          "answer": "In India around 1% of population pays tax with low tax to GDP ratio of 10%\n\n### **Reasons for Poor Compliance**\n1) Lax Regulatory authorities\n- due to insufficient capacity or expertise\n2) Complex Procedures -> promotes tax evasion\n3) High tax rates due to socialist economy Pre 1991\n**Example:** In 1980s Marginal tax rate of Income tax 97%\n4) Presence of Underground economy -> 62% of GDP (Profits on Arun Kumar)",
+          "fodder_material": {
+            "data_definitions": "Tax-to-GDP ratio: 10% in India; Underground economy: 62% of GDP.",
+            "case_studies": "Arun Kumar's study on the underground economy.",
+            "mnemonics": "L-C-H-U (Lax, Complex, High rates, Underground)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) A very small fraction of the adult population files tax returns and an even smaller portion pays taxes. In light of this observation, examine reasons for poor tax compliance in India. Also, suggest measures to improve income tax code in the country.",
+          "answer": "5) Crony capitalism -> Culture of impunity.\nFurther to boost corporate sector, tax expenditures have squized tax base.\n\n### **Measures to improve**\n1) Implementation of Tax charter announced in the Budget\n2) Honouring Honest tax payers as incentive\n3) Economic Survey 2020-21 suggested process reforms\n4) GST reforms as per 15th finance commission\nTherefore broadening tax net is key to effective fiscal policy",
+          "fodder_material": {
+            "data_definitions": "Tax Expenditure: Revenue foregone due to exemptions.",
+            "case_studies": "15th Finance Commission recommendations.",
+            "mnemonics": "T-H-E-G (Tax charter, Honouring, Economic Survey, GST)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Evaluate the potential of Pradhan Mantri Matsya Sampada Yojana (PMMSY) to meet the goals of the Blue Economy and Neel Kranti mission.",
+          "answer": "India is the second largest aquaculture nation in the world with fisheries accounting for 1% of GDP.\n\n### **Goals of Blue Resolution and Neel Kranti:**\n→ Enhance production and productivity of fisheries\n→ Increase income of fishermen\n→ Boost exports of fisheries\n→ Use of technology to increase yield\n\nRobust supply chain for fisheries\nFor this, Government launched **Pradhan Mantri Matsya Sampada Yojana**.\n\n### **Features and Potential**\n① Focus on ecosystem approach to fisheries → allows sustainable fisheries",
+          "fodder_material": {
+            "data_definitions": "Fisheries: 1% of GDP; India is 2nd largest aquaculture nation.",
+            "case_studies": "Neel Kranti Mission.",
+            "mnemonics": "P-I-E-T (Production, Income, Exports, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Evaluate the potential of Pradhan Mantri Matsya Sampada Yojana (PMMSY) to meet the goals of the Blue Economy and Neel Kranti mission.",
+          "answer": "2) Technology for boosting exports - **e-sant** a platform to connect to potential buyers.\n3) Extension services\n- to exploit potential of fisheries\n- Inland and Marine fisheries\n(currently only 7.8% of Marine and 57% of Inland potential harvested)\n4) Focus on organizing fishermen into FPOs and fishing villages into VPOs -> Increase bargaining power\n-> Access to credit\n5) Focus on creating infrastructure\n- Cold chain warehouses for enhancing shelf-life\n- allow value addition\nThus, Recent India - Japan agreement on export of Surimi is a right step for attaining goals of Blue Economy",
+          "fodder_material": {
+            "data_definitions": "e-SANTA: Electronic Solution for Augmenting NaCSA farmers' Trade.",
+            "case_studies": "India-Japan Surimi export agreement.",
+            "mnemonics": "T-E-F-I (Technology, Extension, FPOs, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) The Horticulture sector, though has potential to transform agriculture landscape of country, is beset with several challenges. Discuss.",
+          "answer": "India is the second largest producer of fruits and vegetables with horticulture covering 14% of Agricultural area and producing 33% of Agriculture GDP.\n\n### **Benefits**\n- High value realization -> Boost farmer's income\n- Meet rising demand due to higher income (Engels law)\n- Boost secondary agriculture\n- Promote crop diversification\n- increased employment opportunities\n\n### **Challenges**\n1) High initial Capital Cost of production\n2) Higher gestation period of crops like apple, Mango\n3) Rainfed system -> Vulnerable to Monsoon changes",
+          "fodder_material": {
+            "data_definitions": "Horticulture: 14% of area, 33% of Ag-GDP.",
+            "case_studies": "Engels Law (demand for food changes with income).",
+            "mnemonics": "C-G-R (Capital, Gestation, Rainfed)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) The Horticulture sector, though has potential to transform agriculture landscape of country, is beset with several challenges. Discuss.",
+          "answer": "4) Yeild Gap → lower productivity per hectare\n5) Lack of extension services for farmers\n6) Post-harvest losses of 20-30% due to insufficient supply chains\n\n### **Steps taken**\nPM-ASHA for price support\nNational food security Mission - Horticulture\nPrice Stabilization Fund\nSaffron Cultivation in North-East\nPurple revolution in Jammu and Kashmir\n\nFurther, access to new hybrid varieties, expansion of area through Urban and Peri-urban horticulture, focus on 'Horticulture plus' crops is required to fully exploit the potential of this segment",
+          "fodder_material": {
+            "data_definitions": "Post-harvest losses: 20-30%.",
+            "case_studies": "Purple Revolution (J&K).",
+            "mnemonics": "Y-E-P (Yield, Extension, Post-harvest)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Food Processing sector must be developed as one of the principal industries in the country for reasons that go beyond agriculture. Elucidate.",
+          "answer": "Food processing involves transformation\nof crops to [increase shelf-life, increase functionality, value addition]\n\nIt is a sunrise sector with\ngrowth averaging 11%.\n\n### **Need to develop**\n(1) Backward linkages to farmers -> help in doubling farm income\n(2) Reducing post harvest losses -> ₹ 92,000 crore annually\n(3) Increase employment -> Solve issue of disguised unemployment in agriculture\n(4) Boost to Manufacturing Sector through Agriculture-Industry linkages\n**Example:** Scheme for Promoting Micro food enterprises",
+          "fodder_material": {
+            "data_definitions": "Post-harvest losses: ₹92,000 crore annually.",
+            "case_studies": "PM Formalisation of Micro food processing Enterprises (PMFME) scheme.",
+            "mnemonics": "B-R-I-M (Backward, Reducing losses, Increase employment, Manufacturing)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Food Processing sector must be developed as one of the principal industries in the country for reasons that go beyond agriculture. Elucidate.",
+          "answer": "(5) Open avenues for Agricultural\nexports → target of $60 billion\ndollar\n(6) Increase female labour\nforce participation in\nRural areas - 30% of Indian\nfarmers are\nwomen\n\n### **Challenges**\n- Lack of health and hygienic standards\n- Lack of crop diversification\n- Dominance of unorganised sector\n- Insufficient Cold Chain infrastructure\n- Demand restricted to Urban Areas\n\nTherefore Government steps of\nPM-AASHA, Horticulture Mission,\nMega food Parks is step in\nright direction of utilizing\npotential of this sector",
+          "fodder_material": {
+            "data_definitions": "Export target: $60 billion.",
+            "case_studies": "Mega Food Parks scheme.",
+            "mnemonics": "E-F-C (Exports, Female participation, Challenges)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) What do you understand by natural farming? How can it help in building climate resilient agriculture?",
+          "answer": "Union Budget 2022-23 saw announcement of promoting Natural farming along river Ganga.\n\nNatural farming entails farming in line with nature.\nIncludes:\n- Zero tillage\n- Decomposition of organic manure on the soil\n- No addition of fertilizers, chemicals\n- Minimal disturbance to natural system\n\n### **Importance in Building Climate resilience**\n(1) Low input intensity\n- Conserves water\n(Agriculture accounts for 85% of water use)\n(2) Maintain Soil Health\n- Use of organic matter only -> maintains productivity",
+          "fodder_material": {
+            "data_definitions": "Natural Farming: Zero-budget, chemical-free, nature-aligned farming.",
+            "case_studies": "Budget 2022-23: Natural farming along Ganga.",
+            "mnemonics": "Z-D-N-M (Zero tillage, Decomposition, No chemicals, Minimal disturbance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) What do you understand by natural farming? How can it help in building climate resilient agriculture?",
+          "answer": "(3) Encourages crop diversification\n**Example:** Monocropping robs soil of the same minerals every year -> legumes fix nitrogen in the soil.\n\n(4) Conservation of soil moisture\n• zero tillage, Mulching lock moisture in the soil.\n\n(5) Integrated farming system\n• Promotes livestock, increases productivity of land.\n\nDecline in Productivity\n**Example:** Sri Lanka's fertilizer ban\n\n### **Challenges:**\n- 'one-size fits all' approach\n- lack of scientific research\n- Not entirely zero budget, as inputs need to be procured\n\nTherefore extensive research needs to be done to balance benefits to climate and farmers' income.",
+          "fodder_material": {
+            "data_definitions": "Monocropping: Depletes specific soil nutrients.",
+            "case_studies": "Sri Lanka's failed fertilizer ban.",
+            "mnemonics": "D-M-I (Diversification, Moisture, Integrated)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) In light of National Mission on Edible Oils-Oil Palm (NMEO-OP), critically examine economic and environmental implications of promotion of oil palm cultivation in the country.",
+          "answer": "Inspite of being 5th largest producer of oilseed, India imports 60% its demand.\nIn this light, Government launched **NMEO-OP**.\n\n### **Features**\n-> Price assurance to farmers against volatility\n-> Support for acquiring inputs\n-> Guaranteed procurement by the Government\n-> Expansion of Area with special focus on North East\n\n### **Economic implications**\nPositive\n(1) Reduce import dependency -> Save foreign exchange\n\nNegative\n(1) Long gestation period -> may still need to import",
+          "fodder_material": {
+            "data_definitions": "NMEO-OP: Mission to boost domestic palm oil production.",
+            "case_studies": "North-East focus for palm oil expansion.",
+            "mnemonics": "P-S-G-E (Price, Support, Guaranteed, Expansion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) In light of National Mission on Edible Oils-Oil Palm (NMEO-OP), critically examine economic and environmental implications of promotion of oil palm cultivation in the country.",
+          "answer": "(2) Higher price realization due to inelastic demand\n(2) Higher opportunity cost in terms of competing crops Rice, wheat, Sugarcane.\n\n### **Environmental Implication:**\nPositive\n(1) May lead to expansion of gross cropped area by targeting Rice, fallow land\n(2) Palm oil needs Tropical climate -> South India suitable\n\nNegative\n(1) International experience in Malaysia, Indonesia shows loss of Tropical forests\n(2) Threat to biodiversity due to Mono-cropping\n\nIncreased Palm-oil cultivation is necessary for becoming 'Atma-Nirbhar' to avoid global supply shocks however cost-benefit analysis before expansion is required.",
+          "fodder_material": {
+            "data_definitions": "Opportunity Cost: Loss of potential gain from other crops.",
+            "case_studies": "Malaysia/Indonesia deforestation due to palm oil.",
+            "mnemonics": "E-E (Economic, Environmental)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Achievement of a 400 billion USD merchandise export is a result of concerted and collective efforts towards an Atmanirbhar Bharat Identify various factors responsible for this feat. What measures will you suggest to place India at the centre of global supply chains?",
+          "answer": "Utilizing **COVID-19** crisis as an\nopportunity, government launched\nthe **Atmanirbhar Bharat** package\nto push India into higher\ngrowth path.\nCurrently, India's merchandise\nexport account for 1.6%\nof global merchandise exports.\nAchievement of $ 400 billion target\nmade possible through ->\n(1) Increase in Capital\nExpenditure\n [ Reviving\nAnimal spirits\nCrowd-in\nPrivate sector\nInvestment\n(2) Focus on Infrastructure\nto reduce logistics cost.",
+          "fodder_material": {
+            "data_definitions": "Merchandise Export: $400 billion target achieved.",
+            "case_studies": "Atmanirbhar Bharat package.",
+            "mnemonics": "C-I (Capital, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Achievement of a 400 billion USD merchandise export is a result of concerted and collective efforts towards an Atmanirbhar Bharat Identify various factors responsible for this feat. What measures will you suggest to place India at the centre of global supply chains?",
+          "answer": "(3) Export promotion schemes\n    RODTEP, EPCG for\n    enhanced insurance\n\n(4) Push to Manufacturing\n    sector\n    PLI scheme -> outcome\n    based incentives attracting\n    foreign firm **Example:** Foxconn\n    Assemble in India promoting\n    Global Value Chain\n    integration **Example:** Automobile\n    sector\n\n(5) Relaxed FDI norms\n    **Example:** 100% in coal sector,\n    74% in defence\n\n(6) Global supply chain\n    diversification benefitting\n    India (China + 1\n    strategy)\n\n(7) Boost to Pharmaceutical",
+          "fodder_material": {
+            "data_definitions": "PLI (Production Linked Incentive): Incentives based on incremental sales.",
+            "case_studies": "China+1 strategy.",
+            "mnemonics": "E-M-F-G (Export schemes, Manufacturing, FDI, Global supply chain)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) Achievement of a 400 billion USD merchandise export is a result of concerted and collective efforts towards an Atmanirbhar Bharat Identify various factors responsible for this feat. What measures will you suggest to place India at the centre of global supply chains?",
+          "answer": "Industry - top 3 export item\n\n### **Further Measures**\n(1) Implementing Labour Code to promote manufacturing\n(2) New Foreign Trade Policy to direct efforts\n(3) Adopt 'whole-of-government' approach for better synergies\n(4) Bring down logistics cost through digitization - RFID a good step\n(5) **UK Sinha Committee** recommendations to boost MSME sector\n\nThus, enhanced exports have potential to make India the next 'Factory of the world'.",
+          "fodder_material": {
+            "data_definitions": "UK Sinha Committee: Recommendations for MSME sector.",
+            "case_studies": "RFID for logistics efficiency.",
+            "mnemonics": "L-F-W-D-U (Labour, Foreign Trade, Whole-of-govt, Digitization, UK Sinha)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Supporters of the universal basic income present it as a cure for poverty while few opponents call it a worse disease for the economy. Which view do you subscribe to? Explain your stand.",
+          "answer": "**Economic Survey 2016-17** put\nforward the idea of a\nuniform income subsidy\nto all citizens of the country.\n\n### **Arguments in favour**\n1) Preserves Right to life\nand liberty (Article 21)\n2) fulfills governments\nwelfare obligations\n3) Allows individuals to\nmeet their Basic Needs\n4) Provides Income security\nto unemployed\n(CMIE data - 7% rate of\nunemployment\ncurrently)",
+          "fodder_material": {
+            "data_definitions": "UBI: Periodic cash payment to all citizens.",
+            "case_studies": "Economic Survey 2016-17.",
+            "mnemonics": "R-W-B-I (Right, Welfare, Basic needs, Income security)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Supporters of the universal basic income present it as a cure for poverty while few opponents call it a worse disease for the economy. Which view do you subscribe to? Explain your stand.",
+          "answer": "5) Financial autonomy to\nwomen\n6) Allow labour force to\nupgrade their skills\n7) Nutritional security ->\nhigher productivity of workforce\n\n### **Arguments against**\n1) Fiscal cost -> 12% of GDP\n2) Difficulty in excluding\nthe rich -> regressive in nature\n3) May lead to diversion\ntowards sin goods\n4) May lead to reduction\nin LFPR (Labour force participation)\n(already low at 49%)\n5) Exposes people to inflation\nrisk -> reduces purchasing\npower",
+          "fodder_material": {
+            "data_definitions": "LFPR: Labour Force Participation Rate.",
+            "case_studies": "Fiscal cost of UBI (12% of GDP).",
+            "mnemonics": "F-D-S-R-E (Fiscal, Difficulty, Sin goods, Reduction in LFPR, Exposes to inflation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Supporters of the universal basic income present it as a cure for poverty while few opponents call it a worse disease for the economy. Which view do you subscribe to? Explain your stand.",
+          "answer": "6) Competitive Populism may lead to fiscal indiscipline.\n\nTherefore sufficient cost benefit analysis is required.\n\n### **Way Forward**\n1) Option to citizens to either opt for in-kind subsidy or cash.\n2) Rationalization of subsidies and roll-out of UBI for limited population.\n\nThus, further discussion as suggested by Economic Survey is required before adopting UBI.",
+          "fodder_material": {
+            "data_definitions": "Competitive Populism: Political parties promising freebies.",
+            "case_studies": "Economic Survey on UBI.",
+            "mnemonics": "O-R (Option, Rationalization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) The 1991 economic reforms provided a leap forward and lifted millions out of poverty; however, comprehensive structural reforms remain incomplete resulting in sectoral imbalances and heightened inequalities. Comment. Also, discuss the key areas which should be the focus of reforms 2.0.",
+          "answer": "As per **UNDP**, India lifted\n270 million out of poverty\npost 1991 reforms.\n\nHowever 1991 reforms mainly\nfocused on product market,\nleaving out factor market\nresulting in imbalance.\n\n### **Sectoral Imbalance**\n(1) Ignored Agricultural reforms\n- decline in investment\nin the sector\n- adverse terms of trade ->\naffects growth\n- Problem of disguised\nunemployment",
+          "fodder_material": {
+            "data_definitions": "1991 Reforms: Liberalization, Privatization, Globalization.",
+            "case_studies": "UNDP poverty reduction data.",
+            "mnemonics": "A-I-S (Agriculture, Industrial, Service)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) The 1991 economic reforms provided a leap forward and lifted millions out of poverty; however, comprehensive structural reforms remain incomplete resulting in sectoral imbalances and heightened inequalities. Comment. Also, discuss the key areas which should be the focus of reforms 2.0.",
+          "answer": "(2) Industrial Stagnation\n. Failed to bring in infrastructure push, labour market\nliberalization → Stagnated share in GDP → 30%\n\n(3) Service - led - economy\n. Accounts for 55% of GDP\nemploys 28% of people\n. Biased towards high skill, high capital\n\n### **Heightened Inequality**\n1) Though Absolute poverty levels dropped, rise in Relative poverty.\n2) Gini Coefficient of India = 0.35\n3) As per **Oxfam Report** → 1% of population accounts",
+          "fodder_material": {
+            "data_definitions": "Gini Coefficient: 0.35 (measure of inequality).",
+            "case_studies": "Oxfam inequality report.",
+            "mnemonics": "I-S-I (Industrial, Service, Inequality)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) The 1991 economic reforms provided a leap forward and lifted millions out of poverty; however, comprehensive structural reforms remain incomplete resulting in sectoral imbalances and heightened inequalities. Comment. Also, discuss the key areas which should be the focus of reforms 2.0.",
+          "answer": "for 73% of total wealth\n4) Regional disparity\n**Example:** Per Capita GSDP v/s Haryana\nof Bihar\n\n### **Area of Focus for Reform 2.0**\n1) Manufacturing sector\npush to absorb labour\nfrom agriculture + Promote exports\n2) Labour intensive services\nlike Tourism and\nhospitality to be promoted\n3) **Ashok Dalwai panel's**\nrecommendations to be\nadopted for Agriculture\nas an enterprise\nLastly Economic Survey 2019-20\nIdea of Wealth creation for\nWealth distribution to be\nfocussed on.",
+          "fodder_material": {
+            "data_definitions": "Reform 2.0: Focus on factor markets and manufacturing.",
+            "case_studies": "Ashok Dalwai Panel.",
+            "mnemonics": "M-L-A (Manufacturing, Labour-intensive, Agriculture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Despite a focused approach on manufacturing sector through initiatives such as Make in India, the share of manufacturing sector in the Gross Domestic Product (GDP) has stayed stagnant. In this context, bring out the reasons for subpar performance of manufacturing sector. Also, suggest reforms that can enable the sector to meet the targets of National Manufacturing Policy 2011.",
+          "answer": "Manufacturing accounts for\n17% of GDP. This share has\nremained constant since 1991.\nAs per **National Manufacturing\nPolicy 2011** - target of 25%\nof GDP from Manufacturing\nsector.\n\n### **Reasons of subpar performance**\n1) Rigid labour laws\n- as labour is a concurrent subject ->\nmultiple central and state\nlaws\n2) Increased compliance\nburden as firms grow\n- Inspector - Raj issue",
+          "fodder_material": {
+            "data_definitions": "National Manufacturing Policy 2011: Target 25% GDP share.",
+            "case_studies": "Make in India initiative.",
+            "mnemonics": "L-C (Labour laws, Compliance burden)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Despite a focused approach on manufacturing sector through initiatives such as Make in India, the share of manufacturing sector in the Gross Domestic Product (GDP) has stayed stagnant. In this context, bring out the reasons for subpar performance of manufacturing sector. Also, suggest reforms that can enable the sector to meet the targets of National Manufacturing Policy 2011.",
+          "answer": "3) Phenomenon of missing\n   middle\n   - on one end are small-labour\n     intensive units on the other\n     end large-capital intensive\n     units\n\n4) Stiff competition from\n   imports\n   - ill-effects of foreign\n     trade agreements with\n     Japan, South Korea\n\n5) High logistics cost\n   - 12-14% of GDP\n\n6) Infrastructural deficit\n   - increases cost of production\n\n7) Poor export promotion\n   - lack of market research\n     and brand building\n   - competition from\n     Bangladesh, Vietnam",
+          "fodder_material": {
+            "data_definitions": "Missing Middle: Lack of medium-sized firms.",
+            "case_studies": "Logistics cost: 12-14% of GDP.",
+            "mnemonics": "M-C-L-I-P (Missing middle, Competition, Logistics, Infrastructure, Poor export)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) Despite a focused approach on manufacturing sector through initiatives such as Make in India, the share of manufacturing sector in the Gross Domestic Product (GDP) has stayed stagnant. In this context, bring out the reasons for subpar performance of manufacturing sector. Also, suggest reforms that can enable the sector to meet the targets of National Manufacturing Policy 2011.",
+          "answer": "**COVID-19** has presented opportunity\nas firms seek to diversify their\nsupply chain (China + 1).\n\n### **Reforms required**\n1) Implementation of labour codes\nto provide incentives to grow.\n2) Ease of compliance through\nsingle-window clearance,\ndigital initiatives.\n3) Infrastructure boost to lower\nlogistics cost, improve ease\nof doing business.\n4) Integration into Global Value\nchains for roping linkages.\n5) Implement **UK sinha committee**\nreforms for MSME sector.\n\nTherefore: Reviving Manufacturing\nis crucial to aim of\nMiddle-Income economy.",
+          "fodder_material": {
+            "data_definitions": "Labour Codes: Consolidation of labour laws.",
+            "case_studies": "UK Sinha Committee.",
+            "mnemonics": "L-E-I-G-U (Labour, Ease, Infrastructure, Global value chains, UK Sinha)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Fintech is facilitating financial inclusions through innovations, but reaping its developmental potential requires overcoming critical hurdles. Analyze.",
+          "answer": "Fintech refers to utilizing Information technology tools to promote access to financial services.\n\n### **Financial Inclusions through Fintech**\n1) Cash and Remittance transfers through platforms like PayTM, Google Pay.\n2) Crowd funding -> raising funds for a cause through apps like Milaap.\n3) NBFC P2P lending platforms, allowing borrowing and lending without traditional banking structure.",
+          "fodder_material": {
+            "data_definitions": "Fintech: Technology-enabled financial services.",
+            "case_studies": "PayTM, Google Pay, Milaap.",
+            "mnemonics": "C-C-P (Cash, Crowd funding, P2P lending)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Fintech is facilitating financial inclusions through innovations, but reaping its developmental potential requires overcoming critical hurdles. Analyze.",
+          "answer": "4) Digital banks promoting banking services in uncovered rural areas\n5) Boost investment in the economy through apps like Policy Bazaar, zerodha\n6) Boost insurance penetration through ease of access\n**Example:** Currently 4.2%\n\n### **Challenges in Fintech**\n1) Lack of proper regulation\n- Prone to customer risks\n2) Lack of digital penetration\n**Example:** Tele density in Rural (57%) v/s Urban (157%)\n- Only 6% households have fixed broadband connection",
+          "fodder_material": {
+            "data_definitions": "Insurance penetration: 4.2%.",
+            "case_studies": "Digital divide (Rural vs Urban tele-density).",
+            "mnemonics": "D-B-I-R-L (Digital banks, Boost investment, Insurance, Regulation, Lack of penetration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Fintech is facilitating financial inclusions through innovations, but reaping its developmental potential requires overcoming critical hurdles. Analyze.",
+          "answer": "3) Inadequate financial literacy\n4) Limited access of digital services - only 20% of population\n\n### **Way Forward**\n1) Implementing RBI's strategy for financial inclusion\n2) Promoting digital literacy in the population\n3) Faster optical fibre coverage of rural areas under **Digital India Mission**\n4) Satellite based internet can be explored for last mile connectivity",
+          "fodder_material": {
+            "data_definitions": "Digital India Mission: Focus on digital infrastructure.",
+            "case_studies": "RBI Financial Inclusion Strategy.",
+            "mnemonics": "F-D-R-P-S (Financial literacy, Digital access, RBI, Promotion, Satellite)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Encouraging livestock through mixed farming can be the answer to the triple burden of low farm income, increasing land fragmentation and plummeting productivity in the agriculture sector. Discuss.",
+          "answer": "Livestock accounts for 30% of Agricultural GDP with high Year-on year growth.\nMixed farming involves growing of crops along with maintenance of livestock.\n\n[Crops] ------food & feed-----> [Livestock]\n[Livestock] ------Animal Products as manure-----> [Crops]\n\n### **Livestock to tackle low farm income**\n① Allows enhanced opportunity of income through diversification\n**Example:** As per **Dalwai Panel**, potential to raise income by 1 lakh per hectare annually.\n② Export potential by leveraging indigenous breeds\n**Example:** Kadaknath Chicken of MP",
+          "fodder_material": {
+            "data_definitions": "Livestock: 30% of Ag-GDP.",
+            "case_studies": "Kadaknath Chicken (MP).",
+            "mnemonics": "D-E (Diversification, Export)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Encouraging livestock through mixed farming can be the answer to the triple burden of low farm income, increasing land fragmentation and plummeting productivity in the agriculture sector. Discuss.",
+          "answer": "(3) Use of Natural Manure ->\nenhances soil quality -> raises\nyield -> more income\n\n### **Livestock to tackle land fragmentation**\n(1) Allow small and marginal\nfarmers to diversify -> reduces\nsources of income vulnerability\n\n(2) Labour-intensive in nature ->\nemploys more women ->\ninclusive growth\n\n### **Livestock to tackle productivity**\n(1) Enhanced soil quality\nto tackle nutrient loss from\nfertilizers\n\n(2) Use of livestock for\nworking on the field ->\nenhances Total factor\nproductivity of inputs",
+          "fodder_material": {
+            "data_definitions": "Total Factor Productivity: Efficiency of inputs.",
+            "case_studies": "Natural manure usage.",
+            "mnemonics": "M-D-L-P (Manure, Diversification, Labour, Productivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Encouraging livestock through mixed farming can be the answer to the triple burden of low farm income, increasing land fragmentation and plummeting productivity in the agriculture sector. Discuss.",
+          "answer": "### **Challenges of livestock**\n-> insufficient fodder for maintaining livestock health\n-> frequent breakout of disease **Example:** Foot and mouth disease\n-> Shortage of high quality breed\n-> high acquisition costs\n\n### **Way forward**\n① Use of technology to improve quality of livestock **Example:** Indian gan chip for Indigenous breed\n② Vaccination coverage to prevent disease outbreaks.\n③ Expansion of credit facilities to small and marginal farmers to acquire livestock\n\nMixed farming has potential to usher bottom-up growth in Agriculture",
+          "fodder_material": {
+            "data_definitions": "Foot and Mouth Disease: Major livestock disease.",
+            "case_studies": "Indian Gan Chip for indigenous breeds.",
+            "mnemonics": "F-D-B-C (Fodder, Disease, Breed, Credit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Explain the relationship between land reforms and agricultural productivity. Also, discuss various difficulties in designing and implementation agriculture friendly land reforms policies in the country.",
+          "answer": "**Kumarappa committee** identified\nland as a hindrance to growth\nwhich led to introduction of\nland reforms in 1950s.\n\n### **Land Reform**\nabolition of       Tenancy        Ceiling\nintermediaries     reforms        and\n                                  consolidation\n\n### **Land Reform improved Productivity**\n(1) Abolition of Rentier Class\nimproved surplus with\nagriculturalists -> Increased investments\n(2) Land to tiller allowed\naccess to credit -> better\nquality inputs\n(3) As per **Amartya Sen**\nSmall farmers are more\nefficient **Example:** Japan",
+          "fodder_material": {
+            "data_definitions": "Land Reforms: Abolition of intermediaries, tenancy, ceiling.",
+            "case_studies": "Kumarappa Committee.",
+            "mnemonics": "A-T-C (Abolition, Tenancy, Ceiling)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Explain the relationship between land reforms and agricultural productivity. Also, discuss various difficulties in designing and implementation agriculture friendly land reforms policies in the country.",
+          "answer": "(4) Cooperative farming allows\nPooling of resources -> increase\nproductivity\nHowever, some economists argue\nthat Land reforms Reduced\nagricultural productivity ->\n(1) led to fragmentation of land\n- low yield and marketable\nsurplus\n(2) Shifted tenancy underground ->\ninformal contracts -> no access\nto credit\n(3) Thwarted Mechanization\nIndia - 25-40% Mechanization v/s USA - 95%\n\n### **Difficulties in Land Reform policies**\n(1) Land is under State list ->\nleads to varying policies\n(2) Presumptive land titling ->\nincreases litigation\n(3) Lack of land records\nmodernization",
+          "fodder_material": {
+            "data_definitions": "Mechanization: India (25-40%) vs USA (95%).",
+            "case_studies": "Presumptive land titling issues.",
+            "mnemonics": "F-T-M (Fragmentation, Tenancy, Mechanization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Land reforms in India.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Explain the relationship between land reforms and agricultural productivity. Also, discuss various difficulties in designing and implementation agriculture friendly land reforms policies in the country.",
+          "answer": "(4) Lack of coordination between various Ministries handling land.\n(5) Land leasing seen as a symbol of feudalism.\n\n### **Way Forward**\n(1) Shifting Agriculture to Concurrent list\n(2) Bringing states on-board for adopting **Model Land leasing Act, 2017**\n(3) Digitization of Land Records to be Pushed\n(4) Established Land Banks to increase the availability of Land.\n(5) Legalizing Contract farming in India\n\nLand is an intergenerational asset, its value needs to be unlocked for turning Agriculture into an enterprise.",
+          "fodder_material": {
+            "data_definitions": "Model Land Leasing Act, 2017.",
+            "case_studies": "Land Banks.",
+            "mnemonics": "C-M-D-L-C (Concurrent, Model Act, Digitization, Land Banks, Contract farming)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Community institutions in agriculture offer small farmers an opportunity to increase their productivity, income, and resource efficiencies. In light of this statement, enumerate the various challenges faced by the Farmers Producer Organisations (FPO's) in the country and suggest measures to reform them.",
+          "answer": "83% of small and marginal\nfarmers account for 48% of\nland holdings. Further 22%\nof farmers live below poverty\nline.\nIn this light Prime Minister\nannounced the target of\ncreating 10,000 FPOs\n\n### **Benefit of FPOs**\n- Increased bargaining\npower of farmers\n- Access to credit\n**Example:** Agricultural Infrastructure\nfund for FPOs\n- Pooling resources\nfor collective growth\n- Information sharing\nEase of farming to adapt best\n**Example:** FPO module practices\non E-Nam",
+          "fodder_material": {
+            "data_definitions": "FPO: Farmers Producer Organisation.",
+            "case_studies": "Agricultural Infrastructure Fund.",
+            "mnemonics": "B-A-P-I (Bargaining, Access, Pooling, Information)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Community institutions in agriculture offer small farmers an opportunity to increase their productivity, income, and resource efficiencies. In light of this statement, enumerate the various challenges faced by the Farmers Producer Organisations (FPO's) in the country and suggest measures to reform them.",
+          "answer": "### **Challenges faced by FPOs**\n(1) Poor Organisational skills\n   - due to low awareness among farmers\n\n(2) Lack of land pooling among farmers for collaborative farming\n\n(3) Inequality among farmers\n   - benefits usurped by large farmers only\n\n(4) Inadequate extension services to farmers ->\n   lack of relevant market information\n\n(5) Low access to credit as banks hesitate to lend to FPOs\n\nTherefore 5000 FPOs formed in last 8 years have seen limited success",
+          "fodder_material": {
+            "data_definitions": "FPO challenges: Organizational, land pooling, inequality, extension, credit.",
+            "case_studies": "Limited success of 5000 FPOs.",
+            "mnemonics": "O-L-I-E-C (Organizational, Land, Inequality, Extension, Credit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) Community institutions in agriculture offer small farmers an opportunity to increase their productivity, income, and resource efficiencies. In light of this statement, enumerate the various challenges faced by the Farmers Producer Organisations (FPO's) in the country and suggest measures to reform them.",
+          "answer": "### **Way Forward**\n(1) Hand-holding to FPOs by government in the initial stages.\n(2) Credit guarantee fund on the lines of MSME sector for FPOs.\n(3) Encourage cooperative farming for increasing market surplus.\n(4) Contract farming for better price realization. **Example:** NESTLE's contract with Punjab farmers increased income of farmers.\n(5) Capital investment in agriculture by lending to FPOs out of Agriculture Infrastructure fund.\n\nThus, FPOs can be game-changer for turning agriculture into an enterprise.",
+          "fodder_material": {
+            "data_definitions": "Credit Guarantee Fund: Risk mitigation for lenders.",
+            "case_studies": "Nestle contract farming (Punjab).",
+            "mnemonics": "H-C-C-C-C (Hand-holding, Credit, Cooperative, Contract, Capital)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) The fundamental problem in agriculture is not the availability of resources, but their inefficient use. Comment.",
+          "answer": "**Ashok Dalwai Panel** to double farmers' income stressed on the need to reduce input costs and enhancing their efficiency.\n\n### **Problem of Inefficient Use**\n1) Land\n-> fragmentation of land - 1.05 ha per farmer\n-> 83% of small and marginal farmers account for 48% of land holdings\n-> Problem of fallow lands due to tenancy restrictions\n\n2) Water\n-> Agriculture accounts for 85% of fresh water use\n-> highest rate of ground water extraction in the world\n-> Virtual water export due to perverse incentives\n**Example:** Sugarcane in Vidharba",
+          "fodder_material": {
+            "data_definitions": "Virtual Water: Water used in production of exported goods.",
+            "case_studies": "Sugarcane in Vidarbha (water-intensive).",
+            "mnemonics": "L-W (Land, Water)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) The fundamental problem in agriculture is not the availability of resources, but their inefficient use. Comment.",
+          "answer": "3) Labour\n- 20% of GDP and 45% of employment -> unemploment pressure\n- Problem of disguised unemployment -> zero net addition to total product\n\n4) Credit\n-> 40% of finances still by Non-Institutional sources for Subsistence Purpose.\n-> 8.3% of AGDP for subsidies v/s 3% for Investments\n\n5) Soil\n- Fertilizer imbalance\n  ideal - 4:3:1\n  Actual - 7:3:1\n  | Urea, Phosphorous, Potassium\n- Lack of integrated Nutrient management\nGreen Revolution started the trend of Input-intensive",
+          "fodder_material": {
+            "data_definitions": "Fertilizer Imbalance: Ideal 4:3:1 (N:P:K).",
+            "case_studies": "Green Revolution input-intensive model.",
+            "mnemonics": "L-C-S (Labour, Credit, Soil)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) The fundamental problem in agriculture is not the availability of resources, but their inefficient use. Comment.",
+          "answer": "agriculture, which needs to\nbe reversed by ->\n1) Nudging states to adopt\n**Model Land leasing Act, 2017**\n2) Promoting Micro-Irrigation\nthrough support for\nsmall farmers\n3) Crop diversification through\nhigher MSP for millets\n4) Stricter compliance with\npriority sector lending\nnorms\n5) Increased spending\non R&D to improve\ncrop yield\n6) Promoting Technologies\nfor Precision agriculture\nTherefore to improve income\nof farmers, enhancing\ninput efficiency is a\nmust.",
+          "fodder_material": {
+            "data_definitions": "Precision Agriculture: Technology-based farming.",
+            "case_studies": "Model Land Leasing Act, 2017.",
+            "mnemonics": "L-M-C-P-R-T (Land, Micro-irrigation, Crop diversification, PSL, R&D, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Commercialization of agriculture into agribusiness is necessary to uphold the spirit of farming as a profitable venture. Discuss in light of changes needed in agriculture marketing. Analyze the recent govt initiatives in supporting the transformation of agriculture into enterprise.",
+          "answer": "Structural transformation in the economy requires weaning away labour from agriculture to manufacturing.\n\nCommercialization of agriculture involves shift in production values from subsistence to for market - 'fork to farm' strategy.\n\n### **Issues in Marketing:**\n-> Restrictive Regime - farmers forced to sell only within APMS\n-> Fragmented in Nature (2500 APMCs and 4000 Gramin Haats)\n-> Pro-trader **Example:** only 15-30% of price paid by customers reach farmers\n-> Lack of access: APMC serves an area of 450km^2 against 80km^2 suggested by **MS Swaminathan**\n-> Lack of Infrastructure",
+          "fodder_material": {
+            "data_definitions": "Commercialization: Shift from subsistence to market-oriented farming.",
+            "case_studies": "MS Swaminathan Committee on APMC reach.",
+            "mnemonics": "R-F-P-A-I (Restrictive, Fragmented, Pro-trader, Access, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Commercialization of agriculture into agribusiness is necessary to uphold the spirit of farming as a profitable venture. Discuss in light of changes needed in agriculture marketing. Analyze the recent govt initiatives in supporting the transformation of agriculture into enterprise.",
+          "answer": "### **Changes needed in Agricultural Marketing**\n(1) Choice to farmers to sell his produce anywhere.\n(2) Promotion of Intra-state and Inter-state trade for better price realization.\n(3) Abolition of Middleman to allow benefits to reach to farmers.\n(4) Expand the number of APMCs to enhance the reach for small and Marginal farmers.\n(5) Infrastructure at APMCs to be upgraded for sorting and grading & packaging facilities.\n\n### **Government initiatives**\n(1) **Model APMC Act, 2017**\n - As agriculture is a state subject -> nudge states for reform.",
+          "fodder_material": {
+            "data_definitions": "Model APMC Act, 2017: Reforms in agricultural marketing.",
+            "case_studies": "APMC reforms.",
+            "mnemonics": "C-P-A-E-I (Choice, Promotion, Abolition, Expansion, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shubhra_Roy_Rank_147_2025_GS3_1.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Commercialization of agriculture into agribusiness is necessary to uphold the spirit of farming as a profitable venture. Discuss in light of changes needed in agriculture marketing. Analyze the recent govt initiatives in supporting the transformation of agriculture into enterprise.",
+          "answer": "(2) **e-NAM**\n. digital platform to connect\nAPMCs across states\n\n(3) Agricultural Export Policy 2018\n. target of $60 billion exports\nby 2022\n\n(4) **PM-KISAN**\n. direct benefit transfer to\nimprove private investment\nin agriculture\n\nThough these reforms have\nhelped in [3% growth of agriculture despite\nPandemic\n$50 billion of export\ntarget met]\nHowever further reforms\nrequired ->\n(1) Agriculture Marketing in\nConcurrent list (**MS Swaminathan\nCommittee**)\n(2) Focus on infrastructure to\ntransition into Secondary\nAgriculture",
+          "fodder_material": {
+            "data_definitions": "e-NAM: National Agriculture Market.",
+            "case_studies": "PM-KISAN (DBT).",
+            "mnemonics": "E-A-P-C-F (e-NAM, Export policy, PM-KISAN, Concurrent list, Focus on infrastructure)."
+          }
+        }
+      ]
+    }
+  ]
+}

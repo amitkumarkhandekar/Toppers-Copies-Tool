@@ -1,0 +1,968 @@
+{
+  "candidate_name": "Srishti Mishra Rank Na 2025",
+  "candidate_rank": "",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-28 14:12:29",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 2
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain Baumol's inventory model approach to money demand.",
+          "answer": "According to **Baumol's theorem**:\n\n(i) Individual can hold money in 2 ways:\n1. **Money terms (real)**\n2. **Bonds**\n\n(ii) The **opportunity cost** of holding money is the interest foregone on holding it as bonds.\n\nAs shown by equation $C = \\sqrt{\\frac{2bY}{r}}$:\n(i) **Money demand (C)** has direct relation with **income (Y)** because more income raises the ways in which transactions can be done. So transactional demand rises.",
+          "fodder_material": {
+            "data_definitions": "Baumol's model treats money as an inventory for transactions, balancing brokerage costs against interest earnings.",
+            "case_studies": "N/A",
+            "mnemonics": "BIT: Bonds, Income, Transactional demand."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain Baumol's inventory model approach to money demand.",
+          "answer": "(ii) Direct relation with **brokerage cost (b)** since higher brokerage will reduce frequency of extracting money, so more will be held by the people.\n\n(iii) Indirect relation with **interest (r)**. Higher interest on bonds will incentivize people to save in that form as it raises opportunity cost of holding money.\n\n### **Criticisms of the model**\n(1) Other assets (like equity, debentures) not considered → taken up in **Tobin's theory**.\n\n(2) Savings concept not elucidated.\n\nThus, Baumol's model was an early model that was built upon by following economists like **Tobin & Friedman QTM**.",
+          "fodder_material": {
+            "data_definitions": "The model highlights the trade-off between the convenience of cash and the interest-earning potential of bonds.",
+            "case_studies": "N/A",
+            "mnemonics": "B-I-R: Brokerage, Income, Rate of interest."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Tobin's Portfolio Balance model as an improvement over Baumol's model.",
+          "answer": "**Tobin's Portfolio Balance model** was an improvement on Baumol's model:\n\n$Md = f [re, rd, rb, i]$\n\nAccording to Tobin's model:\n(i) **Md** is dependent on returns on various assets like equity, debenture, bonds, etc.\n(ii) This is called the **portfolio approach** as it takes a portfolio of assets into account.\n(iii) Rise in returns on any of these assets will reduce demand for money as people will keep money in these assets.",
+          "fodder_material": {
+            "data_definitions": "Portfolio balance model suggests individuals diversify assets to manage risk and return.",
+            "case_studies": "N/A",
+            "mnemonics": "D-A-R: Diversification, Assets, Returns."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Tobin's Portfolio Balance model as an improvement over Baumol's model.",
+          "answer": "Tobin assumed homogenous macroeconomic behavior for this model.\n\n(v) An extension of this was Tobin's theory that defines returns in international terms.\n\n### **CRITICISMS**\n\n(i) Macroeconomic behavior homogeneity was questioned. But Tobin answered that assuming all individuals are rational, behavior can be extrapolated to macro level.\n\n(ii) No policy suggestion.\n\nTobin's theory was an improvement over earlier theories but still didn't provide policy support.",
+          "fodder_material": {
+            "data_definitions": "Homogeneity assumption: All agents react identically to changes in asset returns.",
+            "case_studies": "N/A",
+            "mnemonics": "H-R-P: Homogeneity, Rationality, Policy-gap."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What are Club Goods and how are they allocated?",
+          "answer": "**Club goods** are those that can be excludable but are non-rivalrous. They lie in the middle of the spectrum between pure private goods and pure public goods.\n\n### **Allocation of Club Goods**\n\n(i) These goods are limited in scope and therefore need to be allocated efficiently.\n\n(ii) Use of **entry-barriers**\n**Example:** membership to a pool house, only those with member-card can enter. Others are excluded.\n\n(iii) Since these goods are semi-private they are funded by individuals and aim is to avoid free-ridership.",
+          "fodder_material": {
+            "data_definitions": "Club goods: Excludable but non-rivalrous (e.g., Netflix, private clubs).",
+            "case_studies": "Private gym memberships, gated community parks.",
+            "mnemonics": "E-N: Excludable, Non-rivalrous."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What are Club Goods and how are they allocated?",
+          "answer": "(iv) Price is set equal to where **MC=MR** to ensure maximum profit is earned.\n\nThus, instead of producing at **MC=AR** quantity of q1, it is restricted to q where **MC=MR** and there is no misuse.\n\nNon-Excludable nature allows club goods to remain profitable through entry barrier allocation system.",
+          "fodder_material": {
+            "data_definitions": "Profit maximization for club goods occurs where Marginal Cost equals Marginal Revenue.",
+            "case_studies": "N/A",
+            "mnemonics": "M-M: Marginal Cost = Marginal Revenue."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the Coase Theorem in the context of negative externalities.",
+          "answer": "**Coase Theorem** is a property-allocation theorem that aims to resolve negative externalities and overexploitation of resources.\n\nTaking case of a fishpond which fishermen depend on economically and the introduction of a steel firm that pollutes the pond, property rights can be allocated to ensure both parties are at equilibrium.\n\n### **Case 1 All rights to steel firm**\n\nAs shown, all rights begin with steel firm at Z where money is allocated equally to both the firm and the fishermen. Now, fishermen can pay to reduce pollution to reach A where ICs of both are tangent to each other representing **pareto optimality**.",
+          "fodder_material": {
+            "data_definitions": "Coase Theorem: If property rights are well-defined and transaction costs are low, parties can bargain to an efficient outcome.",
+            "case_studies": "Pollution control in industrial zones.",
+            "mnemonics": "P-P: Property rights, Pareto optimality."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the Coase Theorem in the context of negative externalities.",
+          "answer": "Similarly **CASE 2** where all property rights belong to fishermen.\n\nIn this case, at Z, all property rights belong to the fishermen. Steel firm can pay fishermen to allow them to pollute such that new equilibrium is reached at A where ICs is tangent to ICf and both are at **Pareto Optimality**.\n\nThus, Coase theorem defines property rights to allow market to reach Pareto Optimality and control over utilization of common resources.",
+          "fodder_material": {
+            "data_definitions": "Bargaining leads to efficiency regardless of initial allocation of rights.",
+            "case_studies": "N/A",
+            "mnemonics": "B-E: Bargaining, Efficiency."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the Keynesian demand for money.",
+          "answer": "**Keynesian demand for Money** is based on 3 forms of money dd:\n\n(1) Transactions dd\n(2) Precautionary dd } M1 = L1 (Y)\n(3) Speculative dd } M2 = L2 (r)\n\nM = M1 + M2 = L1 (Y) + L2 (r)\n\n### **Regressive Expectations model:**\n\nSince expectations are regressive, interests are expected to be low. As a result, speculative dd for money is high & fluctuating. This leads to high uncertainty in bonds market and pushes interests to fall further.\n\"What you expect is what will happen\".",
+          "fodder_material": {
+            "data_definitions": "Speculative demand: Money held to profit from expected changes in interest rates.",
+            "case_studies": "N/A",
+            "mnemonics": "T-P-S: Transactional, Precautionary, Speculative."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Arrow's Impossibility Theorem.",
+          "answer": "The **Impossibility theorem by Arrow** which sought to showcase the difficulty of predicting outcomes in a democracy was critiqued by Amartya Sen & Buchanan.\n\n### **ARROW'S Impossibility Theorem**\n\n① Assumptions:\n(i) **Transitivity of choices**\n**Example:** if A > B and B > C then A > C\n\n(ii) **Completeness of the bundles**\n**Example:** A ~ A is fully defined.\n\n(iii) **Reflexivity of the bundles**\n**Example:** A ~ A\n\n(iv) Individual choices can be extended to the overall population.",
+          "fodder_material": {
+            "data_definitions": "Arrow's Theorem: No rank-order voting system can convert individual preferences into a consistent social preference.",
+            "case_studies": "N/A",
+            "mnemonics": "T-C-R: Transitivity, Completeness, Reflexivity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Arrow's Impossibility Theorem.",
+          "answer": "(2) According to the model, people are given 3 choice situations using 2 bundles each: [Rank order preference & Irrelevant variable approach]\n\n(i) Between A & B, society prefers A > B\n(ii) Between B & C, society prefers B > C\n(iii) Now, third variable C is presented alongside A and society prefers C > A\n\n⇒ This violates rule of transitivity since A > B & B > C means A > C.\n\nThus Arrow showed that democratic systems and macroeconomic choice cannot be modelled due to the transitive impossibility of the choices.\n\nThis was critiqued by many economists:\n\n(i) **Buchanan:**\nIndividual choices cannot be attributed to the economy as a whole.",
+          "fodder_material": {
+            "data_definitions": "Social choice theory: The study of aggregating individual preferences into collective decisions.",
+            "case_studies": "N/A",
+            "mnemonics": "V-T: Violation of Transitivity."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Arrow's Impossibility Theorem.",
+          "answer": "**Example:** one person may prefer A > B, B > C => and also A > C. whereas another may prefer C > A. Since choice is subjective, it cannot be given a macroeconomic constant.\n\nii) **Amartya Sen** criticized the methodology or approach of the model, particularly speaking on democratic nature of government and goods allocation.\n\nThus, Arrow's Theorem was somewhat flawed and therefore followed by the **Capabilities Approach** to public expenditure and distribution.",
+          "fodder_material": {
+            "data_definitions": "Capabilities Approach: Focuses on what people can actually do and be, rather than just utility.",
+            "case_studies": "Amartya Sen's critique of social choice.",
+            "mnemonics": "S-C: Sen's Capabilities."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the theories of public expenditure.",
+          "answer": "Theories of public expenditure evolved through the **Pigou-marshall theory**, **wagners hypothesis**, **Peacock-wiseman** as well as **Adam Smith's Canons of Taxation**.\n\nPublic Expenditure refers to the spending that government undertakes for purpose of socio-economic upliftment in the country. It is a function of:\n(i) Welfare state\n(ii) Social requirements\n(iii) Economic stability\n(iv) Developing nature of economy\n(v) Revenue collected\n\n### **Theories of Public Expenditure**\n\n(i) Initial theory was given by **marshall-Pigou** that stated:",
+          "fodder_material": {
+            "data_definitions": "Public expenditure: Government spending to provide public goods and services.",
+            "case_studies": "N/A",
+            "mnemonics": "W-P-P: Wagner, Peacock, Pigou."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the theories of public expenditure.",
+          "answer": "\"Expenditure should be distributed in such a way that every last unit of money spent on each sector yields equal real returns\".\nIn a way, this theory was an extension of the **equi-marginal utility function** of consumer equilibrium theory [ Mux / Px = Muy / Py = Mum ]\n\n(2) This theory was followed by **wagner's hypothesis**.\n\nAccording to this theory, growth in the economy (GDP) leads to increase in public expenditure due to:\n(i) Rising role of state\n(ii) Increase in local governance (decentralization of expenditure leads to more expenses).\n(iii) Administration increases -> further raises public expenditure.",
+          "fodder_material": {
+            "data_definitions": "Wagner's Law: Public expenditure increases as an economy grows.",
+            "case_studies": "N/A",
+            "mnemonics": "E-M-U: Equi-Marginal Utility."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the theories of public expenditure.",
+          "answer": "There is thus an exponential increase in public expenditure.\n\n(2) As opposed to Wagner's continuous growth, **Peacock-Wiseman** provided a model of discontinuous increments of public expenditure.\n\nAccording to this model, expenditure does not increase continuously. Instead there are periods of constant expenditure interspersed with increments due to:\n\n(i) Political events (**Example:** election period sees rise in programmes with higher spending).\n\n(ii) Budget sessions (**Example:** Finance Commission, devolution of funds).",
+          "fodder_material": {
+            "data_definitions": "Peacock-Wiseman: Displacement effect causes public expenditure to rise in steps.",
+            "case_studies": "N/A",
+            "mnemonics": "D-I-S: Discontinuous Incremental Steps."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the theories of public expenditure.",
+          "answer": "(4) **Adam Smith's canons of Taxation** provide a roadmap for effective tax rules.\n\n(i) Equality / Equity\n(ii) Certainty\n(iii) Economy\n(iv) Convenience\n\nThis is supplemented by **Laffer curve theory** that shows effectiveness of taxation on total tax revenue.\n\nOverall, public expenditure models have endeavored to reflect the changing role of government in a mixed economy with aims being:\n(i) Allocative efficiency &\n(ii) Distributional justice\nalong with fiscal prudence and consolidation.",
+          "fodder_material": {
+            "data_definitions": "Laffer Curve: Relationship between tax rates and tax revenue.",
+            "case_studies": "N/A",
+            "mnemonics": "E-C-E-C: Equality, Certainty, Economy, Convenience."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "How does taxation influence social choice and internalize externalities?",
+          "answer": "Taxation is an economic policy wielded by the government that can influence quantity consumed / produced of a product and contribute to government total revenue figures.\n\nTaxation is often used as a method of influencing social choice by internalizing negative externalities and allowing for distributional justice through effective reallocation of tax revenue.\n\n1) Case of negative externality of production.\n\nTaking a situation where a firm is producing paint which is releasing harmful toxins in the environment, it can be shown that it has negative impact on 3rd party, i.e. local residents.",
+          "fodder_material": {
+            "data_definitions": "Negative externality: Cost suffered by a third party as a result of an economic transaction.",
+            "case_studies": "Carbon tax, Pigouvian taxes.",
+            "mnemonics": "I-N-E: Internalizing Negative Externalities."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "How does taxation influence social choice and internalize externalities?",
+          "answer": "Since marginal private costs (MPC) is lower than marginal social cost (MSC) of pollution, the quantity produced (Qp) is greater than socially optimum quantity (Qs) where MSC=MSB.\nThis creates deadweight loss of ΔABC.\n\n### **After Taxation**\n\nTaxing the firm can shift its MPC curve upwards to intersect MSC such that ΔABC is internalized as quantity falls to socially optimum level Qs.",
+          "fodder_material": {
+            "data_definitions": "Deadweight loss: Loss of economic efficiency when the free market equilibrium is not Pareto optimal.",
+            "case_studies": "N/A",
+            "mnemonics": "M-P-C: Marginal Private Cost."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "How does taxation influence social choice and internalize externalities?",
+          "answer": "Thus, tax can ensure social costs are considered.\nThis is seen in the form of:\n① Carbon tax\n② Carbon credit\n**Example:** Carbon Border Taxation Agreement, European Union.\n\n② Taxation can Reduce social inequities, **Example:** Capital levies.\n\n### **Equalization impact:**\nIn post-war scenario: during war, soldiers, lay men suffer while capitalists earn profits. Capital levy can be used to redistribute these unfair earnings.",
+          "fodder_material": {
+            "data_definitions": "Capital levy: A tax on the capital or wealth of an individual or corporation.",
+            "case_studies": "EU Carbon Border Adjustment Mechanism (CBAM).",
+            "mnemonics": "C-C: Carbon Tax, Capital Levy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Government Budgeting.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "How does taxation influence social choice and internalize externalities?",
+          "answer": "(ii) Liquidation of assets allows government to prioritize spending such that welfare goals can be targeted.\n**Example:** Disinvestment of Air India. Returns can now be spent on government schemes.\n\n(3) Change social behaviour by taxing consumers.\n**Example:** Smokers.\n\nThis can influence smoker to reduce/control this habit & thus aid a healthier population.\n\nThus, tax acts as a method of equalizing welfare, reducing adverse externalities & encouraging good behavior while also aiding government revenue growth.",
+          "fodder_material": {
+            "data_definitions": "Sin tax: Tax on goods considered harmful to society (e.g., tobacco, alcohol).",
+            "case_studies": "Air India disinvestment.",
+            "mnemonics": "S-W-E: Sin tax, Welfare, Equalization."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the poverty trends in India before 1991.",
+          "answer": "Before the LPG policy of 1991, Indian poverty rates were high along with very high inequality. Poverty was a function of economic growth, population growth & social welfare.\n\n### **Poverty Trend Before 1991**\n\n1st, 2nd | 3rd, 4th | 5th, 6th\nEconomic growth | 4.2% 4.2% | 3%, 4% | 5.8%, 6.2%\nPopulation growth | 2.2 2.2 | 2.5% | 2.5%\nPer capita income growth | 2% 2% | ~ 1% | ≈ 3.5%",
+          "fodder_material": {
+            "data_definitions": "Poverty: State of being extremely poor, lacking basic human needs.",
+            "case_studies": "N/A",
+            "mnemonics": "P-G-I: Poverty, Growth, Inequality."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze the poverty trends in India before 1991.",
+          "answer": "According to per capita income trends:\n(i) Structural retrogression during 1970s led to fast rise in poverty.\n(ii) Structural shocks, oil crisis of 1973, subsequent famines and skewed defense expenditure led to a weak social welfare scenario.\n(iii) Dependence on PL480 (food insecurity), overdependence on agriculture added to poverty burden.\n\nHowever, per capita income is inadequate measure of poverty:\n(i) Indira Gandhi's emergency period saw a rise in poverty due to forced schemes **Example:** rehabilitation/ vasectomy /tubectomy etc.\n(ii) 20 point Programme & socialist nature increased welfare role.\n(iii) Green Revolution & rise in labour productivity (Prof. Nagraj) led to lower poverty.\n\nThus, before 1991, poverty was not a targeted goal but overtime, saw greater focus.",
+          "fodder_material": {
+            "data_definitions": "Structural retrogression: Decline in economic performance due to structural issues.",
+            "case_studies": "20-Point Programme.",
+            "mnemonics": "S-S-P: Structural shocks, Social welfare, Poverty."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "What is meant by 'Crony-socialism' in the context of pre-1991 India?",
+          "answer": "**Crony-socialism** refers to the nexus between the socialist state and the constituents of economy within, particularly the PSUs and the few licensed private players.\n\n### **Crony socialism in Pre 1991 India**\n\n(1) License Raj promoted very few private players in consumer industry.\n\n(2) PSUs were the commanding heights of the economy [Industrial Policy Resolution 1956] such that they became the strongholds of the government.\n\n(3) Excessive political interference led to apathy in output production & inefficiencies in the industry.\n\n(4) Socialist planning led to skewed development.\n**Example:** excessive focus on capital industry, agriculture was ignored.",
+          "fodder_material": {
+            "data_definitions": "Crony socialism: Economic system where success in business depends on close relationships between business people and government officials.",
+            "case_studies": "License Raj.",
+            "mnemonics": "L-P-S: License, PSUs, Socialist planning."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "What is meant by 'Crony-socialism' in the context of pre-1991 India?",
+          "answer": "### **Stigmatized Capitalism**\n\n(1) As a result of the skewed policy, some industries were able to excel while other sectors perished.\n**Example:** 1980 3rd IPR allowed growing up of some sectors → these grew in 1991.\n\n(2) High tariffs/quotas in 1970s (≈400%) led to imbalanced, unstable capital growth.\n\n(3) Globalization led to flooding of domestic markets which crushed sunrise industries that had been heavily protected earlier.\n\nThus, crony-socialism led to adverse effects on capitalist growth in India post liberalization.",
+          "fodder_material": {
+            "data_definitions": "Stigmatized capitalism: A term used to describe the negative perception of private enterprise during the socialist era.",
+            "case_studies": "1980 Industrial Policy Resolution.",
+            "mnemonics": "T-Q-G: Tariffs, Quotas, Globalization."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe India's Foreign Trade Policy (FTP) before 1991.",
+          "answer": "India's foreign Trade Policy before 1991 was based heavily on the concept of import substitution:\n\n### **FTP before 1991 - before 1980 :-**\n\n1. Inward looking policy of production.\n2. Production was heavily skewed to be self-sufficient.\n3. Import substitution: tariff rates were at an average of 400% [highest tariff was 1000%].\n4. Excessive quotas/limits on quantity of imports.\n5. Exports were initially low as production & consumption was almost closed-economy based.\n\nThis led to the structural retrogression of 1970s.",
+          "fodder_material": {
+            "data_definitions": "Import substitution: Trade and economic policy which advocates replacing foreign imports with domestic production.",
+            "case_studies": "N/A",
+            "mnemonics": "I-S-Q: Import Substitution, Quotas."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Describe India's Foreign Trade Policy (FTP) before 1991.",
+          "answer": "### **FTP after 1980s (and before 1991)**\n\n• Some liberalization to correct the Hindu Rate of Growth (≈3%)\n\n• Reduced tariffs from 400% to 150% average under industrial policy Resolution 1980s.\n\n• Allowed imports of capital for industrial growth [**Example:** intermediate goods].\n\n• Export promotion scheme [ECGS] led to increase in automobile parts exports\n\nHence, although overall FTP was import-substituting and inward looking, some liberalization had taken place in 1980s which led to growth rate of 5.8% & 6.2% in the years before the 1991 BOP crisis.",
+          "fodder_material": {
+            "data_definitions": "Hindu Rate of Growth: Low annual growth rate of the Indian economy (around 3.5%) from the 1950s to the 1980s.",
+            "case_studies": "1980s Liberalization.",
+            "mnemonics": "H-R-G: Hindu Rate of Growth."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the Industrial Policy Resolution (IPR) of 1956.",
+          "answer": "Industrial policy Resolution of 1956 was coupled with mahalanobis model to provide a roadmap for the 2nd 5 year plan.\n\n### **IPR 1956**\n\n(i) Public sector units (PSUs) were to be the commanding heights of the economy.\n**Example:** 17 PSUs were to be the industrial backbone.\n\n(ii) Mahalanobis model of growth:\n- Strong capital goods industry.\n- Create capital in bulk to set foundation for industrial growth in India.\n\n(iii) License permit system for other industries **Example:** consumer goods industries were to be given to private sector.",
+          "fodder_material": {
+            "data_definitions": "Mahalanobis Model: Economic model emphasizing heavy industry and capital goods.",
+            "case_studies": "IPR 1956.",
+            "mnemonics": "P-M-L: PSUs, Mahalanobis, License."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the Industrial Policy Resolution (IPR) of 1956.",
+          "answer": "(iv) Very limited scope of private players in large industrial units.\n\n(v) Policy of import substitution with high quota/tariff barriers.\n\n(vi) Focus on self-dependency / self-sufficiency.\n\n(vii) Restriction on FDI/FII, controlled (fixed-floating) exchange rate to ensure BOP stability.\n\n(viii) Limited focus on small & medium industries/cottage industries/linkages with agricultural sector.\n\nAs industrial contribution to GDP was at a meagre 17% at independence, IPR 1956 aimed to boost industrial growth to raise India's GDP and allow for eventual trickle-down of gains to the vast population.",
+          "fodder_material": {
+            "data_definitions": "Trickle-down: Economic theory that benefits for the wealthy will eventually benefit everyone.",
+            "case_studies": "N/A",
+            "mnemonics": "S-S-R: Self-sufficiency, Restrictions."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the state of agriculture at the time of independence.",
+          "answer": "Agricultural condition at the eve of independence were pitiable as it contributed 53% to total GDP with a labour participation rate of 73%\n\n### **Agricultural Public Investment at independence :-**\n\n(i) British drain of wealth of approx ₹ 2.5cr led to an impoverished peasantry.\n\n(ii) Commercialization of agriculture (growth of cash crops at 85% under British) created deficit in subsistence food grain production (fall by 7%).\n\n(iii) Permanent/Ryotwari and mahalwari settlements created exploitative middlemen with no incentive to invest in capital/land.\n=> more than 90% of India's population used wooden tools for ploughing at independence.",
+          "fodder_material": {
+            "data_definitions": "Drain of wealth: Economic theory that British rule led to the transfer of wealth from India to Britain.",
+            "case_studies": "Ryotwari/Mahalwari systems.",
+            "mnemonics": "D-C-E: Drain, Commercialization, Exploitation."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the state of agriculture at the time of independence.",
+          "answer": "### **Public Investment After Independence (Initial Years)**\n\n① Land reforms in the form of abolition of zamindari, tenants rights, illegalization of evictions, land ceiling all contributed to reduced exploitation in agriculture.\n\n② Resolving land fragmentation and policy implementation at state level allowed for space for development in agriculture.\n\n③ Extension of agricultural loans at low interest, replaced middlemen, moneylenders and increased formalization of economy.\n\n### **(Green Revolution)**\n\n① 1980s saw a rise in both public & private investment.\n**Example:** Government built canals for better irrigation.",
+          "fodder_material": {
+            "data_definitions": "Land reforms: Measures to change the laws, regulations, or customs regarding land ownership.",
+            "case_studies": "Abolition of Zamindari.",
+            "mnemonics": "L-R-L: Land Reforms, Loans."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the state of agriculture at the time of independence.",
+          "answer": "(2) However, public investment was slightly skewed in favour of states with better agricultural organization:\n\n-> regions of Punjab, Haryana, Western UP saw greater support from govt **Example:** subsidies on electricity + water + seeds.\n-> regions like eastern UP, Bihar, Jharkhand saw less public investment.\n\nThis led to skewed impact of policy and inequalities amongst farmers.\n\n(3) Rise in private investment and cooperativization allowed govt to take the back seat in investment procedure.\n\nThus, pre-1991 saw a good mix of public & private investment which turned India from a dependent importer (PL480 scheme of USA) to an exporter of surplus gains.",
+          "fodder_material": {
+            "data_definitions": "PL480: US program providing food aid to developing countries.",
+            "case_studies": "Green Revolution regional disparity.",
+            "mnemonics": "S-S-P: Skewed, Subsidies, Surplus."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the challenges of the Green Revolution.",
+          "answer": "Green Revolution was introduced in India by M.S. Swaminathan, an agricultural economist with technological invention of the hybrid variety of seeds and chemical pesticides and fertilizers in the 1980s.\n\n### **[Box: Challenges of Green Revolution]**\n\n1. Social challenges\n2. Unequal implementation of G.R.\n\n- Greater focus in regions of Haryana, Punjab, west UP.\n- Less focus on other regions.\n\n3. This caused backwardness in ignored areas whereas farmers of UP, Punjab got higher return.",
+          "fodder_material": {
+            "data_definitions": "Green Revolution: Period of rapid increase in agricultural production due to high-yielding varieties (HYV) of seeds.",
+            "case_studies": "M.S. Swaminathan's role.",
+            "mnemonics": "H-Y-V: High Yielding Varieties."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the challenges of the Green Revolution.",
+          "answer": "* Landless peasants became even more marginalized\n* Expansion of lands led to conflict with tribal regions (forested units).\n\n### **2) Environmental Challenges**\n* Deforestation saw an increase due to expansion of farmed lands.\n* Excessive water usage → droughts, groundwater exploitation, wastage, etc.\n* Unsustainable use of chemicals (pesticides/fertilizers) reduced soil health and contributed to\n- biomagnification\n- bioaccumulation\n- eutrophication\n\n### **3) Economic/Governmental Challenges**\n* Implementational issues\n**Example:** logistics of canal/transport/procurement/storage/distribution.",
+          "fodder_material": {
+            "data_definitions": "Eutrophication: Excessive richness of nutrients in a lake or other body of water, frequently due to runoff from the land.",
+            "case_studies": "N/A",
+            "mnemonics": "B-B-E: Biomagnification, Bioaccumulation, Eutrophication."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the challenges of the Green Revolution.",
+          "answer": "• Technological issues : coordination of project implementation at ground-level.\n\n### **How could these issues have been avoided?**\n\n① Equal spread of implementation of GR with equal focus on all regions of India.\n\n② Sustainable use of pesticides and water balanced with organic growth to ensure stable development.\n\n③ Long term and holistic planning.\n\nHowever, factors like need for food security, India's distressed rural population & inadequate research on environmental sustainability somewhat justify the difficulties faced. In spite of these difficulties, it is important to realize the gains of GR and work to create an EverGreen Revolution now onwards.",
+          "fodder_material": {
+            "data_definitions": "Evergreen Revolution: Sustainable agricultural growth that maintains ecological balance.",
+            "case_studies": "N/A",
+            "mnemonics": "S-S-P: Sustainable, Stable, Planning."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze India's GDP growth trajectory pre-1991.",
+          "answer": "Between 1950 and 1991, India witnessed many ups and downs in its growth trajectory which were both a reason for and cause of India's policy resolutions.\n\n### **India's GDP growth Pre 1991**\n\nGDP growth rate\n4.2% 4.2% 3% 4% 5.6% 6.2%\n1st SYP 2nd 3rd 4th 5th 6th Time\n1951 1956 1970s 1980-1990\n\n### **Trends & Explanations:**\n(1) 1st & 2nd 5 year Plans [1951-1961]\n=> Growth rate of 4.2%.",
+          "fodder_material": {
+            "data_definitions": "GDP: Total value of goods and services produced in a country.",
+            "case_studies": "Five Year Plans.",
+            "mnemonics": "G-D-P: Growth, Development, Planning."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze India's GDP growth trajectory pre-1991.",
+          "answer": "• Industrial Policy Resolution of 1956 focused on industrial growth based on PSU-centric capital development.\n\n• High public investment in capital growth [mahalanobis model]\n\n• High base effect [due to low growth rate at independence].\n\n• High production of capital & consumer goods.\n\n• High transfer of agricultural disguised unemployment into productive industrial sector.\n\n② 3rd & 4th 5 year plans [1970s]\n\n⇨ Growth rates of 3% and 4%\n\n• Structural retrogression due to losses in sectors like industrial growth, financial sector, administrative inefficiencies, etc.\n\n• External problems like 1973 oil crisis, 1962, 1965, 1971 wars (Pak, China) -",
+          "fodder_material": {
+            "data_definitions": "Disguised unemployment: Situation where more people are employed than are actually needed.",
+            "case_studies": "1973 Oil Crisis.",
+            "mnemonics": "S-R-E: Structural Retrogression, External shocks."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze India's GDP growth trajectory pre-1991.",
+          "answer": "Excessive regulation\n**Example:** size of steel slabs was regulated\n**Example:** Administered price mechanism (APM) led to price inefficiencies\n**Example:** taxation was burdensome.\nPolicy of import substitution\n**Example:** tariff rates as high as 400% (average) and even 1000% (highest)\n**Example:** excessive use of quotas → forced producers to use high cost indigenous raw material\n**Example:** black market formation due to excessive regulation.\n\nLicense Permit Raj reduced private sector to a puppet - restricted growth.\n\nFall in growth rate\n\nInefficiencies in PSUs:\n① political interference\n② lethargic performance\n③ high inefficiencies in production\n④ mismanagement & corruption",
+          "fodder_material": {
+            "data_definitions": "Administered Price Mechanism (APM): Prices set by the government rather than market forces.",
+            "case_studies": "License Permit Raj.",
+            "mnemonics": "A-P-M: Administered Price Mechanism."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Analyze India's GDP growth trajectory pre-1991.",
+          "answer": "③ 5th + 6th 5 Year Plans [1980s to 1991]\nGrowth rate of 5.8% and 6.2%.\n\n④ 3rd Industrial policy resolution of 1980 created beneficial changes:\n\n→ some liberalization of the economy\n↳ reduction in average import tariff from 400% to 150%\n↳ Expanded scope of private sector participation\n© Gains in labour productivity (Professor Nagraj) **Example:** due to GR, labour laws, etc.\n© Green Revolution, White Revolution, Yellow Revolution gains (no longer dependent on PL480 imports)\n© Expansion of exports through ECGS\n© Tax was simplified and regulations eased:\n© High base effect due to low 1970s growth.\nThus, GDP growth is a function of various factors, especially policies of the government. Pre 1991 India saw initial years of trend rate of growth followed by retrogression which was resolved temporarily until the 1991 BoP crisis.",
+          "fodder_material": {
+            "data_definitions": "BoP Crisis: Balance of Payments crisis, where a nation cannot pay for essential imports or service its debt.",
+            "case_studies": "1991 BoP Crisis.",
+            "mnemonics": "L-G-W: Liberalization, Green Revolution, White Revolution."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the features of industrial growth in pre-1991 India?",
+          "answer": "Industrialization in Pre-1991 was characterized by heavy focus on PSUs and command-and-control economy.\n\n### **Industrial Growth pre 1991, features :-**\n(1) PSUs were the commanding heights of the economy.\n**Example:** 17 PSUs for basic industrial goods.\n(2) Import substitution policies.\n(3) High tariffs (approx. ~ 400% average).\n(4) High quotas on imports.\n(5) Restricted free trade created a closed economy.\n\n(3) License Raj system that allowed limited, controlled and directed private sector inherent in selected sectors.",
+          "fodder_material": {
+            "data_definitions": "Command-and-control economy: System where the government determines what goods are produced, how much is produced, and the price at which the goods are sold.",
+            "case_studies": "N/A",
+            "mnemonics": "P-I-L: PSUs, Import substitution, License Raj."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the features of industrial growth in pre-1991 India?",
+          "answer": "### **④ Trend in growth of industry:-**\n\n| 1st, 2nd FYP | 3rd, 4th FYP | 5th, 6th FYP |\n| :--- | :--- | :--- |\n| High growth due to | Structural regression | Semi-liberalization |\n| - High public investment (big push) | - PSUs inefficiency | - 1980s IPR |\n| - High base effect due to low growth at independence | - Excessive regulation | - reduced regulation **Example:** tariffs |\n| | - black marketing | - opening up of industry to world economy |\n\n### **Was this trend responsible for diversified industrialization?**\n\nYES -> increase in industrial goods from 17 industries in 1956 to >800 in 1991.\n-> Regional stability and expansion due to focus of government to reach backward regions of India to ensure inclusive development.",
+          "fodder_material": {
+            "data_definitions": "Diversified industrialization: Expansion of the industrial base into various sectors.",
+            "case_studies": "N/A",
+            "mnemonics": "R-S-I: Regional, Stability, Inclusive."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the features of industrial growth in pre-1991 India?",
+          "answer": "→ Growth of banking services in all regions with extension of branches in both rural and urban areas.\n\n→ Growth and sustenance of cottage industries (SMEs) due to adequate protection by government.\n\n→ Sunrise industries were protected due to import-substitution policy allowing for growth + expansion.\n\n→ Agri-industry linkages established.\n**Example:** raw material and manufacturing.\n\nNO \n→ Inadequate space for growth of private sector.\n→ Excessively controlled and regulated atmosphere led to black market proliferation.\n→ Inefficient production and APM caused wastage of resources.\n→ Lack of FDI/FII/capital inflow and inadequate IP rights laws crushed innovation and diversification.\n→ Excessive protection created lethargy & complacency.",
+          "fodder_material": {
+            "data_definitions": "Sunrise industries: Industries that are in their infancy but are expected to grow rapidly.",
+            "case_studies": "N/A",
+            "mnemonics": "S-A-L: SMEs, Agri-linkages, Lethargy."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "What were the features of industrial growth in pre-1991 India?",
+          "answer": "Thus, Indian government's industrial policies played a role in diversification of industry in the regional sense but not so in the industry - growth sense. It was the 1991 liberalization that saw India make leaps in industrial diversification.",
+          "fodder_material": {
+            "data_definitions": "1991 Liberalization: Economic reforms that opened the Indian economy to global markets.",
+            "case_studies": "1991 Reforms.",
+            "mnemonics": "L-D-G: Liberalization, Diversification, Growth."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the structural retrogression of the 1970s.",
+          "answer": "During the 3rd & 4th Five Year Plan, India's growth rate was at its lowest of 3% and 4% respectively. This was due to the structural retrogression faced during 1970s.\n\n### **Structural Retrogression due to industrial policy:**\n\n(i) Inefficient PSUs management\n\n### **[Diagram/Flowchart]:**\nProblems\n- APM creating demand-supply mismatch and wastage of resources\n- excessive political interference\n- inadequate administrative acuity\n- lethargic performance due to political safety net\n- excessive regulation of output -> burden on firms\n- overemployment -> inefficient production",
+          "fodder_material": {
+            "data_definitions": "Structural retrogression: A decline in the structural efficiency of an economy.",
+            "case_studies": "1970s economic stagnation.",
+            "mnemonics": "A-P-M: Administered Price Mechanism, Political interference, Mismanagement."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the structural retrogression of the 1970s.",
+          "answer": "(ii) Excessive import-substituting policy decisions:\n\n* Rate of average tariff was ≈ 400%.\n* Highest tariff rate: 1000%.\n* Quotas created greater restriction on cheap imports.\n\nResults: \n→ High cost Indian raw material had to be used → inefficiency\n→ Inflation in the economy\n→ Black marketing → unreported growth → fall in GDP.\n\n(iii) License permit Raj:\n\n* Private sector role was restricted to consumer goods sector.\n* Excessively controlled, low incentive of investments further dampened growth.",
+          "fodder_material": {
+            "data_definitions": "License Permit Raj: System of licenses, regulations, and red tape required to set up and run businesses in India.",
+            "case_studies": "N/A",
+            "mnemonics": "T-Q-L: Tariffs, Quotas, License Raj."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain the structural retrogression of the 1970s.",
+          "answer": "(iv) External policy\n- Fixed exchange rate\n- Restrictions on FDI/FII hampered investment & technology transfer - hurt industrial growth\n\n(v) Inadequate laws/policy:\n- Taxation was excessive & broad\n- Administered Price Mechanism created regulation of markets\n- Inadequate labour laws\n\nAs a result of these industrial policies, structural retrogression was experienced in the 1970s which was then corrected by the 3rd IPR in 1980.",
+          "fodder_material": {
+            "data_definitions": "FDI/FII: Foreign Direct Investment and Foreign Institutional Investment.",
+            "case_studies": "N/A",
+            "mnemonics": "F-T-L: Fixed exchange, Taxation, Labour laws."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the significance of the White Revolution in India.",
+          "answer": "The White Revolution saw its beginnings in a small village named Anand, in Gujarat.\n\n### **The story of India's White Revolution**\n\n(1) India was a food insecure nation at independence all the way up to the 1980s.\n\n(2) It was heavily dependent on USA's PL480 scheme of grains import.\n\n(3) Milk production was un-networked and low in both quantity and quality.\n\n(4) India's livestock sector was lacking public (and private) investment along with infrastructure for transport/storage and marketing.",
+          "fodder_material": {
+            "data_definitions": "White Revolution (Operation Flood): Program to increase milk production in India.",
+            "case_studies": "AMUL, Anand, Gujarat.",
+            "mnemonics": "A-M-U-L: Anand Milk Union Limited."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the significance of the White Revolution in India.",
+          "answer": "White Revolution introduced cooperativization of milk production:\n\nAccording to this model, individual milk producers get together & pool their resources. The collective produce is then sold in bulk which earns higher returns as opposed to individual sellers. Returns are then redistributed on share basis.\n\nThis method led to the following impacts:\n1. Increase in milk production.\n2. Dairy exports by India -> BOP returns.\n3. Increased return to farmers through livestock rearing -> financial empowerment. **Example:** AMUL\n4. Collectivized agriculture.",
+          "fodder_material": {
+            "data_definitions": "Cooperativization: Organizing farmers into cooperatives to improve bargaining power and efficiency.",
+            "case_studies": "Operation Flood.",
+            "mnemonics": "C-P-R: Cooperativization, Pooling, Returns."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Srishti_Mishra_Rank_NA_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the significance of the White Revolution in India.",
+          "answer": "### **What more can be done?**\n\n(i) Expansion of the method of cooperativisation to other sectors of agriculture.\n**Example:** horticulture, agri-waste processing, pisciculture (PMMSY).\n\n(ii) Enhanced cold chain storage infrastructure through public investment.\n\n(iii) Enhanced linkages between agri and industry for GDP growth.\n**Example:** PMFME for food processing and SF scheme for fabric.\n\n(iv) Linking SHGs with Cooperative agriculture to target women empowerment [Ministry of child & women dev. & Min. of Cooperation].\n\n(v) Linking export schemes to expand market along with technological intervention like ONDC, e-commerce.\n\nWhite Revolution model can be extended to all sectors of India's economy for higher returns & sustainable growth.",
+          "fodder_material": {
+            "data_definitions": "PMMSY: Pradhan Mantri Matsya Sampada Yojana (fisheries).",
+            "case_studies": "PMFME, ONDC.",
+            "mnemonics": "C-L-E: Cooperativization, Linkages, Export."
+          }
+        }
+      ]
+    }
+  ]
+}

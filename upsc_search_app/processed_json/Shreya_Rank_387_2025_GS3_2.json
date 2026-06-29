@@ -1,0 +1,988 @@
+{
+  "candidate_name": "Shreya",
+  "candidate_rank": "387",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-28 13:36:47",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Explain the significance of the recent changes made to the Periodic Labour Force Survey (PLFS) with respect to labour market data estimation in the country.",
+          "answer": "The **Periodic Labour Force Survey** is an annual survey undertaken by **NSO** to measure the labour force participation rate in the country.\n\n### **Recent changes made**\n1) Revitalising the PLFS by changing the assessment parameters. The current weekly status combined will be released on monthly basis.\n2) The current weekly status and Monthly status in rural, urban and rural-urban will be released on quarterly basis.\n3) Improving the base and make the data more relevant and timely.",
+          "fodder_material": {
+            "data_definitions": "PLFS: Periodic Labour Force Survey conducted by NSO to estimate key employment and unemployment indicators.",
+            "case_studies": "NSSO data reforms for better policy targeting.",
+            "mnemonics": "R-I-M (Revitalize, Improve, Monthly/Quarterly data)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Explain the significance of the recent changes made to the Periodic Labour Force Survey (PLFS) with respect to labour market data estimation in the country.",
+          "answer": "### **Significance**\n1) Able to capture the current changes in the employment status.\n2) More efficient for policy formulation to regulate & control the unemployment rate.\n3) The monthly & quarterly data of rural & urban will help to measure the unemployment in these areas effectively.\n4) The present unemployment rate stood @ 3.2% (2022-23) signifies India's growing trajectory to control it.\n\nThus changes in the PLFS will help better capture of unemployment and better management.",
+          "fodder_material": {
+            "data_definitions": "Unemployment rate 3.2% (2022-23).",
+            "case_studies": "PLFS data usage in NITI Aayog reports.",
+            "mnemonics": "C-E-M (Capture, Efficient policy, Measurement)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Discuss the implications of the rising trend of protectionism and tariff wars in global trade for India's macroeconomic stability.",
+          "answer": "The recent tariff rates @ 25% placed by USA on India's exports shows the rising trend of protectionism and other tariff wars with countries like EU, China is also witnessed.\n\n### **Implications of it on India's macroeconomic stability:**\n1) '**Imported inflation**' in the economy will affect the purchasing power.\n2) Decrease in '**trade surplus**' because of rising barriers.\n3) Faces '**Sanitary & phytosanitary**' measures on exports of India.\n**Example:** Pomegranate ban in USA.",
+          "fodder_material": {
+            "data_definitions": "Protectionism: Economic policy of restricting imports from other countries through methods such as tariffs on imported goods.",
+            "case_studies": "US-India tariff disputes, EU's CBAM.",
+            "mnemonics": "I-T-S (Inflation, Trade surplus, Sanitary measures)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Discuss the implications of the rising trend of protectionism and tariff wars in global trade for India's macroeconomic stability.",
+          "answer": "4) Affects the manufacturing industries and its production which can stall the growth.\n**Example:** CBAM by EU placed.\n5) Decrease in '**forex reserves**' and '**import cover**' of India.\n**Example:** current tariff of USA will reduce the export surplus of India.\n6) effects the conditions of farmers in the country.\n**Example:** Income of farmers gets reduced.\n\nReforms in **WTO** is the need of the hour to protect India from the protectionist policies of countries and regulate '**free trade regime**'.",
+          "fodder_material": {
+            "data_definitions": "CBAM: Carbon Border Adjustment Mechanism.",
+            "case_studies": "EU Carbon Border Tax impact on Indian steel/aluminum.",
+            "mnemonics": "M-F-F (Manufacturing, Forex, Farmers)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) \"Genome-edited crops have the potential to strengthen food and nutritional security in the country.\" Examine.",
+          "answer": "Genome-edited crops are genetically engineered where the genes of the crop are altered to improve their quality.\n\n### **Potential to strengthen food security in India**\n1) Reduce the pest destruction due to pest infestation.\n**Example:** GM cotton - Bt cotton protection from ball worms.\n2) Improve the nutrient taking capacity of the crop and water efficient.\n**Example:** GM Rubber.\n3) '**Herbicide tolerant**' crops to reduce the use of herbicide.\n**Example:** GM groundnut.",
+          "fodder_material": {
+            "data_definitions": "Genome Editing: A group of technologies that give scientists the ability to change an organism's DNA.",
+            "case_studies": "Bt Cotton success in India.",
+            "mnemonics": "P-N-H (Pest, Nutrient, Herbicide)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) \"Genome-edited crops have the potential to strengthen food and nutritional security in the country.\" Examine.",
+          "answer": "4) '**HYV**' production will improve the production quantity thus ensures food security.\n\n### **Strengthen nutritional security**\n1) '**Fortification**' of food to improve the nutrients capacity.\n**Example:** golden rice.\n2) '**Vitamin**' enriched and iron efficient crops to reduce anaemia & vitamin deficiency.\n3) Less effects of herbicide & pesticide thus prevents cancer and deadly diseases.\n\nNegatives -> Possibility to cause **AMR** (Anti Microbial Resistance) of GM crops -> Still gets affected by weeds & pests. **Example:** Bt cotton.\n\nThus a balanced approach with R&D must be formed to utilize these crops.",
+          "fodder_material": {
+            "data_definitions": "Bio-fortification: Increasing the nutritional value of crops through breeding.",
+            "case_studies": "Golden Rice for Vitamin A deficiency.",
+            "mnemonics": "H-F-V (HYV, Fortification, Vitamin)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Assess the role of Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) in expanding irrigation coverage and improving on-farm water use efficiency.",
+          "answer": "The **Pradhan Mantri Krishi Sinchayee Yojana** with the motto of '**Per Drop More Crop**' was implemented to make agriculture irrigated and resilient.\n\n### **Role in expanding irrigation coverage**\n1) Improve the irrigated area from currently around ~70% to 100%.\n2) Increase the use of wells & tube wells along with drip irrigation.\n3) Helped to reduce the dependency on ground water extraction for irrigation.\n\n### **On improving on-farm water use efficiency**\n1) Per unit of water the crop production",
+          "fodder_material": {
+            "data_definitions": "PMKSY: Launched in 2015 to ensure access to some means of protective irrigation to all agricultural farms.",
+            "case_studies": "Per Drop More Crop initiative.",
+            "mnemonics": "P-D-M (Per Drop More Crop)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Assess the role of Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) in expanding irrigation coverage and improving on-farm water use efficiency.",
+          "answer": "has improved significantly.\n2) enabled the use of tech smart devices for irrigation.\n**Example:** UAV & drones along with drip irrigation & sprinklers.\n3) helped to reduce the water runoff from the soil.\n4) Improve the water holding capacity through mulching.\n→ **Mihir Shah committee**\nDrawbacks highlights ground water erosion\n→ Over 30% area is still not irrigated.\n→ High cost borne by farmers for irrigation.\n\n'Jal Hai to Kal hai' must be realised & effective campaigns like '**Catch the Rain**' should be implemented.",
+          "fodder_material": {
+            "data_definitions": "Mihir Shah Committee: Recommended reforms in water management.",
+            "case_studies": "Catch the Rain campaign.",
+            "mnemonics": "T-R-M (Tech, Runoff, Mulching)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Discuss the role of Starlink in revolutionizing space-based services.",
+          "answer": "**Starlink** a project by **Space-X** has revolutionised the space based services being provided to people.\n\n- Satellite internet is the internet connection being provided from directly the satellites placed in the orbits.\n\n- The satellite intercepts the data to the transitors on ground and then it",
+          "fodder_material": {
+            "data_definitions": "Starlink: A satellite internet constellation operated by SpaceX.",
+            "case_studies": "Global internet connectivity in remote areas.",
+            "mnemonics": "S-I-O (Space, Internet, Orbit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) What is a Geographical Indication (GI)? What are the legal frameworks governing it? How does it differ from a trademark? How can GI infringement be tackled?",
+          "answer": "**Geographical Indication** tags are specialised tags given to unique items be it food items, toys or unique technologies.\n**Example:** GI tag to black rice of Manipur.\n\n### **Legal frameworks governing it:**\n1) Granted the **GI Act** which is awarded by GI institution formed under it.\n2) It has life time of 20 years after that it gets expired.\n3) GI tag granted to the product ensures that the unique tools & techniques used do not get face piracy or dubba.",
+          "fodder_material": {
+            "data_definitions": "GI: A sign used on products that have a specific geographical origin and possess qualities or a reputation that are due to that origin.",
+            "case_studies": "Manipur Black Rice GI tag.",
+            "mnemonics": "L-T-P (Legal, Time, Piracy)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) What is a Geographical Indication (GI)? What are the legal frameworks governing it? How does it differ from a trademark? How can GI infringement be tackled?",
+          "answer": "- While it differs from a Trade Mark in -\n\n1) Trade Marks are granted under **Trade Mark Act** for 10 years.\n2) The TM are mostly on the unique recipes and technology used by the owner.\n3) It is given on the technology & not the food itself.\n4) infringement can be tackled through:\n\n1) Legal case under the breach of GI Act is the.\n\nThus GI tags promotes its use even in the global world by bringing awareness about the unique aspects.",
+          "fodder_material": {
+            "data_definitions": "Trademark: A recognizable sign, design, or expression which identifies products or services.",
+            "case_studies": "GI vs Trademark legal disputes.",
+            "mnemonics": "T-R-T (Trade Mark, Recipes, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) What are the salient features of Mission Mausam launched by the Government of India? Why is such a mission needed? What are the likely challenges in its effective implementation?",
+          "answer": "**Mission Mausam** is launched by government to collect data and manage the climatic phenomena through warnings & preparedness.\n\n### **Salient features**\n1) **GIS** based mapping & satellite data collection tools.\n2) Use of **ISRO** agrosats like **RTSAT** for remote sensing and mapping.\n3) **BHUWAN** portal of ISRO to disseminate information of climate vagaries in the country.\n4) To ensure reliable and resilient data.",
+          "fodder_material": {
+            "data_definitions": "Mission Mausam: Aims to upgrade weather observation systems and forecasting capabilities.",
+            "case_studies": "ISRO's Bhuwan portal usage.",
+            "mnemonics": "G-I-B (GIS, ISRO, Bhuwan)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) What are the salient features of Mission Mausam launched by the Government of India? Why is such a mission needed? What are the likely challenges in its effective implementation?",
+          "answer": "### **Need of the mission**\n1) To manage the climate data availability to farmers for better planning for agri-climate smart agriculture.\n2) For better preparedness through climate change tracking.\n3) Deploy early warning system to protect the lives & livelihood & mitigate disaster response.\n\n### **Challenges:**\n-> Lack of effective technologies.\n-> Lack of awareness in general public.\n-> Unable to trace sudden events.\n\nMission Mausam can help to overcome the climate change casualties & boost the disaster resilience.",
+          "fodder_material": {
+            "data_definitions": "Climate Resilience: Ability to anticipate, prepare for, and respond to hazardous events.",
+            "case_studies": "Early warning systems in cyclone management.",
+            "mnemonics": "A-P-E (Agri-planning, Preparedness, Early warning)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Highlight the key provisions of the Disaster Management (Amendment) Act, 2025. How would the amendment help strengthen the disaster management framework in the country?",
+          "answer": "The recent amendment to the **Disaster Management Act** to make it more efficient and accommodate the new disaster risks is significant.\n\n### **Key provisions**\n1) Comprehensive disaster database at both national & state levels.\n↳ More efficient in resource allocation & co-ordination.\n2) Power to make disaster plans at national & state level to respective **NDMA** & **SDMA**.\n↳ Better management & timely preparedness will be insured.",
+          "fodder_material": {
+            "data_definitions": "Disaster Management Act: Legal framework for disaster management in India.",
+            "case_studies": "NDMA/SDMA coordination.",
+            "mnemonics": "D-P (Database, Plans)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.8) Highlight the key provisions of the Disaster Management (Amendment) Act, 2025. How would the amendment help strengthen the disaster management framework in the country?",
+          "answer": "3) Focus on disaster risk reduction through disaster management framework.\n↳ shifting role from adaptation to mitigation.\n4) empowers state to constitute **Urban Disaster Management Authority** for major cities.\n↳ help address the growing climate threats to the urban cities like heat waves, flash floods etc.\n5) Better co-ordination with data centres & information dissemination centres will ensure effective & pre preparedness measures.\n\nThus, Disaster Risk Reduction as per the **Sendai framework** will be ensured through these new amendments.",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework: Global framework for disaster risk reduction.",
+            "case_studies": "Urban heat wave management.",
+            "mnemonics": "M-U-C (Mitigation, Urban Authority, Coordination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) 'Operation Sindoor' signals a strategic evolution in India's approach to cross-border terrorism. Analyze.",
+          "answer": "**Operation Sindoor** launched against the Pahalgam terror attack by **JKTF** terror group reflected a shift in India's approach against terror attack.\n\n### **Strategic evolution of cross border terrorism approach**\n1) From pacifist approach through negotiations & talks to proactive approach in attacking the bases of terror camps.\n2) Efficient targeted attacks through missiles like **Akash - 5** was witnessed.\n3) India's policy of '**no first use**' of weaponry was employed.",
+          "fodder_material": {
+            "data_definitions": "Cross-border terrorism: Terrorism supported by external state/non-state actors.",
+            "case_studies": "Operation Sindoor, Akash-5 missile usage.",
+            "mnemonics": "P-T-N (Proactive, Targeted, No-first-use)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Role of external state and non-state actors in creating challenges to internal security.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.9) 'Operation Sindoor' signals a strategic evolution in India's approach to cross-border terrorism. Analyze.",
+          "answer": "4) withdrawal of **Indus water Treaty** negotiations post operation reflects the diversified approach.\n5) Not bowing down in pressure, to prevent terror attacks on our country was witnessed.\n\n→ claim of USA to negotiate a 'peace deal' between India - Pakistan questions the sovereignty of India.\nHowever challenges remain\n→ It might have a 'domino effect' in fueling the terror radicalisation.\nCriticisms from world for such attacks.\n\nAs our Prime Minister said - 'Terror and Talks' cannot go together, this resembles India's approach against cross border terror.",
+          "fodder_material": {
+            "data_definitions": "Indus Water Treaty: Water-sharing treaty between India and Pakistan.",
+            "case_studies": "Terror and Talks policy.",
+            "mnemonics": "W-S-D (Water treaty, Sovereignty, Domino effect)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) 'Cyberspace has emerged as a distinct domain of warfare, posing serious threats to national security.' Discuss this statement and suggest counter-measures.",
+          "answer": "The rising cyber crime cases to more than 1 lakh in 2023 reflects the growing cyber warfare.\n\n### **Cyber warfare: a threat to national security**\n1) Threat of '**data leakage**' due to cyber attacks.\n**Example:** AIIMS attack.\n2) Use of cyber space as a tool for terror financing.\n**Example:** crypto - block chain for terror finance.\n3) Threat of '**surveillance state**' due to attacks and breach of privacy.\n**Example:** Affects the sovereignty of Int.",
+          "fodder_material": {
+            "data_definitions": "Cyber Warfare: Use of digital attacks to disrupt or damage computer systems.",
+            "case_studies": "AIIMS cyber attack.",
+            "mnemonics": "D-T-S (Data leakage, Terror finance, Surveillance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.10) 'Cyberspace has emerged as a distinct domain of warfare, posing serious threats to national security.' Discuss this statement and suggest counter-measures.",
+          "answer": "4) cyber warfare like employing honey-trapping, digital arrest for sensitive data theft.\n\n### **Counter measures to protect from cyber warfare**\n1) **I4C**: council to manage the cyber attacks.\n2) Toll free no : 1903 to report immediately against the cyber attacks.\n3) **NPICC**: National Institute to regulate the cyber crimes and threats posed to national security.\n4) '**Cyber Swachta Kendras**' for reporting & protective measures.\n\nCyber warfare can make the country more vulnerable in a hostile neighbourhood, thus sufficient counter measures are need of the hour.",
+          "fodder_material": {
+            "data_definitions": "I4C: Indian Cyber Crime Coordination Centre.",
+            "case_studies": "Cyber Swachta Kendra initiatives.",
+            "mnemonics": "I-T-N-C (I4C, Toll-free, NPICC, Cyber Swachta)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) What are the key objectives of the Insolvency and Bankruptcy Code (IBC), 2016? To what extent has it been successful in achieving them?",
+          "answer": "The **Insolvency and Bankruptcy Code, 2016** was brought to overcome the problem of rising **Non Performing Assets** in the banks and resolve the insolvency process of companies.\n\n### **Key Objectives of IBC:**\n-> Fasten the process of insolvency in the company.\n-> Time period ~ 180 days in first instance to resolve the process.\n-> Institutional creditors able to realise their proceeds.\n-> easy resolution of debt process.\n-> Specialised, expertise knowledge through Committees.",
+          "fodder_material": {
+            "data_definitions": "IBC: A law that consolidates and amends the laws relating to reorganization and insolvency resolution of corporate persons.",
+            "case_studies": "NPA resolution in banking sector.",
+            "mnemonics": "F-T-I-E-S (Fast, Time-bound, Institutional, Easy, Specialised)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) What are the key objectives of the Insolvency and Bankruptcy Code (IBC), 2016? To what extent has it been successful in achieving them?",
+          "answer": "### **Successful is achieving the objectives**\n1) Reduce the case pendency in courts and ensures faster & efficient process of insolvency.\n2) Stakeholder approach through debtors and creditors helps to overcome the strife.\n3) efficient bankruptcy process through regulated norms, helps to manage the NPA's of banks as well.\n4) Committee on creditors' along with Professionals helped to frame better insolvency terms for company.\n5) Timely process with even extension to meet the specialised needs if issue not resolved.",
+          "fodder_material": {
+            "data_definitions": "NPA: Loans or advances that are in default or are in arrears on scheduled payments.",
+            "case_studies": "Committee of Creditors (CoC) role.",
+            "mnemonics": "R-S-E-C-T (Reduce pendency, Stakeholder, Efficient, Committee, Timely)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.11) What are the key objectives of the Insolvency and Bankruptcy Code (IBC), 2016? To what extent has it been successful in achieving them?",
+          "answer": "However, suffers from shortcomings like\n1) Further extension of time period mars the timely service to debtors & creditors.\n2) Lack of co-operation between stakeholders adds a court layer to the process.\n3) IBC suffers from necessary funds and professional staff to manage the objectives.\n4) -> **PIRP** process specially framed for **MSME** must be effectively used.\n\n### **Reforms needed**\n-> ensure timely deliverance of service.\n-> Provide powers and funds to manage the resources.\n\nIBC has potential to overcome the fallouts of companies & must be used efficiently.",
+          "fodder_material": {
+            "data_definitions": "PIRP: Pre-packaged Insolvency Resolution Process for MSMEs.",
+            "case_studies": "MSME insolvency challenges.",
+            "mnemonics": "E-L-F-P (Extension, Lack of cooperation, Funds, PIRP)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Despite phenomenal growth in recent years, India's startup ecosystem lags in innovation across strategic sectors. Identify the factors responsible for this inadequate focus on deep-tech and suggest strategies to bridge this gap.",
+          "answer": "Despite India being the 3rd country in the start-up economy it ranks on a lower scale in the **Global Innovation Index** i.e. 40.\n\n### **Factors responsible for inadequate focus on deep-tech**\n1) Lack of institutionalised credit and easy availability of funds for **R&D**.\n2) Menial expenditure of government around 0.3% on R&D mars the efficiency of start-ups.\n3) Insufficient tech-savvy devices",
+          "fodder_material": {
+            "data_definitions": "Deep-tech: Startups based on substantial scientific advances or meaningful engineering innovation.",
+            "case_studies": "Global Innovation Index ranking.",
+            "mnemonics": "C-E-D (Credit, Expenditure, Devices)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Despite phenomenal growth in recent years, India's startup ecosystem lags in innovation across strategic sectors. Identify the factors responsible for this inadequate focus on deep-tech and suggest strategies to bridge this gap.",
+          "answer": "and equipments to undertake deep-tech innovation.\n4) Lack of skilled workforce in the country.\n**Example:** >60% of workers have not attained any form of institutional training.\n5) Startups are marred by losses and they suffers insolvency.\n**Example:** more than 40% startups do not reach beyond 5 year tenure.\n6) Lack of global-aid and tech support to improve the deep-tech.\n7) Insufficient governmental policies to promote innovation.",
+          "fodder_material": {
+            "data_definitions": "R&D: Research and Development.",
+            "case_studies": "Startup mortality rates.",
+            "mnemonics": "S-L-G-I (Skilled workforce, Losses, Global-aid, Insufficient policies)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.12) Despite phenomenal growth in recent years, India's startup ecosystem lags in innovation across strategic sectors. Identify the factors responsible for this inadequate focus on deep-tech and suggest strategies to bridge this gap.",
+          "answer": "### **Strategies to bridge this gap**\n\n**National level**\n1. Promote innovation through various schemes & missions **Example:** **Atal Innovation Mission**.\n2. Provide institutional credits to encourage R&D through **PLI** schemes.\n3. Registration of start-ups to regulate the efficiency of the same.\n\n**International level**\n1. **iCET** with USA can help bridge this gap.\n2. Trade & Technology Transfer unit council with EU can provide deep tech transfers.\n\nThus by ensuring Indian Talent meets the Information technology we can make better 'India tomorrow'.",
+          "fodder_material": {
+            "data_definitions": "iCET: Initiative on Critical and Emerging Technology.",
+            "case_studies": "Atal Innovation Mission.",
+            "mnemonics": "A-P-R-I-T (Atal, PLI, Registration, iCET, Transfer)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) What is floriculture? How is it helpful in enhancing farm income and boosting agri-exports?",
+          "answer": "Floriculture is a type of plantation agriculture where various exotic & indigenous flower species are grown for exports & other purposes.\n\n### **Helpful in enhancing farm income**\n1) Manage the climate variability in agriculture. Thus support farmers during crop loss.\n2) '**Banks on houses**' to double the farmers income.\n3) export surplus through crops flowers like orchids, saffron etc.\n(**Example:** Saffron flower has kesar)",
+          "fodder_material": {
+            "data_definitions": "Floriculture: The cultivation of flowering and ornamental plants for gardens and for floristry.",
+            "case_studies": "Saffron cultivation.",
+            "mnemonics": "C-B-E (Climate, Banks, Export)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) What is floriculture? How is it helpful in enhancing farm income and boosting agri-exports?",
+          "answer": "4) Multi cropping helps improve the soil quality thus reduce the cost of pesticides & herbicides.\n5) empowers the female under feminisation of agriculture.\n6) Alternative source of livelihood other than fisheries and animal husbandry.\n\n### **Boosting agri exports**\n1) Help to reach the $ 60 billion targets of agri exports.\n2) Forex earned through exports empowers the Balance of trade position.\n3) High demands in western countries",
+          "fodder_material": {
+            "data_definitions": "Feminisation of Agriculture: Increasing participation of women in agricultural activities.",
+            "case_studies": "Agri-export targets.",
+            "mnemonics": "M-E-A (Multi-cropping, Empowerment, Alternative livelihood)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.13) What is floriculture? How is it helpful in enhancing farm income and boosting agri-exports?",
+          "answer": "due to high quality flowers produced.\n4) Improve the share of agri-exports from present @ 2.3% to total imports.\n\n→ **National Horticulture Mission** with special focus on floriculture development to boost.\n→ aquaponics, hydroponics techniques to improve the production.\n→ providing credit under **kisan credit card** to boost investment.\n→ Diversifying the agri export basket.\n\nFloriculture will help realise the goal of \"**Sahkar se Samriddhi**\" in the agriculture of India.",
+          "fodder_material": {
+            "data_definitions": "Hydroponics: Growing plants without soil.",
+            "case_studies": "National Horticulture Mission.",
+            "mnemonics": "A-K-D (Aquaponics, KCC, Diversification)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) \"Women play a crucial role in Indian agriculture, yet continue to face systemic exclusion.\" Discuss with reference to land ownership, access to credit, and agri-extension services. What initiatives has the government taken in this regard?",
+          "answer": "The rising cause of '**feminization of agriculture**' due to out migration has worsened the position of women due to excessive burden.\n\n### **Face systemic exclusion**\n\n**I. Land ownership:**\n1) Though more than 50% are employed in agriculture only 13% have land ownership - **NSSO**.\n2) Exclusion from the beneficiaries of land reforms and tenancy rights.\n3) Presence of patriarchal lineage has impacted the transfer.",
+          "fodder_material": {
+            "data_definitions": "Feminisation of Agriculture: The process where women take on more agricultural roles due to male migration.",
+            "case_studies": "NSSO data on land ownership.",
+            "mnemonics": "L-E-P (Land, Exclusion, Patriarchal)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) \"Women play a crucial role in Indian agriculture, yet continue to face systemic exclusion.\" Discuss with reference to land ownership, access to credit, and agri-extension services. What initiatives has the government taken in this regard?",
+          "answer": "**II. Access to credit:**\n1) Most of the **kisan credit card** holders are male, thus women excluded from credit facility.\n2) Lack of regional rural banks in the areas have resulted into inclusion.\n3) Rising indebtedness due to more of informal credit sources.\n\n**III. Agri extension services -**\n1) Access to the licence to trade in **APMC** not available.\n**Example:** excluded from **e-NAM** platforms.\n2) Lack of availability of high tech devices & **HYV** seeds for crop production.\n3) Lack of institutionalised frameworks",
+          "fodder_material": {
+            "data_definitions": "e-NAM: Electronic National Agriculture Market.",
+            "case_studies": "Kisan Credit Card gender gap.",
+            "mnemonics": "C-A-I (Credit, APMC, Institutional)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.14) \"Women play a crucial role in Indian agriculture, yet continue to face systemic exclusion.\" Discuss with reference to land ownership, access to credit, and agri-extension services. What initiatives has the government taken in this regard?",
+          "answer": "for their inclusion.\n\n### **Government initiatives**\n→ '**Lakhpati Didi Yojana**' to make women more rich & capable.\n→ **SHG Bank Linkage** project to ensure institutionalised credits.\n→ Recognising legal rights to property under the **Hindu Law of succession**.\n→ extending the extension services to women through **KCC**, '**Kisan Samriddhi Yojana**' etc.\n→ Reforms in the **APMC Act** to include women as well.\n\nThe goal is to make women '**agripreneurs**' and realise the **Nari shakti** for development.",
+          "fodder_material": {
+            "data_definitions": "Lakhpati Didi: Scheme to empower women in SHGs.",
+            "case_studies": "SHG Bank Linkage.",
+            "mnemonics": "L-S-H-K-A (Lakhpati, SHG, Hindu Law, KCC, APMC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Launched on 25th June 2025, the Axiom-4 (Ax-04) mission has been much in the news since then. What are the key features of the mission? What significance does it hold for the Gaganyaan project and India's long-term space ambitions?",
+          "answer": "The **Axiom-4** mission was launched by **NASA** for human space flight to undertake research and in the space.\n\n### **Key features of the mission**\n→ To undertake human-lead research and tech testing for future spaceflights.\n→ For data collection & to understand the space events.\n→ For development of efficient technologies in the space arena.\n→ Mission had 4 onboard humans, one being Indian.",
+          "fodder_material": {
+            "data_definitions": "Axiom-4: A private human spaceflight mission to the International Space Station.",
+            "case_studies": "Human spaceflight research.",
+            "mnemonics": "R-D-T (Research, Data, Technology)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Launched on 25th June 2025, the Axiom-4 (Ax-04) mission has been much in the news since then. What are the key features of the mission? What significance does it hold for the Gaganyaan project and India's long-term space ambitions?",
+          "answer": "### **Significance for Gaganyaan project**\n\n1) **Gaganyaan** mission India's 1st spaceflight to the **LEO** with 3 humans on board is expected to be launched by 2047.\n2) Help to understand the technology used & deployed in the mission.\n3) Significant to understand the **PAD** abort test.\n4) For safe landing of humans without casualties.\n5) Develop the Reusable launch vehicle to reduce the cost of the mission.",
+          "fodder_material": {
+            "data_definitions": "Gaganyaan: India's human spaceflight program.",
+            "case_studies": "PAD (Pad Abort Test).",
+            "mnemonics": "T-P-S-R (Technology, PAD, Safe landing, Reusable)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.15) Launched on 25th June 2025, the Axiom-4 (Ax-04) mission has been much in the news since then. What are the key features of the mission? What significance does it hold for the Gaganyaan project and India's long-term space ambitions?",
+          "answer": "6) Understand the vagaries of space mission to avoid any fallout.\n\nThus gaganyaan will embark India's journey to be a global space power and increase the technology, research & development in the space sphere.\n\n- Beneficial for future space missions & explorations as well.\n- Help to improve the share of 2% in current global space sphere to more than 15%.\nThus axiom mission had key role in future spaceflights.",
+          "fodder_material": {
+            "data_definitions": "LEO: Low Earth Orbit.",
+            "case_studies": "Global space market share.",
+            "mnemonics": "V-G-I (Vagaries, Global power, Increase share)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Energy storage technology is one of the major components of renewable energy integration and decarbonization of world energy systems. Briefly discuss any three such technologies, citing their key merits and demerits.",
+          "answer": "The renewable energy basket of India stands at around 40% which has the potential to cross the 50% mark to realize the **Panchamrut** goal by 2030.\n\n- Energy storage is a major component that will insure effective transfer and reduce the burden of power cooperation & transfer units.\n\n### **Technologies used for storage**\n1) Net metering and use of **Photo voltaic** cell for generation and storage.",
+          "fodder_material": {
+            "data_definitions": "Panchamrut: India's five-point climate action plan.",
+            "case_studies": "Renewable energy integration.",
+            "mnemonics": "N-P (Net metering, Photo voltaic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Energy storage technology is one of the major components of renewable energy integration and decarbonization of world energy systems. Briefly discuss any three such technologies, citing their key merits and demerits.",
+          "answer": "### **Merits**\n① Reduce the energy dependence on coal through use of solar energy.\n**Example:** Rooftop solar in homes.\n② Make the energy less carbon-polluted & help to reduce the carbon footprint.\n\n### **Demerits**\n① excessive import dependence on China for components of PV for solar energy.\n② Lack of net metering and connection with the transferring units reduction in loss of energy.\n③ use of turbines and storage in the batteries and generators",
+          "fodder_material": {
+            "data_definitions": "Carbon Footprint: Total greenhouse gas emissions caused by an individual or organization.",
+            "case_studies": "Rooftop solar schemes.",
+            "mnemonics": "C-I-L (Coal reduction, Import dependence, Loss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.16) Energy storage technology is one of the major components of renewable energy integration and decarbonization of world energy systems. Briefly discuss any three such technologies, citing their key merits and demerits.",
+          "answer": "by hydro electric generation.\n### **Merits**\n① easy access and availability of energy.\n② acts as a buffer stock.\n\n### **Demerits**\n① Transition loss in the process.\n② excessive costs for storage.\n\nThus to realise the goal of **Panchamrit** and become **Net zero** by 2070, renewable energy's generation & transmission must be cost & time effective.",
+          "fodder_material": {
+            "data_definitions": "Net Zero: Balancing the amount of greenhouse gas produced and the amount removed from the atmosphere.",
+            "case_studies": "Hydroelectric storage.",
+            "mnemonics": "A-B-T-C (Access, Buffer, Transition loss, Cost)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Global Pandemic Agreement (2025) recognizes the 'One Health' approach as critical to pandemic prevention, preparedness, and response. Highlight the key features of the agreement, and elaborate on how the One Health approach can help in preventing future pandemics. What steps are needed to integrate this approach into India's environmental and health governance?",
+          "answer": "The global **Pandemic agreement** adopted under the aegis of '**World Health Organisation**' to overcome the life loss and biodiversity loss due to Pandemic.\n\n### **Key features of the agreement**\n1) early warning and awareness by **WHO** issuing the **PHEI** status to vulnerable diseases that can cause epidemic on pandemic.\n2) Preparedness by making a global vaccine platform like **COVAVAX** to insure safe and cost effective",
+          "fodder_material": {
+            "data_definitions": "One Health: An integrated, unifying approach that aims to sustainably balance and optimize the health of people, animals and ecosystems.",
+            "case_studies": "WHO Pandemic Agreement.",
+            "mnemonics": "E-P (Early warning, Preparedness)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Global Pandemic Agreement (2025) recognizes the 'One Health' approach as critical to pandemic prevention, preparedness, and response. Highlight the key features of the agreement, and elaborate on how the One Health approach can help in preventing future pandemics. What steps are needed to integrate this approach into India's environmental and health governance?",
+          "answer": "transfers of vaccines.\n3) Pandemic Preparedness agreement is accepted by most of the countries to prevent any bio-threat to the humanity.\n4) Recognition to the **One Health Approach** to prevent future pandemics by -\n4.1 Regulating the pest infused diseases among the animal husbandry.\n(**Example:** Lumpi skin disease in cows).\n4.2 effective vaccination among both the humans and fauna species to prevent diseases (**Example:** Bird flue).",
+          "fodder_material": {
+            "data_definitions": "Zoonotic diseases: Diseases that spread from animals to humans.",
+            "case_studies": "Lumpy Skin Disease, Bird Flu.",
+            "mnemonics": "R-V (Regulating diseases, Vaccination)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.17) Global Pandemic Agreement (2025) recognizes the 'One Health' approach as critical to pandemic prevention, preparedness, and response. Highlight the key features of the agreement, and elaborate on how the One Health approach can help in preventing future pandemics. What steps are needed to integrate this approach into India's environmental and health governance?",
+          "answer": "### **Steps needed to integrate in India**\n1) **GIS** mapping and **RFID** tags to the animal husbandry to regulate the vaccination drive.\n2) **Ayushman Bharat Mission** and **IDP** to regulate the vaccines among the humans.\n3) One health approach to ensure safety of all.\n4) Reduce the environmental side effects.\n**Example:** Low methane emissions through animals.\n5) Better preparedness of health through **PHC's** & **ASHA** day care centres.\n'**Sarve Santu Niramaya**' principle will be realised through One Health.",
+          "fodder_material": {
+            "data_definitions": "Ayushman Bharat: National health protection scheme.",
+            "case_studies": "ASHA workers' role in health.",
+            "mnemonics": "G-A-O-R-P (GIS, Ayushman, One Health, Reduce methane, PHC)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) The frequency and intensity of heatwaves, particularly in urban centres, have increased in recent years. Describe the various causes and effects of heatwaves. What policies and frameworks have been adopted in India towards extreme heat risk management?",
+          "answer": "Nearly 50% of urban cities especially the northern one's are undergoing extreme heat stress and heat waves. Death toll was above 5000 in the last year.\n\n### **Causes of heatwaves**\n1) '**Urban heat islands**' makes urban areas more vulnerable to heat waves.\n2) Extreme low pressure areas due to climate change & increased green house gases. (**Example:** CO2, CO, etc.)\n\n[Diagram: A semi-circular arc containing three bar charts of varying heights. Two of the charts are connected by diagonal lines.]\n\nUrban heat islands & heat trap",
+          "fodder_material": {
+            "data_definitions": "Urban Heat Island: Urban areas that are significantly warmer than their surrounding rural areas.",
+            "case_studies": "Heatwave death toll statistics.",
+            "mnemonics": "U-L (Urban heat islands, Low pressure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) The frequency and intensity of heatwaves, particularly in urban centres, have increased in recent years. Describe the various causes and effects of heatwaves. What policies and frameworks have been adopted in India towards extreme heat risk management?",
+          "answer": "3) Rising solar flares and making earth more warmer has resulted into using heat waves.\n4) Use of concrete materials in urban areas have resulted into heat traps & exaggerated heat waves.\n5) Blowing of winds like \"**loo**\" are results of this.\n\n### **Effects**\n1) On life of human beings - heat strokes results into death.\n2) Reduces the productivity of working masses due to energy loss.\n3) Heat waves & rising temperatures results into more use of AC's and coolers -> thus rising **GHG** emissions.",
+          "fodder_material": {
+            "data_definitions": "GHG: Greenhouse gases.",
+            "case_studies": "Loo winds impact.",
+            "mnemonics": "S-C-L-H-P (Solar, Concrete, Loo, Health, Productivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.18) The frequency and intensity of heatwaves, particularly in urban centres, have increased in recent years. Describe the various causes and effects of heatwaves. What policies and frameworks have been adopted in India towards extreme heat risk management?",
+          "answer": "4) Affects the climatic conditions and its effects on biodiversity loss.\n\n### **Policies & frameworks by India**\n1) Early warning systems & tracking low pressure through land satellite mapping.\n**Example:** **NDMA** warnings on phone.\n2) Use of climate smart materials like soft asphalt and green cement to reduce the heat effect.\n3) Aerosol sprinklers and cloud seeding for artificial rains.\n\nThus heatwaves are rising due to climate change and necessary steps to prevent life loss is required.",
+          "fodder_material": {
+            "data_definitions": "Cloud Seeding: Weather modification technique to improve precipitation.",
+            "case_studies": "NDMA heatwave warnings.",
+            "mnemonics": "E-C-A (Early warning, Climate smart materials, Aerosol)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Discuss how emerging technologies and globalization contribute to terror financing. Elaborate measures to tackle the menace of terror financing both at national and international levels.",
+          "answer": "The emerging technologies like **Block chain** technology, crypto currency, **NFT's** have aggravated the terror financing & made the networks more strong.\n\n### **Contribution of tech & globalisation in terror financing**\n1) Lack of '**traceability**' of the block chain transactions makes it more safer.\n2) crypto currency has '**anonymous**' nature, unable to track the owner and also outside the legal premises of country.",
+          "fodder_material": {
+            "data_definitions": "Terror Financing: Providing funds for terrorist activities.",
+            "case_studies": "Blockchain/Crypto in terror funding.",
+            "mnemonics": "B-C-N (Blockchain, Crypto, NFT)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Discuss how emerging technologies and globalization contribute to terror financing. Elaborate measures to tackle the menace of terror financing both at national and international levels.",
+          "answer": "3) Acts as an alternative to the '**Hawala system**' with greater protection from getting caught.\n4) Globalisation has blurred the national international boundaries thus the a more interlinked network among terror organisations is formed.\n5) Terror financing through cyber frauds like spoofing, phising, and digital arrest is also on rise.\n6) More intricate networks world over are formed.",
+          "fodder_material": {
+            "data_definitions": "Hawala: Informal method of transferring money without any physical money actually moving.",
+            "case_studies": "Global terror networks.",
+            "mnemonics": "H-G-C (Hawala, Globalisation, Cyber frauds)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.19) Discuss how emerging technologies and globalization contribute to terror financing. Elaborate measures to tackle the menace of terror financing both at national and international levels.",
+          "answer": "### **Measures to tackle**\n\n**I) At National level**\n1) Inclusion of crypto under legal bracket of taxation can help to trace transactions.\n2) Block chain based techs to monitor the terror networks.\n3) Improve the intell gathering through use of emerging techs like **UAV's** etc.\n\n**II. At international level**\n1) Measures to regulate the crypto-currency & **NFT's**.\n2) Strengthen the **FATF** in curbing terror financing and placing bans & regulations for the same.\n3) Specialised Task Force under **UNOCT** to regulate terror financing.\n\nTerror finance is the wood of terror activities and must be cut to free the world from its menace.",
+          "fodder_material": {
+            "data_definitions": "FATF: Financial Action Task Force.",
+            "case_studies": "UNOCT task force.",
+            "mnemonics": "T-B-I-R-F-U (Taxation, Blockchain, Intelligence, Regulation, FATF, UNOCT)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Explain the key components of the National Policy and Action Plan (2015) that have contributed to the significant decline of Left-Wing Extremism (LWE). What additional steps would you suggest to eliminate LWE in the near future?",
+          "answer": "The significant reduction of **LWE** limited to only 6 most affected districts and 18 affected by LWE from 35 and 126 respectively - **MHA** report.\n\n### **Key components of National Policy & Action Plan 2015 that contributed to declining**\n1) Developmental policies in the region through structural changes\n(**Example:** **DBT** & employment, foot over bridges and infrastructure for connectivity).",
+          "fodder_material": {
+            "data_definitions": "LWE: Left-Wing Extremism (Naxalism).",
+            "case_studies": "MHA report on LWE reduction.",
+            "mnemonics": "D-S (Development, Structural changes)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Explain the key components of the National Policy and Action Plan (2015) that have contributed to the significant decline of Left-Wing Extremism (LWE). What additional steps would you suggest to eliminate LWE in the near future?",
+          "answer": "2) Demilitarising the youth & reduce the radicalisation through pro-active steps.\n**Example:** employment & education through **PM SHRI** schools.\n3) Negotiated deals to reduce the casualties and ensure peace.\n4) To curb the urban naxalism, control & regulation of technologies and finances.\n**Example:** **FEMA** act.\n5) Special task force similar on the lines of **grey-hounds** of Andhra pradesh.\n6) Constitutional provisions under 5th & 6th schedule & implementation of **LARR Act** and rehabilitative measures.",
+          "fodder_material": {
+            "data_definitions": "PM SHRI: Pradhan Mantri Schools for Rising India.",
+            "case_studies": "Greyhounds force.",
+            "mnemonics": "D-N-U-S-C (Demilitarising, Negotiated, Urban naxalism, Special task force, Constitutional)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Shreya_Rank_387_2025_GS3_2.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.20) Explain the key components of the National Policy and Action Plan (2015) that have contributed to the significant decline of Left-Wing Extremism (LWE). What additional steps would you suggest to eliminate LWE in the near future?",
+          "answer": "### **Additional steps**\n1) Policy framework like **SAMADHAN** approach will be beneficial - includes sensitive leadership, actionable force, developmental activities & many more things.\n2) Andhra model can be useful\nWinning Hearts & Minds\n[Diagram: Triangle with \"LWE tackle\" inside]\n**DNA**\nDiscussions & Negotiations & Actionable approach\n**ROP**\nspecial forces\n\nThus the remaining districts can be eliminated freed from LWE through the above approach & reducing the violence & loss in the regions.",
+          "fodder_material": {
+            "data_definitions": "SAMADHAN: Strategy to combat LWE (Smart leadership, Aggressive strategy, etc.).",
+            "case_studies": "Andhra model of LWE management.",
+            "mnemonics": "S-D-R (SAMADHAN, DNA, ROP)."
+          }
+        }
+      ]
+    }
+  ]
+}

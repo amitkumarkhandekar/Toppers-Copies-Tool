@@ -1,0 +1,968 @@
+{
+  "candidate_name": "Saumya Mishra",
+  "candidate_rank": "18",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-28 12:31:32",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 2
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you agree that a robust domestic demand is the most important driver of India's economic growth? What are other factors that influence the growth trajectory of the country?",
+          "answer": "India is the most populous country of the world (**UNFPA**) and is the 3rd largest economy in the world, reflecting its population prowess.\n\n### **Role of domestic demand**\n1) Fuels production of different products.\n2) Rising demand of services -> growth of service sector industry.\n3) Rise in purchasing power of the population -> rise in demand of products.\n4) Rising urbanization, rising need/demand especially of convenience food -> fuels **FPI industry**.\n5) India's domestic consumption is higher than exports of many products (e.g., food-grains, milk - only 0-5% exported).",
+          "fodder_material": {
+            "data_definitions": "India is the 3rd largest economy in the world; domestic consumption accounts for a significant portion of GDP.",
+            "case_studies": "UNFPA population data.",
+            "mnemonics": "P-P-P (Population, Purchasing power, Production)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "How far do you agree that a robust domestic demand is the most important driver of India's economic growth? What are other factors that influence the growth trajectory of the country?",
+          "answer": "### **Limitation**\n1) Income inequality: 1% of population holds 40% wealth (**Oxfam**).\n2) Rural-urban divide: cities contribute 60% to GDP.\n3) Demand of foreign products or high domestic demand leads to imports (e.g., edible oil - India 4th largest producer yet 3rd largest importer).\n\n### **Other factors**\n1) Level of income.\n2) Quality of life.\n3) Infrastructure and logistical efficiency.\n4) Growth of agriculture and its productivity.\n5) Expansion of manufacturing sector and its employment capacity (Currently provides only 11-12% employment).\n\nTherefore a diverse and holistically strong economy fuels economic growth.",
+          "fodder_material": {
+            "data_definitions": "Oxfam inequality report data.",
+            "case_studies": "Edible oil import dependency.",
+            "mnemonics": "I-R-I (Inequality, Rural-urban divide, Import dependency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Macroeconomic stability is not solely dependent on the quantity of foreign exchange reserves, but also on the strategy and sources on which they are built. Discuss in an Indian context.",
+          "answer": "India holds world's 6th largest forex reserves (**World Bank**). This reflects its role in India's economy.\n\n### **Role of foreign exchange in macroeconomic stability**\n1) Prevent from external shock (e.g., ousting of FDI in 2013-14).\n2) Provide import capacity of crucial goods (e.g., crude oil).\n3) Prevent from hot-capital money shocks and act as shock absorber in case of **BOP crisis**.\n\nHowever, strategy and source of building forex is also important -\n1) **FPI** - brings forex but is debt-investment and leaves country easily in case of economic shocks.",
+          "fodder_material": {
+            "data_definitions": "Forex reserves act as a buffer against external shocks and BOP volatility.",
+            "case_studies": "2013-14 FDI outflow, Sri Lanka crisis.",
+            "mnemonics": "S-I-P (Shock absorber, Import capacity, Prevent volatility)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Macroeconomic stability is not solely dependent on the quantity of foreign exchange reserves, but also on the strategy and sources on which they are built. Discuss in an Indian context.",
+          "answer": "2) Convertibility of currency:\n   - Full convertibility - Uses both incoming & outgoing frequency of forex.\n   - Partial convertibility - provides stability (**Tarapore committee**).\n\n3) **FDI investment**:\n   - In mfg sector and infrastructure - stable forex.\n   - In service sector - unstable.\n\n4) **NRI Accounts** - Provide stability only upto their maturity.\n\n5) Short-term foreign loans - Provide forex but also bring instability (e.g., Sri Lanka crisis).\n\n6) Appropriate strategy should be stable and predictable FDI with partial convertibility of rupee. If need be, the focus should be on long-term foreign loans. The most important aspect is to increase exports.",
+          "fodder_material": {
+            "data_definitions": "Tarapore Committee recommendations on Capital Account Convertibility.",
+            "case_studies": "Sri Lanka economic crisis.",
+            "mnemonics": "F-C-F (FDI, Convertibility, Foreign loans)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "DPI (Digital Public Infrastructure) is a critical enabler of digital transformation for both businesses and citizens; however, it comes with its own set of challenges. Examine.",
+          "answer": "**Digital Public Infrastructure** refers to aggregation of various digital services provided by the govt. (e.g., **BHIM UPI**, **Rupay**, **Digital Aadhaar**).\n\n### **Digital transformation**\n\n#### *Of Businesses*\n1) Reduced procedural complexities (e.g., **GSTN** in tax).\n2) Seamlessness (e.g., **e-way Bills**).\n3) Efficiency in registration (e.g., **MCA 21** portal).\n4) Opportunities of businesses (e.g., **GeM** portal for MSMEs).\n5) Logistical efficiency (e.g., **DigiYatra** portal).\n\n#### *Of citizens*\n1) Higher access to services (e.g., **MOOCs**).\n2) Reduction in inclusion & exclusion errors (e.g., **DBT** of subsidies).\n3) Transparency in procedures (e.g., govt providing access to its data).",
+          "fodder_material": {
+            "data_definitions": "DPI: Open-source digital systems that enable public service delivery.",
+            "case_studies": "UPI, Aadhaar, GSTN, GeM.",
+            "mnemonics": "T-A-P (Transparency, Access, Procedural efficiency)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "DPI (Digital Public Infrastructure) is a critical enabler of digital transformation for both businesses and citizens; however, it comes with its own set of challenges. Examine.",
+          "answer": "### **Challenges**\n1) Infrastructure: Lack of adequate internet density in rural and remote areas.\n2) Lack of digital literacy: ~32% of Indian population is digitally literate (**Oxfam**).\n3) Content availability only in English or Hindi: excludes the tribal and rural population.\n4) Threat of financial frauds and privacy breaches: ~30,000 digital frauds between Jan-July 2024.\n\nTherefore there is need to resolve these through infrastructure expansion (**PPP**), ensuring data security and inclusiveness.",
+          "fodder_material": {
+            "data_definitions": "Digital divide and literacy gaps.",
+            "case_studies": "Oxfam digital literacy report.",
+            "mnemonics": "I-L-C-S (Infrastructure, Literacy, Content, Security)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "The skewed emphasis on certain crops has distorted the cropping pattern in India, which has led to grave socio-economic and environmental consequences. Elaborate.",
+          "answer": "India has monoculture being practiced in many of its parts, leading to many issues.\n\nIndia has wheat-rice-dominant crop pattern due to -\n1) **MSP** based assured procurement.\n2) Expansion of irrigation infra (e.g., **IG canal** in Rajasthan).\n3) Availability of **HYV seeds** and hybrid seeds of wheat & rice.\n4) Low remuneration of millets, pulses.\n\n### **Social Impacts**\n1) Rise in nutrition deficiency esp. protein deficiency due to neglect of pulses.",
+          "fodder_material": {
+            "data_definitions": "Monoculture: Growing a single crop over a large area repeatedly.",
+            "case_studies": "Indira Gandhi Canal project.",
+            "mnemonics": "M-I-H-L (MSP, Irrigation, HYV, Low remuneration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "The skewed emphasis on certain crops has distorted the cropping pattern in India, which has led to grave socio-economic and environmental consequences. Elaborate.",
+          "answer": "2) Rural distress and suicides in Vidarbha due to high cost of production & indebtedness.\n3) Income & social disparity between West Green Revolution zones and other zones.\n\n### **Economic**\n1) Lack of shift from growing other crops (e.g., millets - ragi in Karnataka) replaced by rice.\n2) Income inequality: monthly income of farmer in Punjab - ₹ 22,000; Bihar - < ₹ 8000.\n3) Cobweb phenomena and production exceeding storage capacity.\n\n### **Environmental**\n1) Rise in soil toxicity due to overuse of agro-chemicals (e.g., cancer train in PN).\n2) Nitrogen runoff - algal blooms.\n3) Rise in cost of soil reclamation.\n4) Rise in methane emissions from paddy.\n\nThese is need of 2nd evergreen revolution.",
+          "fodder_material": {
+            "data_definitions": "Cobweb phenomenon: Price fluctuations leading to supply-demand mismatch.",
+            "case_studies": "Vidarbha farmer suicides, Punjab cancer train.",
+            "mnemonics": "S-E-E (Social, Economic, Environmental)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Private participation in propelling India's space journey is widely acknowledged but is yet to be fully tapped. In light of the statement, analyse the hurdles faced by the private sector and also recommend measures to unlock greater private participation in the space economy.",
+          "answer": "India is 6th largest major player in the space sector but its contribution in space economy is only 2-1%.\n\n### **Role of private sector**\n1) Driving innovation towards new arenas (e.g., space tourism by **SpaceX**).\n2) Cost-sharing with **ISRO**: ISRO can focus on deep-tech and core sector.\n3) Rise in India's contribution in global space **LV** production and launcher.\n4) Drives culture of innovation (e.g., Startup **Prarambh**).\n5) ISRO can focus on dedicated mission.",
+          "fodder_material": {
+            "data_definitions": "Space economy: Commercial activities related to space exploration and satellite services.",
+            "case_studies": "Startup Prarambh, SpaceX.",
+            "mnemonics": "I-C-R-I (Innovation, Cost-sharing, R&D, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Private participation in propelling India's space journey is widely acknowledged but is yet to be fully tapped. In light of the statement, analyse the hurdles faced by the private sector and also recommend measures to unlock greater private participation in the space economy.",
+          "answer": "like- **Gaganyaan** et.\n\n### **Issues faced**\n1) Limited opening of space sector.\n2) Lack of vast skilled workforce in space-sector.\n3) Limited technology transfer by ISRO (limited to dev. of **PSLV** and **SSLVs**).\n4) Threat of national security breaches by sharing data of critical infra.\n\n### **Measures needed**\n1) **NSIL** and **InSpace** can focus on technology transfer of other aspect- components building.\n2) International collaboration with SpaceX and Germany to learn best practices.\n3) Keepin geo-spatial sector - Drones, **UAVs** largely for space-startups.\n4) Incentives - tax-breaks, funding.\n\nThis can help India become a 'space superpower'.",
+          "fodder_material": {
+            "data_definitions": "In-SPACe: Single-window nodal agency for private space sector.",
+            "case_studies": "Gaganyaan, PSLV, SSLV.",
+            "mnemonics": "T-I-S-I (Technology transfer, Incentives, Skilled workforce, Infrastructure)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "With recent advances in technology, robots are now equipped to perform more than just conventional and routine tasks, which brings new opportunities as well as risks. In this context, evaluate the future potential of the robotics sector.",
+          "answer": "Robots are unique amalgamation of engineering, computer technology and **AI** & that is important component of **Industry 4.0**.\n\n### **More than conventional and routine tasks**\n1) Agriculture - plucking fruits, spraying fertilizers.\n2) Industries - Pick and place robots (e.g., **Scara** manipulator).\n3) Health-sector - nano-robots for surgery.\n4) Defence sector - autonomous firing, picking up soldiers from war-zone (e.g., **ATLAS ROBOT**).\n5) Social sector - Humanoid robots to help in care-economy (e.g., **NEON**).",
+          "fodder_material": {
+            "data_definitions": "Robotics: Interdisciplinary branch of engineering and science that includes mechanical engineering, electrical engineering, computer science, and AI.",
+            "case_studies": "ATLAS Robot, NEON.",
+            "mnemonics": "A-I-D-H-S (Agriculture, Industry, Defence, Health, Social)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "With recent advances in technology, robots are now equipped to perform more than just conventional and routine tasks, which brings new opportunities as well as risks. In this context, evaluate the future potential of the robotics sector.",
+          "answer": "### **Opportunities**\n1) Time efficiency.\n2) Perform routine task accurately for extended time.\n3) Innovation and growth in the untouched sectors e.g., robots making semiconductor chips.\n4) Promote **STEM** field.\n\n### **Risks**\n1) Autonomous defence robots - risk of security to human life.\n2) Algorithms which they work on can be biased.\n3) Autonomous cars etc - threat of accidents.\n4) Lack of clear national and international regulation.\n\nThus future potential of robotics sector in fields like computing, envt. protection, autonomous manufacturing, or surgery will depend on overcoming these risks.",
+          "fodder_material": {
+            "data_definitions": "Industry 4.0: The fourth industrial revolution characterized by automation and data exchange.",
+            "case_studies": "Autonomous vehicles, semiconductor manufacturing.",
+            "mnemonics": "T-A-R-R (Time, Accuracy, Regulation, Risks)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Write an explanatory note on the causes and impacts of avalanches. Also, highlight the various strategies to mitigate its impact, with a special emphasis on NDMA guidelines.",
+          "answer": "Avalanche is a type of landslide that involves movement of solid debris downslope in tone of gravity.\n\n### **Causes of Avalanche**\n\n#### *I. Natural*\n- Heavy rainfall in Idukki.\n- Loose structure of the slope due to rocks.\n- Himalayas.\n- Cuttings of downslopes by river (e.g., Ganga river in Uttarakhand).\n\n#### *II. Anthropogenic*\n- Removal of vegetation.\n- Deforestation in Wn Ghats.\n- Excessive construction (e.g., **Chardham Project**).\n- Mining and blasting in slopes.\n- Tourism beyond capacity.",
+          "fodder_material": {
+            "data_definitions": "Avalanche: A rapid flow of snow, ice, or debris down a slope.",
+            "case_studies": "Chardham Project, Idukki rainfall.",
+            "mnemonics": "N-A (Natural, Anthropogenic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Write an explanatory note on the causes and impacts of avalanches. Also, highlight the various strategies to mitigate its impact, with a special emphasis on NDMA guidelines.",
+          "answer": "### **Impacts**\n\n#### *Immediate*\n- Loss of life.\n- Displacement of people.\n- Disruption of daily life.\n- Damage to property.\n\n#### *Long term*\n- Loss of productive soil.\n- Raming and flood proneness.\n- Vegetation loss.\n\n### **NDMA Guidelines**\n\n#### *I. Structural measures*\n- Retention walls on unstable slopes.\n- Vegetation & afforestation to stabilize slopes.\n- Net construction of retention structures down slope.\n\n#### *II. Non-structural*\n- Zoning and not allowing constructions in vulnerable zone.\n- Vulnerability mapping.\n- Land-use demarcation.\n- Not exceeding tourism, beyond carrying capacity.",
+          "fodder_material": {
+            "data_definitions": "NDMA: National Disaster Management Authority guidelines for landslide/avalanche mitigation.",
+            "case_studies": "Land-use zoning, afforestation.",
+            "mnemonics": "S-N (Structural, Non-structural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Technology plays a vital role in augmenting the disaster management apparatus of the country. Discuss. Also, list the measures needed to enhance the usage of such technologies in managing disasters.",
+          "answer": "Technology plays important role in various stages of disaster management.\n\n### **Pre-disaster phase**\n1) Identification of risk-prone zones: vulnerability mapping using Satellite images / **LIDAR**.\n2) Risk-zoning of the areas: use of remote-sensing.\n3) Building evacuation shelters and safer sites: use of robots.",
+          "fodder_material": {
+            "data_definitions": "Disaster Management Cycle: Pre-disaster, During, Post-disaster.",
+            "case_studies": "LIDAR mapping, satellite imagery.",
+            "mnemonics": "P-D-P (Pre, During, Post)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Technology plays a vital role in augmenting the disaster management apparatus of the country. Discuss. Also, list the measures needed to enhance the usage of such technologies in managing disasters.",
+          "answer": "### **During disaster**\n1) Search and rescue operations: use of robots (e.g., snake robots).\n2) Providing aid to the affected population: through drones.\n3) Assessment of the damage: using drones.\n4) Finding immediate measures to cope with emergency: use of **AI** to suggest best options among given option.\n\n### **Post-disaster**\n1) Recovery and reconstruction: use of semi-autonomous assembly robots.\n2) Mental recovery of the affected population (**PTSD**): use of AI.\n3) Ensuring disaster resilience: Land-use zoning based on aerial photography and remote sensing.\n\n### **Measures needed**\n1) Detailed guidelines on the extent and scope of technology use.\n2) **NDRF** should be equipped and trained in using technology.\n3) Adequate funding.\nThis can help in realizing **Sendai** goal of Disaster Risk Resilience.",
+          "fodder_material": {
+            "data_definitions": "Sendai Framework: Global framework for disaster risk reduction.",
+            "case_studies": "NDRF, AI in disaster response.",
+            "mnemonics": "S-A-R (Search, Assessment, Recovery)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Outlining the various cyber threats faced by India, assess the state of the country's preparedness to deal with the same.",
+          "answer": "Between January to June 2024, India faced >30,000 Cyber-threats.\n\n### **Cyber threats faced by India**\n\n#### *I. Cyber-crimes*\n1) Fake-news using social media & news of hatred etc.\n2) Deepfakes (e.g., recent **Rashmika Mandana** case).\n3) Phishing, vishing to derive sensitive information.\n4) Breaching privacy through Man in the Middle Attack.\n5) Malware, ransomware (e.g., **Wannacry**).",
+          "fodder_material": {
+            "data_definitions": "Cyber-threats: Malicious acts that seek to damage data, steal information, or disrupt digital life.",
+            "case_studies": "Rashmika Mandana deepfake case, Wannacry ransomware.",
+            "mnemonics": "P-M-D (Phishing, Malware, Deepfakes)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Outlining the various cyber threats faced by India, assess the state of the country's preparedness to deal with the same.",
+          "answer": "#### *II. Cyber-terrorism*\n1) Damaging a country's critical infrastructure (e.g., **AIIMS** cyber breach in 2020).\n2) Hackers into websites of govt. departments.\n3) Use of cyber-platforms to raise funds for terrorism.\n\n### **Preparedness of country**\n1) Agencies: **CERT-IN**, National Cyber Security Coordinator (**NCSC**), **NCIIPC**, **NATGRID**.\n2) Policies/Initiatives: National Cyber Security Strategy, **Cyber-Swachhta Kendra** of **MeITY**, Awareness generation against malicious links etc by **RBI**.\n\n### **Limitations**\n1) Lack of dedicated law to deal with the issue.\n2) Inadequate tech-knowledge of the workforce.\n3) Rising sophistication of the cyber-crime.\n\nThere is need of cross-country collaboration to deal with cyber-security issues (e.g., **Budapest Convention**).",
+          "fodder_material": {
+            "data_definitions": "CERT-IN: National nodal agency for responding to computer security incidents.",
+            "case_studies": "AIIMS cyber attack, Budapest Convention.",
+            "mnemonics": "A-P-L (Agencies, Policies, Limitations)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain how the geographical location of India makes it extremely vulnerable to the menace of drug trafficking. What are the internal security threats posed by drug trafficking?",
+          "answer": "India is grappling with drug menace. About 2.8% of India's population is drug-addict (**Ministry of Social Justice**).\n\n### **Geographical location**\nLocated between:\n- Drug triangle - Laos, Thailand, Cambodia.\n- Drug crescent - Afghanistan, Pakistan, Iran.\n\n(4) smuggling of opium vulnerability from Afghanistan to Taliban.\n\n### **Internal security threats**\n1) The routes to smuggle drugs are also used for human trafficking and arms smuggling.",
+          "fodder_material": {
+            "data_definitions": "Drug Triangle/Crescent: Major global opium production hubs surrounding India.",
+            "case_studies": "Afghanistan-Pakistan-India drug route.",
+            "mnemonics": "T-C (Triangle, Crescent)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain how the geographical location of India makes it extremely vulnerable to the menace of drug trafficking. What are the internal security threats posed by drug trafficking?",
+          "answer": "2) Drug trade thrives on finding weaker population, especially youth: threat of dependence on drug-to routes.\n3) Turns demographic dividend into disaster (e.g., in Punjab).\n4) Drug trade is used to fuel radicalism and fund insurgency in Jammu & Kashmir and North-East.\n5) Gives rise to money-laundering of drug-proceeds and is used in terror funding.\n6) Is organized as a established crime.\n\nIndia has signed **UN convention** against **NDPS** and enacted **NDPS Act** to deal with drug menace.\nThere is need to focus more on it in order to break the links of this organize crime with other risks.",
+          "fodder_material": {
+            "data_definitions": "NDPS Act: Narcotic Drugs and Psychotropic Substances Act.",
+            "case_studies": "Punjab drug crisis, J&K insurgency funding.",
+            "mnemonics": "M-R-T (Money laundering, Radicalism, Terror funding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "What is inclusive growth and how can it be achieved to ensure intergenerational equity?",
+          "answer": "Inclusive growth refers to the growth whose benefits are shared by all classes, castes, genders equitably. It strengthens the idea of welfare state (**DPSP Article 38-39**).\n\n### **Road to intergenerational equity**\n1) Sustainable growth and modes of development: **Green India mission**, **National Hydrogen Mission**.\n2) Focus on specific needs of different age-groups: for children - pediatric care; for elderly - Geriatric care.\n3) Ensuring resource conservation and preventing wastage of resources: agro-ecologically suitable crops -> food safety + water security.",
+          "fodder_material": {
+            "data_definitions": "Inclusive Growth: Economic growth that creates opportunity for all segments of the population.",
+            "case_studies": "Green India Mission, National Hydrogen Mission.",
+            "mnemonics": "S-A-R (Sustainable, Age-specific, Resource conservation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "What is inclusive growth and how can it be achieved to ensure intergenerational equity?",
+          "answer": "### **II. Redistribution of Wealth**\n1) Preventing concentration of wealth within a particular group: Through tax and subsidies.\n2) Providing employment opportunities to weaker and marginalized: **Nai Roshni scheme** for minorities.\n3) Providing avenues of growth and skilling to youth and women etc: **National Skill Qualification Framework**.\n\n### **III. Employment generation**\n1) Skilling opportunities to youth: **Skill India Mission**.\n2) Vocational studies into curriculum: **NEP, 2020**.\n3) Integrating industrial demands with academic curriculum: Industry-university collaborations.",
+          "fodder_material": {
+            "data_definitions": "Redistribution: Policy measures to reduce income inequality.",
+            "case_studies": "Nai Roshni, Skill India, NEP 2020.",
+            "mnemonics": "R-E (Redistribution, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Inclusive growth and issues arising from it.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "What is inclusive growth and how can it be achieved to ensure intergenerational equity?",
+          "answer": "### **Steps taken by government in this regard**\n\n#### *I. Intergenerational equity*\n1) **NAPCC**.\n2) **Panchamrit Pledge** - Carbon neutrality by 2070.\n3) Focus on green energy: **National Hydrogen Mission**.\n4) Efficient agriculture approaches: **ZBNF**, Neem-coated Urea.\n\n#### *II. Redistribution of wealth*\n1) Progressive slabs in direct tax.\n2) **DBT** for subsidies.\n3) Credit guarantees and loans under **MUDRA** etc.\n\n#### *III. Employment generation*\n1) Ministry of Skill Development.\n2) Self-employment: **NULM**, **NRLM**, **PM Svanidhi**.\n3) Wage employment: **MGNREGA** etc.\n\nHere the inclusive growth leads to wider opportunities & freedom of all to achieve them (Capability Approach).",
+          "fodder_material": {
+            "data_definitions": "Capability Approach: Amartya Sen's framework for development.",
+            "case_studies": "MGNREGA, MUDRA, Panchamrit.",
+            "mnemonics": "I-R-E (Intergenerational, Redistribution, Employment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a multimodal transport system and how does it improve economic efficiency?",
+          "answer": "A multimodal transport system is build upon combination of railway, roadway, and waterways and airways to improve the overall economic efficiency.\n\n### **I. Achieving last mile connectivity**\n1) Roads provide door to door connectivity.\n2) Railways provide cheap mode of distant transport upto long distance (e.g., Lucknow mail connects Delhi to Lucknow).\n3) Water-ways or ships provide inter-continental connectivity.",
+          "fodder_material": {
+            "data_definitions": "Multimodal Transport: Using two or more modes of transport to move goods from origin to destination.",
+            "case_studies": "Lucknow Mail, Inland Waterways.",
+            "mnemonics": "L-I-C (Last mile, Inter-continental, Connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a multimodal transport system and how does it improve economic efficiency?",
+          "answer": "### **II. Logistical efficiency**\n1) Railways - Carry bulk products from raw-material sources to production zones.\n2) Roads - Provide efficient transport & with reefer vans for perishable products.\n3) Airways - Suitable for light-weight expensive cargo (e.g., vaccines).\n4) Waterways - Transport huge cargo across countries (e.g., food-grains).\n\n### **III. Address pollution**\n1) Reducing road-traffic congestion.\n2) Promotes efficient utilization of inland-waterways and ports - less release of pollutants.\n\n### **IV. Addresses congestion**\n1) By connecting and linking transport modes.",
+          "fodder_material": {
+            "data_definitions": "Logistical Efficiency: Reducing time and cost of transport.",
+            "case_studies": "Reefer vans, Inland Waterways.",
+            "mnemonics": "L-P-C (Logistics, Pollution, Congestion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "What is a multimodal transport system and how does it improve economic efficiency?",
+          "answer": "1) Efficient Interoperability with different modes through **GPS** -> less duplication and congestion.\n\n### **Measures needed**\n1) Development of multi-modal logistical parks (e.g., India developing 35 **MMLPs**).\n2) Enhance the utilization of inland waterways (currently <0.5% model share).\n3) Improve the transport infrastructure roads, railways etc.\n4) Integrated Smart Transport systems to utilize technology to connect.\n5) Improve the number of trains and railway routes.\n6) Better port-to-hinterland connectivity.\n\nThese can bring logistical efficiency and overall economic efficiency (**SDG-11**).",
+          "fodder_material": {
+            "data_definitions": "MMLP: Multi-Modal Logistics Park.",
+            "case_studies": "SDG 11 (Sustainable Cities and Communities).",
+            "mnemonics": "I-M-P (Interoperability, MMLPs, Port connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the rationale behind declaring Minimum Support Price (MSP) and what are the issues associated with it?",
+          "answer": "**MSP** is the Minimum Support Price that **GOI** announced at the beginning of every sowing season for 22 crops.\n\n### **Rationale behind declaring MSP**\n1) Provide remunerative prices to farmers (**Ashok Dalwai Committee**).\n2) To way to secure food security through MSP based procurement.\n3) Prevents distress-selling and post-harvest losses of products.\n4) Is a tool to incentivize changes in crop-patterns (e.g., MSP based procurement of Wheat & rice -> wheat-rice dominant crop pattern).",
+          "fodder_material": {
+            "data_definitions": "MSP: Price at which government purchases crops from farmers.",
+            "case_studies": "Ashok Dalwai Committee.",
+            "mnemonics": "R-S-P (Remunerative, Security, Pattern)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the rationale behind declaring Minimum Support Price (MSP) and what are the issues associated with it?",
+          "answer": "5) Prevents coasting of crop-prices and safeguards farmers from economic upheavals.\n\n### **Issues related to MSP**\n1) Crop-disparity: Assured procurement only of wheat and rice -> neglect of millets and pulses etc.\n2) Promotes monoculture of wheat & rice -> environmentally inefficient.\n3) Benefits only large farmers: 90% of farmer beneficiaries lie in green-revolution zone.\n4) Not announced as per **Ms Swaminathan Formula** of A2 + FL + C2.\n5) **WTO** issues over whether MSP is trade distorting.\n\n### **Efficacy of legalising MSP**\n1) Provides legal assurance of crops to farmers & assured procurement.",
+          "fodder_material": {
+            "data_definitions": "A2+FL+C2: Formula for calculating MSP based on costs.",
+            "case_studies": "WTO trade distortion issues.",
+            "mnemonics": "D-M-B (Disparity, Monoculture, Benefits)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System-objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the rationale behind declaring Minimum Support Price (MSP) and what are the issues associated with it?",
+          "answer": "2) Creates liability of govt to provide allowance in case procurement not done -> Safeguards farmers from Cobweb phenomena.\n3) Will promote other crops as well because assurance will be for all MSP crops – agro-ecologically suitable crop-pattern.\n\n### **Issues**\n1) Higher Fiscal burden: food subsidy is already 0.5% of GDP.\n2) Benefits only rich-region and farmers: Only 6% farmers take MSP benefits in India (**NITI Prayog**).\n3) Populist policies may escalate in future – 'Slippery slope'.\n\nThe focus should be to improve agricultural efficiency through investment in infrastructure, better cropping practices and irrigation expansion. This would lead to rise of 'Annadata'.",
+          "fodder_material": {
+            "data_definitions": "Fiscal burden: Impact of subsidies on government budget.",
+            "case_studies": "NITI Aayog data on MSP coverage.",
+            "mnemonics": "F-B-P (Fiscal, Benefits, Populism)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "How do food processing industries (FPI) act as an integrating mechanism between the farming community and the industrial sector?",
+          "answer": "Food-processing industries in India contribute to 11% of the total exports and play important role in economic integration.\n\n### **FPI as integrating mechanism**\nBridge between farming community and formal industrial sector due to their backward and forward linkages -",
+          "fodder_material": {
+            "data_definitions": "FPI: Value addition to agricultural produce.",
+            "case_studies": "Backward and forward linkages.",
+            "mnemonics": "B-F (Backward, Forward)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "How do food processing industries (FPI) act as an integrating mechanism between the farming community and the industrial sector?",
+          "answer": "### **Informal farming community**\n1) Procuring raw material from the rural areas.\n2) Providing regional centres of growth (e.g., small chips making FPIs).\n3) Rural integration with urban areas through demand supply.\n4) Connect villages to urban markets: improved remuneration, value addition in products (**DFI** - Ashok Dalwai).\n\n### **Forward linkages with industrial sector**\n1) Promotes efficient value addition in products.\n2) Reduction in post-harvest losses due to prompt procurement.\n3) Remote Industries promote new commercial crops in villages (e.g., **FLCS7** variety of potato for chips).",
+          "fodder_material": {
+            "data_definitions": "DFI: Doubling Farmers' Income.",
+            "case_studies": "Potato variety FLCS7.",
+            "mnemonics": "R-V-P (Remuneration, Value addition, Post-harvest)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "How do food processing industries (FPI) act as an integrating mechanism between the farming community and the industrial sector?",
+          "answer": "4) Access to inputs, infrastructure and credit (e.g., Lays chips industry provides farmers with these).\n\n### **Issues faced**\n1) Limited bargaining power of farmers (e.g., seen in Lays chips case).\n2) Lack of adequate connectivity with urban markets for Bihar, North-East etc.\n3) Industries promote cash-crops which can increase cost of production for farmers.\n\n### **Measures needed**\n1) Improved infrastructure and connectivity between rural and urban areas (e.g., **Krishi Udan**, **kisan rails**).\n2) Awareness among farmers of prevailing consumer demand.\n3) Creation of **FPOs** to increase bargaining power of farmers.\n\nFPI thus can act as 'sunrise sector' which brings light in both informal economies and industrial sector.",
+          "fodder_material": {
+            "data_definitions": "FPO: Farmer Producer Organization.",
+            "case_studies": "Krishi Udan, Kisan Rail.",
+            "mnemonics": "I-A-F (Infrastructure, Awareness, FPOs)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role of biotechnology in enhancing agricultural productivity and the concerns associated with it.",
+          "answer": "India is 6th largest market for the global biotechnology products.\n\n### **Role of biotechnology in enhancing agricultural productivity**\n1) Development of pest-resistant crops (e.g., **BT cotton** - resistant to bollworm).\n2) Production of biofertilizers which target specific deficiencies (e.g., using rhizobium, azotobacter).\n3) Producing hybrid varieties of cattle breeds, sheeps etc which give more fur, wool, milk etc (e.g., supercows in Israel - 30l milk/day).",
+          "fodder_material": {
+            "data_definitions": "Biotechnology: Use of living systems and organisms to develop or make products.",
+            "case_studies": "BT Cotton, Biofertilizers.",
+            "mnemonics": "P-B-H (Pest-resistance, Biofertilizers, Hybridization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role of biotechnology in enhancing agricultural productivity and the concerns associated with it.",
+          "answer": "4) Development of **HYV** seeds which provide higher productivity.\n5) Biopesticides - effective pest-resistance.\n6) Herbicide-tolerant crops (e.g., **GM Mustard** - resistant to herbicide).\n7) Biofortification - golden rice.\n\n### **Concerns**\n1) The efficacy of the **GM crops** is not known yet (e.g., **GEAC** allowed only BT cotton and not BT Brinjal).\n2) Threat of cross-pollination and unintended effects.\n3) The pest-resistance of BT cotton is slowly eroding.\n4) Use of GM crops in food-crops is not supported by many countries (e.g., **EU** bars GM food crops).\n5) High cost of production due to use of terminator seeds.",
+          "fodder_material": {
+            "data_definitions": "GEAC: Genetic Engineering Appraisal Committee.",
+            "case_studies": "GM Mustard, BT Brinjal.",
+            "mnemonics": "E-C-T (Efficacy, Cross-pollination, Terminator seeds)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the role of biotechnology in enhancing agricultural productivity and the concerns associated with it.",
+          "answer": "6) Lack of acceptance among population: less demand.\n\n### **Measures needed**\n1) GM crops should be allowed only after thorough testing (precautionary principle).\n2) Adequate labelling of GM products (**FSSAI** regulation).\n3) Until the tests prove certainty, GM crops be limited only to non-food crops (e.g., Bt Cotton).\n4) Adequate **R&D** on the effects of GM crops.\n5) The efforts in rest of the sector- HYV seeds, hybrid seeds should be promoted.\n\nThus precautionary principle should be adopted to ensure **SDG 1, 3, and 9**.",
+          "fodder_material": {
+            "data_definitions": "Precautionary Principle: Regulatory approach to manage risks.",
+            "case_studies": "FSSAI labelling norms.",
+            "mnemonics": "T-L-R (Testing, Labelling, R&D)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "What is 5G technology and how is it different from its predecessor? Discuss its applications across various sectors.",
+          "answer": "**5G technology** is improvement over **4G VoLTE** due to its wide-ranging benefits across sectors.\n\n### **Applications of 5G across sectors**\n1) Entertainment industry: low latency -> good experience of video watching.\n2) Telecommunications: Allows multi-device connectivity due to low latency and interoperability -> group calls on internet possible.\n3) Health sector: Transmission of health data without delay, Telemedicine.",
+          "fodder_material": {
+            "data_definitions": "5G: Fifth generation mobile network technology.",
+            "case_studies": "Telemedicine, low latency applications.",
+            "mnemonics": "E-T-H (Entertainment, Telecom, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "What is 5G technology and how is it different from its predecessor? Discuss its applications across various sectors.",
+          "answer": "4) Education: Good experience of learning through online lectures.\n5) Disaster management: Real-time surveillance of the affected region on screen.\n6) **Industry 4.0**: Provides speed and efficiency for **AI**, **IOT**, Robotics etc (e.g., **ATLAS robot** - AI robot based on 5G).\n\n### **Different from its predecessor**\n| 4G | 5G |\n| :--- | :--- |\n| 1) Limited bandwidth | 1) High and wider bandwidth |\n| 2) Higher latency | 2) Very low latency |\n| 3) Larger cell size of network | 3) Smaller cell size |\n| 4) Can connect limited no. of devices | 4) Can connect wide no. of devices |",
+          "fodder_material": {
+            "data_definitions": "Latency: Time taken for data to travel.",
+            "case_studies": "Industry 4.0, ATLAS Robot.",
+            "mnemonics": "B-L-C (Bandwidth, Latency, Connectivity)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Science & Technology",
+      "syllabus_point": "Awareness in the fields of IT, Space, Computers, robotics, Nano-technology, bio-technology and issues relating to intellectual property rights.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "What is 5G technology and how is it different from its predecessor? Discuss its applications across various sectors.",
+          "answer": "### **Challenges**\n1) High cost of rolling out 5G due to infrastructure limitation.\n2) Since the size of network cell is small -> more mobile towers are needed -> limits its expansion to remote and rural areas.\n3) High cost of 5G network.\n4) Health issues due to radiowaves issues (e.g., Tiritus).\n\n### **Measures taken**\n1) 5G has been already rolled out in India.\n2) Digital Communications Policy promotes it.\n3) National Broadband Mission focuses on it.\n4) Use of **USOF** fund to expand 5G infrastructure (e.g., **BharatNet**).\n\nHence 5G is the new reality, which can fuel Industry 4.0.",
+          "fodder_material": {
+            "data_definitions": "USOF: Universal Service Obligation Fund.",
+            "case_studies": "BharatNet, National Broadband Mission.",
+            "mnemonics": "C-I-H (Cost, Infrastructure, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impacts of ocean warming and acidification on marine ecosystems and coastal livelihoods.",
+          "answer": "According to **IPCC Assessment Report 6.0**, the mean sea-level has risen 15-20 cm between 1850s and today.\n\n### **Ocean acidification**\n1) Leads to coral bleaching: 33% of coral reefs were bleached in last 10 years (**IUCN**).\n2) Creation of unfavorable habitats for fishes -> fishes migrate ->",
+          "fodder_material": {
+            "data_definitions": "Ocean Acidification: Decrease in pH of Earth's oceans caused by uptake of CO2.",
+            "case_studies": "IPCC AR6, IUCN coral bleaching data.",
+            "mnemonics": "A-C-H (Acidification, Coral bleaching, Habitat loss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impacts of ocean warming and acidification on marine ecosystems and coastal livelihoods.",
+          "answer": "loss of livelihood to coastal communities.\n3) Dissolution of shells of carbonate marine animals -> crabs, crustacean -> loss of biodiversity.\n\n### **Ocean warming**\n1) Emergence of marine heatwaves (e.g., in Europe).\n2) Coral bleaching: 2/3rd of Great-Barrier reef is threatened.\n3) Higher intensity, frequency and unpredictability of cyclone.\n4) Creation of hypoxic zones -> deaths of fishes -> loss of coastal livelihood.\n\n### **Oxygen loss**\n1) Creation of hypoxic zones -> in Central Pacific and Western Indian ocean.",
+          "fodder_material": {
+            "data_definitions": "Hypoxic zones: Areas with low oxygen levels.",
+            "case_studies": "Great Barrier Reef, Biparjoy, Mocha cyclones.",
+            "mnemonics": "H-C-O (Heatwaves, Coral bleaching, Oxygen loss)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the impacts of ocean warming and acidification on marine ecosystems and coastal livelihoods.",
+          "answer": "2) Deaths of marine organisms and loss of coastal livelihood.\n3) Loss of coastal attractiveness due to biodiversity loss -> loss of coastal tourism.\n\n### **Measures taken**\n1) **UNCLOS** Law of the sea prevents pollution and dumping of waste into oceans.\n2) **CRZ Rules** of India - provide for afforestation of mangroves and not affecting coral-reefs etc.\n3) Coastal Aquaculture Authority of India -> promotes sustainable fishing and adapting to climate-change.\n\nThere is need to mitigate climate change in order to realize **SDG-14** - sustainable life below water.",
+          "fodder_material": {
+            "data_definitions": "UNCLOS: United Nations Convention on the Law of the Sea.",
+            "case_studies": "CRZ Rules, SDG 14.",
+            "mnemonics": "U-C-A (UNCLOS, CRZ, Aquaculture)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Why is groundwater management critical for climate resilience and achieving SDGs?",
+          "answer": "India is the largest user of groundwater in the world (~25% of the global) - **WRI**.\n\nInvisible nature is obstacle in - Building climate resilience and meeting SDGs.\n\n1) Excessive extraction of groundwater leads to land-degradation -> against **SDG-15**.\n2) Lack of knowledge about utilizable aquifers -> exacerbates drinking water issues arising due to surface water scarcity.",
+          "fodder_material": {
+            "data_definitions": "Groundwater: Water held underground in the soil or in pores and crevices in rock.",
+            "case_studies": "WRI groundwater data.",
+            "mnemonics": "E-L-A (Extraction, Land-degradation, Aquifer knowledge)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite various efforts, a lasting solution to the insurgency in the north-eastern region of India remains elusive. Analyse the reasons behind the continuation of insurgency in the region. Also, suggest effective measures to tackle it.",
+          "answer": "The North-East region remains connected to mainland through a separate Siliguri corridor. This region is grappling with many issues.\n\n### **Various efforts**\n1) Signing of peace accords with insurgent groups: Mizo Accord, Bodo Accord.\n2) Creation of Bodoland Territorial Council.\n3) NITI forum for development of North-East.\n4) North-Eastern Council.\n5) **SARDP-NER** - for infrastructure",
+          "fodder_material": {
+            "data_definitions": "Insurgency: An active revolt or uprising against a constituted authority.",
+            "case_studies": "Mizo Accord, Bodo Accord, NITI Forum.",
+            "mnemonics": "P-I-G (Peace accords, Infrastructure, Governance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite various efforts, a lasting solution to the insurgency in the north-eastern region of India remains elusive. Analyse the reasons behind the continuation of insurgency in the region. Also, suggest effective measures to tackle it.",
+          "answer": "development in NER.\n6) Infrastructure development (e.g., Tezu and Lilabari airports).\n7) Governance reforms (e.g., implementation of **Schedule VI** and **ILP**).\n\nHowever the insurgency continues in form of:\n- Demand of Greater Nagalim.\n- Insurgent groups - **NSCN**, **ULFA**.\n- Meitei - Kuki conflict etc.\n\n### **Reasons behind it**\n\n#### *I. Geopolitical*\n- Instability in Myanmar and Bangladesh -> illegal immigration -> fuels threat of demographic change.\n\n#### *II. Cultural*\n- Diverse cultures and diverging demands (e.g., between Meitei and Kuki over ST status).\n\n#### *III. Administrative*\n- Suspicion and lack of trust on security personnel due to alleged human rights violation under **AFSPA**.",
+          "fodder_material": {
+            "data_definitions": "AFSPA: Armed Forces (Special Powers) Act.",
+            "case_studies": "Meitei-Kuki conflict, NSCN, ULFA.",
+            "mnemonics": "G-C-A (Geopolitical, Cultural, Administrative)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Despite various efforts, a lasting solution to the insurgency in the north-eastern region of India remains elusive. Analyse the reasons behind the continuation of insurgency in the region. Also, suggest effective measures to tackle it.",
+          "answer": "#### *IV Economic*\nPoor economic development, unemployment and poverty -> insurgents utilize these to fuel radicalism and insurgency.\n\n#### *V Cross-border cultural affinity*\n(e.g., With Kuki of India and Chin community of Myanmar -> fuel immigration and cultural issues).\n\n### **Measures needed**\n1) Economic development - provide employment opportunities.\n2) Effective governance - effective implementation of **FRA 2006**, **Schedule VI** -> provide tribal autonomy.\n3) Secure borders - use of technology (**LIDAR**, motion sensors etc) to seal borders - **Madhukar Gupta committee**.\n4) Sensitization training of security officials - to not hamper human rights.\n5) Follow 'Act East Policy' to utilize neighbors' goodwill.\nThese can help erode insurgency in North-East.",
+          "fodder_material": {
+            "data_definitions": "Act East Policy: India's diplomatic initiative to promote economic and strategic ties with Southeast Asia.",
+            "case_studies": "Madhukar Gupta Committee, FRA 2006.",
+            "mnemonics": "E-G-S (Economic, Governance, Security)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "While developmental initiatives have a significant role to play, they alone cannot root out terrorism/militancy in Jammu and Kashmir. Comment.",
+          "answer": "Terrorism refers to use of extreme and violent methods to propagate religious/political/ideological viewpoints of a radical group.\n\n### **Role of development initiatives in Jammu and Kashmir**\n1) Abrogation of **Article 370** and implementation of Constitution of India -> promotes constitutional ideals and feelings of national integration.\n2) Allowing the outsiders to reside and purchase property in J&K -> promotes cultural and social diversity and development initiative.\n3) Holding legislative assembly elections -> provides political representation to people and feeling of integration with",
+          "fodder_material": {
+            "data_definitions": "Terrorism: Use of violence for political or ideological goals.",
+            "case_studies": "Article 370 abrogation, J&K elections.",
+            "mnemonics": "C-C-P (Constitutional, Cultural, Political)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "While developmental initiatives have a significant role to play, they alone cannot root out terrorism/militancy in Jammu and Kashmir. Comment.",
+          "answer": "national polity.\n4) Promoting tourism and industries -> Provides employment to people and reduces avenues for radicalization by extremists.\n\nThey are alone, however, not enough because:\n1) Militancy is still ongoing.\n2) Presence of over-ground workers and sleeper cells.\n3) Incidents of stone pelting on security personnel.\n4) Smuggling of drugs, **FICN**, arms through drones.\n\n### **What else is needed**\n1) Promoting good-governance and feeling of national integration through soft-measures -> not attacking civilian property.\n2) Strict border security -> use of **CBMS** - **BOLDQIT** (**Shekatkar committee**).",
+          "fodder_material": {
+            "data_definitions": "BOLDQIT: Border Electronically Dominated QRT Interception Technique.",
+            "case_studies": "Shekatkar Committee, FICN smuggling.",
+            "mnemonics": "G-S-B (Governance, Soft-measures, Border security)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Internal Security",
+      "syllabus_point": "Linkages between development and spread of extremism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Saumya_Mishra_Rank_18_2025_GS3_1.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "While developmental initiatives have a significant role to play, they alone cannot root out terrorism/militancy in Jammu and Kashmir. Comment.",
+          "answer": "3) Training and capacity-building of security personnel to deal with sophisticated drones which are used in smuggling.\n4) Promote tourism, industries (**FPI**, cottage industries) etc & employment to youth -> less chances of diversion.\n5) International collaboration against state-sponsored terrorism & **UNSC Resolution 1373**.\n6) Use of media and NGOs to highlight positive impact of govt initiatives in J&K.\n\nThe internal security of a nation like India, thus lies upon smart security and safe population.",
+          "fodder_material": {
+            "data_definitions": "UNSC Resolution 1373: Measures to combat terrorism.",
+            "case_studies": "FPI, NGO role in J&K.",
+            "mnemonics": "T-I-M (Training, International collaboration, Media)."
+          }
+        }
+      ]
+    }
+  ]
+}
