@@ -26,6 +26,9 @@ import indexer
 
 logger = logging.getLogger(__name__)
 
+# Maximum file size in MB — copies larger than this are skipped
+MAX_FILE_SIZE_MB = 50
+
 _cancel_requested = False
 
 def request_cancel():
@@ -76,6 +79,7 @@ class CopyInfo:
     candidate_name: str     # parsed candidate name
     candidate_rank: str     # parsed rank (may be empty)
     is_indexed: bool        # whether this copy is already in the database
+    file_size_mb: float = 0.0  # file size in megabytes
 
 
 # ---------------------------------------------------------------------------
@@ -195,6 +199,7 @@ def scan_folder(root_path: str) -> list[CopyInfo]:
                 copy_uid = indexer.generate_copy_uid(filename_stem)
                 candidate_name, candidate_rank = parse_candidate_info(filename_stem)
                 is_indexed = indexer.check_and_verify_copy_indexed(copy_uid, str(pdf_file.resolve()))
+                file_size_mb = pdf_file.stat().st_size / (1024 * 1024)
                 
                 copies.append(CopyInfo(
                     pdf_path=str(pdf_file.resolve()),
@@ -205,6 +210,7 @@ def scan_folder(root_path: str) -> list[CopyInfo]:
                     candidate_name=candidate_name,
                     candidate_rank=candidate_rank,
                     is_indexed=is_indexed,
+                    file_size_mb=round(file_size_mb, 2),
                 ))
     
     logger.info("Batch scan found %d PDF files in: %s", len(copies), root_path)
@@ -316,15 +322,30 @@ def run_batch_processing(
         log("⚠️ No PDF files found in the folder structure. Ensure the folder follows Subject > Year > PDF layout.")
         return {"total": 0, "processed": 0, "skipped": 0, "failed": 0}
     
+    # --- Skip oversized copies (> MAX_FILE_SIZE_MB) ---
+    oversized = [c for c in copies if c.file_size_mb > MAX_FILE_SIZE_MB]
+    if oversized:
+        skipped_file_path = os.path.join(root_path, "Skipped Copies.txt")
+        log(f"\n⚠️ Found {len(oversized)} copies exceeding {MAX_FILE_SIZE_MB} MB size limit:")
+        with open(skipped_file_path, "a", encoding="utf-8") as f:
+            f.write(f"\n--- Skipped on {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ---\n")
+            for c in oversized:
+                log(f"   ⏭️ SKIPPED (Size: {c.file_size_mb:.1f} MB > {MAX_FILE_SIZE_MB} MB): {c.filename}")
+                log(f"      Path: {c.pdf_path}")
+                f.write(f"[{c.file_size_mb:.1f} MB] {c.pdf_path}\n")
+        log(f"📝 Skipped copy paths saved to: {skipped_file_path}")
+        # Remove oversized from processing list
+        copies = [c for c in copies if c.file_size_mb <= MAX_FILE_SIZE_MB]
+    
     # Count already indexed
     unindexed = [c for c in copies if not c.is_indexed]
-    already_indexed = total - len(unindexed)
+    already_indexed = len(copies) - len(unindexed)
     
-    log(f"📊 Found {total} total PDFs. {already_indexed} already indexed, {len(unindexed)} new to process.")
+    log(f"📊 Found {total} total PDFs. {already_indexed} already indexed, {len(unindexed)} new to process, {len(oversized)} skipped (too large).")
     
     if not unindexed:
         log("✅ All copies are already indexed. Nothing to do!")
-        return {"total": total, "processed": 0, "skipped": already_indexed, "failed": 0}
+        return {"total": total, "processed": 0, "skipped": already_indexed + len(oversized), "failed": 0}
     
     # Setup API rotator
     rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
@@ -445,19 +466,25 @@ def run_batch_processing(
     # Summary
     # =====================================================================
     failed = len(permanently_failed)
+    size_skipped = len(oversized)
     summary = {
         "total": total,
         "processed": processed,
         "skipped": already_indexed,
         "failed": failed,
+        "size_skipped": size_skipped,
     }
     log(f"\n{'='*60}")
     log(f"🏁 Batch processing complete!")
-    log(f"   Total: {total} | Processed: {processed} | Already Indexed: {already_indexed} | Failed: {failed}")
+    log(f"   Total: {total} | Processed: {processed} | Already Indexed: {already_indexed} | Skipped (Too Large): {size_skipped} | Failed: {failed}")
     if permanently_failed:
         log(f"   ❌ Permanently failed files:")
         for fname in permanently_failed:
             log(f"      - {fname}")
+    if oversized:
+        log(f"   ⏭️ Skipped files (>{MAX_FILE_SIZE_MB} MB):")
+        for c in oversized:
+            log(f"      - {c.filename} ({c.file_size_mb:.1f} MB)")
     
     return summary
 

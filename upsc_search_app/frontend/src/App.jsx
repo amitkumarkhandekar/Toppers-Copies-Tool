@@ -947,9 +947,10 @@ function ProcessingPortal({ onProcessComplete }) {
       const res = await fetch(`${API_BASE}/api/batch-scan?root_path=${encodeURIComponent(batchRootPath)}`);
       if (res.ok) {
         const data = await res.json();
+        const MAX_SIZE_MB = 50;
         const mapped = data.map(c => ({
           ...c,
-          status: c.is_indexed ? 'Indexed' : 'Pending'
+          status: c.is_indexed ? 'Indexed' : (c.file_size_mb > MAX_SIZE_MB ? 'Skipped' : 'Pending')
         }));
         setBatchCopies(mapped);
       } else {
@@ -1030,6 +1031,15 @@ function ProcessingPortal({ onProcessComplete }) {
         setBatchProgress(prev => ({ ...prev, failed: prev.failed + 1 }));
       } else if (data.includes("All API keys are on cooldown") || data.includes("All API keys exhausted")) {
         fetchKeyStatus();
+      } else if (data.includes("SKIPPED (Size:")) {
+        // Extract filename from the SKIPPED log to update table status
+        const match = data.match(/SKIPPED.*?:\s*(.+)$/);
+        if (match) {
+          const filename = match[1].trim();
+          setBatchCopies(prev => prev.map(c =>
+            c.filename === filename ? { ...c, status: 'Skipped' } : c
+          ));
+        }
       }
     };
 
@@ -1447,7 +1457,7 @@ function ProcessingPortal({ onProcessComplete }) {
 
           {/* Batch Discovered Copies Summary Cards */}
           {batchCopies.length > 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: '1rem' }}>
               <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--glass-border)', padding: '1rem', borderRadius: '10px', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}>Total Copies Discovered</div>
                 <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#fff', marginTop: '0.25rem' }}>{batchCopies.length}</div>
@@ -1461,7 +1471,13 @@ function ProcessingPortal({ onProcessComplete }) {
               <div style={{ background: 'rgba(245, 158, 11, 0.04)', border: '1px solid rgba(245, 158, 11, 0.2)', padding: '1rem', borderRadius: '10px', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}>New Copies to Process</div>
                 <div style={{ fontSize: '1.75rem', fontWeight: 800, color: 'var(--warning)', marginTop: '0.25rem' }}>
-                  {batchCopies.filter(c => !c.is_indexed).length}
+                  {batchCopies.filter(c => !c.is_indexed && c.status !== 'Skipped').length}
+                </div>
+              </div>
+              <div style={{ background: 'rgba(239, 68, 68, 0.04)', border: '1px solid rgba(239, 68, 68, 0.2)', padding: '1rem', borderRadius: '10px', textAlign: 'center' }}>
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}>Skipped (&gt;50 MB)</div>
+                <div style={{ fontSize: '1.75rem', fontWeight: 800, color: 'var(--danger)', marginTop: '0.25rem' }}>
+                  {batchCopies.filter(c => c.status === 'Skipped').length}
                 </div>
               </div>
             </div>
@@ -1548,6 +1564,11 @@ function ProcessingPortal({ onProcessComplete }) {
                             <b>{copy.candidate_name || 'N/A'}</b> {copy.candidate_rank && `(Rank ${copy.candidate_rank})`}
                             <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', marginTop: '0.15rem' }}>
                               {copy.filename}
+                              {copy.file_size_mb > 0 && (
+                                <span style={{ marginLeft: '0.5rem', color: copy.status === 'Skipped' ? 'var(--danger)' : 'var(--text-muted)', fontWeight: copy.status === 'Skipped' ? 600 : 400 }}>
+                                  ({copy.file_size_mb.toFixed(1)} MB)
+                                </span>
+                              )}
                             </div>
                           </td>
                           <td><span className="subject-badge" style={{ fontSize: '0.68rem', padding: '0.15rem 0.45rem' }}>{copy.subject}</span></td>
@@ -1594,6 +1615,20 @@ function ProcessingPortal({ onProcessComplete }) {
                                 gap: '0.25rem'
                               }}>
                                 <AlertCircle size={12} /> Failed
+                              </span>
+                            ) : copy.status === 'Skipped' ? (
+                              <span style={{
+                                color: '#f59e0b',
+                                background: 'rgba(245, 158, 11, 0.08)',
+                                padding: '0.2rem 0.5rem',
+                                borderRadius: '6px',
+                                fontSize: '0.78rem',
+                                fontWeight: 600,
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                gap: '0.25rem'
+                              }}>
+                                ⏭️ Too Large
                               </span>
                             ) : (
                               <span style={{

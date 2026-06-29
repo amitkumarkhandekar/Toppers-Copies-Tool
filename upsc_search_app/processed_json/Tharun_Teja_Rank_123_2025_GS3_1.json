@@ -1,0 +1,328 @@
+{
+  "candidate_name": "Tharun Teja",
+  "candidate_rank": "123",
+  "candidate_year": "2025",
+  "extracted_date": "2026-06-29 12:03:44",
+  "processed_documents": [
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Discuss the factors responsible for earthquakes and their consequences on public infrastructure.",
+          "answer": "### **Factors responsible**\n\n#### *Natural*\n1) **Mantle plumes** and **convection currents** in mantle => Movement of tectonic plates (**Pacific Ring of Fire**)\n2) Meteorite induced earthquakes\n\n#### *Anthropogenic*\n1) Mine collapse earthquakes\n2) Reservoir induced earthquakes\n\n### **Consequences**\n1) Landslides (**Andaman and Nicobar**, 2023)\n2) Tsunamis (underwater earthquakes, **Krakatau**)",
+          "fodder_material": {
+            "data_definitions": "Earthquakes are sudden movements of the Earth's crust caused by tectonic plate shifts or anthropogenic activities.",
+            "case_studies": "Turkey Earthquake (2023), Andaman and Nicobar Landslides (2023), Krakatau Tsunami.",
+            "mnemonics": "N-A-C (Natural, Anthropogenic, Consequences)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) Discuss the factors responsible for earthquakes and their consequences on public infrastructure.",
+          "answer": "3) Chain of disasters (**Earthquake induced Fukushima nuclear disaster**)\n\n### **Mitigation Measures**\n- **EWS** (Richter scale)\n- Resilient infrastructure (**Japanese model**)\n- Swift and efficient action\n- Away from seismic zones (**BIS**)\n\nEarthquakes are considered to have high hazard due to its sudden and high impact. Therefore, adaptation and preparedness is necessary.",
+          "fodder_material": {
+            "data_definitions": "BIS (Bureau of Indian Standards) seismic zoning maps are critical for disaster-resilient construction.",
+            "case_studies": "Fukushima Nuclear Disaster (2011).",
+            "mnemonics": "S-A-R (Swift, Adaptation, Resilient)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Analyze the natural and anthropogenic factors contributing to the increasing frequency of urban floods in India.",
+          "answer": "Recent urban floods of **Shimla** (2023) twice in one season show the impact of anthropogenic activities.\n\n### **Natural factors**\n1) Erratic monsoons due to meteorological phenomena (**El-Nino**, **Biparjoy cyclone**)\n2) Melting of glaciers => **GLOFs**\n\n### **Anthropogenic factors**\n1) Climate change causing natural factors (1-1°C due to **GHG emissions**)\n2) Encroachment of lakes, wetlands => Urban flooding\n3) Dams, Reservoirs affecting natural flow => Sudden flood of water if waterlevel rises\n4) Illegal sand mining",
+          "fodder_material": {
+            "data_definitions": "GLOF: Glacial Lake Outburst Flood; Urban flooding is the inundation of land in a built environment.",
+            "case_studies": "Shimla Urban Floods (2023), Cyclone Biparjoy.",
+            "mnemonics": "C-E-D-S (Climate, Encroachment, Dams, Sand mining)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) Analyze the natural and anthropogenic factors contributing to the increasing frequency of urban floods in India.",
+          "answer": "### **Measures**\n- Local disaster planning\n- Inter-linking of rivers, inclusive of **EIA**\n- **Sponge cities**\n- **EWS** (**IFLOWS**, **CFLOWS**)\n- Flood zoning of plains\n\nFloods increase in recent years, show that the focus should be improved on floods in its various forms (riverine, urban, GLOF).",
+          "fodder_material": {
+            "data_definitions": "Sponge Cities: Urban areas designed to absorb and reuse rainwater.",
+            "case_studies": "IFLOWS (Integrated Flood Warning System) for Mumbai.",
+            "mnemonics": "S-I-E-F (Sponge, Inter-linking, EIA, Flood zoning)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Why is the conservation of wetlands essential for ecological stability? Discuss the challenges faced by them.",
+          "answer": "Wetlands are defined by **Ramsar convention** as areas which are covered by water either temporarily or permanently throughout the year.\n\n### **Need to protect wetlands**\n1) Kidneys of ecosystems (purity water and reduce water pollution of lakes, rivers)\n2) Act as carbon sequestration sources (4% of land but 40% of carbon in terrestrial systems)\n3) Biodiversity (water birds in **Chilka**, **Pulicat**)\n\n### **Need to conserve wetlands**\n1) Increasing invasive species in wetlands\n2) Encroachment for agriculture (Paddy fields)\n3) Consideration of wetlands as wastelands (Attitudinal issue)",
+          "fodder_material": {
+            "data_definitions": "Wetlands: Ecotones between terrestrial and aquatic ecosystems.",
+            "case_studies": "Chilka Lake, Pulicat Lake.",
+            "mnemonics": "K-C-B (Kidneys, Carbon, Biodiversity)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) Why is the conservation of wetlands essential for ecological stability? Discuss the challenges faced by them.",
+          "answer": "### **Measures taken**\n- **Intl**: Ramsar Convention, Cop26 resolution\n- **Govt**: **Amrit Dharohar**, **PM PRANAM**\n\n### **More Measures**\n1) Public awareness (Social media campaign)\n2) Educational curriculum of wetlands\n3) Power to local bodies for conserving wetlands (11th and 12th schedule)\n\nWetlands constitute an important land ecosystem and its protection is necessary under **SDG 14, 15**.",
+          "fodder_material": {
+            "data_definitions": "Amrit Dharohar: Scheme for optimal use of wetlands.",
+            "case_studies": "Wetlands Atlas of India.",
+            "mnemonics": "A-P-P (Awareness, Power, Policy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Examine the factors contributing to the erratic nature of the Indian monsoon and its impact on the economy.",
+          "answer": "2023 monsoons of India have been erratic as Delhi and Mumbai received rains at same time while Hyderabad has delayed rainfall.\n\n### **Natural variability**\n- **El-Nino** / **La-Nina**\n- **IOD**\n- **Madden Julian Oscillation**\n- Somali Jet weakening\n- **ITCZ** delay in shifting\n\n### **Human activity**\n1) Urban Heat Island effect (Droughts and floods in same season in cities - **Chennai**, 2022)\n2) Climate change and Global warming (**GHG emissions**) => Pre-monsoon cyclones affecting monsoons (**Biparjoy** affecting 2023)",
+          "fodder_material": {
+            "data_definitions": "IOD: Indian Ocean Dipole; ITCZ: Inter-Tropical Convergence Zone.",
+            "case_studies": "Chennai Urban Heat Island (2022), Cyclone Biparjoy (2023).",
+            "mnemonics": "E-I-M-S (El-Nino, IOD, MJO, Somali Jet)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Economy & Agriculture",
+      "syllabus_point": "Major crops-cropping patterns in various parts of the country.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.4) Examine the factors contributing to the erratic nature of the Indian monsoon and its impact on the economy.",
+          "answer": "### **Impact**\n- Supply of crops (kharif) (Inflation => 20% of Tomato)\n- Wetlands deterioration\n- High cost of reconstruction of infra\n\n### **Measure Required**\n- Hydrological boundaries instead of admin boundaries\n- Net zero binding by 2070 (all countries)\n- Rain water harvesting\n- **CGWA** -> Ground water monitoring\n\nMonsoons variability is a huge issue because 80% of rainfall happens in monsoons.",
+          "fodder_material": {
+            "data_definitions": "CGWA: Central Ground Water Authority.",
+            "case_studies": "Tomato inflation (2023).",
+            "mnemonics": "H-N-R-C (Hydrological, Net-zero, Rainwater, CGWA)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Describe the global distribution of volcanoes and their significance in geological and economic terms.",
+          "answer": "Volcanoes are derived from latin term: vulcan god of fire and were considered his workshops due to emission of gases and lava.\n\n### **Distribution of volcanoes**\n1) 2/3rd of active volcanoes in **Circum-Pacific belt**\n2) Presence in convergence of plates (Eurasian and African - **Stromboli**, **Vesuvius**)\n3) Archipelagos (**Mauna kea**, **Mauna Loa** in Pacific Ring of fire, **Tonga** in Southern pacific)\n\n### **Pacific Ring of Fire**\n1) Contiguous zone of volcanoes from Indonesia, Japan (**Ryugu**), Russia (**shivotsk**), USA and PIC (**Tonga**)",
+          "fodder_material": {
+            "data_definitions": "Volcano: An opening in the Earth's crust that allows molten rock, gases, and debris to escape.",
+            "case_studies": "Mt. Stromboli, Vesuvius, Mauna Loa.",
+            "mnemonics": "C-P-A (Circum-Pacific, Plate convergence, Archipelagos)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) Describe the global distribution of volcanoes and their significance in geological and economic terms.",
+          "answer": "2) Formed due to convergence of Pacific plate with Eurasian, Ind-Aus and North American and South American plates.\n3) Most of volcanoes - active and large impact (**Krakatau** volcano in 2022)\n4) Most volcanoes under ocean => Low thick crust => Easy magma outflow\n\n### **Benefits of volcano**\n- Soil fertility ↑\n- Mineral mining ←\n- Geothermal energy\n- Seismic studies (Interior of earth) ↓\n\n### **Problems with volcano**\n- High lava spread (**Stratovolcanoes**)\n- Pyroclastic bombs (**composite volcano**)\n- High casualties\n- Trigger earthquake/ tsunami",
+          "fodder_material": {
+            "data_definitions": "Pyroclastic flow: A fast-moving current of hot gas and volcanic matter.",
+            "case_studies": "Krakatau (2022).",
+            "mnemonics": "S-M-G-S (Soil, Mining, Geothermal, Seismic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Discuss the role of mangroves in coastal ecology and the reasons for their depletion.",
+          "answer": "Mangroves are considered first line of defense along with coral reefs and hence, are considered important in coastal ecology.\n\n### **Role of mangroves**\n1) Coastal ecosystems (Ecotone regions) => High biodiversity (**Bengal Tiger**, Fishing cat)\n2) High resilience to natural stresses => sustainable resource for coastal public\n3) Maintain salinity balance on coasts by transpiration and aerial breathing roots\n4) Promote blue economy => Aquaculture in **Sunderbans**\n5) Protect coasts from storm surges and high tides => Low erosion\n\n### **Reasons for mangrove cover depletion**\n#### *Anthropogenic*\n1) Unsustainable deforestation practises =>",
+          "fodder_material": {
+            "data_definitions": "Mangroves: Salt-tolerant vegetation of tropical and subtropical coasts.",
+            "case_studies": "Sunderbans.",
+            "mnemonics": "B-R-S-B-P (Biodiversity, Resilience, Salinity, Blue economy, Protection)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Discuss the role of mangroves in coastal ecology and the reasons for their depletion.",
+          "answer": "Mangroves cut for its wood\n2) Non-implementation of **CRZ** norms and **MPA**\n3) Poaching of animals disturbing biodiversity => Growth of invasive species\n4) Climate change and global warming impact on mangroves\n\n#### *Natural*\n1) Increasing cyclones and storm surges frequency (Damage to mangroves)\n2) Floods and change in ganga flow => Changing salinity => Affects mangroves\n3) Natural diseases spread to mangroves\n\n### **Measures taken by govt**\n- **PM-MISHTI**\n- **Amrit Dharohar**\n- **Global Mangrove Alliance**\n- **CRZ** and **WPA, 1972**",
+          "fodder_material": {
+            "data_definitions": "CRZ: Coastal Regulation Zone; MPA: Marine Protected Area.",
+            "case_studies": "PM-MISHTI scheme.",
+            "mnemonics": "M-A-G-C (MISHTI, Amrit, Global, CRZ)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) Discuss the role of mangroves in coastal ecology and the reasons for their depletion.",
+          "answer": "### **More measures required** (**Sunderbans**)\n\n1) Coordination with Bangladesh, WB and central government for holistic policies.\n\n2) Monitoring network in sunderbans for regulation of area.\n\n3) Coordination with locals for bottom-up sustainable planning.\n\nMangroves damage leads to increased risk of mainland and strengthening them is a must for adaptation to climate change.",
+          "fodder_material": {
+            "data_definitions": "Bottom-up planning: Involving local communities in conservation efforts.",
+            "case_studies": "Sunderbans cross-border management.",
+            "mnemonics": "C-M-C (Coordination, Monitoring, Community)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Distinguish between tropical and temperate cyclones. Explain the formation process of tropical cyclones.",
+          "answer": "Tropical cyclones generally occur in summer and monsoon season in India and extra-tropical occur in winter season.\n\n### **Tropical**\n1) Formed by subsiding air and anticlockwise circulation (Northern hemisphere)\n2) Typically on ocean (SST > 27°C)\n3) Loses energy after landfall\n4) High speed (some > 270 km/h)\n\n### **Temperate**\n1) Formed by frontogenesis\n2) Formed on ocean or land\n3) Continues to have energy until occluded front occurs (Western Jet stream to bring them to India)\n4) Comparatively slow",
+          "fodder_material": {
+            "data_definitions": "Tropical Cyclone: Low-pressure system over warm tropical oceans; Temperate Cyclone: Mid-latitude weather system.",
+            "case_studies": "Western Jet Stream influence.",
+            "mnemonics": "S-O-L-H (Subsiding, Ocean, Landfall, High-speed)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Distinguish between tropical and temperate cyclones. Explain the formation process of tropical cyclones.",
+          "answer": "5) Low area coverage | 5) High area\n6) Presence of an eye | 6) No eye is present\n\n### **Formation of tropical cyclones**\n1) A low pressure area is formed (oceans)\n2) Wind from high pressure area arrives to balance potential\n3) **Coriolis force** => Does not allow potential to be balanced => Circulation around depression (eye)\n4) Heating of air => **Cumulonimbus clouds** in eye walls (Moisture present above oceans)\n5) Movement around eye => Eye's movement towards east (BoB cyclones)",
+          "fodder_material": {
+            "data_definitions": "Coriolis Force: Deflection of moving objects due to Earth's rotation.",
+            "case_studies": "Bay of Bengal (BoB) cyclones.",
+            "mnemonics": "L-W-C-H-M (Low pressure, Wind, Coriolis, Heating, Movement)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 3",
+      "syllabus_section": "Environment & Disaster Management",
+      "syllabus_point": "Disaster and disaster management.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 3\\2025\\Tharun_Teja_Rank_123_2025_GS3_1.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.7) Distinguish between tropical and temperate cyclones. Explain the formation process of tropical cyclones.",
+          "answer": "### **Features**\n1) Low wind shear\n2) subsiding air into eye\n\n### **Measures to protect from cyclones**\n- Coastal Volunteers (DMP of local govt)\n- Coastal barriers (Mangroves, coral reefs)\n- Rain water resilient harvesting in extra-tropical cyclones\n- Coastal **EWS** (**SAMUDRA**)\n\nClimate change has increased occurrence of cyclones in Arabian ocean and BoB and hence, adaptation, mitigation and preparedness is the need of the hour.",
+          "fodder_material": {
+            "data_definitions": "Wind Shear: Change in wind speed or direction with height.",
+            "case_studies": "SAMUDRA EWS.",
+            "mnemonics": "V-B-R-E (Volunteers, Barriers, Rainwater, EWS)"
+          }
+        }
+      ]
+    }
+  ]
+}

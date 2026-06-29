@@ -107,15 +107,30 @@ def run_batch_processing_page_by_page(
     if total == 0:
         log("⚠️ No PDF files found in the folder structure.")
         return {"total": 0, "processed": 0, "skipped": 0, "failed": 0}
-        
-    unindexed = [c for c in copies if not c.is_indexed]
-    already_indexed = total - len(unindexed)
     
-    log(f"📊 Found {total} total PDFs. {already_indexed} already indexed, {len(unindexed)} new to process.")
+    # --- Skip oversized copies (> MAX_FILE_SIZE_MB) ---
+    import os
+    oversized = [c for c in copies if c.file_size_mb > batch_processor.MAX_FILE_SIZE_MB]
+    if oversized:
+        skipped_file_path = os.path.join(root_path, "Skipped Copies.txt")
+        log(f"\n⚠️ Found {len(oversized)} copies exceeding {batch_processor.MAX_FILE_SIZE_MB} MB size limit:")
+        with open(skipped_file_path, "a", encoding="utf-8") as f:
+            f.write(f"\n--- Skipped (Gemini Page-by-Page) on {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ---\n")
+            for c in oversized:
+                log(f"   ⏭️ SKIPPED (Size: {c.file_size_mb:.1f} MB > {batch_processor.MAX_FILE_SIZE_MB} MB): {c.filename}")
+                log(f"      Path: {c.pdf_path}")
+                f.write(f"[{c.file_size_mb:.1f} MB] {c.pdf_path}\n")
+        log(f"📝 Skipped copy paths saved to: {skipped_file_path}")
+        copies = [c for c in copies if c.file_size_mb <= batch_processor.MAX_FILE_SIZE_MB]
+    
+    unindexed = [c for c in copies if not c.is_indexed]
+    already_indexed = len(copies) - len(unindexed)
+    
+    log(f"📊 Found {total} total PDFs. {already_indexed} already indexed, {len(unindexed)} new to process, {len(oversized)} skipped (too large).")
     
     if not unindexed:
         log("✅ All copies are already indexed. Nothing to do!")
-        return {"total": total, "processed": 0, "skipped": already_indexed, "failed": 0}
+        return {"total": total, "processed": 0, "skipped": already_indexed + len(oversized), "failed": 0}
         
     rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
     if not rotator.has_keys():
@@ -173,14 +188,20 @@ def run_batch_processing_page_by_page(
         permanently_failed = [c.filename for c in failed_copies]
         
     failed = len(permanently_failed)
+    size_skipped = len(oversized)
     summary = {
         "total": total,
         "processed": processed,
         "skipped": already_indexed,
         "failed": failed,
+        "size_skipped": size_skipped,
     }
     log(f"\n{'='*60}")
     log(f"🏁 Gemini Page-by-Page Batch processing complete!")
-    log(f"   Total: {total} | Processed: {processed} | Already Indexed: {already_indexed} | Failed: {failed}")
+    log(f"   Total: {total} | Processed: {processed} | Already Indexed: {already_indexed} | Skipped (Too Large): {size_skipped} | Failed: {failed}")
+    if oversized:
+        log(f"   ⏭️ Skipped files (>{batch_processor.MAX_FILE_SIZE_MB} MB):")
+        for c in oversized:
+            log(f"      - {c.filename} ({c.file_size_mb:.1f} MB)")
     
     return summary
