@@ -2327,5 +2327,55 @@ body {
   }
 }
 
+/* ===========================================================================
+   TOPPER FILTER DROPDOWN STYLES
+   =========================================================================== */
 
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
 
+.topper-filter-trigger:hover {
+  background: rgba(157, 78, 221, 0.1) !important;
+  border-color: rgba(157, 78, 221, 0.3) !important;
+  color: var(--primary) !important;
+}
+
+.topper-filter-panel ::-webkit-scrollbar {
+  width: 5px;
+}
+
+.topper-filter-panel ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.topper-filter-panel ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+.topper-filter-panel ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.topper-chip {
+  transition: all 0.15s ease;
+}
+
+.topper-chip:hover {
+  background: rgba(157, 78, 221, 0.2) !important;
+}
+
+.global-topper-filter-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+}

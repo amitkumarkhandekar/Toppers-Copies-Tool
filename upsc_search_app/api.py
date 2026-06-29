@@ -1458,10 +1458,10 @@ def get_progress_dashboard(username: str):
         # 4. Fetch all daily counts for the user to aggregate day/week/month stats
         daily_rows = pconn.execute(
             """
-            SELECT read_date, COUNT(DISTINCT question_text) as count
+            SELECT read_date, subject, COUNT(DISTINCT question_text) as count
             FROM user_progress
             WHERE username = ?
-            GROUP BY read_date
+            GROUP BY read_date, subject
             ORDER BY read_date ASC
             """,
             (username,)
@@ -1476,12 +1476,14 @@ def get_progress_dashboard(username: str):
 
         for r in daily_rows:
             d_str = r["read_date"]
+            sub_name = r["subject"] or "Unknown"
             count = r["count"]
             if not d_str:
                 continue
             
             daily_stats.append({
                 "date": d_str,
+                "subject": sub_name,
                 "count": count
             })
 
@@ -1493,25 +1495,27 @@ def get_progress_dashboard(username: str):
             # Week grouping (Monday of the week)
             monday = dt - datetime.timedelta(days=dt.weekday())
             monday_str = monday.isoformat()
-            weekly_counts[monday_str] += count
+            weekly_counts[(monday_str, sub_name)] += count
 
             # Month grouping (First of the month)
             month_first = dt.replace(day=1)
             month_first_str = month_first.isoformat()
-            monthly_counts[month_first_str] += count
+            monthly_counts[(month_first_str, sub_name)] += count
 
         # Convert week/month counters to sorted lists
         weekly_stats = []
-        for w_str, count in sorted(weekly_counts.items()):
+        for (w_str, sub_name), count in sorted(weekly_counts.items()):
             weekly_stats.append({
                 "week_start": w_str,
+                "subject": sub_name,
                 "count": count
             })
 
         monthly_stats = []
-        for m_str, count in sorted(monthly_counts.items()):
+        for (m_str, sub_name), count in sorted(monthly_counts.items()):
             monthly_stats.append({
                 "month_start": m_str,
+                "subject": sub_name,
                 "count": count
             })
 

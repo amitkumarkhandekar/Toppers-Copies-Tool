@@ -42,7 +42,10 @@ import {
   Scale,
   TrendingUp,
   Heart,
-  Users
+  Users,
+  Filter,
+  X,
+  UserCheck
 } from 'lucide-react';
 
 const API_BASE = "http://127.0.0.1:8000";
@@ -473,6 +476,246 @@ function App() {
 }
 
 /* ===========================================================================
+   TOPPER FILTER DROPDOWN — Multi-select dropdown for filtering by topper
+   =========================================================================== */
+function TopperFilterDropdown({ toppers, selectedToppers, onToggle, onClear, label = "Filter by Topper", alignRight = true }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState('');
+  const dropdownRef = useRef(null);
+
+  // Close dropdown when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
+
+  const filteredToppers = useMemo(() => {
+    if (!searchTerm.trim()) return toppers;
+    const lower = searchTerm.toLowerCase();
+    return toppers.filter(t =>
+      t.name.toLowerCase().includes(lower) ||
+      (t.rank && t.rank.toString().includes(lower)) ||
+      (t.year && t.year.toString().includes(lower))
+    );
+  }, [toppers, searchTerm]);
+
+  const activeCount = selectedToppers.length;
+
+  return (
+    <div className="topper-filter-dropdown" ref={dropdownRef} style={{ position: 'relative', display: 'inline-block' }}>
+      <button
+        className="topper-filter-trigger"
+        onClick={(e) => { e.stopPropagation(); setIsOpen(!isOpen); }}
+        style={{
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: '0.4rem',
+          padding: '0.35rem 0.75rem',
+          fontSize: '0.78rem',
+          fontWeight: 600,
+          fontFamily: 'var(--sans)',
+          background: activeCount > 0 ? 'rgba(157, 78, 221, 0.15)' : 'rgba(255,255,255,0.04)',
+          color: activeCount > 0 ? 'var(--primary)' : 'var(--text-muted)',
+          border: activeCount > 0 ? '1px solid rgba(157, 78, 221, 0.4)' : '1px solid var(--glass-border)',
+          borderRadius: '6px',
+          cursor: 'pointer',
+          transition: 'all 0.2s ease',
+          whiteSpace: 'nowrap'
+        }}
+      >
+        <Filter size={12} />
+        {activeCount > 0 ? `${activeCount} Topper${activeCount > 1 ? 's' : ''} Selected` : label}
+        <ChevronDown size={12} style={{ transform: isOpen ? 'rotate(180deg)' : 'none', transition: 'transform 0.2s' }} />
+      </button>
+
+      {activeCount > 0 && (
+        <button
+          onClick={(e) => { e.stopPropagation(); onClear(); }}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            marginLeft: '0.35rem',
+            padding: '0.25rem',
+            background: 'rgba(239, 68, 68, 0.12)',
+            color: 'var(--danger)',
+            border: '1px solid rgba(239, 68, 68, 0.25)',
+            borderRadius: '50%',
+            cursor: 'pointer',
+            transition: 'all 0.2s ease',
+            width: '22px',
+            height: '22px'
+          }}
+          title="Clear filter"
+        >
+          <X size={10} />
+        </button>
+      )}
+
+      {isOpen && (
+        <div
+          className="topper-filter-panel"
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            position: 'absolute',
+            top: 'calc(100% + 6px)',
+            ...(alignRight ? { right: 0 } : { left: 0 }),
+            zIndex: 200,
+            minWidth: '300px',
+            maxHeight: '380px',
+            background: 'rgba(12, 13, 20, 0.98)',
+            border: '1px solid var(--glass-border)',
+            borderRadius: '10px',
+            boxShadow: '0 12px 40px rgba(0, 0, 0, 0.6)',
+            overflow: 'hidden',
+            animation: 'fadeInDown 0.2s ease'
+          }}
+        >
+          {/* Search input */}
+          <div style={{ padding: '0.65rem 0.75rem', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
+            <input
+              type="text"
+              placeholder="Search toppers..."
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              style={{
+                width: '100%',
+                padding: '0.45rem 0.6rem',
+                fontSize: '0.82rem',
+                background: 'rgba(255,255,255,0.04)',
+                border: '1px solid var(--glass-border)',
+                borderRadius: '6px',
+                color: '#fff',
+                outline: 'none',
+                fontFamily: 'var(--sans)'
+              }}
+            />
+          </div>
+
+          {/* Toppers list */}
+          <div style={{ maxHeight: '280px', overflowY: 'auto', padding: '0.4rem' }}>
+            {filteredToppers.length === 0 ? (
+              <div style={{ padding: '1rem', textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.82rem' }}>
+                No toppers found
+              </div>
+            ) : (
+              filteredToppers.map((t, idx) => {
+                const topperKey = `${t.name}__${t.year}__${t.rank}`;
+                const isSelected = selectedToppers.includes(topperKey);
+                return (
+                  <button
+                    key={idx}
+                    onClick={() => onToggle(topperKey)}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '0.6rem',
+                      width: '100%',
+                      padding: '0.55rem 0.65rem',
+                      background: isSelected ? 'rgba(157, 78, 221, 0.12)' : 'transparent',
+                      border: 'none',
+                      borderRadius: '6px',
+                      cursor: 'pointer',
+                      textAlign: 'left',
+                      fontFamily: 'var(--sans)',
+                      transition: 'background 0.15s ease',
+                      color: '#fff'
+                    }}
+                    onMouseEnter={(e) => { if (!isSelected) e.currentTarget.style.background = 'rgba(255,255,255,0.04)'; }}
+                    onMouseLeave={(e) => { if (!isSelected) e.currentTarget.style.background = 'transparent'; }}
+                  >
+                    {/* Checkbox */}
+                    <div style={{
+                      width: '18px',
+                      height: '18px',
+                      borderRadius: '4px',
+                      border: isSelected ? '2px solid var(--primary)' : '2px solid rgba(255,255,255,0.2)',
+                      background: isSelected ? 'var(--primary)' : 'transparent',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      flexShrink: 0,
+                      transition: 'all 0.15s ease'
+                    }}>
+                      {isSelected && <CheckCircle size={11} color="#fff" />}
+                    </div>
+
+                    {/* Avatar */}
+                    <div style={{
+                      width: '28px',
+                      height: '28px',
+                      borderRadius: '50%',
+                      background: isSelected
+                        ? 'linear-gradient(135deg, var(--primary), var(--secondary))'
+                        : 'rgba(255,255,255,0.08)',
+                      color: '#fff',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      fontWeight: 700,
+                      fontSize: '0.7rem',
+                      flexShrink: 0
+                    }}>
+                      {t.name ? t.name.split(' ').map(w => w[0]).join('').substring(0, 2).toUpperCase() : '?'}
+                    </div>
+
+                    {/* Info */}
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div style={{ fontSize: '0.84rem', fontWeight: 600, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                        {t.name}
+                      </div>
+                      <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)' }}>
+                        {t.rank ? `Rank #${t.rank}` : 'Rank N/A'}
+                        {t.year && ` · ${t.year}`}
+                      </div>
+                    </div>
+                  </button>
+                );
+              })
+            )}
+          </div>
+
+          {/* Footer with count & clear */}
+          {activeCount > 0 && (
+            <div style={{
+              padding: '0.5rem 0.75rem',
+              borderTop: '1px solid rgba(255,255,255,0.06)',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center'
+            }}>
+              <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+                {activeCount} selected
+              </span>
+              <button
+                onClick={() => onClear()}
+                style={{
+                  fontSize: '0.75rem',
+                  color: 'var(--danger)',
+                  background: 'transparent',
+                  border: 'none',
+                  cursor: 'pointer',
+                  fontFamily: 'var(--sans)',
+                  fontWeight: 600
+                }}
+              >
+                Clear All
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+
+/* ===========================================================================
    PYQ DASHBOARD — Main Landing Page
    =========================================================================== */
 function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjects, readQuestions, toggleQuestionRead }) {
@@ -480,11 +723,17 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
   const [isLoading, setIsLoading] = useState(true);
   const [expandedPoints, setExpandedPoints] = useState({}); // key: `${sIdx}-${pIdx}` -> bool
 
+  // Topper filter state: global (subject-level) and per-section
+  const [globalTopperFilter, setGlobalTopperFilter] = useState([]); // array of topperKey strings
+  const [sectionTopperFilters, setSectionTopperFilters] = useState({}); // key: sIdx -> array of topperKey strings
+
   // Fetch dashboard data when subject changes
   useEffect(() => {
     const fetchDashboard = async () => {
       setIsLoading(true);
       setExpandedPoints({});
+      setGlobalTopperFilter([]);
+      setSectionTopperFilters({});
       try {
         const res = await fetch(`${API_BASE}/api/pyq-dashboard?subject=${encodeURIComponent(selectedSubject)}`);
         const data = await res.json();
@@ -507,6 +756,111 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
     return name.split(' ').map(w => w[0]).join('').substring(0, 2).toUpperCase();
   };
 
+  // Extract all unique toppers from entire dashboard data (for the global filter)
+  const allToppers = useMemo(() => {
+    if (!dashboardData || !dashboardData.sections) return [];
+    const topperMap = new Map();
+    dashboardData.sections.forEach(section => {
+      section.points.forEach(pt => {
+        if (pt.questions_by_year) {
+          Object.values(pt.questions_by_year).forEach(questions => {
+            questions.forEach(q => {
+              if (q.topper_answers) {
+                q.topper_answers.forEach(ta => {
+                  const key = `${ta.candidate_name}__${ta.candidate_year}__${ta.candidate_rank}`;
+                  if (!topperMap.has(key)) {
+                    topperMap.set(key, {
+                      name: ta.candidate_name,
+                      rank: ta.candidate_rank,
+                      year: ta.candidate_year
+                    });
+                  }
+                });
+              }
+            });
+          });
+        }
+      });
+    });
+    return Array.from(topperMap.values()).sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+  }, [dashboardData]);
+
+  // Extract unique toppers per section
+  const sectionToppers = useMemo(() => {
+    if (!dashboardData || !dashboardData.sections) return {};
+    const result = {};
+    dashboardData.sections.forEach((section, sIdx) => {
+      const topperMap = new Map();
+      section.points.forEach(pt => {
+        if (pt.questions_by_year) {
+          Object.values(pt.questions_by_year).forEach(questions => {
+            questions.forEach(q => {
+              if (q.topper_answers) {
+                q.topper_answers.forEach(ta => {
+                  const key = `${ta.candidate_name}__${ta.candidate_year}__${ta.candidate_rank}`;
+                  if (!topperMap.has(key)) {
+                    topperMap.set(key, {
+                      name: ta.candidate_name,
+                      rank: ta.candidate_rank,
+                      year: ta.candidate_year
+                    });
+                  }
+                });
+              }
+            });
+          });
+        }
+      });
+      result[sIdx] = Array.from(topperMap.values()).sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+    });
+    return result;
+  }, [dashboardData]);
+
+  // Helper: check if a topper answer matches the active filters (global + section)
+  const topperMatchesFilter = (ta, sIdx) => {
+    const sectionFilter = sectionTopperFilters[sIdx] || [];
+    const activeFilters = sectionFilter.length > 0 ? sectionFilter : globalTopperFilter;
+    if (activeFilters.length === 0) return true; // No filter active = show all
+    const topperKey = `${ta.candidate_name}__${ta.candidate_year}__${ta.candidate_rank}`;
+    return activeFilters.includes(topperKey);
+  };
+
+  // Helper: filter questions to only those with at least one matching topper answer
+  const filterQuestions = (questions, sIdx) => {
+    const sectionFilter = sectionTopperFilters[sIdx] || [];
+    const activeFilters = sectionFilter.length > 0 ? sectionFilter : globalTopperFilter;
+    if (activeFilters.length === 0) return questions; // No filter = show all
+    return questions.filter(q => {
+      if (!q.topper_answers || q.topper_answers.length === 0) return false;
+      return q.topper_answers.some(ta => {
+        const topperKey = `${ta.candidate_name}__${ta.candidate_year}__${ta.candidate_rank}`;
+        return activeFilters.includes(topperKey);
+      });
+    });
+  };
+
+  // Global filter handlers
+  const toggleGlobalTopper = (topperKey) => {
+    setGlobalTopperFilter(prev =>
+      prev.includes(topperKey) ? prev.filter(k => k !== topperKey) : [...prev, topperKey]
+    );
+  };
+  const clearGlobalFilter = () => setGlobalTopperFilter([]);
+
+  // Section filter handlers
+  const toggleSectionTopper = (sIdx, topperKey) => {
+    setSectionTopperFilters(prev => {
+      const current = prev[sIdx] || [];
+      const updated = current.includes(topperKey)
+        ? current.filter(k => k !== topperKey)
+        : [...current, topperKey];
+      return { ...prev, [sIdx]: updated };
+    });
+  };
+  const clearSectionFilter = (sIdx) => {
+    setSectionTopperFilters(prev => ({ ...prev, [sIdx]: [] }));
+  };
+
   return (
     <div className="dashboard-container" style={{ padding: '1.5rem' }}>
       {isLoading ? (
@@ -521,12 +875,94 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
         </div>
       ) : (
         <div className="syllabus-accordion-container" style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+
+          {/* Global Topper Filter Bar */}
+          {allToppers.length > 0 && (
+            <div className="global-topper-filter-bar" style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.75rem',
+              padding: '0.75rem 1rem',
+              background: 'rgba(17, 18, 27, 0.4)',
+              borderRadius: '10px',
+              border: '1px solid var(--glass-border)',
+              flexWrap: 'wrap'
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: 'var(--text-muted)', fontSize: '0.82rem', fontWeight: 600, flexShrink: 0 }}>
+                <UserCheck size={14} />
+                <span>Filter All Sections:</span>
+              </div>
+              <TopperFilterDropdown
+                toppers={allToppers}
+                selectedToppers={globalTopperFilter}
+                onToggle={toggleGlobalTopper}
+                onClear={clearGlobalFilter}
+                label="All Toppers"
+                alignRight={false}
+              />
+              {/* Show selected topper chips */}
+              {globalTopperFilter.length > 0 && (
+                <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap', marginLeft: '0.25rem' }}>
+                  {globalTopperFilter.map(key => {
+                    const parts = key.split('__');
+                    return (
+                      <span key={key} className="topper-chip" style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.3rem',
+                        padding: '0.2rem 0.5rem',
+                        fontSize: '0.72rem',
+                        fontWeight: 600,
+                        background: 'rgba(157, 78, 221, 0.12)',
+                        color: 'var(--primary)',
+                        border: '1px solid rgba(157, 78, 221, 0.25)',
+                        borderRadius: '12px',
+                        whiteSpace: 'nowrap'
+                      }}>
+                        {parts[0]}
+                        {parts[1] && <span style={{ color: 'var(--text-muted)', fontSize: '0.68rem' }}>({parts[1]})</span>}
+                        <button
+                          onClick={() => toggleGlobalTopper(key)}
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            background: 'transparent',
+                            border: 'none',
+                            cursor: 'pointer',
+                            color: 'var(--primary)',
+                            padding: 0,
+                            marginLeft: '0.1rem'
+                          }}
+                        >
+                          <X size={10} />
+                        </button>
+                      </span>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          )}
+
           {dashboardData.sections.map((section, sIdx) => (
             <div key={sIdx} className="section-group" style={{ background: 'rgba(17, 18, 27, 0.2)', padding: '1.5rem', borderRadius: '12px', border: '1px solid var(--glass-border)' }}>
               {/* Section Header */}
-              <h3 style={{ margin: '0 0 1.25rem 0', color: 'var(--warning)', fontSize: '1.2rem', fontWeight: '700', borderBottom: '2px solid rgba(245, 158, 11, 0.25)', paddingBottom: '0.5rem' }}>
-                📂 {section.section}
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', margin: '0 0 1.25rem 0', borderBottom: '2px solid rgba(245, 158, 11, 0.25)', paddingBottom: '0.5rem', flexWrap: 'wrap' }}>
+                <h3 style={{ margin: 0, color: 'var(--warning)', fontSize: '1.2rem', fontWeight: '700' }}>
+                  📂 {section.section}
+                </h3>
+                {/* Section-level topper filter */}
+                {(sectionToppers[sIdx] || []).length > 0 && (
+                  <TopperFilterDropdown
+                    toppers={sectionToppers[sIdx] || []}
+                    selectedToppers={sectionTopperFilters[sIdx] || []}
+                    onToggle={(key) => toggleSectionTopper(sIdx, key)}
+                    onClear={() => clearSectionFilter(sIdx)}
+                    label="Filter Section"
+                  />
+                )}
+              </div>
 
               {/* Points inside Section */}
               <div className="points-list" style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -546,6 +982,16 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                   const totalQs = allQuestionsInPoint.length;
                   const doneQs = allQuestionsInPoint.filter(q => !!readQuestions[q]).length;
                   const isCovered = totalQs > 0 && doneQs === totalQs;
+
+                  // Compute filtered question count for this point
+                  const hasActivePointFilter = ((sectionTopperFilters[sIdx] || []).length > 0 || globalTopperFilter.length > 0);
+                  let filteredQCount = pt.total_pyqs;
+                  if (hasActivePointFilter && pt.questions_by_year) {
+                    filteredQCount = 0;
+                    Object.values(pt.questions_by_year).forEach(questions => {
+                      filteredQCount += filterQuestions(questions, sIdx).length;
+                    });
+                  }
 
                   return (
                     <div key={pIdx} className="point-accordion-item" style={{ background: isCovered ? 'rgba(16, 185, 129, 0.04)' : 'rgba(7, 8, 12, 0.4)', borderRadius: '8px', border: isCovered ? '1px solid rgba(16, 185, 129, 0.3)' : '1px solid var(--border)', overflow: 'hidden', transition: 'all 0.3s ease' }}>
@@ -581,7 +1027,16 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                               {isCovered ? 'Covered' : `${doneQs}/${totalQs} Done`}
                             </span>
                           )}
-                          <span className="pyq-count-badge">{pt.total_pyqs} Questions</span>
+                          {hasActivePointFilter && filteredQCount !== pt.total_pyqs ? (
+                            <span className="pyq-count-badge" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
+                              <span style={{ color: 'var(--primary)', fontWeight: 800 }}>{filteredQCount}</span>
+                              <span style={{ color: 'var(--text-muted)', fontSize: '0.68rem' }}>of</span>
+                              <span>{pt.total_pyqs}</span>
+                              <span>Questions</span>
+                            </span>
+                          ) : (
+                            <span className="pyq-count-badge">{pt.total_pyqs} Questions</span>
+                          )}
                           <span style={{ color: 'var(--text-muted)', display: 'flex', alignItems: 'center' }}>
                             {isExpanded ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                           </span>
@@ -598,14 +1053,17 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                           ) : (
                             Object.entries(pt.questions_by_year)
                               .sort(([a], [b]) => b.localeCompare(a)) // Sort years descending
-                              .map(([year, questions]) => (
+                              .map(([year, questions]) => {
+                                const filteredQuestions = filterQuestions(questions, sIdx);
+                                if (filteredQuestions.length === 0) return null;
+                                return (
                                 <div key={year} style={{ marginBottom: '1.5rem' }}>
                                   <div className="year-divider" style={{ margin: '1rem 0' }}>
                                     <span className="year-label">{year}</span>
                                   </div>
 
                                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-                                    {questions.map((q, qIdx) => (
+                                    {filteredQuestions.map((q, qIdx) => (
                                       <div
                                         key={qIdx}
                                         className="pyq-card"
@@ -655,9 +1113,18 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
 
 
                                         {/* Meta Tags */}
+                                        {(() => {
+                                          const filteredTAs = q.topper_answers ? q.topper_answers.filter(ta => topperMatchesFilter(ta, sIdx)) : [];
+                                          const filteredCount = filteredTAs.length;
+                                          const totalCount = q.topper_answers?.length || 0;
+                                          const hasActiveFilter = (sectionTopperFilters[sIdx] || []).length > 0 || globalTopperFilter.length > 0;
+                                          return (
                                         <div className="pyq-card-meta" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginTop: '0.75rem', flexWrap: 'wrap' }}>
                                           <span className="pyq-meta-tag">📄 Page {q.page_number}</span>
-                                          <span className="pyq-meta-tag">{q.topper_answers?.length || 0} Topper Answer{(q.topper_answers?.length || 0) !== 1 ? 's' : ''}</span>
+                                          <span className="pyq-meta-tag">
+                                            {hasActiveFilter ? `${filteredCount}/${totalCount}` : totalCount} Topper Answer{(hasActiveFilter ? filteredCount : totalCount) !== 1 ? 's' : ''}
+                                            {hasActiveFilter && filteredCount < totalCount && <span style={{ color: 'var(--warning)', marginLeft: '0.25rem' }}>(filtered)</span>}
+                                          </span>
 
                                           {q.topper_answers && q.topper_answers.length > 0 && (
                                             <a
@@ -680,16 +1147,21 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                                             </a>
                                           )}
                                         </div>
+                                          );
+                                        })()}
 
                                         {/* Topper Answers Cards */}
-                                        {q.topper_answers && q.topper_answers.length > 0 && (
+                                        {q.topper_answers && q.topper_answers.length > 0 && (() => {
+                                          const visibleToppers = q.topper_answers.filter(ta => topperMatchesFilter(ta, sIdx));
+                                          if (visibleToppers.length === 0) return null;
+                                          return (
                                           <div className="topper-section" style={{ marginTop: '1.25rem' }}>
                                             <div className="topper-section-title" style={{ fontSize: '0.85rem', fontWeight: '700', color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: '0.75rem' }}>
-                                              Topper Answers ({q.topper_answers.length})
+                                              Topper Answers ({visibleToppers.length})
                                             </div>
 
                                             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                                              {q.topper_answers.map((topper, tIdx) => (
+                                              {visibleToppers.map((topper, tIdx) => (
                                                 <div key={tIdx} className="compare-answer-card" style={{ padding: '1rem 1.25rem', background: 'rgba(17, 18, 27, 0.4)', borderRadius: '6px' }}>
                                                   <div className="compare-topper-header" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                                                     <div className="compare-topper-profile" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
@@ -724,12 +1196,14 @@ function PYQDashboard({ selectedSubject, setSelectedSubject, subjects, setSubjec
                                               ))}
                                             </div>
                                           </div>
-                                        )}
+                                          );
+                                        })()}
                                       </div>
                                     ))}
                                   </div>
                                 </div>
-                              ))
+                                );
+                              })
                           )}
                         </div>
                       )}
@@ -4427,6 +4901,8 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
   const [isLoading, setIsLoading] = useState(true);
   const [subjectFilter, setSubjectFilter] = useState('All');
   const [trendType, setTrendType] = useState('day'); // 'day' | 'week' | 'month'
+  const [trendOffset, setTrendOffset] = useState(0); // 0 = current window, 1 = previous, etc.
+  const [overallRange, setOverallRange] = useState('last_30'); // time range for Overall Progress
 
   const fetchDashboardStats = async () => {
     setIsLoading(true);
@@ -4536,7 +5012,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
     );
   };
 
-  // Reusable SVG Trend Chart Component
+  // Reusable SVG Trend Chart Component with navigation
   const TrendChart = () => {
     const getTrendData = () => {
       const counts = [];
@@ -4549,44 +5025,50 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
         return `${y}-${m}-${d}`;
       };
 
+      const offsetShift = trendOffset;
+
       if (trendType === 'day') {
-        for (let i = 6; i >= 0; i--) {
+        const windowSize = 7;
+        for (let i = windowSize - 1; i >= 0; i--) {
           const d = new Date();
-          d.setDate(d.getDate() - i);
+          d.setDate(d.getDate() - i - (offsetShift * windowSize));
           const dateStr = toISOFormat(d);
           const label = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
           labels.push(label);
-          const match = stats?.daily_stats?.find(x => x.date === dateStr);
-          counts.push(match ? match.count : 0);
+          const matches = stats?.daily_stats?.filter(x => x.date === dateStr && (subjectFilter === 'All' || x.subject === subjectFilter)) || [];
+          counts.push(matches.reduce((sum, x) => sum + x.count, 0));
         }
       } else if (trendType === 'week') {
-        for (let i = 5; i >= 0; i--) {
+        const windowSize = 6;
+        for (let i = windowSize - 1; i >= 0; i--) {
           const d = new Date();
           const day = d.getDay();
-          const diff = d.getDate() - day + (day === 0 ? -6 : 1) - (i * 7);
+          const diff = d.getDate() - day + (day === 0 ? -6 : 1) - ((i + offsetShift * windowSize) * 7);
           const monday = new Date(d.setDate(diff));
           const dateStr = toISOFormat(monday);
           const label = monday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
           labels.push(`W/o ${label}`);
-          const match = stats?.weekly_stats?.find(x => x.week_start === dateStr);
-          counts.push(match ? match.count : 0);
+          const matches = stats?.weekly_stats?.filter(x => x.week_start === dateStr && (subjectFilter === 'All' || x.subject === subjectFilter)) || [];
+          counts.push(matches.reduce((sum, x) => sum + x.count, 0));
         }
       } else if (trendType === 'month') {
-        for (let i = 5; i >= 0; i--) {
+        const windowSize = 6;
+        for (let i = windowSize - 1; i >= 0; i--) {
           const d = new Date();
-          d.setMonth(d.getMonth() - i);
+          d.setMonth(d.getMonth() - i - (offsetShift * windowSize));
           d.setDate(1);
           const dateStr = toISOFormat(d);
           const label = d.toLocaleDateString('en-US', { month: 'short', year: '2-digit' });
           labels.push(label);
-          const match = stats?.monthly_stats?.find(x => x.month_start === dateStr);
-          counts.push(match ? match.count : 0);
+          const matches = stats?.monthly_stats?.filter(x => x.month_start === dateStr && (subjectFilter === 'All' || x.subject === subjectFilter)) || [];
+          counts.push(matches.reduce((sum, x) => sum + x.count, 0));
         }
       }
       return { counts, labels };
     };
 
     const { counts, labels } = getTrendData();
+    const totalInWindow = counts.reduce((a, b) => a + b, 0);
     const width = 500;
     const height = 150;
     const paddingLeft = 30;
@@ -4604,8 +5086,46 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
       ticks.push(Math.round((maxCount / 4) * i));
     }
 
+    // Navigation label
+    const navLabel = trendOffset === 0 ? 'Current' : `${trendOffset} ${trendOffset === 1 ? 'period' : 'periods'} ago`;
+
     return (
       <div style={{ position: 'relative', width: '100%', marginTop: '0.5rem' }}>
+        {/* Navigation Controls */}
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem', padding: '0 0.25rem' }}>
+          <button
+            onClick={() => setTrendOffset(prev => prev + 1)}
+            style={{
+              display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+              background: 'rgba(255,255,255,0.04)', border: '1px solid var(--glass-border)',
+              borderRadius: '6px', padding: '0.3rem 0.65rem', color: 'var(--text-muted)',
+              fontSize: '0.72rem', fontWeight: 600, cursor: 'pointer', fontFamily: 'var(--sans)',
+              transition: 'all 0.2s ease'
+            }}
+          >
+            <ChevronLeft size={12} /> Older
+          </button>
+          <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)', fontWeight: 600 }}>
+            {navLabel} · <span style={{ color: 'var(--accent)' }}>{totalInWindow} solved</span>
+          </span>
+          <button
+            onClick={() => setTrendOffset(prev => Math.max(0, prev - 1))}
+            disabled={trendOffset === 0}
+            style={{
+              display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+              background: trendOffset === 0 ? 'transparent' : 'rgba(255,255,255,0.04)',
+              border: '1px solid var(--glass-border)',
+              borderRadius: '6px', padding: '0.3rem 0.65rem',
+              color: trendOffset === 0 ? 'rgba(255,255,255,0.15)' : 'var(--text-muted)',
+              fontSize: '0.72rem', fontWeight: 600,
+              cursor: trendOffset === 0 ? 'not-allowed' : 'pointer',
+              fontFamily: 'var(--sans)', transition: 'all 0.2s ease'
+            }}
+          >
+            Newer <ChevronRight size={12} />
+          </button>
+        </div>
+
         <svg viewBox={`0 0 ${width} ${height}`} width="100%" height="180px" style={{ display: 'block', overflow: 'visible' }}>
           {ticks.map((tick, idx) => {
             const y = paddingTop + chartHeight - (tick / maxCount) * chartHeight;
@@ -4677,20 +5197,7 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
     );
   };
 
-  const getTrendData = () => {
-    const counts = [];
-    const labels = [];
-    for (let i = 6; i >= 0; i--) {
-      const d = new Date();
-      d.setDate(d.getDate() - i);
-      const dateStr = d.toISOString().split('T')[0];
-      const label = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-      labels.push(label);
-      const match = stats?.daily_stats?.find(x => x.date === dateStr);
-      counts.push(match ? match.count : 0);
-    }
-    return { counts, labels };
-  };
+
 
 
 
@@ -4719,9 +5226,44 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
   ];
 
   // Dynamic statistics calculations
-  const pyqsSolved = subjectFilter === 'All'
-    ? (stats?.total_read || 0)
-    : (stats?.subject_stats?.[subjectFilter]?.questions_read || 0);
+  const getFilteredPyqsSolved = () => {
+    if (overallRange === 'all') {
+      return subjectFilter === 'All'
+        ? (stats?.total_read || 0)
+        : (stats?.subject_stats?.[subjectFilter]?.questions_read || 0);
+    }
+    
+    if (!stats || !stats.daily_stats) return 0;
+    
+    const today = new Date();
+    today.setHours(0,0,0,0);
+    
+    let sum = 0;
+    stats.daily_stats.forEach(d => {
+      if (subjectFilter !== 'All' && d.subject !== subjectFilter) return;
+      
+      const dDate = new Date(d.date);
+      dDate.setHours(0,0,0,0);
+      const diffTime = today - dDate;
+      const diffDays = Math.round(diffTime / (1000 * 60 * 60 * 24));
+      
+      let include = false;
+      if (overallRange === 'today' && diffDays === 0) include = true;
+      else if (overallRange === 'yesterday' && diffDays === 1) include = true;
+      else if (overallRange === 'last_3' && diffDays < 3) include = true;
+      else if (overallRange === 'last_7' && diffDays < 7) include = true;
+      else if (overallRange === 'last_14' && diffDays < 14) include = true;
+      else if (overallRange === 'last_30' && diffDays < 30) include = true;
+      else if (overallRange === 'last_3m' && diffDays < 90) include = true;
+      else if (overallRange === 'last_6m' && diffDays < 180) include = true;
+      else if (overallRange === 'last_year' && diffDays < 365) include = true;
+      
+      if (include) sum += d.count;
+    });
+    return sum;
+  };
+
+  const pyqsSolved = getFilteredPyqsSolved();
 
   const totalQuestions = subjectFilter === 'All'
     ? Object.values(stats?.subject_stats || {}).reduce((acc, curr) => acc + (curr.questions_total || 0), 0)
@@ -4783,7 +5325,6 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
             <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
               <span>Total questions read</span>
             </div>
-            <Sparkline points={getTrendData().counts} color="var(--accent)" />
           </div>
         </div>
 
@@ -4803,7 +5344,6 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
             <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
               <span>Keep the momentum up!</span>
             </div>
-            <Sparkline points={getTrendData().counts} color="var(--warning)" />
           </div>
         </div>
       </div>
@@ -4814,8 +5354,21 @@ function ProgressDashboard({ currentUser, readQuestions, fetchProgressStatus }) 
         <div className="panel" style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', position: 'relative' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <h3 style={{ margin: 0, color: '#fff', fontSize: '1.05rem', fontWeight: 700 }}>Overall Progress</h3>
-            <select style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '6px', color: 'var(--text-muted)', fontSize: '0.75rem', padding: '0.2rem 0.5rem', outline: 'none' }}>
-              <option>Last 30 Days</option>
+            <select
+              value={overallRange}
+              onChange={(e) => setOverallRange(e.target.value)}
+              style={{ background: 'rgba(0,0,0,0.3)', border: '1px solid var(--glass-border)', borderRadius: '6px', color: 'var(--text-muted)', fontSize: '0.75rem', padding: '0.2rem 0.5rem', outline: 'none', cursor: 'pointer' }}
+            >
+              <option value="today">Today</option>
+              <option value="yesterday">Yesterday</option>
+              <option value="last_3">Last 3 Days</option>
+              <option value="last_7">Last 7 Days</option>
+              <option value="last_14">Last 14 Days</option>
+              <option value="last_30">Last 30 Days</option>
+              <option value="last_3m">Last 3 Months</option>
+              <option value="last_6m">Last 6 Months</option>
+              <option value="last_year">Last Year</option>
+              <option value="all">All Time</option>
             </select>
           </div>
 
