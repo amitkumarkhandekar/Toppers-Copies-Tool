@@ -1,0 +1,88 @@
+{
+  "candidate_name": "Satyam Gandhi",
+  "candidate_rank": "10",
+  "candidate_year": "2020",
+  "extracted_date": "2026-06-30 17:27:26",
+  "processed_documents": [
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics - in private and public relationships.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2020\\Satyam_Gandhi_Rank_10_2020_GS4_3.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain with help of examples, differences and similarity between values, morality and ethics?",
+          "answer": "### **Values, morality and ethics** have interconnected relation between each other.\n\n[Values] -> [fossilized morality] -> [fossilized ethics] (also)\n\n### **Value v/s morality**\n#### *Similarities*\n• both guide human action\n• both are intrinsic in nature\n• both decide our moral attitude\n\n#### *Differences*\n• values and morality may be in conflict with each other\n• societal values such as not wearing western dress may be in conflict with individual morality of freedom of choice\n\n**Example:** ...\n\n[Diagram: Venn diagram showing 'Ethics', 'Values', and 'Morality' intersecting]",
+          "fodder_material": {
+            "data_definitions": "Values: Principles or standards of behavior; Morality: Principles concerning the distinction between right and wrong; Ethics: Moral principles that govern a person's behavior.",
+            "case_studies": "Conflict between traditional societal values (e.g., dress codes) and individual moral autonomy.",
+            "mnemonics": "V-M-E (Values-Morality-Ethics) as a hierarchy of fossilization."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics - in private and public relationships.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2020\\Satyam_Gandhi_Rank_10_2020_GS4_3.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Explain with help of examples, differences and similarity between values, morality and ethics?",
+          "answer": "### **Morality v/s Ethics**\n\n#### *Similarities*\n• guide human action\n• both have utilitarian function to achieve good & pleasure\n• can be used to judge one's/others action\n\n#### *Differences*\n• Ethics is collective, morality is individualistic\n• Ethics and morality can be conflictual\n\n**Example:** Individual morality against abortion but professional ethics of a doctor can force him to do so.\n\nMorality, Ethics and values must be in congruence with each other to achieve the goal of ethical community.",
+          "fodder_material": {
+            "data_definitions": "Ethics is often viewed as the 'science of morals' (collective), while morality is the 'practice' (individual).",
+            "case_studies": "Medical ethics vs. personal moral beliefs regarding abortion.",
+            "mnemonics": "E-C (Ethics-Collective), M-I (Morality-Individual)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Aptitude & Foundational Values",
+      "syllabus_point": "Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2020\\Satyam_Gandhi_Rank_10_2020_GS4_3.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss why character for human is considered as the most important virtue and in your view, which values are important for civil servants for building a good character?",
+          "answer": "**Character** are those individual characteristics which define qualities of an individual.\n\nCharacter -> negative / positive -> most important virtue\n\n### **Reasons**\n(1) It makes human being truly humane.\n(2) It helps us to avoid conflict of interest.\n(3) helps to remain integral, honest and truthful.\n(4) makes individual empathetic and compassionate.\n(5) helps in building good reputation through trustworthy relations.",
+          "fodder_material": {
+            "data_definitions": "Character is the sum of moral and mental qualities distinctive to an individual.",
+            "case_studies": "The quote: 'If health is lost, something is lost; if wealth is lost, nothing is lost; but if character is lost, everything is lost.'",
+            "mnemonics": "H-I-T-E-C (Honesty, Integrity, Truthfulness, Empathy, Compassion)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Aptitude & Foundational Values",
+      "syllabus_point": "Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2020\\Satyam_Gandhi_Rank_10_2020_GS4_3.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss why character for human is considered as the most important virtue and in your view, which values are important for civil servants for building a good character?",
+          "answer": "⑥ helps in building a virtuous society.\n\nIt is often said that health is lost something is lost, wealth is lost nothing is lost but character is lost, everything is lost.\n\n### **Important values to build good character**\n- Empathy\n- Compassion\n- Integrity\n- Honesty\n- Objectivity\n- Openness\n\nCharacter plays important role in not only achieving ones goal but also to live a virtuous life.",
+          "fodder_material": {
+            "data_definitions": "Virtue Ethics (Aristotle): Courage, Justice, Temperance, Wisdom.",
+            "case_studies": "Aristotelian virtue ethics application in public service.",
+            "mnemonics": "C-J-T-W (Courage, Justice, Temperance, Wisdom)."
+          }
+        }
+      ]
+    }
+  ]
+}

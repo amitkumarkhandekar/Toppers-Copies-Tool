@@ -1,0 +1,88 @@
+{
+  "candidate_name": "Asad Zuberi",
+  "candidate_rank": "86",
+  "candidate_year": "2022",
+  "extracted_date": "2026-06-30 20:26:42",
+  "processed_documents": [
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics - in private and public relationships.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2022\\Asad_Zuberi_Rank_86_2022_GS4_2.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "An ethical action is rooted in the temporal and spatial dimensions of societies. Discuss with adequate examples.",
+          "answer": "### **Ethical Action**\nEthical action is defined as an action that is considered 'valid' or 'ethical' because it is done as per ethical principles of the society concerned.\n\n### **Rooted in Temporal Dimensions**\n- The meaning and test of an action to be ethical or not depends on time.\n- **Example:** Before Independence, the killing of General Dyer by Udham Singh was considered ethical by some because he was a reason for the death of hundreds in Jallianwala Bagh. But now that India is independent with the **Rule of Law**, killing a person outside the law is unethical.",
+          "fodder_material": {
+            "data_definitions": "Ethical action: An action considered valid based on the ethical principles of a specific society.",
+            "case_studies": "Udham Singh killing General Dyer as a historical example of shifting ethical standards.",
+            "mnemonics": "TSA: Temporal, Spatial, Action."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics - in private and public relationships.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2022\\Asad_Zuberi_Rank_86_2022_GS4_2.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "An ethical action is rooted in the temporal and spatial dimensions of societies. Discuss with adequate examples.",
+          "answer": "of law is unethical.\n\n### **Rooted in Spatial Dimension**\n\n- Meaning relates to **Ethical Relativism** i.e., Ethical principles depend on the society & region, its own culture where the action is done.\n\n**Example:** In the **Jaunsar-Bawar tribe** of India, polyandry i.e., one person marrying several persons is practiced. This may seem unethical by mainstream Western society or even some societies in India. But it is ethical provided the economic woes of the tribe.\n\n- Hence **Ruth Benedict** as a forerunner of Ethical Relativism argues for temporal and spatial variation of the test of Ethical action.",
+          "fodder_material": {
+            "data_definitions": "Ethical Relativism: The theory that morality is relative to the norms of one's culture.",
+            "case_studies": "Jaunsar-Bawar tribe polyandry practice.",
+            "mnemonics": "R-E-S: Relativism, Ethics, Spatial."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Role of family society and educational institutions in inculcating values.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2022\\Asad_Zuberi_Rank_86_2022_GS4_2.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Unstable marriages and families can lead to failures of moral development in children and overall moral decline in the society. Discuss.",
+          "answer": "Family and Parents are considered to be one of the first and most effective agencies of socialisation of children and can have a deep effect on their personality.\n\nNew Born -> Belief -> Value -> Action -> Behaviour -> Society Member\n\nAgency -> Family, Parents, School, Peer group.\n\n### **Effect of Unstable Families**\n(1) Hampers **Emotional Development** of child.\n(2) Decreases **Sensitivity** in character.\n(3) Evils like **Patriarchy** and **caste system** is normalised for child.",
+          "fodder_material": {
+            "data_definitions": "Socialisation: The process of internalizing the norms and ideologies of society.",
+            "case_studies": "Impact of domestic instability on child psychology.",
+            "mnemonics": "B-V-A-B: Belief, Value, Action, Behaviour."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Role of family society and educational institutions in inculcating values.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2022\\Asad_Zuberi_Rank_86_2022_GS4_2.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Unstable marriages and families can lead to failures of moral development in children and overall moral decline in the society. Discuss.",
+          "answer": "(4) Experiential learning during formative years is hampered.\n(5) No belief in Marriage / family relations may affect child's adult life.\n\n### **Overall Moral Decline of Society**\n\nSociety is a mere collection of individuals set up in an organized social interaction.\n\n(1) Effects Status and Role in Society.\n(2) Negative elements like **communal hate**, **domestic violence** and **caste atrocity** gets embedded in Society.\n(3) **Empathy** of Society in general reduces.\n\n- Since individual consciousness is an important aspect of Social consciousness, family instability can have a detrimental impact on it.",
+          "fodder_material": {
+            "data_definitions": "Social consciousness: The collective awareness of a society.",
+            "case_studies": "Correlation between family breakdown and societal violence.",
+            "mnemonics": "S-E-C: Status, Empathy, Consciousness."
+          }
+        }
+      ]
+    }
+  ]
+}
