@@ -1,4 +1,3 @@
 # Ignore all PDF files
 **/*.pdf
 *.part
-upsc_search_app/search_index.db

@@ -1,0 +1,1 @@
+upsc_search_app/search_index.db filter=lfs diff=lfs merge=lfs -text
