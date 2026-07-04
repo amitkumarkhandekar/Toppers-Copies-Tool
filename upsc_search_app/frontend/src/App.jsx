@@ -45,7 +45,8 @@ import {
   Users,
   Filter,
   X,
-  UserCheck
+  UserCheck,
+  Upload
 } from 'lucide-react';
 
 const API_BASE = "http://127.0.0.1:8000";
@@ -294,6 +295,10 @@ function AppInner() {
               <Database size={18} />
               <span className="sidebar-text">Database Manager</span>
             </Link>
+            <Link to="/evaluate" className={`menu-item ${currentPath === '/evaluate' ? 'active' : ''}`} title="AI Evaluation">
+              <Sparkles size={18} />
+              <span className="sidebar-text">AI Evaluation</span>
+            </Link>
           </div>
 
         </div>
@@ -458,6 +463,7 @@ function AppInner() {
             <Route path="/processing" element={<ProcessingPortal onProcessComplete={fetchStats} />} />
             <Route path="/database" element={<DatabasePortal />} />
             <Route path="/notes" element={<NotesDashboard subjects={subjects} />} />
+            <Route path="/evaluate" element={<AIEvaluationPortal />} />
           </Routes>
         </div>
 
@@ -5980,5 +5986,628 @@ function NotesDashboard({ subjects }) {
 }
 
 
+/* ===========================================================================
+   Parsed Evaluation Result Renderer (Streaming compatible)
+   =========================================================================== */
+function ParsedEvalResult({ content }) {
+  if (!content) return null;
+
+  // We split the raw text into sections based on '### '
+  // The first chunk (index 0) will be the Header info (before any '### ')
+  const chunks = content.split('### ');
+  const headerRaw = chunks[0];
+  
+  // Extract marks and paper from header (e.g. "**GS1 – 4/10**" or "**Essay – 125/250**")
+  let paperMatch = headerRaw.match(/\*\*([A-Za-z0-9\s]+)\s*–/i);
+  let marksMatch = headerRaw.match(/–\s*([0-9\.]+)\/([0-9]+)\*\*/);
+  let qMatch = headerRaw.match(/\*\*Question:\*\*\s*([\s\S]*?)(?=\*\*|$)/i);
+  if (!qMatch) qMatch = headerRaw.match(/\*\*Topic:\*\*\s*([\s\S]*?)(?=\*\*|$)/i);
+
+  const paperName = paperMatch ? paperMatch[1].trim() : 'Evaluation';
+  const score = marksMatch ? marksMatch[1].trim() : '?';
+  const maxScore = marksMatch ? marksMatch[2].trim() : '?';
+  const qText = qMatch ? qMatch[1].trim() : '';
+
+  // Calculate gauge percentage
+  let pct = 0;
+  let strokeDasharray = "0 251.2";
+  if (score !== '?' && maxScore !== '?') {
+    pct = (parseFloat(score) / parseFloat(maxScore)) * 100;
+    const circumference = 2 * Math.PI * 36; // r=36
+    strokeDasharray = `${(pct / 100) * circumference} ${circumference}`;
+  }
+  const isGood = pct >= 60;
+  const isAvg = pct >= 40 && pct < 60;
+  const gaugeColor = isGood ? 'var(--success)' : (isAvg ? 'var(--warning)' : 'var(--danger)');
+
+  return (
+    <div className="eval-parsed-results">
+      {/* Header Card */}
+      {marksMatch && (
+        <div className="eval-card-header">
+          <div className="eval-card-badges">
+            <span className="eval-badge paper">{paperName}</span>
+            <span className="eval-badge marks">{maxScore} Marks</span>
+          </div>
+          {qText && (
+            <div>
+              <div className="eval-q-label">Question</div>
+              <div className="eval-q-text">{qText}</div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Sections */}
+      {chunks.slice(1).map((chunk, idx) => {
+        const firstLineEnd = chunk.indexOf('\n');
+        const titleLine = firstLineEnd > -1 ? chunk.substring(0, firstLineEnd).trim() : chunk.trim();
+        const bodyText = firstLineEnd > -1 ? chunk.substring(firstLineEnd).trim() : '';
+        
+        const lowerTitle = titleLine.toLowerCase();
+
+        // Overall Performance Card
+        if (lowerTitle.includes('overall performance')) {
+          return (
+            <div key={idx} className="eval-card-overall">
+              <div className="eval-score-gauge">
+                <svg viewBox="0 0 80 80">
+                  <circle className="gauge-bg" cx="40" cy="40" r="36" />
+                  <circle 
+                    className="gauge-fill" 
+                    cx="40" cy="40" r="36" 
+                    style={{ stroke: gaugeColor, strokeDasharray }} 
+                  />
+                </svg>
+                <div className="eval-score-value" style={{ color: gaugeColor }}>
+                  {score}/{maxScore}
+                </div>
+              </div>
+              <div className="overall-text">
+                <h3>Overall Performance</h3>
+                <p>{bodyText}</p>
+              </div>
+            </div>
+          );
+        }
+
+        // Standard Section Cards (Strengths, Improvements)
+        let cardClass = "";
+        let TitleIcon = null;
+        if (lowerTitle.includes('strengths')) {
+          cardClass = "strengths";
+        } else if (lowerTitle.includes('areas for improvement')) {
+          cardClass = "improvements";
+        } else if (titleLine) {
+          // Component section like "Introduction - 0.5/1"
+          const scoreSplit = titleLine.split('–');
+          const compName = scoreSplit[0].trim();
+          const compScore = scoreSplit.length > 1 ? scoreSplit[1].trim() : '';
+
+          // For these, we break down the bodyText further by bold markers (Your Answer, Analysis, Suggestions)
+          const parts = bodyText.split(/\*\*(.*?)\*\*/);
+          
+          return (
+            <div key={idx} className="eval-component-section">
+              <div className="eval-component-heading">
+                {compName} {compScore && <span className="score-tag">{compScore}</span>}
+              </div>
+              
+              <div className="eval-component-body">
+                {parts.map((p, i) => {
+                  if (i % 2 === 1) { // The bold header text
+                    const pLower = p.toLowerCase();
+                    let partClass = "analysis";
+                    if (pLower.includes('your answer')) partClass = "your-answer";
+                    else if (pLower.includes('suggestions')) partClass = "suggestions";
+                    
+                    return (
+                      <div key={i} className={`eval-section-card ${partClass}`}>
+                        <h4>{p.replace(/[\u2700-\u27BF]|[\uE000-\uF8FF]|\uD83C[\uDC00-\uDFFF]|\uD83D[\uDC00-\uDFFF]|[\u2011-\u26FF]|\uD83E[\uDD10-\uDDFF]/g, '').trim()}</h4>
+                        <div className={partClass === 'your-answer' ? 'answer-text' : ''}>
+                          <ReactMarkdown remarkPlugins={[remarkGfm]}>{parts[i+1] || ''}</ReactMarkdown>
+                        </div>
+                      </div>
+                    );
+                  }
+                  return null; // The text content is handled inside the bold header render
+                })}
+                {/* Fallback if no bold markers found in streaming yet */}
+                {parts.length === 1 && bodyText && (
+                  <div className="eval-result-content">
+                     <ReactMarkdown remarkPlugins={[remarkGfm]}>{bodyText}</ReactMarkdown>
+                  </div>
+                )}
+              </div>
+            </div>
+          );
+        }
+
+        return (
+          <div key={idx} className={`eval-section-card ${cardClass}`}>
+            <h4>{titleLine.replace(/[\u2700-\u27BF]|[\uE000-\uF8FF]|\uD83C[\uDC00-\uDFFF]|\uD83D[\uDC00-\uDFFF]|[\u2011-\u26FF]|\uD83E[\uDD10-\uDDFF]/g, '').trim()}</h4>
+            <div className="eval-result-content">
+              <ReactMarkdown remarkPlugins={[remarkGfm]}>{bodyText}</ReactMarkdown>
+            </div>
+          </div>
+        );
+      })}
+      
+      {/* If chunks is just 1 (streaming hasn't hit a header yet), just render plain */}
+      {chunks.length === 1 && !marksMatch && (
+         <div className="eval-result-content">
+           <ReactMarkdown remarkPlugins={[remarkGfm]}>{content}</ReactMarkdown>
+         </div>
+      )}
+    </div>
+  );
+}
+
+/* ===========================================================================
+   AI EVALUATION PORTAL — Evaluate handwritten answers using Gemini Vision
+   =========================================================================== */
+function AIEvaluationPortal() {
+  const [question, setQuestion] = useState('');
+  const [images, setImages] = useState([]); // [{file, preview, name, size}]
+  const [paper, setPaper] = useState('GS1');
+  const [marks, setMarks] = useState('10');
+  const [modelName, setModelName] = useState('gemini-2.5-flash');
+  const [models, setModels] = useState([]);
+  const [isLoading, setIsLoading] = useState(false);
+  const [result, setResult] = useState('');
+  const [error, setError] = useState('');
+  const [progress, setProgress] = useState(0);
+  const [logs, setLogs] = useState([]);
+  const [isDragOver, setIsDragOver] = useState(false);
+  const [showResultView, setShowResultView] = useState(false);
+  
+  const fileInputRef = useRef(null);
+  const resultRef = useRef(null);
+  const logRef = useRef(null);
+
+  const paperOptions = [
+    { value: 'Essay', label: 'Essay' },
+    { value: 'GS1', label: 'GS 1 — History, Geography, Society' },
+    { value: 'GS2', label: 'GS 2 — Polity, Governance, IR' },
+    { value: 'GS3', label: 'GS 3 — Economy, S&T, Environment' },
+    { value: 'GS4', label: 'GS 4 — Ethics, Integrity & Aptitude' },
+    { value: 'Anthropology', label: 'Anthropology Optional' },
+  ];
+
+  // Fetch available Gemini models
+  useEffect(() => {
+    const fetchModels = async () => {
+      try {
+        const res = await fetch(`${API_BASE}/api/gemini-models`);
+        const data = await res.json();
+        if (data && data.length > 0) {
+          setModels(data);
+        }
+      } catch (err) {
+        console.error('Failed to fetch Gemini models:', err);
+        setModels([
+          { name: 'gemini-2.5-flash', display_name: 'Gemini 2.5 Flash' },
+          { name: 'gemini-2.5-pro', display_name: 'Gemini 2.5 Pro' },
+        ]);
+      }
+    };
+    fetchModels();
+  }, []);
+
+  const formatFileSize = (bytes) => {
+    if (bytes < 1024) return bytes + ' B';
+    if (bytes < 1048576) return (bytes / 1024).toFixed(1) + ' KB';
+    return (bytes / 1048576).toFixed(1) + ' MB';
+  };
+
+  const addFiles = (files) => {
+    const validFiles = Array.from(files).filter(f =>
+      f.type.startsWith('image/') || f.type === 'application/pdf'
+    );
+    const remaining = 15 - images.length;
+    const toAdd = validFiles.slice(0, remaining);
+
+    const newImages = toAdd.map(file => ({
+      file,
+      preview: file.type.startsWith('image/') ? URL.createObjectURL(file) : null,
+      name: file.name,
+      size: file.size
+    }));
+
+    setImages(prev => [...prev, ...newImages]);
+  };
+
+  const removeImage = (index) => {
+    setImages(prev => {
+      const updated = [...prev];
+      if (updated[index].preview) URL.revokeObjectURL(updated[index].preview);
+      updated.splice(index, 1);
+      return updated;
+    });
+  };
+
+  const handleDrop = (e) => {
+    e.preventDefault();
+    setIsDragOver(false);
+    addFiles(e.dataTransfer.files);
+  };
+
+  const handleDragOver = (e) => {
+    e.preventDefault();
+    setIsDragOver(true);
+  };
+
+  const handleDragLeave = () => {
+    setIsDragOver(false);
+  };
+
+  const handleFileInput = (e) => {
+    if (e.target.files) addFiles(e.target.files);
+    e.target.value = '';
+  };
+
+  const handleSubmit = async () => {
+    if (!question.trim()) { setError('Please enter a question.'); return; }
+    if (images.length === 0) { setError('Please upload at least one image.'); return; }
+    if (!marks.trim()) { setError('Please enter marks.'); return; }
+
+    setIsLoading(true);
+    setResult('');
+    setError('');
+    setProgress(0);
+    setShowResultView(true);
+    setLogs([{ time: new Date().toLocaleTimeString(), msg: '🚀 Starting evaluation pipeline...', type: 'log' }]);
+
+    const formData = new FormData();
+    formData.append('question', question);
+    formData.append('paper', paper);
+    formData.append('marks', marks);
+    formData.append('model_name', modelName);
+    images.forEach(img => formData.append('images', img.file));
+
+    try {
+      const response = await fetch(`${API_BASE}/api/evaluate-answer`, {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!response.ok) {
+        const errData = await response.json().catch(() => ({ detail: 'Server error' }));
+        throw new Error(errData.detail || 'Failed to start evaluation');
+      }
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let accumulated = '';
+      let buffer = '';
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) {
+          if (buffer) {
+            // process any remaining buffer if needed
+          }
+          break;
+        }
+
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split('\n');
+        buffer = lines.pop(); // keep the last incomplete line in the buffer
+
+        for (const line of lines) {
+          if (!line.trim() || !line.startsWith('data: ')) continue;
+          const data = line.slice(6).trim();
+          if (data === '[DONE]') {
+            setProgress(100);
+            setIsLoading(false);
+            continue;
+          }
+
+          try {
+            const parsed = JSON.parse(data);
+            
+            if (parsed.type === 'error') {
+              setError(parsed.message);
+              setLogs(prev => [...prev, { time: new Date().toLocaleTimeString(), msg: parsed.message, type: 'error' }]);
+              setIsLoading(false);
+              return;
+            }
+            
+            if (parsed.type === 'progress') {
+              setProgress(parsed.value);
+            }
+            
+            if (parsed.type === 'log') {
+              let logType = 'log';
+              if (parsed.message.includes('❌')) logType = 'error';
+              else if (parsed.message.includes('⚠️')) logType = 'warning';
+              
+              setLogs(prev => [...prev, { 
+                time: new Date().toLocaleTimeString(), 
+                msg: parsed.message, 
+                type: logType 
+              }]);
+            }
+            
+            if (parsed.type === 'text') {
+              accumulated += parsed.content;
+              setResult(accumulated);
+            }
+            
+            // Legacy fallback if backend doesn't send structured type
+            if (parsed.error && !parsed.type) {
+              setError(parsed.error);
+              setIsLoading(false);
+              return;
+            }
+            if (parsed.text && !parsed.type) {
+              const text = parsed.text.replace(/\\n/g, '\n');
+              accumulated += text;
+              setResult(accumulated);
+            }
+            
+          } catch (parseErr) {
+            console.error("Failed to parse SSE JSON:", data, parseErr);
+            // skip unparseable chunks
+          }
+        }
+      }
+    } catch (err) {
+      setError(err.message || 'An unexpected error occurred.');
+      setLogs(prev => [...prev, { time: new Date().toLocaleTimeString(), msg: err.message, type: 'error' }]);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  // Scroll result into view as content streams in
+  useEffect(() => {
+    if (result && resultRef.current) {
+      resultRef.current.scrollTop = resultRef.current.scrollHeight;
+    }
+  }, [result]);
+
+  // Scroll logs to bottom
+  useEffect(() => {
+    if (logs.length > 0 && logRef.current) {
+      logRef.current.scrollTop = logRef.current.scrollHeight;
+    }
+  }, [logs]);
+
+  // Cleanup previews on unmount
+  useEffect(() => {
+    return () => {
+      images.forEach(img => { if (img.preview) URL.revokeObjectURL(img.preview); });
+    };
+  }, []);
+
+  return (
+    <div className="eval-portal">
+      {/* Header */}
+      {!showResultView && (
+        <div className="eval-header">
+          <h2><Sparkles size={22} /> AI Answer Evaluation</h2>
+          <p>Upload your handwritten answer images and get AI-powered evaluation with detailed feedback</p>
+        </div>
+      )}
+
+      <div className="eval-layout" style={showResultView ? { display: 'block' } : {}}>
+        {/* Left: Form */}
+        <div className="eval-form-panel" style={showResultView ? { display: 'none' } : {}}>
+          {/* Question */}
+          <div className="input-group">
+            <label className="input-label">Question</label>
+            <textarea
+              className="text-input"
+              placeholder="Enter your question here"
+              value={question}
+              onChange={(e) => setQuestion(e.target.value)}
+              id="eval-question-input"
+            />
+          </div>
+
+          {/* Upload Zone */}
+          <div className="input-group">
+            <label className="input-label">Upload your handwritten answer for evaluation</label>
+            <div
+              className={`eval-upload-zone ${isDragOver ? 'dragover' : ''}`}
+              onClick={() => fileInputRef.current?.click()}
+              onDrop={handleDrop}
+              onDragOver={handleDragOver}
+              onDragLeave={handleDragLeave}
+              id="eval-upload-zone"
+            >
+              <input
+                type="file"
+                ref={fileInputRef}
+                onChange={handleFileInput}
+                multiple
+                accept="image/*,application/pdf"
+                style={{ display: 'none' }}
+              />
+              <div className="upload-icon">
+                <Upload size={24} />
+              </div>
+              <div className="upload-text">
+                <span>Click to upload</span> or drag and drop
+              </div>
+              <div className="upload-hint">
+                PNG, JPG, PDF up to 20MB each (max 15 files)
+              </div>
+            </div>
+
+            {/* Thumbnails */}
+            {images.length > 0 && (
+              <div className="eval-thumbnails">
+                {images.map((img, i) => (
+                  <div key={i} className="eval-thumbnail">
+                    {img.preview ? (
+                      <img src={img.preview} alt={img.name} />
+                    ) : (
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%', color: 'var(--text-muted)' }}>
+                        <FileText size={28} />
+                      </div>
+                    )}
+                    <button
+                      className="thumb-remove"
+                      onClick={(e) => { e.stopPropagation(); removeImage(i); }}
+                      title="Remove"
+                    >
+                      <X size={12} />
+                    </button>
+                    <div className="thumb-info">{formatFileSize(img.size)}</div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Paper / Marks / Model Selectors */}
+          <div className="eval-form-grid">
+            <div className="input-group">
+              <label className="input-label">Select Paper</label>
+              <select
+                className="select-input"
+                value={paper}
+                onChange={(e) => setPaper(e.target.value)}
+                id="eval-paper-select"
+              >
+                {paperOptions.map(opt => (
+                  <option key={opt.value} value={opt.value}>{opt.label}</option>
+                ))}
+              </select>
+            </div>
+
+            <div className="input-group">
+              <label className="input-label">Marks</label>
+              <input
+                type="number"
+                className="text-input"
+                value={marks}
+                onChange={(e) => setMarks(e.target.value)}
+                placeholder="e.g. 10, 15, 20, 125"
+                min="1"
+                id="eval-marks-input"
+              />
+            </div>
+
+            <div className="input-group eval-form-full">
+              <label className="input-label">AI Model</label>
+              <select
+                className="select-input"
+                value={modelName}
+                onChange={(e) => setModelName(e.target.value)}
+                id="eval-model-select"
+              >
+                {models.length > 0 ? (
+                  models.map(m => (
+                    <option key={m.name} value={m.name}>{m.display_name}</option>
+                  ))
+                ) : (
+                  <>
+                    <option value="gemini-2.5-flash">Gemini 2.5 Flash</option>
+                    <option value="gemini-2.5-pro">Gemini 2.5 Pro</option>
+                  </>
+                )}
+              </select>
+            </div>
+          </div>
+
+          {/* Submit */}
+          <button
+            className="eval-submit-btn"
+            onClick={handleSubmit}
+            disabled={isLoading || images.length === 0 || !question.trim()}
+            id="eval-submit-btn"
+          >
+            {isLoading ? (
+              <><Loader size={18} className="spin" /> Evaluating...</>
+            ) : (
+              <><Sparkles size={18} /> Get AI Evaluation</>
+            )}
+          </button>
+        </div>
+
+        {/* Right: Result Panel */}
+        <div className="eval-result-panel" ref={resultRef} style={showResultView ? { width: '100%', minHeight: '80vh', display: 'block' } : {}}>
+          
+          {/* Back Button */}
+          {showResultView && (
+            <div style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+              <button 
+                onClick={() => setShowResultView(false)}
+                style={{ 
+                  display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.2rem', 
+                  background: 'var(--card-bg)', border: '1px solid var(--glass-border)', 
+                  color: 'var(--text)', borderRadius: '8px', cursor: 'pointer',
+                  fontWeight: 600, fontSize: '0.9rem', fontFamily: 'var(--sans)'
+                }}
+              >
+                <ChevronLeft size={16} /> Back to Evaluation Form
+              </button>
+              <h3 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary)' }}>
+                 <Sparkles size={18} /> Evaluation Results
+              </h3>
+            </div>
+          )}
+
+          {/* Progress & Logs */}
+          {showResultView && (isLoading || logs.length > 0) && (
+            <div className="eval-progress-section" style={{ marginBottom: '1.5rem' }}>
+              <div className="eval-progress-header">
+                <span className="eval-progress-label">Evaluation Progress</span>
+                <span className="eval-progress-percent">{progress}%</span>
+              </div>
+              <div className="eval-progress-track">
+                <div 
+                  className="eval-progress-fill" 
+                  style={{ width: `${progress}%` }}
+                />
+              </div>
+              
+              <div className="eval-log-console" ref={logRef}>
+                {logs.map((log, i) => (
+                  <div key={i} className={`eval-log-line ${log.type}`}>
+                    <span className="log-time">[{log.time}]</span>
+                    <span className="log-msg">{log.msg}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {error && (
+            <div className="eval-error">
+              <AlertCircle size={18} />
+              <div>{error}</div>
+            </div>
+          )}
+
+          {isLoading && !result && (
+            <div className="eval-loading">
+              <div className="eval-loading-spinner" />
+              <p>Analyzing your handwritten answer...</p>
+            </div>
+          )}
+
+          {result ? (
+             <ParsedEvalResult content={result} />
+          ) : !isLoading && !error ? (
+            <div className="eval-result-empty">
+              <div className="empty-icon-wrap">
+                <Sparkles size={28} />
+              </div>
+              <h3>AI Evaluation Results</h3>
+              <p>Upload your answer images and click "Get AI Evaluation" to see detailed feedback here</p>
+            </div>
+          ) : null}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+
 export default App;
+
 

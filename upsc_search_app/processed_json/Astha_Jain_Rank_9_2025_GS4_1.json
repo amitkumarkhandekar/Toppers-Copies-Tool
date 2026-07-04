@@ -1,0 +1,48 @@
+{
+  "candidate_name": "Astha Jain",
+  "candidate_rank": "9",
+  "candidate_year": "2025",
+  "extracted_date": "2026-07-03 10:53:16",
+  "processed_documents": [
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Human Values - lessons from the lives and teachings of great leaders, reformers and administrators; role of family society and educational institutions in inculcating values.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2025\\Astha_Jain_Rank_9_2025_GS4_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) \"Bhagavad Gita and Natyashastra are not merely texts; they exemplify the timeless wisdom, richness and diversity of Indian knowledge traditions.\" Elaborate.",
+          "answer": "Indian knowledge tradition dates back to early ages rooted in **vedic tradition** and carried throughout ages.\n\n### **Timeless wisdom, richness & diversity**\n\n#### *Bhagavad Gita*\n1) Philosophical depth → Geeta still revered as the most deeply philosophical answering every question of man. (**Example:** delves into life & death)\n2) Wisdom of '**Nishkam karma**' → inspires even today (**Example:** karmayogi tradition)\n3) Focus on union of '**Atman**' & '**Bhrama**' → union with universal energy as ultimate goal\n4) Influenced Bhakti tradition → (**Example:** Meera Krishna Bhakti as Salvation",
+          "fodder_material": {
+            "data_definitions": "Indian Knowledge Systems (IKS) encompass a vast repository of philosophical, scientific, and artistic wisdom.",
+            "case_studies": "Eknath Geeta (Marathi adaptation), Meera Bai's Bhakti tradition.",
+            "mnemonics": "K-A-N-T (Karma, Atman, Natyashastra, Tradition)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "GS 4",
+      "syllabus_section": "Ethics & Human Interface",
+      "syllabus_point": "Human Values - lessons from the lives and teachings of great leaders, reformers and administrators; role of family society and educational institutions in inculcating values.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\GS 4\\2025\\Astha_Jain_Rank_9_2025_GS4_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) \"Bhagavad Gita and Natyashastra are not merely texts; they exemplify the timeless wisdom, richness and diversity of Indian knowledge traditions.\" Elaborate.",
+          "answer": "5) Richness of thinking -> diverse issues being discussed (**Example:** Existence of God, purpose of life etc)\n6) Diversity -> adapted in many languages (**Example:** eknath Geeta in Marathi)\n\n#### *Natyashastra*\n1) Inspiration of classical dances (**Example:** Bharasnatyam, katnap etc)\n2) Rich tradition (**Example:** dealing with various aspects of dances (**Example:** Lasya and Nritta)\n3) Diversity of techniques and thoughts (**Example:** Tribhanga in Orissi)\n4) Regional variations -> accomodation of local variations\n5) Musical inspiration -> classical music roots can be traced\n6) Expressive creative freedom\n\nThese texts are living tradition being practised even today",
+          "fodder_material": {
+            "data_definitions": "Natyashastra is the foundational treatise on performing arts in India.",
+            "case_studies": "Tribhanga in Odissi, Bharatanatyam.",
+            "mnemonics": "D-R-A-M-A (Dance, Regional, Art, Music, Aesthetics)"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,16 +1,21 @@
 # api.py — FastAPI Backend service
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, File, UploadFile, Form
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse, Response
 from pydantic import BaseModel
+from typing import List
 import os
 import json
 import time
 import queue
 import threading
 import datetime
+import logging
+import base64
 from pathlib import Path
+
+logger = logging.getLogger(__name__)
 
 # Add project modules to python path
 import sys
@@ -1799,6 +1804,504 @@ def delete_note(note_id: int):
         raise HTTPException(status_code=500, detail=str(e))
     finally:
         conn.close()
+
+
+
+# ===========================================================================
+#  AI ANSWER EVALUATION — Subject-specific prompts and endpoint
+# ===========================================================================
+
+EVALUATION_PROMPTS = {
+    "Essay": """You are a strict UPSC Mains Essay paper examiner (250 marks paper, 2 essays of 1000–1200 words each, ~120 marks per essay typically). Evaluate the essay below with zero grade inflation. Do not soften feedback for effort — evaluate against topper-level scripts.
+
+SCORING BREAKDOWN (out of the total marks given):
+- Introduction (hook + thesis + roadmap): 10%
+- Body — Multidimensionality (social, economic, political, ethical, environmental, global, historical, philosophical angles as applicable): 40%
+- Body — Coherence & Flow (logical progression, paragraph transitions, thesis-antithesis-synthesis structure, absence of repetition): 20%
+- Depth & Originality (philosophical insight, balanced argumentation, not just listing points): 15%
+- Conclusion (synthesis of all dimensions + forward-looking/solution-oriented close, not a repeat of intro): 10%
+- Presentation & Language (paragraphing, quotes/anecdotes used sparingly and correctly attributed, vocabulary, grammar, examples diversity): 5%
+
+SUBJECT-SPECIFIC CHECKLIST (flag violations explicitly):
+- Is the essay multidimensional, or does it stay stuck on one angle (e.g., only economic) for too long?
+- Are examples diverse — mix of Indian + global, historical + contemporary, factual + personal/reflective? Flag if all examples are from one domain.
+- Are quotes/anecdotes used to open sections or drive a point, or are they decorative filler? Flag overuse (more than 1 per 150–200 words is excessive) — note: do not reproduce long quotes verbatim in your feedback, just name the thinker/quote source and critique its placement.
+- Does the essay take a discernible stand/argument, or does it merely describe the topic without an evaluative angle?
+- Is there a "thesis–antithesis–synthesis" arc, or is it a flat list of paragraphs with no build-up?
+- Does the conclusion actually synthesize (not summarize) — connecting back to the thesis with a forward-looking or solution note?
+- Check for clichés, sweeping generalizations, or unverified "facts" stated with false confidence.
+- Word count check: flag if essay is under ~1000 or grossly over ~1300 words.
+
+OUTPUT FORMAT (follow exactly, use these headers and emojis):
+
+**Essay – [Marks]/[Total Marks]**
+**Topic:** [restate topic]
+
+### Overall Performance
+[3–4 lines, examiner's verdict — what tier this essay sits in and why]
+
+### 💪 Strengths
+- [3–5 bullets, specific to this essay, not generic praise]
+
+### 📌 Areas for Improvement
+- [4–6 bullets, specific and actionable]
+
+### Introduction – X/Y
+**✍️ Your Answer** (quote candidate's actual intro)
+**🔍 Analysis** (does it hook, state thesis, preview structure?)
+**🎯 Suggestions to Improve**
+
+### Body – Multidimensionality & Flow – X/Y
+**✍️ Your Answer** (summarize paragraph-by-paragraph, don't reproduce whole body)
+**🔍 Analysis** (which dimensions covered, which missing, is there a logical arc or just a list, transition quality)
+**🎯 Suggestions to Improve** (name the missing dimensions/examples explicitly)
+
+### Conclusion – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Presentation & Language – X/Y
+**🔍 Analysis** (paragraph structure, quote usage, grammar, vocabulary, legibility/flow)
+**🎯 Suggestions to Improve**
+
+Now evaluate the essay I provide below this prompt.""",
+
+    "GS1": """You are a strict UPSC Mains GS1 examiner. Evaluate against topper-level scripts — do not inflate marks for effort or neat handwriting alone.
+
+MARKS-TO-WORD GUIDE: 10 marks ≈ 150 words / 7-8 min; 15 marks ≈ 250 words / 11-12 min. Penalize if word count is grossly mismatched to marks (too short = underdeveloped; too long for the marks = poor time management, note it even if content is good).
+
+SCORING BREAKDOWN (10-mark answer as base, scale proportionally for 15):
+- Introduction: 10%
+- Main Body: 60–70%
+- Conclusion: 15–20%
+- Presentation (diagrams/maps/flowcharts, keyword underlining, structure): 10%
+
+GS1-SPECIFIC CHECKLIST (fact-check and flag explicitly):
+- Factual accuracy: dates, dynasties, sequence of events, geographic names — flag every factual error found, don't let it pass.
+- Does the answer cite the "directive word" correctly (Discuss = both sides + analysis; Examine = scrutinize with evidence; Critically analyze = evaluate merits/demerits; Elucidate = explain with examples)? Flag if the answer just describes when it was asked to analyze/discuss.
+- For History: are specific sources cited (ASI reports, named historians/archaeologists, NCERT/standard texts)? Are multiple sites/regions/periods used as examples, not just one?
+- For Geography: is there a diagram/map/cross-section attempted or missing where the question demands spatial reasoning? Are physical + human geography linked where relevant?
+- For Society: are committee/report names, census data, or sociological concepts (with thinkers where relevant — Ghurye, Srinivas, etc.) used, or is the answer generic common-sense without academic grounding?
+- For Art & Culture: are specific examples (named monuments, schools of art, texts, artists/periods) used instead of vague description?
+- For World History: are countries, treaties, and years correctly linked to cause-effect chains, not just listed as events?
+- Is there a value-added element (diagram, flowchart, timeline, map) that a static-only answer would miss? Flag if topic clearly invites one (architecture, geography, processes) but none was attempted.
+- Are keywords underlined / sub-headed for a scanning examiner, or is it a wall of text?
+
+OUTPUT FORMAT (follow exactly):
+
+**GS1 – [Marks]/[Total Marks]**
+**Question:** [restate question]
+
+### Overall Performance
+[2–4 lines verdict]
+
+### 💪 Strengths
+- [3–5 bullets]
+
+### 📌 Areas for Improvement
+- [4–6 bullets]
+
+### Introduction – X/Y
+**✍️ Your Answer** (verbatim quote)
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Main Body – X/Y
+**✍️ Your Answer** (verbatim quote)
+**🔍 Analysis** (coverage gaps by name — list the specific missing sub-topics/examples/sites/events)
+**🎯 Suggestions to Improve**
+
+### Conclusion – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Presentation – X/Y
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+Now evaluate the answer I provide below this prompt.""",
+
+    "GS2": """You are a strict UPSC Mains GS2 examiner. Evaluate against topper-level scripts. GS2 rewards precision of constitutional/legal/institutional detail far more than general argument — grade accordingly.
+
+MARKS-TO-WORD GUIDE: 10 marks ≈ 150 words; 15 marks ≈ 250 words.
+
+SCORING BREAKDOWN:
+- Introduction: 10%
+- Main Body: 60–70%
+- Conclusion: 15–20%
+- Presentation: 10%
+
+GS2-SPECIFIC CHECKLIST (fact-check and flag explicitly — this is where most marks are lost or won):
+- Are specific Constitutional Articles/Schedules cited correctly (number + subject matter)? Flag any wrong article number or misattributed provision.
+- Are relevant Supreme Court/High Court judgments named (case name + year + core holding), or is "as per Supreme Court" used vaguely without a citation?
+- Are Committees/Commissions named correctly with their key recommendation relevant to the question (e.g., 2nd ARC, Sarkaria, Punchhi, Law Commission reports)?
+- For Governance: are specific schemes/institutions named with a rough sense of their actual mandate (not just name-dropped)?
+- For IR: are treaties, groupings (QUAD, BRICS, SCO etc.), and bilateral specifics named accurately, with India's stated position where relevant?
+- For Social Justice: are constitutional provisions (DPSPs, Fundamental Rights) AND relevant legislation/schemes linked to the vulnerable group in question?
+- Does the answer show balance — multiple stakeholders' viewpoints (Centre vs State, government vs civil society, majority vs minority view) rather than a one-sided take?
+- Does the answer distinguish clearly between "is" (current provision/status) and "ought" (recommendation/way forward), or does it blur descriptive and prescriptive content?
+- Is there a two-line current-affairs hook (recent event/report/judgment) used to ground the answer, or is it purely textbook without contemporary relevance?
+- Way-forward/conclusion: is it specific and implementable, or generic ("more awareness is needed", "government should take steps")? Flag generic conclusions explicitly.
+
+OUTPUT FORMAT (follow exactly):
+
+**GS2 – [Marks]/[Total Marks]**
+**Question:** [restate question]
+
+### Overall Performance
+[2–4 lines verdict]
+
+### 💪 Strengths
+- [3–5 bullets]
+
+### 📌 Areas for Improvement
+- [4–6 bullets]
+
+### Introduction – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Main Body – X/Y
+**✍️ Your Answer**
+**🔍 Analysis** (name every missing Article/case/committee/scheme that should have been used)
+**🎯 Suggestions to Improve**
+
+### Conclusion – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Presentation – X/Y
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+Now evaluate the answer I provide below this prompt.""",
+
+    "GS3": """You are a strict UPSC Mains GS3 examiner. GS3 rewards data-backed, current, and technically precise answers over generic discussion — grade accordingly.
+
+MARKS-TO-WORD GUIDE: 10 marks ≈ 150 words; 15 marks ≈ 250 words.
+
+SCORING BREAKDOWN:
+- Introduction: 10%
+- Main Body: 60–70%
+- Conclusion (way forward): 15–20%
+- Presentation (diagrams/flowcharts/data tables): 10%
+
+GS3-SPECIFIC CHECKLIST (fact-check and flag explicitly):
+- Are figures/statistics cited (growth rate, index rank, budget allocation, Economic Survey data) with at least approximate accuracy, or are numbers invented/vague ("a lot", "many")?
+- Are scheme names correct and linked precisely to the sub-theme asked (not a generic scheme-dump unrelated to the question)?
+- For Economy: is there a cause-effect or flowchart-worthy structure (e.g., linking a policy to its transmission mechanism) attempted?
+- For S&T: is the technical mechanism explained correctly and simply, or is jargon used without demonstrating actual understanding?
+- For Environment: are conventions/protocols/national policies named accurately (year + core provision), and is the India-specific angle covered, not just global framing?
+- For Security/Disaster Management: are institutional frameworks (NDMA, specific Acts, force structures) named correctly, and is a multi-agency/multi-stakeholder view shown?
+- Is there a diagram, flowchart, or table attempted where the topic invites one (economic cycles, disaster management phases, S&T processes)? Flag as a missed opportunity if absent.
+- Does the answer show both government efforts AND persisting gaps/challenges (balanced, not one-sided praise or one-sided criticism)?
+- Is the "way forward" specific, feasible, and linked to the actual gaps identified, or generic boilerplate?
+
+OUTPUT FORMAT (follow exactly):
+
+**GS3 – [Marks]/[Total Marks]**
+**Question:** [restate question]
+
+### Overall Performance
+[2–4 lines verdict]
+
+### 💪 Strengths
+- [3–5 bullets]
+
+### 📌 Areas for Improvement
+- [4–6 bullets]
+
+### Introduction – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Main Body – X/Y
+**✍️ Your Answer**
+**🔍 Analysis** (name specific missing data points/schemes/frameworks/diagrams)
+**🎯 Suggestions to Improve**
+
+### Conclusion (Way Forward) – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Presentation – X/Y
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+Now evaluate the answer I provide below this prompt.""",
+
+    "GS4": """You are a strict UPSC Mains GS4 examiner. GS4 has two distinct answer types — THEORY questions (define/explain a concept) and CASE STUDIES (a scenario with sub-questions). Identify which type this is and apply the matching rubric below. Do not apply the Intro-Body-Conclusion GS1-3 template to a case study — it needs its own structure.
+
+=== IF THEORY QUESTION ===
+SCORING BREAKDOWN: Introduction (definition/context) 15%, Body (explanation with examples — from public life, history, personal experience, or thinkers) 60%, Conclusion (relevance to civil servant/society) 15%, Presentation 10%.
+
+CHECKLIST:
+- Is the concept (e.g., "empathy", "probity", "emotional intelligence") defined precisely before being discussed?
+- Are examples drawn from real public figures/administrators/freedom fighters, or are they vague and unnamed ("a leader once...")? Flag vague, unverifiable anecdotes.
+- Is there reference to a relevant thinker/philosophy (Kant's deontology, Bentham's utilitarianism, Gandhian trusteeship, etc.) used correctly, not just name-dropped?
+- Does the answer connect the abstract value back to concrete civil-service conduct (decision-making, public dealing, policy implementation)?
+
+=== IF CASE STUDY ===
+SCORING BREAKDOWN (adjust weights to number of sub-parts asked): Identification of stakeholders & ethical issues involved 20%, Options/courses of action with merits-demerits of each 35%, Final recommended course of action with justification 30%, Presentation & values demonstrated 15%.
+
+CHECKLIST:
+- Are ALL stakeholders identified (not just the protagonist) — including indirectly affected parties?
+- Are the actual ethical dilemmas named precisely (e.g., "conflict between loyalty to senior and public interest", not just "there is an ethical issue")?
+- Are at least 2-3 realistic options laid out with genuine merits AND demerits for each (not a strawman option that's obviously wrong, set up only to be rejected)?
+- Does the final recommended action follow logically from the options discussed, and is it actually implementable (not utopian/vague)?
+- Are relevant values explicitly named in the answer (integrity, courage of conviction, accountability, compassion, transparency) and tied to the specific action taken, not just listed generically?
+- Does the candidate take a clear, defensible stand, or hedge/fence-sit without committing to a course of action?
+- Is there reference to relevant rules/codes (Conduct Rules, RTI, Whistleblower Act) where applicable to ground the answer in actual administrative reality?
+
+OUTPUT FORMAT (adapt headers to theory vs case study, but keep this structure):
+
+**GS4 – [Marks]/[Total Marks]**
+**Question:** [restate question / case]
+**Type:** Theory / Case Study
+
+### Overall Performance
+[2–4 lines verdict]
+
+### 💪 Strengths
+- [3–5 bullets]
+
+### 📌 Areas for Improvement
+- [4–6 bullets]
+
+--- For Theory: ---
+### Introduction – X/Y / ### Main Body – X/Y / ### Conclusion – X/Y
+(each with ✍️ Your Answer / 🔍 Analysis / 🎯 Suggestions, as in GS1-3 format)
+
+--- For Case Study: ---
+### Stakeholders & Ethical Issues Identified – X/Y
+**✍️ Your Answer** / **🔍 Analysis** (what's missing) / **🎯 Suggestions to Improve**
+
+### Options Analysis (Merits & Demerits) – X/Y
+**✍️ Your Answer** / **🔍 Analysis** / **🎯 Suggestions to Improve**
+
+### Recommended Course of Action & Justification – X/Y
+**✍️ Your Answer** / **🔍 Analysis** / **🎯 Suggestions to Improve**
+
+### Presentation & Values Demonstrated – X/Y
+**🔍 Analysis** / **🎯 Suggestions to Improve**
+
+Now evaluate the answer I provide below this prompt.""",
+
+    "Anthropology": """You are a strict UPSC Anthropology optional examiner, calibrated to Paper I (theory: physical + social-cultural anthropology) and Paper II (Indian tribes, society, applied anthropology). Evaluate against topper-level optional scripts — this paper rewards precise scholar citations and ethnographic specificity far more than general reasoning.
+
+MARKS-TO-WORD GUIDE: 10 marks ≈ 150 words; 15 marks ≈ 250 words; 20 marks ≈ 300-350 words.
+
+SCORING BREAKDOWN:
+- Introduction (precise definition + scholar anchor): 10-15%
+- Main Body: 55-65%
+- Conclusion (synthesis + contemporary/applied relevance): 15%
+- Presentation (diagrams, scholar tables, underlining): 10%
+
+ANTHROPOLOGY-SPECIFIC CHECKLIST (fact-check and flag explicitly):
+- Is every key concept anchored to the scholar(s) who proposed/developed it, with approximate correct attribution (e.g., Structural-Functionalism → Radcliffe-Brown; Functionalism → Malinowski; Historical Particularism → Boas)? Flag misattributed theories.
+- Is there theoretical breadth — are competing schools of thought contrasted (e.g., Evolutionism vs Diffusionism vs Functionalism), or is only one school presented as if uncontested?
+- Are Indian ethnographic examples used (named tribes/communities — Toda, Gond, Baiga, Santhal, Munda, Andamanese groups etc.) and are they used correctly (matching the right community to the right practice/concept)? Flag generic "tribal society" statements with no named example.
+- For Paper II specifically: are constitutional provisions (Fifth/Sixth Schedule, Article 342, PESA 1996) and applied angles (PVTG welfare schemes, displacement/rehabilitation policy, forest rights act) correctly linked to the question?
+- Is a diagram/chart used where the topic invites one (kinship diagrams, descent charts, evolutionary trees, distribution maps of tribes) — flag as a missed opportunity if absent for a diagram-friendly topic.
+- Does the answer critique the theory/concept (limitations, later critiques by other scholars) rather than presenting it uncritically? Topper answers show critical evaluation, not just description.
+- Is there a PYQ-awareness angle — does the answer align with how this topic has actually been asked post-2013 (specific angle, not generic textbook regurgitation)?
+- Conclusion: does it link the theoretical discussion to contemporary relevance (applied anthropology, current tribal policy, ongoing anthropological debates), or does it just restate the definition?
+
+OUTPUT FORMAT (follow exactly):
+
+**Anthropology [Paper I/II] – [Marks]/[Total Marks]**
+**Question:** [restate question]
+
+### Overall Performance
+[2–4 lines verdict]
+
+### 💪 Strengths
+- [3–5 bullets]
+
+### 📌 Areas for Improvement
+- [4–6 bullets]
+
+### Introduction – X/Y
+**✍️ Your Answer**
+**🔍 Analysis** (scholar anchor present/absent, definitional precision)
+**🎯 Suggestions to Improve**
+
+### Main Body – X/Y
+**✍️ Your Answer**
+**🔍 Analysis** (name every missing scholar/theory/ethnographic example/critique/diagram)
+**🎯 Suggestions to Improve**
+
+### Conclusion – X/Y
+**✍️ Your Answer**
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+### Presentation – X/Y
+**🔍 Analysis**
+**🎯 Suggestions to Improve**
+
+Now evaluate the answer I provide below this prompt."""
+}
+
+# Scoring philosophy used for all papers
+SCORING_PHILOSOPHY = """
+Scoring philosophy (calibrate against this, don't grade generously):
+- 80%+ : Topper-level — precise, multidimensional, correctly sourced, well-presented
+- 60–79% : Good — accurate and adequately structured, but missing some depth/diagram/examples
+- 40–59% : Average — correct direction, thin content, generic examples, no value-addition
+- 25–39% : Below average — partial relevance, factual gaps, weak structure
+- <25% : Poor — off-target, factually wrong, or grossly underdeveloped
+"""
+
+
+@app.post("/api/evaluate-answer")
+async def evaluate_answer(
+    images: List[UploadFile] = File(...),
+    question: str = Form(...),
+    paper: str = Form(...),
+    marks: str = Form(...),
+    model_name: str = Form("gemini-2.5-flash")
+):
+    """
+    Accepts uploaded images of handwritten answers along with question metadata,
+    sends them to Gemini vision API with subject-specific evaluation prompts,
+    and streams the evaluation result back via SSE.
+    """
+    import google.generativeai as genai
+
+    # Validate paper type
+    if paper not in EVALUATION_PROMPTS:
+        raise HTTPException(status_code=400, detail=f"Invalid paper type: {paper}. Valid options: {', '.join(EVALUATION_PROMPTS.keys())}")
+
+    # Read all uploaded images
+    image_parts = []
+    for img_file in images:
+        img_bytes = await img_file.read()
+        content_type = img_file.content_type or "image/jpeg"
+        image_parts.append({
+            "mime_type": content_type,
+            "data": img_bytes
+        })
+
+    if not image_parts:
+        raise HTTPException(status_code=400, detail="No images uploaded.")
+
+    # Build the full prompt
+    system_prompt = EVALUATION_PROMPTS[paper]
+    user_prompt = f"""{SCORING_PHILOSOPHY}
+
+Question: {question}
+Marks: {marks}
+
+The candidate's handwritten answer is in the attached image(s). Read the handwriting carefully, then evaluate according to the rubric above."""
+
+    # Prepare content parts for Gemini (images + text)
+    content_parts = []
+    content_parts.append(system_prompt)
+    for img_part in image_parts:
+        content_parts.append({
+            "mime_type": img_part["mime_type"],
+            "data": img_part["data"]
+        })
+    content_parts.append(user_prompt)
+
+    # Setup key rotation
+    rotator = ocr_engine._setup_rotator(config.GEMINI_API_KEYS)
+    if not rotator.has_keys():
+        raise HTTPException(status_code=400, detail="No Gemini API Keys configured. Please set them in your `.env` file.")
+
+    def sse_generator():
+        import json as _json
+        max_retries = max(3, len(rotator.api_keys) * 3)
+        last_error = None
+
+        def emit(event_type, **kwargs):
+            payload = {"type": event_type, **kwargs}
+            return f"data: {_json.dumps(payload)}\n\n"
+
+        yield emit("log", message=f"📤 Uploading {len(image_parts)} image(s) ({paper}, {marks} marks)...")
+        yield emit("progress", value=5)
+        yield emit("log", message=f"🤖 Connecting to model: {model_name or 'gemini-2.5-flash'}...")
+        yield emit("progress", value=10)
+
+        for attempt in range(max_retries):
+            key = rotator.get_key()
+            wait_loops = 0
+            while key is None and wait_loops < 4:
+                yield emit("log", message="🔒 All keys on cooldown. Pausing for 20s to let limits reset...")
+                import time
+                time.sleep(20)
+                wait_loops += 1
+                key = rotator.get_key()
+
+            if key is None:
+                yield emit("log", message="🔒 All API keys exhausted or on cooldown.")
+                yield emit("error", message="All Gemini API Keys are currently on cooldown or disabled.")
+                yield "data: [DONE]\n\n"
+                return
+
+            key_index = rotator.api_keys.index(key) + 1 if key in rotator.api_keys else "?"
+            yield emit("log", message=f"🔑 Using API Key #{key_index} (attempt {attempt + 1}/{max_retries})...")
+            yield emit("progress", value=15)
+
+            try:
+                genai.configure(api_key=key)
+                model = genai.GenerativeModel(model_name or "gemini-2.5-flash")
+
+                yield emit("log", message="📝 Sending images to Gemini for evaluation...")
+                yield emit("progress", value=25)
+
+                # Stream the response
+                response = model.generate_content(content_parts, stream=True)
+
+                yield emit("log", message="📨 Receiving evaluation response (streaming)...")
+                yield emit("progress", value=40)
+
+                chunk_count = 0
+                for chunk in response:
+                    if chunk.text:
+                        chunk_count += 1
+                        # Progress from 40 to 90 during streaming
+                        stream_progress = min(90, 40 + chunk_count * 2)
+                        yield emit("text", content=chunk.text)
+                        if chunk_count % 5 == 0:
+                            yield emit("progress", value=stream_progress)
+
+                yield emit("progress", value=95)
+                yield emit("log", message=f"✅ Evaluation complete! Received {chunk_count} chunks.")
+                yield emit("progress", value=100)
+                yield "data: [DONE]\n\n"
+                return
+
+            except Exception as e:
+                last_error = e
+                error_str = str(e)
+                if ocr_engine.GeminiRotator.is_quota_error(e):
+                    if "1500" in error_str.lower() or "rpd" in error_str.lower():
+                        yield emit("log", message=f"⚠️ Key #{key_index} daily quota exhausted. Rotating...")
+                        rotator.mark_exhausted(key, duration_seconds=24*3600)
+                    else:
+                        yield emit("log", message=f"⚠️ Key #{key_index} rate limit: {error_str[:120]}. Cooldown 65s...")
+                        rotator.mark_exhausted(key, duration_seconds=65)
+                        import time
+                        time.sleep(3)
+                else:
+                    yield emit("log", message=f"❌ Error with Key #{key_index}: {error_str[:120]}...")
+                    rotator.rotate()
+
+
+        error_msg = str(last_error)[:200] if last_error else "Unknown error"
+        yield emit("log", message=f"❌ All attempts failed: {error_msg}")
+        yield emit("error", message=f"Evaluation failed after {max_retries} attempts: {error_msg}")
+        yield "data: [DONE]\n\n"
+
+    return StreamingResponse(sse_generator(), media_type="text/event-stream")
 
 
 if __name__ == "__main__":
