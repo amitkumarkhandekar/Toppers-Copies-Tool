@@ -46,7 +46,8 @@ import {
   Filter,
   X,
   UserCheck,
-  Upload
+  Upload,
+  Square
 } from 'lucide-react';
 
 const API_BASE = "http://127.0.0.1:8000";
@@ -6164,6 +6165,7 @@ function AIEvaluationPortal() {
   const fileInputRef = useRef(null);
   const resultRef = useRef(null);
   const logRef = useRef(null);
+  const abortControllerRef = useRef(null);
 
   const paperOptions = [
     { value: 'Essay', label: 'Essay' },
@@ -6265,10 +6267,15 @@ function AIEvaluationPortal() {
     formData.append('model_name', modelName);
     images.forEach(img => formData.append('images', img.file));
 
+    // Create AbortController for this request
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+
     try {
       const response = await fetch(`${API_BASE}/api/evaluate-answer`, {
         method: 'POST',
-        body: formData
+        body: formData,
+        signal: controller.signal
       });
 
       if (!response.ok) {
@@ -6353,10 +6360,25 @@ function AIEvaluationPortal() {
         }
       }
     } catch (err) {
-      setError(err.message || 'An unexpected error occurred.');
-      setLogs(prev => [...prev, { time: new Date().toLocaleTimeString(), msg: err.message, type: 'error' }]);
+      if (err.name === 'AbortError') {
+        setLogs(prev => [...prev, { time: new Date().toLocaleTimeString(), msg: '🛑 Evaluation stopped by user.', type: 'warning' }]);
+      } else {
+        setError(err.message || 'An unexpected error occurred.');
+        setLogs(prev => [...prev, { time: new Date().toLocaleTimeString(), msg: err.message, type: 'error' }]);
+      }
     } finally {
       setIsLoading(false);
+      abortControllerRef.current = null;
+    }
+  };
+
+  const handleStop = () => {
+    if (abortControllerRef.current) {
+      abortControllerRef.current.abort();
+      abortControllerRef.current = null;
+      setIsLoading(false);
+      setProgress(prev => prev); // freeze progress
+      setLogs(prev => [...prev, { time: new Date().toLocaleTimeString(), msg: '🛑 Evaluation stopped by user.', type: 'warning' }]);
     }
   };
 
@@ -6533,18 +6555,26 @@ function AIEvaluationPortal() {
           
           {/* Back Button */}
           {showResultView && (
-            <div style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-              <button 
-                onClick={() => setShowResultView(false)}
-                style={{ 
-                  display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.2rem', 
-                  background: 'var(--card-bg)', border: '1px solid var(--glass-border)', 
-                  color: 'var(--text)', borderRadius: '8px', cursor: 'pointer',
-                  fontWeight: 600, fontSize: '0.9rem', fontFamily: 'var(--sans)'
-                }}
-              >
-                <ChevronLeft size={16} /> Back to Evaluation Form
-              </button>
+            <div style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+                <button 
+                  onClick={() => setShowResultView(false)}
+                  className="eval-back-btn"
+                  id="eval-back-btn"
+                >
+                  <ChevronLeft size={16} /> Back to Evaluation Form
+                </button>
+                {isLoading && (
+                  <button
+                    onClick={handleStop}
+                    className="eval-stop-btn"
+                    id="eval-stop-btn"
+                    title="Stop Evaluation"
+                  >
+                    <Square size={14} /> Stop
+                  </button>
+                )}
+              </div>
               <h3 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary)' }}>
                  <Sparkles size={18} /> Evaluation Results
               </h3>
