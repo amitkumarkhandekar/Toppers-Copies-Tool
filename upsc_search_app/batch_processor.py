@@ -57,10 +57,17 @@ _SUBJECT_MAP = {
     "gs4": "GS 4",
     "ethics": "GS 4",
     "essay": "Essay",
-    "anthropology": "Anthropology Paper 1",
-    "anthroplogy": "Anthropology Paper 1",  # common typo
+    "anthropology": "Anthropology",
+    "anthroplogy": "Anthropology",  # common typo
     "anthropology paper 1": "Anthropology Paper 1",
     "anthropology paper 2": "Anthropology Paper 2",
+    "anthroplogy paper 1": "Anthropology Paper 1",  # common typo
+    "anthroplogy paper 2": "Anthropology Paper 2",  # common typo
+}
+
+# Folders that contain Paper sub-folders (e.g., Paper 1, Paper 2)
+_PAPER_SUBJECTS = {
+    "Anthropology",
 }
 
 
@@ -143,31 +150,89 @@ def parse_candidate_info(filename_stem: str) -> tuple[str, str]:
 
 
 def _detect_subject(folder_name: str) -> str:
-    """Map a folder name to a standardized subject string."""
-    key = folder_name.strip().lower()
-    return _SUBJECT_MAP.get(key, folder_name.strip())
+    """Map a folder name to a standardized subject string.
+    
+    Handles prefixed folder names like 'I.Essay', 'H.Anthroplogy' by
+    stripping the leading letter+dot prefix before looking up.
+    """
+    raw = folder_name.strip()
+    key = raw.lower()
+    
+    # Direct match first
+    if key in _SUBJECT_MAP:
+        return _SUBJECT_MAP[key]
+    
+    # Strip leading letter+dot prefix (e.g., "I.Essay" → "Essay", "H.Anthroplogy" → "Anthroplogy")
+    stripped = re.sub(r'^[A-Za-z]\s*\.\s*', '', raw)
+    stripped_key = stripped.lower()
+    if stripped_key in _SUBJECT_MAP:
+        return _SUBJECT_MAP[stripped_key]
+    
+    # Fallback: return the raw folder name
+    return raw
 
 
 # ---------------------------------------------------------------------------
 # Folder Scanning
 # ---------------------------------------------------------------------------
 
+def _scan_year_folder(
+    year_dir: Path,
+    subject: str,
+    copies: list[CopyInfo],
+) -> None:
+    """Scan a year folder for PDFs and append CopyInfo objects."""
+    year = year_dir.name.strip()
+    if not re.match(r'^\d{4}$', year):
+        logger.warning("Skipping non-year folder: %s", year_dir)
+        return
+    
+    for pdf_file in sorted(year_dir.glob("*.pdf")):
+        filename_stem = pdf_file.stem
+        copy_uid = indexer.generate_copy_uid(filename_stem)
+        candidate_name, candidate_rank = parse_candidate_info(filename_stem)
+        is_indexed = indexer.check_and_verify_copy_indexed(copy_uid, str(pdf_file.resolve()))
+        file_size_mb = pdf_file.stat().st_size / (1024 * 1024)
+        
+        copies.append(CopyInfo(
+            pdf_path=str(pdf_file.resolve()),
+            filename=pdf_file.name,
+            copy_uid=copy_uid,
+            subject=subject,
+            year=year,
+            candidate_name=candidate_name,
+            candidate_rank=candidate_rank,
+            is_indexed=is_indexed,
+            file_size_mb=round(file_size_mb, 2),
+        ))
+
+
 def scan_folder(root_path: str) -> list[CopyInfo]:
     """
-    Walk the folder structure Root > Subject > Year > PDFs and return
-    a list of CopyInfo objects with parsed metadata.
+    Walk the folder structure and return a list of CopyInfo objects.
     
-    Expected structure:
+    Supports two folder layouts:
+    
+    Standard (2-level):  Root > Subject > Year > PDFs
         Topper Copies/
         ├── GS 1/
         │   ├── 2019/
         │   │   └── Vishakha Yadav Gs1.pdf
         │   └── 2023/
         │       └── Aditya Shrivastav AIR 1 GS1 1.pdf
-        ├── Essay/
-        │   └── 2023/
-        │       └── AIR 2 & Animesh Pradhan Essay Test 01.pdf
-        └── ...
+        └── I.Essay/
+            └── 2025/
+                └── Ankur Tripathi.pdf
+    
+    Paper-split (3-level):  Root > Subject > Paper N > Year > PDFs
+        Topper Copies/
+        └── H.Anthroplogy/
+            ├── Paper 1/
+            │   └── 2025/
+            │       └── Aniket_Ranjan_Rank_48.pdf
+            └── Paper 2/
+                └── 2025/
+                    └── Aryan_Sirsikar_Rank_175.pdf
     """
     root = Path(root_path)
     if not root.exists() or not root.is_dir():
@@ -176,42 +241,49 @@ def scan_folder(root_path: str) -> list[CopyInfo]:
     
     copies: list[CopyInfo] = []
     
-    # Walk: Root > Subject folders > Year folders > PDF files
     for subject_dir in sorted(root.iterdir()):
         if not subject_dir.is_dir():
             continue
         
-        subject = _detect_subject(subject_dir.name)
+        base_subject = _detect_subject(subject_dir.name)
         
-        for year_dir in sorted(subject_dir.iterdir()):
-            if not year_dir.is_dir():
-                continue
+        # Check if this is a paper-split subject (e.g., Anthropology with Paper 1/Paper 2)
+        if base_subject in _PAPER_SUBJECTS:
+            # Look for "Paper N" sub-folders
+            has_paper_folders = False
+            for child in sorted(subject_dir.iterdir()):
+                if not child.is_dir():
+                    continue
+                paper_match = re.match(r'^Paper\s*(\d+)$', child.name.strip(), re.IGNORECASE)
+                if paper_match:
+                    has_paper_folders = True
+                    paper_num = paper_match.group(1)
+                    paper_subject = f"{base_subject} Paper {paper_num}"
+                    logger.info("Scanning paper-split folder: %s → subject '%s'", child, paper_subject)
+                    
+                    # Year folders inside Paper N
+                    for year_dir in sorted(child.iterdir()):
+                        if year_dir.is_dir():
+                            _scan_year_folder(year_dir, paper_subject, copies)
+                else:
+                    # Could be a year folder directly under the subject (flat layout)
+                    year_str = child.name.strip()
+                    if re.match(r'^\d{4}$', year_str):
+                        # Default to Paper 1 for flat year folders
+                        _scan_year_folder(child, f"{base_subject} Paper 1", copies)
+                    else:
+                        logger.warning("Skipping unrecognized folder in paper-split subject: %s", child)
             
-            # Check if the folder name is a valid year (4 digits)
-            year = year_dir.name.strip()
-            if not re.match(r'^\d{4}$', year):
-                logger.warning("Skipping non-year folder: %s", year_dir)
-                continue
-            
-            # Find all PDFs in this year folder
-            for pdf_file in sorted(year_dir.glob("*.pdf")):
-                filename_stem = pdf_file.stem
-                copy_uid = indexer.generate_copy_uid(filename_stem)
-                candidate_name, candidate_rank = parse_candidate_info(filename_stem)
-                is_indexed = indexer.check_and_verify_copy_indexed(copy_uid, str(pdf_file.resolve()))
-                file_size_mb = pdf_file.stat().st_size / (1024 * 1024)
-                
-                copies.append(CopyInfo(
-                    pdf_path=str(pdf_file.resolve()),
-                    filename=pdf_file.name,
-                    copy_uid=copy_uid,
-                    subject=subject,
-                    year=year,
-                    candidate_name=candidate_name,
-                    candidate_rank=candidate_rank,
-                    is_indexed=is_indexed,
-                    file_size_mb=round(file_size_mb, 2),
-                ))
+            if not has_paper_folders:
+                # Fallback: treat as standard 2-level layout with default Paper 1
+                for year_dir in sorted(subject_dir.iterdir()):
+                    if year_dir.is_dir():
+                        _scan_year_folder(year_dir, f"{base_subject} Paper 1", copies)
+        else:
+            # Standard 2-level: Subject > Year > PDFs
+            for year_dir in sorted(subject_dir.iterdir()):
+                if year_dir.is_dir():
+                    _scan_year_folder(year_dir, base_subject, copies)
     
     logger.info("Batch scan found %d PDF files in: %s", len(copies), root_path)
     return copies

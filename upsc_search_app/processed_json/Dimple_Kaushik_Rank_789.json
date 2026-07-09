@@ -1,0 +1,949 @@
+{
+  "candidate_name": "Dimple Kaushik",
+  "candidate_rank": "789",
+  "candidate_year": "2023",
+  "subject": "Anthropology Paper 1",
+  "extracted_date": "2026-07-08 15:07:45",
+  "processed_documents": [
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 1
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the concept of Genetic Polymorphism and polygenic inheritance with suitable examples in human beings.",
+          "answer": "### **Genetic Polymorphism**\n\nGenetic polymorphism can be defined as a trait if the locus that governs it has two or more alleles. For the trait to be genetically polymorphic, it is essential that it exists in more than 1% of the population; otherwise, it was just a mutation.\n\n**Examples:**\n1. **ABO Blood Group System:** (I^A, I^B, I^O) selected by nature.\n2. **Duffy or Bombay Blood Group:** Less than 1% of the population have it.\n\n**Causes:**\n1. **Mutation:** As humans are subjected to radiation, there are chances of gene mutation.\n2. **Natural Selection:** If the trait selected by nature (mutated trait) then it establishes itself in the population.\n3. **Hybridisation or inbreeding:** Can also cause it.",
+          "fodder_material": {
+            "data_definitions": "Genetic polymorphism: Presence of two or more alleles at a locus with a frequency > 1%.",
+            "case_studies": "ABO blood group system, Duffy blood group.",
+            "mnemonics": "M-N-H (Mutation, Natural selection, Hybridization)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 2
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the concept of Genetic Polymorphism and polygenic inheritance with suitable examples in human beings.",
+          "answer": "### **Types of Polymorphism**\n\n- **DNA level:** We all have different pairs of DNA (e.g., DNA fingerprinting).\n- **Gene level:** e.g., ABO blood group, HbS, Hb Hikari.\n- **Chromosome level:** e.g., Chromosome 1 (Rh factor).\n\n### **Polygenic Inheritance**\n\nIt is a type of inheritance in which more than 1 gene governs the trait. It typically follows a **Gaussian Distribution** (e.g., height: dwarf, medium, tall).",
+          "fodder_material": {
+            "data_definitions": "Polygenic inheritance: Multiple genes contributing to a single phenotypic trait.",
+            "case_studies": "HbS (Sickle cell), Hb Hikari.",
+            "mnemonics": "D-G-C (DNA, Gene, Chromosome levels)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the concept of Genetic Polymorphism and polygenic inheritance with suitable examples in human beings.",
+          "answer": "### **Features of Polygenic Inheritance**\n\n1. **Influence by Environment:** Traits are not purely genetic.\n2. **Collectively Effected:** **Example:** **Davenport** studied polygenic inheritance in skin color and found it is governed by more than one gene.\n3. **Exhibit Incomplete Dominance:** It also disobeys Mendel's law.\n\n### **Relationship between Polymorphism and Polygenic Inheritance**\n\n1. Polymorphism is a trait which is continuous and gradual, whereas polygenic traits are discrete and discontinuous.\n2. **Kimura** called genetic polymorphism selectively neutral.\n3. **Evans** considered polymorphism as a mechanism for evolutionary advancement.\n\nThus, both concepts help in enhancing our genetic understanding, including concepts like **Pleiotropy** and gene mapping.",
+          "fodder_material": {
+            "data_definitions": "Pleiotropy: One gene influencing multiple phenotypic traits.",
+            "case_studies": "Davenport's study on skin color.",
+            "mnemonics": "E-C-I (Environment, Collective, Incomplete dominance)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "What role does cultural beliefs, practices, and norms play in shaping health behaviours and disease prevention strategies? Also explain Epidemiology of Heart related deaths in India.",
+          "answer": "The branch of anthropology which deals with the cultural impact on disease prevention and health strategies is known as **Epidemiological Anthropology** (**Trustle et al**).\n\n### **Role of cultural beliefs in shaping Health Behaviours**\n\n1. **Belief in Shaman and Healers:** In the **Sierra Leone** community, the Ebola virus became an issue because the local community resisted the removal of dead bodies due to their cultural beliefs (**WHO, Nat Geo**).",
+          "fodder_material": {
+            "data_definitions": "Epidemiological Anthropology: Study of health and disease determinants including social, cultural, and political factors.",
+            "case_studies": "Ebola in Sierra Leone.",
+            "mnemonics": "S-B-H (Shaman, Beliefs, Health)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "What role does cultural beliefs, practices, and norms play in shaping health behaviours and disease prevention strategies? Also explain Epidemiology of Heart related deaths in India.",
+          "answer": "2. **Symbolic means:** **Levi-Strauss** studied the shamans in the song sung by **Kuna Indians of Panama** to help women during delivery.\n\n3. **Cultural belief of not applying medicine on themselves:** The **Irula tribe** is famously known as snake charmers. They help people from snake bites, but they do not treat themselves due to the belief that they will lose this power.\n\n4. **Health behaviour of Sahariya tribe:** They use **Amla** to treat anaemia among women and children by extracting folic acid from it.",
+          "fodder_material": {
+            "data_definitions": "Ethnomedicine: Traditional medical knowledge and practices.",
+            "case_studies": "Kuna Indians (Levi-Strauss), Irula tribe, Sahariya tribe.",
+            "mnemonics": "S-S-A (Symbolic, Self-treatment, Amla)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "What role does cultural beliefs, practices, and norms play in shaping health behaviours and disease prevention strategies? Also explain Epidemiology of Heart related deaths in India.",
+          "answer": "5. **Disease prevention strategies:** The **Bhotia tribe** uses **Himalayan Yew** as an anti-cancer drug.\n\n### **Epidemiology of heart disease and related deaths**\n\n1. **Impact of genes:** Heart diseases are genetic in nature. If a family has a history, one can prevent it using **pedigree analysis**.\n\n### **Components of Triad (Host, Agent, Environment)**\n\n2. **Role of Nature/Lifestyle:**\n   - Sedentary lifestyle.\n   - Food habits like oily food leading to blocked arteries.\n   - **ICMR study** shows the spread of non-communicable diseases is on the rise due to lack of physical activity.",
+          "fodder_material": {
+            "data_definitions": "Epidemiological Triad: Host, Agent, Environment.",
+            "case_studies": "Bhotia tribe (Himalayan Yew), ICMR study on NCDs.",
+            "mnemonics": "H-A-E (Host, Agent, Environment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "What role does cultural beliefs, practices, and norms play in shaping health behaviours and disease prevention strategies? Also explain Epidemiology of Heart related deaths in India.",
+          "answer": "3. **Metabolic factors:** It may also be due to diabetes and blood pressure problems. **Example:** Type II diabetes in 12% of Indians and 15% at the pre-diabetic stage (**ICMR**).\n\n### **Relevance of epidemiological studies**\n\n1. Indigenous knowledge can be used as ethnomedicine.\n2. To increase the efficacy of medicine, gene therapy.\n3. It can help deal with tribal health issues using shamans. **Example:** Sickle cell anaemia is on the rise in Central Indian tribes.\n4. Relation of disease with cultural and ecological setting. **Prof. Raghuvendra Acharya** has studied the behaviour of tribes to tackle disease spread.",
+          "fodder_material": {
+            "data_definitions": "Ethnomedicine: Traditional healing practices.",
+            "case_studies": "ICMR diabetes data, Prof. Raghuvendra Acharya's tribal studies.",
+            "mnemonics": "I-G-T-R (Indigenous, Gene therapy, Tribal health, Relation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Foundations & Evolution",
+      "syllabus_point": "1.7 Biological basis of Life: Cell, DNA structure, protein synthesis, gene, mutation, chromosomes, cell division.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically discuss the Mendelian Laws and their application to human populations.",
+          "answer": "Mendel is known as the father of genetics. He performed experiments on pea plants to come up with various laws of inheritance.\n\n### **Mendel's Laws**\n\n1. **Law of Dominance:** As per this law, the dominant allele will express itself in the next generation in homozygous and heterozygous conditions.\n2. **Law of Recessive:** The allele which is recessive will express only in homozygous condition.",
+          "fodder_material": {
+            "data_definitions": "Mendelian Laws: Principles of inheritance (Dominance, Segregation, Independent Assortment).",
+            "case_studies": "Pea plant experiments.",
+            "mnemonics": "D-R (Dominance, Recessive)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Foundations & Evolution",
+      "syllabus_point": "1.7 Biological basis of Life: Cell, DNA structure, protein synthesis, gene, mutation, chromosomes, cell division.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically discuss the Mendelian Laws and their application to human populations.",
+          "answer": "3. **Law of Inheritance:** Factor responsible for passing on the trait is the gene present on the chromosome.\n4. **Law of Segregation:** During gametogenesis, the paired factor will segregate into individual factors; later they combine in different ways during fertilization.\n5. **Law of Independent Assortment:** Genes located on different chromosomes are inherited independently of each other.\n\n### **Exceptions to Mendel's Law**\n\n- Incomplete/Co-dominance (e.g., Mirabilis Jalapa, ABO blood group).\n- Polygenic inheritance (e.g., skin, height).\n- Multifactor inheritance.\n- Pleiotropy.",
+          "fodder_material": {
+            "data_definitions": "Segregation: Separation of alleles during gamete formation.",
+            "case_studies": "Mirabilis Jalapa (Incomplete dominance), ABO blood group (Co-dominance).",
+            "mnemonics": "I-S-I (Inheritance, Segregation, Independent Assortment)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Foundations & Evolution",
+      "syllabus_point": "1.7 Biological basis of Life: Cell, DNA structure, protein synthesis, gene, mutation, chromosomes, cell division.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Critically discuss the Mendelian Laws and their application to human populations.",
+          "answer": "### **Application to Human Populations**\n\nConditions for Mendelian cross:\n1. Similar gene pool.\n2. Reproductively isolated.\n3. Endogamous in nature.\n4. Similar phenotype.\n\nThese laws are not strictly applicable in humans because:\n1. There is no pure breeding in humans.\n2. Incest taboo makes F1 generation cross prohibited.\n\nMendel's laws open the way for a holistic understanding of human genetics.",
+          "fodder_material": {
+            "data_definitions": "Endogamy: Marriage within a specific group.",
+            "case_studies": "Human population genetics.",
+            "mnemonics": "S-R-E-S (Similar gene pool, Reproductively isolated, Endogamous, Similar phenotype)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Comment on Race vs Ethnicity.",
+          "answer": "Race can be defined as the group that differs from others with respect to certain gene frequencies (**Ashley Montague**).\n\nEthnicity can be defined as the group of people with shared cultural practices, traditions, and beliefs.\n\n| Race | Ethnicity |\n| :--- | :--- |\n| Franz Boas called Race a biological concept | It is an ideological/cultural concept |\n| Based on differences at genetic level | Based on cultural similarity |\n| May lead to discrimination (Racism) | May lead to feeling of secession/separation |",
+          "fodder_material": {
+            "data_definitions": "Race: Biological group with distinct gene frequencies. Ethnicity: Cultural group with shared traditions.",
+            "case_studies": "Franz Boas's perspective.",
+            "mnemonics": "B-C (Biological vs Cultural)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss HLA genes and its utility as a genetic marker.",
+          "answer": "Human leukocyte antigen (HLA) encodes the major histocompatibility complex protein. It is used as a genetic marker because of its presence in almost all populations and variation among them.\n\n### **Characteristics**\n\n1. Present on chromosome 6 (short arm).\n2. Class I: Expresses on all nucleated cells (A, B, C).\n3. Class II: Expresses on antigen-presenting cells (DP, DQ, DR).",
+          "fodder_material": {
+            "data_definitions": "HLA: Major Histocompatibility Complex proteins involved in immune response.",
+            "case_studies": "Chromosome 6 mapping.",
+            "mnemonics": "C-C (Chromosome 6, Class I/II)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss HLA genes and its utility as a genetic marker.",
+          "answer": "3. Class III: Used in cell signalling; not expressed on the cell surface.\n4. Class II: Expressed on antigen-presenting cells (e.g., Macrophages, B lymphocytes).\n5. Some autoimmune disorders are specifically linked to HLA (e.g., Rheumatoid arthritis).\n\n### **Advantages**\n\n- Helps in organ transplantation if there is a match of the HLA system.\n- Helps in the prevention and detection of disease.\n- Government can use the anthropological understanding of the HLA system in implementing organ transplantation policy.",
+          "fodder_material": {
+            "data_definitions": "Autoimmune disorder: Immune system attacking healthy cells.",
+            "case_studies": "Rheumatoid arthritis.",
+            "mnemonics": "T-O-P (Transplantation, Organ, Prevention)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Anthropological Theories & Research",
+      "syllabus_point": "6. Anthropological theories: Classical evolutionism, Historical particularism, Diffusionism, Functionalism, Structural-Functionalism, Structuralism, Culture and personality, Neo-evolutionism, Cultural materialism, Symbolic/interpretive theories, Cognitive theories, Post-modernism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Phenomenology in Anthropological research.",
+          "answer": "Phenomenology can be defined as a society being nothing but a living experience, studying the universal essence of culture.\n\n### **Features**\n\n1. Helps in studying culture in a way its people understand it.\n2. Helps to remove any kind of predisposition about the culture.\n3. Leads to a holistic understanding of the culture.\n4. Helps in cultural relativism.\n5. Promotes the emic view among the researcher.\n6. Makes fieldwork more effective.",
+          "fodder_material": {
+            "data_definitions": "Phenomenology: Study of structures of consciousness as experienced from the first-person point of view.",
+            "case_studies": "Emic vs Etic perspectives.",
+            "mnemonics": "H-R-E (Holistic, Relativism, Emic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Anthropological Theories & Research",
+      "syllabus_point": "6. Anthropological theories: Classical evolutionism, Historical particularism, Diffusionism, Functionalism, Structural-Functionalism, Structuralism, Culture and personality, Neo-evolutionism, Cultural materialism, Symbolic/interpretive theories, Cognitive theories, Post-modernism.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Phenomenology in Anthropological research.",
+          "answer": "### **Ways to bring Phenomenology in fieldwork**\n\n1. Learning the language of the locals.\n2. Building rapport with the locals.\n3. Long-time stay with locals.\n\n### **Problems**\n\n1. May undermine objectivity.\n2. May lead to non-scientific research.\n3. May lead to over-involvement of the researcher.\n4. Can bring biasedness in the attitude of the researcher.\n\n**Examples:** Balinese cockfight, Verstehen approach, Edward Husserl's Bracketing approach.",
+          "fodder_material": {
+            "data_definitions": "Verstehen: Empathetic understanding of human action.",
+            "case_studies": "Balinese cockfight, Edward Husserl.",
+            "mnemonics": "L-R-S (Language, Rapport, Stay)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.4 Chromosomal aberrations in man: numerical/structural disorders, Klinefelter, Turner, Down, Patau, Edward, Cri-du-chat syndromes, screening, gene mapping.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Karyotype Analysis.",
+          "answer": "Karyotype analysis is the study of chromosomes by segregating them on the basis of size.\n\n### **Systematic arrangement of chromosomes based on:**\n\n1. Chromosomal arms.\n2. Centromere position.\n3. Banding pattern.\n\n### **Features**\n\n1. The banding pattern of each chromosome is specific.\n2. Photography or drawings are utilized.\n3. They are the characteristics of the species.\n4. Structures and abnormalities are studied (e.g., Y chromosome is the shortest).",
+          "fodder_material": {
+            "data_definitions": "Karyotype: The number and visual appearance of the chromosomes in the cell nuclei of an organism.",
+            "case_studies": "Y chromosome identification.",
+            "mnemonics": "A-C-B (Arms, Centromere, Banding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.4 Chromosomal aberrations in man: numerical/structural disorders, Klinefelter, Turner, Down, Patau, Edward, Cri-du-chat syndromes, screening, gene mapping.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Karyotype Analysis.",
+          "answer": "### **Methods**\n\n- **Q-Banding:** Binds to Guanine residue in DNA.\n- **G-Banding:** Giemsa stain is used.\n- **C-Banding:** Centromeric area is stained.\n- **R-Banding:** DNA is denatured; Telomere is stained (reverse banding).\n- **T-Banding:** Small changes in Telomere.\n\n### **Limitations**\n\n1. Fluorescent microscope is used.\n2. Sometimes difficult to perform.\n\nKaryotype analysis is helpful in detecting the exact location of chromosomal aberrations.",
+          "fodder_material": {
+            "data_definitions": "Banding: Technique to produce a visible karyotype by staining condensed chromosomes.",
+            "case_studies": "G-banding, Q-banding.",
+            "mnemonics": "Q-G-C-R-T (Types of banding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Anthropological Theories & Research",
+      "syllabus_point": "8. Research methods: Fieldwork tradition, technique vs method vs methodology, tools (observation, interview, questionnaire, case study, genealogy, life history), data analysis.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss recent trends in Ethnographic Fieldwork.",
+          "answer": "Ethnographic fieldwork can be defined as studying the social, cultural, political, and marriage systems of a society.\n\n### **Recent trends in ethnographic fieldwork**\n\n1. Use of the internet to study society (e.g., use of web by **GK Karanth**).\n2. Audio-visual techniques are used in ethnographic studies.\n3. National Character studies by **Ruth Benedict** and **Margaret Mead**.",
+          "fodder_material": {
+            "data_definitions": "Ethnography: Systematic study of people and cultures.",
+            "case_studies": "GK Karanth, Ruth Benedict, Margaret Mead.",
+            "mnemonics": "I-A-N (Internet, Audio-visual, National character)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Anthropological Theories & Research",
+      "syllabus_point": "8. Research methods: Fieldwork tradition, technique vs method vs methodology, tools (observation, interview, questionnaire, case study, genealogy, life history), data analysis.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss recent trends in Ethnographic Fieldwork.",
+          "answer": "4. Photographic method introduced by **Mead**.\n5. Use of life histories, oral history, etc., by **Cora du Bois** while studying people of Alor.\n6. During COVID-19, anthropologists used various methods like webography, mobile, questionnaires, etc.\n7. Traditional methods of diary writing are also used.\n8. **Clifford Geertz** participated in Balinese society to understand the cockfight tradition.\n\n**B. Malinowski** gave us the method of Participant Observation, which is still visible in recent trends of fieldwork.",
+          "fodder_material": {
+            "data_definitions": "Participant Observation: Researcher lives within the community being studied.",
+            "case_studies": "Cora du Bois, Clifford Geertz, B. Malinowski.",
+            "mnemonics": "P-L-W (Photographic, Life history, Webography)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Race is a Social Construct. Discuss.",
+          "answer": "**Dobzhansky** defined race as a group of people that differs from others due to a change in gene frequency. These changes are due to microevolutionary processes like Natural Selection, Hybridisation, Mutation, and Inbreeding.\n\n### **Race is a social construct because:**\n\n1. Changes in gene frequency are due to environmental changes (Mutation, Radiation from the sun). Culture is a man-made part of the environment.",
+          "fodder_material": {
+            "data_definitions": "Race: Social construct based on arbitrary biological traits.",
+            "case_studies": "Dobzhansky's definition.",
+            "mnemonics": "N-H-M-I (Natural selection, Hybridization, Mutation, Inbreeding)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Race is a Social Construct. Discuss.",
+          "answer": "2. **Lewontin** studied race by dividing human population into 7 zones. He concluded only 15% are racial differences; others are due to family, region, etc.\n3. **Franz Boas** called race a biological construct and racism a social construct. It is racism which leads to a feeling of superiority.\n\n### **Bases of Race**\n\n- **Morphological:** Skin (Black-Negroid), Hair (Straight-Caucasoid), Nose (Leptorrhine-Caucasoid, Mesorrhine-Mongoloid).\n- **Genetic:** ABO blood groups.",
+          "fodder_material": {
+            "data_definitions": "Morphological traits: Physical characteristics used for racial classification.",
+            "case_studies": "Lewontin's study, Franz Boas.",
+            "mnemonics": "M-G (Morphological, Genetic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Race is a Social Construct. Discuss.",
+          "answer": "Thus, all these evidences show race is only a social construct. It is created by the elite class to impose their supremacy on ethnic groups.\n\nEven **UNESCO's statement on race** accepts:\n- Pure race does not exist.\n- Races do not differ in their capacities.\n\nAs per **Boas**, inter-racial mixing is also not harmful. It can be favourable but never harmful. It is important to mankind as a whole to stop discrimination created due to environmental factors.",
+          "fodder_material": {
+            "data_definitions": "UNESCO Statement on Race: Scientific consensus against racial superiority.",
+            "case_studies": "UNESCO statement, Boas's views.",
+            "mnemonics": "P-C (Pure race, Capacities)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "What are genetic markers and what is their usefulness? Why are blood groups considered as good genetic markers?",
+          "answer": "As per **Crawford**, genetic markers are DNA sequences with a known physical location on a chromosome.\n\n### **Features**\n\n1. Genetic entities segregating independently.\n2. Used to classify population based on their presence or absence.\n\n### **Types**\n\n1. Rh system.\n2. ABO system.\n3. HLA.\n4. Serum protein (Transferrin, Globulin).\n\n### **Usefulness**\n\n1. They vary in frequency in different populations (help us to study them).\n2. Can be used in paternity diagnosis (e.g., ABO Blood).",
+          "fodder_material": {
+            "data_definitions": "Genetic Marker: A gene or DNA sequence with a known location on a chromosome.",
+            "case_studies": "Crawford's definition.",
+            "mnemonics": "R-A-H-S (Rh, ABO, HLA, Serum)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "What are genetic markers and what is their usefulness? Why are blood groups considered as good genetic markers?",
+          "answer": "3. Useful to study defects in the foetus itself (e.g., erythroblastosis foetalis).\n4. Used in human body for organ transplantation (e.g., HLA system).\n\nBlood groups are also used as genetic markers to study human genetics (**Landsteiner**).\n\n### **Features**\n\n1. Present on chromosome 9 (p-arm).\n2. H-substrate is present; sugar chain is added, then called A or B blood group.",
+          "fodder_material": {
+            "data_definitions": "Erythroblastosis foetalis: Hemolytic disease of the newborn.",
+            "case_studies": "Landsteiner's blood group discovery.",
+            "mnemonics": "F-O-D (Foetus, Organ, Diagnosis)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "What are genetic markers and what is their usefulness? Why are blood groups considered as good genetic markers?",
+          "answer": "### **Why Blood groups are considered as good genetic markers:**\n\n1. They are easy to detect.\n2. They truly obey Mendel's law.\n3. Least affected by environment (e.g., age, sex).\n4. Have high and variable frequency in different populations.\n\nLatest study on Blood group by **Seymour & Smith**:\n- A, B: Population with high bacterial load.\n- O: Viral load.\n\nGenetic markers like HLA, Rh, etc., help us to study the genetic linkage of disease.",
+          "fodder_material": {
+            "data_definitions": "Genetic Linkage: Tendency of DNA sequences that are close together on a chromosome to be inherited together.",
+            "case_studies": "Seymour & Smith study.",
+            "mnemonics": "E-M-E-V (Easy, Mendel, Environment, Variable)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly describe various methods used in genetic study of man.",
+          "answer": "Physical anthropology studies the genetic constitution of human populations using various methods.\n\n### **Methods in genetic study**\n\n1. **Pedigree analysis:**\n   - Helps in studying the inheritance pattern.\n   - Helps in early detection and prevention of disease.\n\n2. **Twin study:**\n   - Helps in studying the role of genes and environment.\n   - Monozygotic twins are genetically same; differences are due to environment.\n   - Dizygotic twins are like siblings.",
+          "fodder_material": {
+            "data_definitions": "Pedigree Analysis: Diagrammatic representation of family history.",
+            "case_studies": "Twin studies.",
+            "mnemonics": "P-T (Pedigree, Twin)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly describe various methods used in genetic study of man.",
+          "answer": "3. **Man-family study:** Uses pedigree analysis.\n4. **Genetic engineering:**\n   - To cure and prevent disease in the future.\n   - Vaccines are prepared with this method (e.g., COVID-19 RNA/vector-based).\n   - Insulin development for diabetes.\n\n5. **Biochemical method:**\n   - Studies the linkage of biology and chemistry (DNA -> Transcription -> mRNA -> Translation -> Protein -> Metabolic enzyme pathway -> Phenotypic expression).",
+          "fodder_material": {
+            "data_definitions": "Genetic Engineering: Direct manipulation of an organism's genes.",
+            "case_studies": "COVID-19 vaccines, Insulin.",
+            "mnemonics": "M-G-B (Man-family, Genetic engineering, Biochemical)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly describe various methods used in genetic study of man.",
+          "answer": "Biochemical methods study metabolic pathways using:\n- **Gel electrophoresis:** Based on molecular weight.\n- **Southern blotting:** DNA sequence.\n- **Northern blotting:** RNA.\n\n6. **Cytogenetic method:** Studies the chromosome (Karyotype analysis, G-banding, T-banding, C-banding).",
+          "fodder_material": {
+            "data_definitions": "Blotting: Methods for transferring DNA/RNA/proteins onto a carrier.",
+            "case_studies": "Gel electrophoresis.",
+            "mnemonics": "G-S-N-C (Gel, Southern, Northern, Cytogenetic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Briefly describe various methods used in genetic study of man.",
+          "answer": "7. **Genetic counselling:**\n   - After applying these techniques, counselling is done.\n   - Helps people plan a child and deal with genetic disorders.\n\nStudy of genes in human populations is a rising branch due to increasing lifestyle disorders. India's **Indigen** and **Genome India** projects are steps in the right direction.",
+          "fodder_material": {
+            "data_definitions": "Genetic Counselling: Process of advising individuals about genetic disorders.",
+            "case_studies": "Indigen, Genome India.",
+            "mnemonics": "C-P (Counselling, Projects)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the epidemiology of non-infectious diseases in humans.",
+          "answer": "Epidemiological anthropology is the study of health and disease with its determinants like social, cultural, political, etc. (**Trustle et al**).\n\n### **Features**\n\n1. Non-infectious diseases are caused due to genetic, environmental, and lifestyle disorders.\n2. They are not contagious.\n3. They include diabetes, cancer, CVDs, etc.\n\n### **Epidemiology of non-infectious disease**\n\n1. **Role of genes:** Family history (e.g., diabetes is also genetic).",
+          "fodder_material": {
+            "data_definitions": "Non-infectious disease: Chronic diseases not caused by pathogens.",
+            "case_studies": "Diabetes, Cancer, CVDs.",
+            "mnemonics": "G-E-L (Genetic, Environmental, Lifestyle)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the epidemiology of non-infectious diseases in humans.",
+          "answer": "2. **Population density:** Highly populated areas.\n3. **Hygiene and sanitary habits.**\n4. **Sedentary lifestyle:** Causes heart disease.\n5. **Food habits:** Oily, fried food blocks arteries.\n6. **Migration:** Measles spread in the 19th century.\n7. **Use of ethnomedicine.**\n\n### **Benefits of the study**\n\n1. Using the method of the **Sahariya tribe** to cure anaemia by extracting folic acid from Amla.",
+          "fodder_material": {
+            "data_definitions": "Ethnomedicine: Traditional healing.",
+            "case_studies": "Sahariya tribe.",
+            "mnemonics": "P-H-S-F-M (Population, Hygiene, Sedentary, Food, Migration)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss the epidemiology of non-infectious diseases in humans.",
+          "answer": "2. Use of **Himalayan Yew** by the **Bhotia tribe**.\n3. Other tribal ways: Recent emphasis on Bajra, Jowar, Ragi (holistic diet).\n\nAnthropology helps us to study the epidemiology of infectious and non-infectious diseases holistically. It is useful in administration as well. The government should plan policies using epidemiology with the help of anthropologists.",
+          "fodder_material": {
+            "data_definitions": "Holistic diet: Balanced nutritional intake.",
+            "case_studies": "Bhotia tribe, Bajra/Jowar/Ragi.",
+            "mnemonics": "H-B-T (Himalayan Yew, Bhotia, Tribal diet)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Immuno-genetics? Explain with suitable examples.",
+          "answer": "Immunogenetics is the study of the genetic immune system and its variation in the population.\n\n### **Immunity**\n\n- **Innate:** Biochemical, Physical.\n- **Acquired:** Active, Passive (IgG, IgD, IgA, IgE, IgM).\n\n### **Features**\n\n1. On the basis of antigen-antibody interaction.",
+          "fodder_material": {
+            "data_definitions": "Immunogenetics: Study of the genetic basis of the immune system.",
+            "case_studies": "IgG, IgD, IgA, IgE, IgM.",
+            "mnemonics": "I-A-P (Innate, Acquired, Passive)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Immuno-genetics? Explain with suitable examples.",
+          "answer": "### **Antigen-Antibody Interaction Process**\n\n1. Antigen injected.\n2. Antibody separation.\n3. Purified.\n4. Studied via electrophoresis.\n5. Amino acid composition determined.\n6. Injected into Rabbit.\n7. Antigen of Rabbit obtained.\n8. Antibody formed in Rabbit.\n9. Antisera obtained.\n10. Used to test human blood sample.",
+          "fodder_material": {
+            "data_definitions": "Antisera: Blood serum containing antibodies.",
+            "case_studies": "Electrophoresis.",
+            "mnemonics": "A-S-P-E-A-R (Antigen, Separation, Purification, Electrophoresis, Amino acid, Rabbit)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "What do you understand by Immuno-genetics? Explain with suitable examples.",
+          "answer": "### **Applications**\n\n- Related to immunodeficiency disease.\n- Study cellular control of immunoglobulin.\n- ABO blood transfusion.\n- Histocompatibility and organ transplantation.\n- Evolution of primates.\n- Stem cell research.\n\nWith the advancement in the study of genetics, it has opened ways to study human evolutionary patterns.",
+          "fodder_material": {
+            "data_definitions": "Histocompatibility: Compatibility of tissues for transplantation.",
+            "case_studies": "Stem cell research.",
+            "mnemonics": "A-H-E-S (ABO, Histocompatibility, Evolution, Stem cell)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Rh-blood group and its relevance in genetic study.",
+          "answer": "The Rh blood group system was studied by **Landsteiner and Weiner**.\n\n- Rhesus monkey cells -> put into Rabbit -> Get Antisera -> Agglutinate only some human cells.\n- Further studies by **Fischer** show that there are variations in Rh itself, decided by 3 alleles (C, D, E) present on the chromosome, not 1.\n- Presence of D/d antigen leads to Rh+ve or Rh-ve.\n- It is an Rh factor protein located on RBCs.",
+          "fodder_material": {
+            "data_definitions": "Rh Factor: Protein on the surface of red blood cells.",
+            "case_studies": "Landsteiner and Weiner, Fischer's alleles.",
+            "mnemonics": "C-D-E (Rh alleles)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Rh-blood group and its relevance in genetic study.",
+          "answer": "### **Uses**\n\n1. Helps in paternity diagnosis.\n2. Does not impact the first child when the woman is Rh-ve and the child is Rh+ve.\n3. In second pregnancy, when antibodies develop in the woman, it kills the foetus (erythroblastosis foetalis).\n4. Helps in the diagnosis of such diseases.\n\nRh is also used as a genetic marker.\n\n**Rh distribution:**\n- Mongoloid: 0.1%\n- White: 15%\n- Negro: 5-8%",
+          "fodder_material": {
+            "data_definitions": "Erythroblastosis foetalis: Hemolytic disease of the newborn.",
+            "case_studies": "Rh distribution data.",
+            "mnemonics": "P-E-D (Paternity, Erythroblastosis, Diagnosis)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Foundations & Evolution",
+      "syllabus_point": "1.7 Biological basis of Life: Cell, DNA structure, protein synthesis, gene, mutation, chromosomes, cell division.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Mutations and their role in human evolution.",
+          "answer": "Mutation can be defined as an inheritable change in a single gene of a DNA sequence.\n\n### **Features**\n\n1. Happens due to solar radiation.\n2. Mutation is a role of the environment.\n3. We call it mutation when it occurs in less than 1% of the population (e.g., Bombay Blood group).\n4. Mutation can be fixed by the environment in some cases (e.g., ABO system).\n5. Can be useful and harmful (e.g., HbS is harmful, but HbS & HbA in heterozygous condition fight Sickle cell).",
+          "fodder_material": {
+            "data_definitions": "Mutation: Change in DNA sequence.",
+            "case_studies": "Bombay Blood group, Sickle cell trait.",
+            "mnemonics": "S-E-H (Solar, Environment, Heterozygous)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Foundations & Evolution",
+      "syllabus_point": "1.7 Biological basis of Life: Cell, DNA structure, protein synthesis, gene, mutation, chromosomes, cell division.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Mutations and their role in human evolution.",
+          "answer": "### **Role in human evolution**\n\n1. Can lead to the formation of different characteristics in a population.\n2. Mutations which are fixed in the environment lead to human evolution (e.g., height: tall, medium, dwarf).\n\nMutation is a role of the environment. It is important to make human species more adaptable to the environment. Mutations can be at the gene, chromosome, and DNA level.",
+          "fodder_material": {
+            "data_definitions": "Adaptation: Evolutionary process of becoming better suited to the environment.",
+            "case_studies": "Height variation.",
+            "mnemonics": "A-D-A-P-T (Adaptation)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Pedigree analysis in humans.",
+          "answer": "**Galton** defined Pedigree analysis as a study of the pattern of inheritance from one generation to another. It is like a family tree.\n\n### **Features**\n\n1. If X-chromosome recessive disease: Only son has the disease.\n2. If recessive (autosomal): Parents are only carriers; will show up in homozygous condition in a child.\n3. Dominant autosomal or sex-linked: Will show up in both homozygous & heterozygous conditions.",
+          "fodder_material": {
+            "data_definitions": "Pedigree: Family tree showing inheritance.",
+            "case_studies": "Galton's definition.",
+            "mnemonics": "X-A-D (X-linked, Autosomal, Dominant)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.1 Human Genetics: Methods (pedigree, twin study, karyotype analysis, DNA tech), Mendelian genetics in man, polygenic inheritance.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Pedigree analysis in humans.",
+          "answer": "### **Symbols used in Pedigree analysis**\n\n- Male: Square\n- Female: Circle\n- Marriage: =\n- Dead: Ø\n\n### **Usefulness**\n\n1. Helps in detecting disease (e.g., Polydactyly - autosomal recessive).\n2. Used during genetic screening, counselling, etc.\n3. Helps in study at the molecular level to avoid defects.\n\nPedigree analysis is a futuristic method in determining the cause of disease.",
+          "fodder_material": {
+            "data_definitions": "Polydactyly: Condition of having extra fingers or toes.",
+            "case_studies": "Polydactyly.",
+            "mnemonics": "S-C-M (Symbols, Counselling, Molecular)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Anthropological Theories & Research",
+      "syllabus_point": "8. Research methods: Fieldwork tradition, technique vs method vs methodology, tools (observation, interview, questionnaire, case study, genealogy, life history), data analysis.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Participatory Rural Appraisal Method.",
+          "answer": "Participatory Rural Appraisal (PRA) method is used as a fieldwork method by becoming part of the interest group and then studying it.\n\n### **Features**\n\n1. Identification of the location of study.\n2. Taking permission from administration.\n3. Taking permission of locals.\n4. Observe the culture of locals from far first.\n5. Try to learn their language.\n6. Build rapport with them during a long stay.",
+          "fodder_material": {
+            "data_definitions": "PRA: Approach to involve local people in the analysis of their own life and conditions.",
+            "case_studies": "Fieldwork techniques.",
+            "mnemonics": "I-P-O-L-R (Identification, Permission, Observation, Language, Rapport)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Anthropological Theories & Research",
+      "syllabus_point": "8. Research methods: Fieldwork tradition, technique vs method vs methodology, tools (observation, interview, questionnaire, case study, genealogy, life history), data analysis.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Discuss Participatory Rural Appraisal Method.",
+          "answer": "### **Benefits**\n\n1. Emic understanding of the society.\n2. Objectivity with unbiased attitude.\n3. Holistic understanding of their marriage, kinship, etc.\n\n**Illustration:** **IAS Rituraj** used it to study the problems of Odisha's village tribals. He was able to help them with their problems.\n\n### **Limitations**\n\n1. Researcher may be involved more in their culture.\n2. Objectivity can be compromised sometimes.",
+          "fodder_material": {
+            "data_definitions": "Emic: Perspective of the subject.",
+            "case_studies": "IAS Rituraj in Odisha.",
+            "mnemonics": "E-O-H (Emic, Objectivity, Holistic)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.7 Ecological Anthropology: Bio-cultural adaptations, physiological responses to hot desert, cold, high-altitude stresses.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the difference between adaptation and acclimatization in the context of human response to environmental changes? How do humans adapt to different climates and environmental conditions?",
+          "answer": "Anything that disturbs the equilibrium of the human body is stress. The reaction to this stress can be biological and cultural.\n\n### **Human adjustment**\n\n- Biological: Adaptation, Acclimatization.\n- Cultural.\n\nHumans, due to their Savannah origins, adjust themselves to different kinds of stress: cold, heat, and hypoxia.",
+          "fodder_material": {
+            "data_definitions": "Adaptation: Long-term evolutionary change. Acclimatization: Short-term physiological adjustment.",
+            "case_studies": "Savannah origins.",
+            "mnemonics": "C-H-H (Cold, Heat, Hypoxia)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.7 Ecological Anthropology: Bio-cultural adaptations, physiological responses to hot desert, cold, high-altitude stresses.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the difference between adaptation and acclimatization in the context of human response to environmental changes? How do humans adapt to different climates and environmental conditions?",
+          "answer": "### **Difference between Adaptation and Acclimatization**\n\n| Adaptation | Acclimatization |\n| :--- | :--- |\n| Slow and gradual process | Quick process |\n| Happens after acclimatization | First response to stress |\n| Permanent | Temporary |\n| Seen in whole population (e.g., Highlanders) | Only people subjected to new environment |\n\n### **Acclimatization in cold stress**\n\n1. Kidney produces erythropoietin to increase RBC.\n2. Vasoconstriction to decrease blood flow.\n3. Shivering (voluntary activity).\n4. Body fat.",
+          "fodder_material": {
+            "data_definitions": "Erythropoietin: Hormone that stimulates RBC production.",
+            "case_studies": "Highlanders.",
+            "mnemonics": "S-A-P-T (Slow, After, Permanent, Total population)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.7 Ecological Anthropology: Bio-cultural adaptations, physiological responses to hot desert, cold, high-altitude stresses.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the difference between adaptation and acclimatization in the context of human response to environmental changes? How do humans adapt to different climates and environmental conditions?",
+          "answer": "### **Heat stress**\n\n1. Activation of the hypothalamus.\n2. Vasodilation to increase blood flow.\n3. Stimulation of sweat glands.\n\n### **Hypoxic condition**\n\n1. Hypothalamus activates first.\n2. Kidney produces erythropoietin -> RBC increase.\n3. Lung: Increase rate of respiration.\n4. Increased count of mitochondria for more energy.\n\n### **Adaptation rules**\n\n1. **Allen's rule:** People in warmer areas have longer appendages than those in colder areas.",
+          "fodder_material": {
+            "data_definitions": "Allen's Rule: Appendage length related to temperature.",
+            "case_studies": "Hypoxic response.",
+            "mnemonics": "V-S-H (Vasodilation, Sweat, Hypothalamus)."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.7 Ecological Anthropology: Bio-cultural adaptations, physiological responses to hot desert, cold, high-altitude stresses.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2023\\Dimple_Kaushik_Rank_789.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "What is the difference between adaptation and acclimatization in the context of human response to environmental changes? How do humans adapt to different climates and environmental conditions?",
+          "answer": "2. **Bergmann's Rule:** People in colder areas have larger surface area than in hot areas.\n\n### **Cultural Adjustment**\n\n- **Cold:** Insulated clothes, warm houses (e.g., Igloos), diet (warm food).\n- **Heat:** Loose clothing, reflective houses (e.g., Pueblo Indians), diet with more water.\n\nHumans are exposed to various climatic conditions, and adjustments which help in surviving are both physical and cultural.",
+          "fodder_material": {
+            "data_definitions": "Bergmann's Rule: Body size related to temperature.",
+            "case_studies": "Igloos, Pueblo Indians.",
+            "mnemonics": "A-B (Allen, Bergmann)."
+          }
+        }
+      ]
+    }
+  ]
+}

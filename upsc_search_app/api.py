@@ -41,6 +41,40 @@ app.add_middleware(
 indexer.init_db()
 indexer.init_progress_db()
 
+# ---------------------------------------------------------------------------
+# Startup migration: fix subject names from raw folder names to standardized
+# ---------------------------------------------------------------------------
+def _migrate_subject_names():
+    """Fix documents stored with raw folder names like 'I.Essay' instead of 'Essay'."""
+    import sqlite3
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        return
+    
+    # Mapping from incorrect subject names to corrected ones
+    fixes = {
+        "I.Essay": "Essay",
+        "H.Anthroplogy": "Anthropology Paper 1",
+        "H.Anthropology": "Anthropology Paper 1",
+    }
+    
+    conn = sqlite3.connect(db_path)
+    try:
+        for wrong, correct in fixes.items():
+            result = conn.execute(
+                "UPDATE documents SET subject = ? WHERE subject = ?",
+                (correct, wrong)
+            )
+            if result.rowcount > 0:
+                logger.info("Migrated %d documents from subject '%s' to '%s'", result.rowcount, wrong, correct)
+        conn.commit()
+    except Exception as e:
+        logger.error("Subject migration failed: %s", e)
+    finally:
+        conn.close()
+
+_migrate_subject_names()
+
 
 class ProcessRequest(BaseModel):
     file_path: str
@@ -594,6 +628,16 @@ def get_pyq_dashboard(subject: str = "GS 1"):
             if key not in qa_lookup:
                 qa_lookup[key] = []
             qa_lookup[key].append(row)
+
+        # Special handling for Essay: Gemini stores unpredictable section/point
+        # values (e.g., "I. Essay", "I.Essay", "Essay") that never match the
+        # syllabus definition ("Essay Writing" / "Write essays on...").
+        # Since Essay has a single section/point, route ALL qa rows there.
+        if subject == "Essay" and subject_syllabus and resolved_rows:
+            essay_section = subject_syllabus[0]["section"]
+            essay_point = subject_syllabus[0]["points"][0]
+            essay_key = (essay_section, essay_point)
+            qa_lookup[essay_key] = resolved_rows
 
         sections = []
         for s in subject_syllabus:

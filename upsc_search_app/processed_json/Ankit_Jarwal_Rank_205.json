@@ -1,0 +1,1009 @@
+{
+  "candidate_name": "Ankit Jarwal",
+  "candidate_rank": "205",
+  "candidate_year": "2025",
+  "subject": "Anthropology Paper 1",
+  "extracted_date": "2026-07-08 17:15:33",
+  "processed_documents": [
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "1.a) Hardy-Weinberg Law",
+          "answer": "### **Hardy-Weinberg Law**\n\n**Hardy-Weinberg law** or **law of equilibrium** talks about an ideal population group on which no natural selection is acting upon and it maintains its genetic pool in the next generation. It talks about an ideal human population which follows **Mendelian population** principles.\n\n**Pre-requisites:**\n- Random mating\n- Large population\n- All traits can equally manifest\n- No selection, migration, or mutation\n\n**Principle:** The number of genotypes and associated allele contribution will remain the same from one generation to the next.",
+          "fodder_material": {
+            "data_definitions": "Hardy-Weinberg Equilibrium: p^2 + 2pq + q^2 = 1",
+            "case_studies": "Used to detect evolutionary forces in human populations.",
+            "mnemonics": "R-L-A-N (Random mating, Large population, All traits equal, No selection/migration/mutation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "1.a) Hardy-Weinberg Law",
+          "answer": "### **Significance**\n- Determine heterozygous frequency\n- Estimate multiple allele frequency\n- Check if population is evolving or in equilibrium\n\n**Factors affecting equilibrium in population:**\n(1) **Selection:** Selective, balanced, disruptive\n(2) **Mutation**\n(3) **Migration and inbreeding**\n(4) **Genetic imprinting**\n(5) **Genetic drift**\n\nHardy-Weinberg principle is an ideal population to determine the change in population and its genotype over time.",
+          "fodder_material": {
+            "data_definitions": "Genetic Drift: Random fluctuations in allele frequencies.",
+            "case_studies": "Founder effect in isolated populations.",
+            "mnemonics": "S-M-M-G-G (Selection, Mutation, Migration, Genetic drift, Genetic imprinting)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "1.b) Twin study method and Co-twin method",
+          "answer": "Twins are individuals sharing similar genetic material, with **monozygotic** sharing 100% and **dizygotic** sharing 50%. It can be used to study the relation between heredity and environment in growth.\n\nTwin study method is used in **multifactorial inheritance** study in following cases:\n(1) **Chicago study** - where one child of a twin was raised in a good environment and had higher IQ than one raised in a bad environment.\n↳ Indicate role of environment in human development\n(2) **Minnesota studies** - when children of managerial class were raised in labour class home",
+          "fodder_material": {
+            "data_definitions": "Monozygotic (MZ) twins: Genetically identical; Dizygotic (DZ) twins: 50% shared genes.",
+            "case_studies": "Chicago and Minnesota twin studies on IQ and environment.",
+            "mnemonics": "H-E (Heredity and Environment interaction)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "1.b) Twin study method and Co-twin method",
+          "answer": "they continued to perform better when compared to labour class children in managerial homes.\n\n**Co-twin method** was adopted by **Hilliard** in finding human psychology and behaviour. Two co-twins were taught numerals separately and both performed equally well. When training stopped, both started to forget what they learned.\n\nBoth the above methods indicate an intricate play between heredity and environment. As **Lendis** also said, it is not hereditary or environment rather it is heredity and environment.",
+          "fodder_material": {
+            "data_definitions": "Co-twin method: Controlling for genetic variables to isolate environmental impact.",
+            "case_studies": "Hilliard's study on numeral learning.",
+            "mnemonics": "H+E = Phenotype"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "1.c) Differentiate between Fecundity and Fertility",
+          "answer": "**Fecundity** refers to the ability of a woman to bear a child while **fertility** is the actual number of children women have or will have in a lifetime.\n\n| Fecundity | Fertility |\n| :--- | :--- |\n| (1) Ability of women, not linked to real child bearing | (1) Actual number of children of women |\n| (2) Not calculated quantitatively | (2) Quantitative method eg Total fertility rate |\n| (3) Only a biological phenomenon | (3) Depends upon biological, sociological, cultural education etc. |\n| (4) Independent of fertility of women | (4) Linked with fecundity |\n| (5) Maximum number of children can have | (5) Usually less than fecundity |",
+          "fodder_material": {
+            "data_definitions": "Fecundity: Biological capacity; Fertility: Actual reproductive performance.",
+            "case_studies": "NFHS-5 data on TFR.",
+            "mnemonics": "Fecundity = Potential; Fertility = Performance"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "1.c) Differentiate between Fecundity and Fertility",
+          "answer": "(6) Not much discussed in policy discussion\n(6) Usually important phenomena in debates on population and demography.\n\n**Similarity:**\n- Linked with reproductive age\n- Starts and ends with menarche and menopause respectively\n- Impact of nutrition, socio-economic status on both.\n\nFertility and fecundity are significant indicators of population and demographic change. India's **TFR** reaching 2.0 as per **NFHS-5** highlights the need to focus on both the factors in policy decisions related to population.",
+          "fodder_material": {
+            "data_definitions": "TFR: Average number of children born to a woman.",
+            "case_studies": "NFHS-5 India TFR 2.0.",
+            "mnemonics": "M-M (Menarche-Menopause)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "1.d) Genetic Screening and counselling",
+          "answer": "**Genetic screening** is the tools and techniques to determine the susceptibility or likelihood of defect occurrence in a gene. While **Genetic counselling** talks about evaluating the:\n(1) Likelihood of disease occurrence\n(2) Transmission of defective allele\n\n**Various types of genetic screening:**\n(1) **Diagnostic** - to determine if the cause of disease is a genetic defect\n(2) **Pre-symptomatic testing** - to check if disease is likely to happen or not\n(3) **Prenatal** - to evaluate if the foetus has any genetic defect or not",
+          "fodder_material": {
+            "data_definitions": "Genetic Screening: Population-wide or individual testing for genetic disorders.",
+            "case_studies": "Cyprus thalassemia screening program.",
+            "mnemonics": "D-P-P-N-I (Diagnostic, Pre-symptomatic, Prenatal, Natal, Immunological)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "1.d) Genetic Screening and counselling",
+          "answer": "(4) **Natal** - evaluate if newly born has any genetic defect which can cause future harms\n(5) **Immunological** - to determine if a particular treatment has any impact on people with certain genotype.\n\n**Use of genetic screening in genetic counselling:**\n(1) Counselling before marriage eg in **Cyprus** need to get genetic screening before marriage\n(2) Determine origin of disease\n(3) Likelihood of disease in individual\n(4) Advice to prevent defective offspring.\n\nGenetic counselling uses pedigree or genetic screening method to advise people about genetic defects and it needs sympathetic and ethical conduct.",
+          "fodder_material": {
+            "data_definitions": "Genetic Counselling: Communication process to address genetic risks.",
+            "case_studies": "Cyprus pre-marital screening.",
+            "mnemonics": "E-E-E (Ethical, Empathetic, Educational)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.7 Ecological Anthropology: Bio-cultural adaptations, physiological responses to hot desert, cold, high-altitude stresses.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "1.e) Ecological Anthropology",
+          "answer": "Ecological anthropology was first introduced by **Amore** when he used the word **Human ecology** and said, humans are more culturally adapted than biologically.\n\nThe school evolved majorly under the contribution of **Julian Steward** who in his **multi-linear evolution** theory coined the term **cultural ecology** and how environmental change leads to culture change or adaptation.\n\nEcological anthropology focuses upon both **acclimatisation** i.e. temporary and **adaptation** which are permanent and irreversible changes w.r.t. to ecology and leading to adaptability improvement.",
+          "fodder_material": {
+            "data_definitions": "Cultural Ecology: Study of human adaptations to social and physical environments.",
+            "case_studies": "Julian Steward's work on Shoshone Indians.",
+            "mnemonics": "A-A (Acclimatisation-Adaptation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.7 Ecological Anthropology: Bio-cultural adaptations, physiological responses to hot desert, cold, high-altitude stresses.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "1.e) Ecological Anthropology",
+          "answer": "### **Cultural adaptation to ecology**\n- Shelter → eg Igloo in polar region\n- Food → cool drink in equatorial region\n- Clothing → cover whole body in extreme climate\n- Working pattern → work during night in hot areas.\n\n### **Biological adaptation to environment**\n- **Allen's Rule** - long limb or extremities in hot areas and shorter in cold\n- **Bergman's Rule** - large body size in cold area and small in hot & warm\n- **Wilson's Rule** - More subcutaneous fat and hair in cold areas to prevent heat loss.\n\nAs **Andrew Vaidhya** says both biological and cultural adaptation to local environment allow human survival and are part of ecological anthropology.",
+          "fodder_material": {
+            "data_definitions": "Allen's Rule: Extremity length; Bergman's Rule: Body mass/surface area ratio.",
+            "case_studies": "Inuit adaptations to cold.",
+            "mnemonics": "A-B-W (Allen, Bergman, Wilson)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 33
+      },
+      "qa_pairs": [
+        {
+          "question": "4.a) What is inbreeding? What are the genetic consequences of inbreeding on human populations?",
+          "answer": "Inbreeding refers to the reproduction and mating within a particular group usually within a particular geographical territory.\n\nInbreeding can be due to:\n(a) **Geographical factors**\n- **H.G. Muller** considered it to be a major reason for the evolution of species into two different species.\n\n(b) **Reproductive isolation** is another reason for the inbreeding. It is usually a small endogamous group based on religion, caste, class, clan etc.",
+          "fodder_material": {
+            "data_definitions": "Inbreeding: Mating between closely related individuals.",
+            "case_studies": "H.G. Muller's evolutionary theories.",
+            "mnemonics": "G-R (Geographical, Reproductive isolation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 34
+      },
+      "qa_pairs": [
+        {
+          "question": "4.a) What is inbreeding? What are the genetic consequences of inbreeding on human populations?",
+          "answer": "### **Impact of inbreeding**\n\n(1) **Adaptive radiation**\n- With different groups mating within self, develop different mutations and also experience forces of selection causing evolution into different species\n\n(2) **Increase in genetic load**\nIt can be due to two major reasons:\n(a) **Foundational effect**\n- When few founders suffer from a particular disease and inbreed, the disease load spreads to a large part of the population.\n**Example:** St. Helena",
+          "fodder_material": {
+            "data_definitions": "Genetic Load: Accumulation of deleterious mutations.",
+            "case_studies": "St. Helena island founder effect.",
+            "mnemonics": "A-G (Adaptive radiation, Genetic load)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 35
+      },
+      "qa_pairs": [
+        {
+          "question": "4.a) What is inbreeding? What are the genetic consequences of inbreeding on human populations?",
+          "answer": "island whose founder suffered from **retinosis** and most people in the island suffer from it.\n(b) **Bottleneck effect** i.e. due to any sudden calamity or event, population move towards directional change.\n**Example:** In Lesmore island, a natural calamity in the sea killed strong males who went on fishing. Now, the island is inhabited by lean & feasible men only.\n\n(3) **Reduce heterozygosity**\n[Diagram: Showing reduction of Aa genotype over generations]",
+          "fodder_material": {
+            "data_definitions": "Bottleneck Effect: Sharp reduction in population size.",
+            "case_studies": "Lesmore island bottleneck.",
+            "mnemonics": "F-B (Founder, Bottleneck)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 36
+      },
+      "qa_pairs": [
+        {
+          "question": "4.a) What is inbreeding? What are the genetic consequences of inbreeding on human populations?",
+          "answer": "Continuous inbreeding favours **homozygosity** and has probability to eliminate heterozygosity in as low as 10 generations.\n(4) **Accumulation of mutations & diseases**\n**Example:** Consanguineous marriages → with high probability of transferring recessive allele and causing diseases is seen in cousin or uncle-niece marriage as seen in a large number of tribal groups suffering from **sickle cell anemia** due to continuous inbreeding.\n\nInbreeding is both due to natural factors as like geography, terrain and cultural/social norms. It can lead to detrimental consequences in certain cases. However, its incidences are reducing slowly.",
+          "fodder_material": {
+            "data_definitions": "Homozygosity: Presence of identical alleles.",
+            "case_studies": "Sickle cell anemia in tribal groups.",
+            "mnemonics": "H-M (Homozygosity, Mutation accumulation)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 37
+      },
+      "qa_pairs": [
+        {
+          "question": "4.b) Analyse the role of nutritional anthropology in addressing contemporary health challenges, citing examples from Indian tribal populations.",
+          "answer": "Nutritional anthropology deals with the study of nutrition and nutritional status of an individual or group.\n\n### **Role in addressing health challenges**\n\n(1) **Understand link between nutrition and child growth**\n[Diagram: Growth curve of child showing normal vs malnourished]\n\nMalnutrition is often the leading cause of underdevelopment of children.",
+          "fodder_material": {
+            "data_definitions": "Nutritional Anthropology: Bio-cultural study of food and nutrition.",
+            "case_studies": "Growth curves in malnourished children.",
+            "mnemonics": "N-H (Nutrition-Health)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 38
+      },
+      "qa_pairs": [
+        {
+          "question": "4.b) Analyse the role of nutritional anthropology in addressing contemporary health challenges, citing examples from Indian tribal populations.",
+          "answer": "**Example:** Child stunting prevalence is 35% in India (**NFHS-5**).\n(2) **Study link between disease and overall wellness**\n**Example:** Study by **Harshwardhan** of **Jaunsari tribe** of Uttarakhand - found statistical relation between Body Mass Index and hypertension.\n(3) **Understanding role of nutrition and socio-economic status.**\n**Example:** Study of **Kushwaha** on scheduled tribe women (15-49 years) from Malleangis => low nutrition and poor socio-economic status cause of high anemia prevalence in women.\n(4) **Impact of life style on human health** - **Huidom Suraj Singh**",
+          "fodder_material": {
+            "data_definitions": "Stunting: Low height-for-age.",
+            "case_studies": "Jaunsari tribe hypertension study.",
+            "mnemonics": "S-S-S (Stunting, Socio-economic, Status)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 39
+      },
+      "qa_pairs": [
+        {
+          "question": "4.b) Analyse the role of nutritional anthropology in addressing contemporary health challenges, citing examples from Indian tribal populations.",
+          "answer": "studied Manipur tribal youth, found 90% youth consuming fermented rice brew alcohol, which is a cause of large scale disease and illness.\n\nNutritional anthropology is significant to evaluate both biological and socio-cultural reasons behind diseases especially in isolated groups who are now exposed to different diseases due to increased contact.\n\nIt can allow to find reason and suggest policy measures in light of government initiatives like **POSHAN Abhiyan**, immunisation, **Matru Vandana Yojana** etc.",
+          "fodder_material": {
+            "data_definitions": "POSHAN Abhiyan: National nutrition mission.",
+            "case_studies": "Manipur tribal youth alcohol consumption study.",
+            "mnemonics": "P-I-M (POSHAN, Immunisation, Matru Vandana)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 40
+      },
+      "qa_pairs": [
+        {
+          "question": "4.c) Discuss how anthropological knowledge of human body may be used in designing equipments and articles of human use.",
+          "answer": "**Queflet (1871)** defined **anthropometry** (a sub-branch of anthropology), which deals with the measurement of the body, to provide range and variation in body size.\n\nThis range and variation allow to design a variety of equipment, workspace design, tools etc. **Malik et al (1995)** gave 3 factors significant in any design:\n- Effectiveness\n- Safety\n- Comfort.\n\n### **Methodology and technique**\n(1) Finding range of body size of user",
+          "fodder_material": {
+            "data_definitions": "Anthropometry: Measurement of human body dimensions.",
+            "case_studies": "Malik et al (1995) design factors.",
+            "mnemonics": "E-S-C (Effectiveness, Safety, Comfort)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 41
+      },
+      "qa_pairs": [
+        {
+          "question": "4.c) Discuss how anthropological knowledge of human body may be used in designing equipments and articles of human use.",
+          "answer": "(2) Creating normal distribution chart of user data\n(3) Taking confidence level 95/99% based on user group size in design instead of average.\n\n[Diagram: 95% confidence use chart]\n\n**Example:** Designing for clearance - take higher range of normal distribution. Designing for reach - lower range for normal distribution.\n\n### **Application**\n(1) **Workspace design** - for human work and rest\n**Example:** Design of cockpit to sit and rest, in such a way which reduces discomfort\n(2) **Personal equipment and gears.**",
+          "fodder_material": {
+            "data_definitions": "Normal Distribution: Bell curve of human traits.",
+            "case_studies": "Cockpit design ergonomics.",
+            "mnemonics": "C-R (Clearance, Reach)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 42
+      },
+      "qa_pairs": [
+        {
+          "question": "4.c) Discuss how anthropological knowledge of human body may be used in designing equipments and articles of human use.",
+          "answer": "**Example:** Designing pressure suit for high altitude in a way it does not hinder ability to move or work, also reducing body swelling.\n(3) **Tools and articles**\nFrom defence gunlets to small screws, all need to be designed to facilitate and increase efficiency of human action.\n**Example:** Door knob placement cannot be too high or too low, need to be optimum for most people.\n\nAnthropometry provides the designers and manufacturers significant data related to size range fit for a particular group. In India, we often use standards and measurements of other countries; anthropological studies can be conducted to find range and variation and then suitable products for Indian people.",
+          "fodder_material": {
+            "data_definitions": "Ergonomics: Fitting the task to the human.",
+            "case_studies": "Pressure suit design.",
+            "mnemonics": "A-D-A (Anthropometry, Design, Application)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "5.a) Race Crossing in man",
+          "answer": "**Ashley Montagu** in his book \"Man's Most Dangerous Myth\" defined race as \"In biology, race as population within species which inherit certain physical features different from other population of species\".\n\nEarly studies related to Race believed in purity of races and even superiority of one race over the other. The era of racial superiority dominated from 1900s to 1930s.\n\nHowever, later advancement of genetics indicated no pure breed lines in human population and related different",
+          "fodder_material": {
+            "data_definitions": "Race: A population within a species with distinct physical features.",
+            "case_studies": "Ashley Montagu's 'Man's Most Dangerous Myth'.",
+            "mnemonics": "P-S (Purity, Superiority)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "5.a) Race Crossing in man",
+          "answer": "phenotypes as mere adaptation of human to different environment conditions. It was concluded that race crossing happened 60,000 years ago based on archaeological evidences.\n\nWith concepts like **Human Genome Project** and studies based on further proved this evidence. Study by **Stein in 2011**, also concluded that deletion and duplication have to 0.5% genetic variation in human and not any specific race base differentiation in it.\n\nRace crossing is not a new phenomenon. It was just a phenomenon to justify the racism. However, anthropologist like **Ashley Montagu** outrightly reject existence of any one race in human population.",
+          "fodder_material": {
+            "data_definitions": "Genetic Variation: 0.5% difference between humans.",
+            "case_studies": "Stein (2011) genetic variation study.",
+            "mnemonics": "A-R-C (Adaptation, Race crossing, Culture)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.4 Chromosomal aberrations in man: numerical/structural disorders, Klinefelter, Turner, Down, Patau, Edward, Cri-du-chat syndromes, screening, gene mapping.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "5.b) Barr body and Karyotype analysis",
+          "answer": "**Barr body** refers to the presence of inactivated X-chromosome usually found in women who have 2-X chromosome.\n\n**Karyotype analysis** is the study with barcoding the chromosome using under the microscope.\n\n### **Methods of chromosomal karyotyping**\n\n1) **Barcoding**\na) Giemsa stain - A-T band\nb) Alicrine stain - G-C band\nc) Silver nitrate for centromere\n\n2) **Flow cytometry method** - when gene is placed under laser beam and chromosome is visualised under it\n\n3) **Somatic cell hybridisation**",
+          "fodder_material": {
+            "data_definitions": "Barr Body: Inactivated X chromosome.",
+            "case_studies": "Turner syndrome detection.",
+            "mnemonics": "G-A-S (Giemsa, Alicrine, Silver nitrate)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.4 Chromosomal aberrations in man: numerical/structural disorders, Klinefelter, Turner, Down, Patau, Edward, Cri-du-chat syndromes, screening, gene mapping.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "5.b) Barr body and Karyotype analysis",
+          "answer": "fusing human gene with rat gene, some chromosomes are separated which are identified and visualised.\n\nBarr body and karyotype can be used to study numerical chromosomal aberrations.\n**Example:** **Turner syndrome** in women - absence of one X-chromosome, leading to no Barr body signal in karyotype provide information/detection of Turner syndrome.\n\nKaryotype method also allow to visualise the structural aberrations in chromosomes as well. This provide fast, and accurate results in very less time.",
+          "fodder_material": {
+            "data_definitions": "Turner Syndrome: XO genotype.",
+            "case_studies": "Karyotype analysis of Turner syndrome.",
+            "mnemonics": "B-K (Barr body, Karyotype)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "5.c) Immunological Method of Man-Family study",
+          "answer": "Immunological methods include detection of certain antigen, antibody or protein to identify cause of disease or body reactions to certain drug.\n\nAntigen -> enter -> Antibody -> actually produced proteins as response.\n\n### **Methods in immunological method**\n(a) Immuno assay\n(b) Radio Immuno assay\n(c) Blotting technique\n\n### **Applications**\n(1) Finding out antigen and",
+          "fodder_material": {
+            "data_definitions": "Immunological Method: Antigen-antibody reaction analysis.",
+            "case_studies": "Radio Immuno Assay (RIA).",
+            "mnemonics": "I-R-B (Immuno assay, Radio Immuno assay, Blotting)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.6 Genetic markers & Physiological traits: ABO, Rh, HLA blood groups, Hb level, body fat, pulse rate, respiration under socio-economic/cultural variation.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "5.c) Immunological Method of Man-Family study",
+          "answer": "cause of disease\n(2) Understand genetic makeup impact towards vaccine in different population group.\n\n### **Advantages**\n(1) Fast and accurate result\n(2) Understanding of immune system\n(3) Link between genetics/heredity and body's ability to response\n\n### **Drawback**\n(1) Expert operator needed\n(2) Costly equipments\n(3) High precision is required, as error margin is low.\n\nImmunological method is significant to understand genetic variability to different population to newly emerging diseases and resonance of old in modified form.",
+          "fodder_material": {
+            "data_definitions": "Genetic Variability: Differences in immune response.",
+            "case_studies": "Vaccine response studies.",
+            "mnemonics": "F-U-L (Fast, Understanding, Link)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "5.d) Recombinant DNA Technology and its use",
+          "answer": "Recombinant DNA (rDNA) technology refers to the change in DNA sequence by modifying and applying the determined gene sequence.\n\n### **Process of rDNA technology**\n(1) Selection of gene segment\n(2) Selection of vector\n(3) Cutting the gene vector with Endonuclease\n(4) Annealing vector and required gene using ligase\n(5) Micro injection of modified gene\n(6) Cloning",
+          "fodder_material": {
+            "data_definitions": "rDNA: DNA molecules formed by laboratory methods.",
+            "case_studies": "Insulin production.",
+            "mnemonics": "S-S-C-A-M-C (Selection, Selection, Cutting, Annealing, Micro-injection, Cloning)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "5.d) Recombinant DNA Technology and its use",
+          "answer": "### **Use of R-DNA technology**\n(1) **Diagnosis:** Using r-DNA modified complimentary pair to find occurrence of disease eg RT-PCR test\n(2) **Generating artificial hormone** eg insulin in lab\n(3) **Vaccine manufacturing** eg COVISHIELD using modified viral from Ape, eg M-RNA technique\n(4) **Gene therapy and treatment** eg Car-T cell Treatment.\n\nAdvancement in DNA technology has allowed to understand human at genetic level and provide solutions to wide ranging disease from viral to genetic disorders, along with other commercial benefits.",
+          "fodder_material": {
+            "data_definitions": "Gene Therapy: Modifying genes to treat disease.",
+            "case_studies": "Car-T cell therapy.",
+            "mnemonics": "D-H-V-G (Diagnosis, Hormone, Vaccine, Gene therapy)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "5.e) Genetic load and its relevance",
+          "answer": "Genetic load refers to accumulation of harmful mutations alleles in the subsequent generation, leading to disease.\n\nTraditional view of Genetic load by **H.G. Muller** - considered genetic load of accumulated harmful allele causing failure of genetic structure and ultimately end of entire population group.\n\n### **Types of Genetic load**\n(1) **Mutational load** → due to recurrent mutation in population\n(2) **Segregational load** → when environment favours heterozygous condition leading to formation of new species.",
+          "fodder_material": {
+            "data_definitions": "Genetic Load: The difference between the fitness of the actual population and the optimal genotype.",
+            "case_studies": "H.G. Muller's load theory.",
+            "mnemonics": "M-S-I (Mutational, Segregational, Incompatibility)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.3 Genetic polymorphism, Mendelian population, Hardy-Weinberg law, mutation, isolation, migration, selection, genetic drift, inbreeding, genetic load.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "5.e) Genetic load and its relevance",
+          "answer": "(3) **Incompatibility** - when genotype cannot survive in certain environment. eg Erythroblastosis fetalis with Rh+ child and Rh- mother.\n\n**Haldane's modern view** on genetic load - consider it as necessary as it acts as natural selection and remove the defectives from species.\n\nHigh Genetic load → More death → stable population\n\nHaldane's view consider the role of genetic load in evolution and removal of incompatible and non-adaptive element in environment. It also foster the genetic polymorphism and selection on species.",
+          "fodder_material": {
+            "data_definitions": "Erythroblastosis fetalis: Rh incompatibility.",
+            "case_studies": "Haldane's evolutionary load theory.",
+            "mnemonics": "H-S-E (Haldane, Selection, Evolution)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "6.a) How has infectious disease played an important role in human evolution? How have human cultural practices influenced the patterns of infectious disease seen today?",
+          "answer": "Infectious diseases are considered to have a significant role since the evolution from early hominoid millions of years ago.\n\nIn early stages of evolution, it is believed that early hominoid originating from Africa might have had time to evolve immunity against certain diseases prevalent in Africa.\n\nWhen hominoid migrated out to different parts, it might have carried certain pathogen to which the host population would have no immunity against prior to it.",
+          "fodder_material": {
+            "data_definitions": "Infectious Disease: Pathogen-caused illness.",
+            "case_studies": "Hominoid migration and pathogen spread.",
+            "mnemonics": "E-I-M (Evolution, Immunity, Migration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "6.a) How has infectious disease played an important role in human evolution? How have human cultural practices influenced the patterns of infectious disease seen today?",
+          "answer": "This allow some scholars to believe that the virus and pathogen might act as natural selection agent while choosing between different population groups.\n\nRecent study indicate that remnant of ancient virus constitute 1.1% of human genome. This may be reason of lot of pathological problem but now in millions of years it might have adopted new roles in fetal development.\n\nThis indicate that human and virus have co-evolved and infectious disease might have significant role in it.",
+          "fodder_material": {
+            "data_definitions": "Endogenous Retroviruses: 1.1% of human genome.",
+            "case_studies": "Co-evolution of humans and viruses.",
+            "mnemonics": "C-E (Co-evolution)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "6.a) How has infectious disease played an important role in human evolution? How have human cultural practices influenced the patterns of infectious disease seen today?",
+          "answer": "### **Cultural practices influence patterns of infectious diseases**\n\n(1) **Law of equilibrium**\n- Early simple societies considered that change, distortion in balance between different elements cause diseases.\n**Example:** Chinese belief in Yin and Yang.\n(2) **Role of shaman & supernatural power**\n- Who in altered state of mind enter into use god spirits to ward off evil spirit and restore health.\n- **George Peter Murdock**, who studying 139 societies found similar supernatural belief in almost all societies.\n**Example:** Even in India, during COVID-19 pandemic, the",
+          "fodder_material": {
+            "data_definitions": "Shamanism: Supernatural healing practices.",
+            "case_studies": "Murdock's study of 139 societies.",
+            "mnemonics": "Y-Y-S (Yin-Yang, Shaman)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 56
+      },
+      "qa_pairs": [
+        {
+          "question": "6.a) How has infectious disease played an important role in human evolution? How have human cultural practices influenced the patterns of infectious disease seen today?",
+          "answer": "CORONA Devi temple worship was started by few.\n\n(3) **Modern medicine development**\nModern biology which emphasis on diagnosis, testing, etc have also gained prominence eg allopathy medicine.\n\nDifferent cultural understanding have evolved our understanding of infectious diseases and in turn shaped how we perceive it.\n**Example:** During Typhoid or any such disease, modern city resident visit medicine man along with allopathic medicine.\nThis indicate mixing of modern and traditional view.",
+          "fodder_material": {
+            "data_definitions": "Medical Pluralism: Mixing traditional and modern medicine.",
+            "case_studies": "COVID-19 temple worship.",
+            "mnemonics": "M-T (Modern, Traditional)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 57
+      },
+      "qa_pairs": [
+        {
+          "question": "6.b) What is senescence? Describe various biological theories of ageing.",
+          "answer": "Senescence was defined by **Strehler (1962)** as \"changes in post reproductive age leading to reduced ability to cope with the environment\".\n\n### **Cause of senescence**\n- Molecular → cell → reduced intercellular junction connection\n- Reduced productivity → Tissue & organ function slowed\n\n### **Hallmarks of senescence**\n- Telomere size reduction\n- Increase genetic mutation\n- Reduced stem cell regeneration\n- Reduced ability to absorb nutrients",
+          "fodder_material": {
+            "data_definitions": "Senescence: Biological ageing process.",
+            "case_studies": "Strehler's definition.",
+            "mnemonics": "T-M-S (Telomere, Mutation, Stem cell)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 58
+      },
+      "qa_pairs": [
+        {
+          "question": "6.b) What is senescence? Describe various biological theories of ageing.",
+          "answer": "### **Biological Theories of Ageing**\n(A) **CELLULAR THEORIES**\n\n① **Hayflick limit** - **Leonard Hayflick**\n→ No. of cell division is already fixed and once limit is reached, cell die down.\n→ Considered 35-40 cell division in human life and maximum 125 year age.\nCriticism → no understanding of how gene turn into death / limit signal; how cell keep count of number of division not understood.\n\n② **Free radical accumulation**\n- Hydroperoxy free radical react with fat and lipid and form lipofusion which hamper mineral and waste exchange at cellular level.\nCriticism - not all free radical are harmful.",
+          "fodder_material": {
+            "data_definitions": "Hayflick Limit: Fixed number of cell divisions.",
+            "case_studies": "Free radical theory of ageing.",
+            "mnemonics": "H-F (Hayflick, Free radical)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 59
+      },
+      "qa_pairs": [
+        {
+          "question": "6.b) What is senescence? Describe various biological theories of ageing.",
+          "answer": "(B) **INTER-CELLULAR**\n(1) **Collagen Theory** - Collagens are 3-poly peptide chain in helix structure. With age bond convert to covalent which turn them insoluble reduce exchange of material in cell.\n(2) **Immunological** - Thymus production reduced post puberty leading to death due to reduced immunity.\nCriticism - why children have low immunity? (Large age difference between puberty and old age).\n\nAbove theories tries to explain the reasons for ageing and reduced cellular function. However, no clear understanding is yet to be conclusive to pinpoint exact reason for ageing.",
+          "fodder_material": {
+            "data_definitions": "Collagen: Structural protein in connective tissue.",
+            "case_studies": "Thymus involution theory.",
+            "mnemonics": "C-I (Collagen, Immunological)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 60
+      },
+      "qa_pairs": [
+        {
+          "question": "6.c) Secular trends in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "Human growth is the quantitative change human experience throughout his life.\n\nSecular trend in human growth deals with the change in growth pattern within same population over a period of time.\n\nIn past 150 years, we have seen changes from increasing population, reduced mortality, early maturation etc which all are part of secular trend in human growth.\n\nPositive trend in secular growth includes increase in height, weight etc. over one generation to another previous in same population group.",
+          "fodder_material": {
+            "data_definitions": "Secular Trend: Long-term changes in growth patterns.",
+            "case_studies": "Post-WWII Japanese height increase.",
+            "mnemonics": "P-N-N (Positive, Negative, Neutral)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 61
+      },
+      "qa_pairs": [
+        {
+          "question": "6.c) Secular trends in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "**Example:** At Hapius studied post world war II and found Japanese people average height increased from 160 cm in 1950 to 172 cm in 1992.\n**Example:** Change in socio-economic status, nutrition, migration to better environment also provide positive secular trend.\n\n### **Negative trend**\n- Reduction in avg age of maturity, weight etc.\n**Example:** Case of Guatemala → average weight reduced during 1970s-80s due to civil war.\n**Example:** Case of menarche in India - **AM Tripathi** study on girls indicate early menarche in urban girl child due to better nutrition and socio-economic etc.",
+          "fodder_material": {
+            "data_definitions": "Menarche: First menstrual cycle.",
+            "case_studies": "Guatemala weight reduction study.",
+            "mnemonics": "G-I (Guatemala, India)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 62
+      },
+      "qa_pairs": [
+        {
+          "question": "6.c) Secular trends in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "### **Neutral change**\n- When population reached its maximum growth potential.\n**Example:** Hapius found 0.3 cm/decade change in European countries like Sweden, Denmark - when environment do not force any change or do not change itself.\n\nSecular trend in Human growth are seen as result of environment contributing to finding / reaching the maximum potential of genetics, highlighting **Lumpsky** analysis \"Genetics provides working capital and environment provides the scope for investment\".",
+          "fodder_material": {
+            "data_definitions": "Growth Potential: Genetic limit of growth.",
+            "case_studies": "European secular trend plateau.",
+            "mnemonics": "G-E (Genetics, Environment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 63
+      },
+      "qa_pairs": [
+        {
+          "question": "7.a) Briefly describe Heath-Carter method of somatotyping. Also highlight the major cultural and biological reasons for poor performance of India in Olympics.",
+          "answer": "**Heath-Carter method** of somatotyping uses 3 quantifiable numerals of morphology to provide a height weight chart for population group.\n\nSignificant feature: do not consider height-weight and morphological features constant throughout life.\n\n### **Components:**\n1) **Endomorphs** - study 3 skinfolds\n2) **Mesomorph** - fat free mass compared to stature\n3) **Ectomorph** - Lineality of body\n\nAdvantages over other method:\n1) Each component can have value",
+          "fodder_material": {
+            "data_definitions": "Somatotyping: Classification of human body types.",
+            "case_studies": "Heath-Carter method.",
+            "mnemonics": "E-M-E (Endomorph, Mesomorph, Ectomorph)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 64
+      },
+      "qa_pairs": [
+        {
+          "question": "7.a) Briefly describe Heath-Carter method of somatotyping. Also highlight the major cultural and biological reasons for poor performance of India in Olympics.",
+          "answer": "from 1/2 to infinity\n(2) No boundary / limit on sum of 3 components\n(3) No provide single chart for all height and weight for all ages and male-female\n\n### **Significance**\n(1) Objective as take to anthropometric data to categorise\n(2) Both male and female include\n(3) Consider diff shape of body during different time\n(4) Temporal study of human morphology is possible\n\nHeath and Carter method is currently most acceptable method to understand and evaluate sport performance of individuals.",
+          "fodder_material": {
+            "data_definitions": "Anthropometric Data: Body measurements.",
+            "case_studies": "Sport performance evaluation.",
+            "mnemonics": "O-B-D-T (Objective, Both, Different, Temporal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 65
+      },
+      "qa_pairs": [
+        {
+          "question": "7.a) Briefly describe Heath-Carter method of somatotyping. Also highlight the major cultural and biological reasons for poor performance of India in Olympics.",
+          "answer": "### **Cultural reason for poor performance of India in Olympics**\n\n(1) **Socio-economic background** - with most athletes hailing from sub-par background\n(2) **Low nutritional focus and diet** -> focus is more on carbohydrates instead of nutritional value like protein, vitamin etc.\n(3) **More emphasis on education** by parents the society - do not promote sports as career to uplift one's life - psychological attributes\n(4) **Undeveloped sports facility** and environment especially in athletics and track & field environment\n(5) **Exclusion of talented sports pool** due to non recognition",
+          "fodder_material": {
+            "data_definitions": "Socio-economic status: Impact on athletic training.",
+            "case_studies": "Indian Olympic performance.",
+            "mnemonics": "S-N-E-F-E (Socio-economic, Nutrition, Education, Facility, Exclusion)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 66
+      },
+      "qa_pairs": [
+        {
+          "question": "7.a) Briefly describe Heath-Carter method of somatotyping. Also highlight the major cultural and biological reasons for poor performance of India in Olympics.",
+          "answer": "of their ability and skill.\n\n### **Biological reasons**\n\n(1) **Genetics** → with Indian gene pool mostly composed of endomorph and mesomorph dominance.\n(2) **No major somatotyping** and mapping athletes to relevant sports.\n(3) **Impact of environment** leads hampering and reaching maximum potential of genetic ability.\n\nPoor performance is both contribution of cultural and biological factors we need to apply anthropologist for implementation of kinanthropology and anthropometry to improve performance via training and assessment.",
+          "fodder_material": {
+            "data_definitions": "Kinanthropology: Study of human movement.",
+            "case_studies": "Indian gene pool somatotype.",
+            "mnemonics": "G-S-E (Genetics, Somatotyping, Environment)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 67
+      },
+      "qa_pairs": [
+        {
+          "question": "7.b) Discuss impact of infectious disease on indigenous populations.",
+          "answer": "Infectious diseases are the illness that can spread to large population by contact in person or via air, water etc.\n\n### **Impact on indigenous population**\n\n(1) **Eradication / fall in population significantly**\n**Example:** Aztec of Mexico when exposed to large number of European disease like Small pox, measles etc when Spaniard attacked them which declined",
+          "fodder_material": {
+            "data_definitions": "Indigenous Population: Native groups often isolated.",
+            "case_studies": "Aztec population decline.",
+            "mnemonics": "E-F-I (Eradication, Fall, Impact)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 68
+      },
+      "qa_pairs": [
+        {
+          "question": "7.b) Discuss impact of infectious disease on indigenous populations.",
+          "answer": "their population significantly.\n(2) **Impact on genetic structure** due to new disease and microbes bringing new mutations.\n(3) **May increase detrimental gene load** with time leading to fall in population or severe disease outbreak.\n(4) **Impact on growth**\n**Example:** In India spread of TB in tribal population had to reduced growth in adolescence.\n(5) **Impact on social relation and kinship**\nWith reduced population and death of close kin group, the ambilineal kin groups emerged.\n**Example:** Kwakiutl of British Columbia (N. America)",
+          "fodder_material": {
+            "data_definitions": "Ambilineal Kinship: Descent traced through either parent.",
+            "case_studies": "Kwakiutl kinship changes.",
+            "mnemonics": "G-L-G-K (Genetic, Load, Growth, Kinship)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.8 Epidemiological Anthropology: Health and disease, infectious/non-infectious diseases, nutritional deficiencies.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 69
+      },
+      "qa_pairs": [
+        {
+          "question": "7.b) Discuss impact of infectious disease on indigenous populations.",
+          "answer": "(6) **Change in religious** - with missionaries providing relief work and persuade the opinion of indigenous that their new god saved their life.\n**Example:** North East Indian tribes in early 1920s and 1930s.\n(7) **Role of shaman and modern medicine system**\n**Example:** Shaman authority replaced by modern medical system.\n(8) **Integration between traditional and modern medical system.**\n**Example:** Use of tribal medicinal and herbal knowledge in cure of infectious diseases.\n\nInfectious diseases have by large had devastating impact on tribal population. However, in recent times, the modus operandi is to integrate both tribal traditional knowledge in modern.",
+          "fodder_material": {
+            "data_definitions": "Medical Integration: Combining traditional and modern systems.",
+            "case_studies": "North East Indian tribal conversion.",
+            "mnemonics": "R-S-I (Religious, Shaman, Integration)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 70
+      },
+      "qa_pairs": [
+        {
+          "question": "7.c) Discuss the contemporary population problems with respect to various socio-cultural demographic theories.",
+          "answer": "Demographic theories are explanations and hypothesis to describe change in population and growth pattern related to it at different stages.\n\n### **Socio-cultural theories**\n\n(1) **Herbert Spencer theory**\n- Proposed that with increased complexity of life, the fertility rate will fall.",
+          "fodder_material": {
+            "data_definitions": "Demographic Theory: Explains population growth stages.",
+            "case_studies": "Herbert Spencer's complexity theory.",
+            "mnemonics": "C-F (Complexity, Fertility)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 71
+      },
+      "qa_pairs": [
+        {
+          "question": "7.c) Discuss the contemporary population problems with respect to various socio-cultural demographic theories.",
+          "answer": "### **Significance**\nIn advanced countries like Japan, Italy, the complex lifestyle lead to focus on individual more and ultimately causing declining fertility causing ageing population.\n\n(2) **De Castro's Theory of Hunger**\n→ In poor and under developed countries, the high fertility rate is attributed to lower protein intake in diet.\nLow protein lead to fatty degeneration of liver reducing its neutralisation of excess oestrogen and ultimately high fertility.",
+          "fodder_material": {
+            "data_definitions": "De Castro's Theory: Protein deficiency and fertility.",
+            "case_studies": "Japan/Italy ageing population.",
+            "mnemonics": "P-F (Protein, Fertility)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Ankit_Jarwal_Rank_205.pdf",
+        "page_number": 72
+      },
+      "qa_pairs": [
+        {
+          "question": "7.c) Discuss the contemporary population problems with respect to various socio-cultural demographic theories.",
+          "answer": "(3) **Thomas Doubleday**\n- Considered that scarcity of food in under developed lead to increase survival, fertility rate increases.\n(4) **Saddler theory** - considered that hardship and relative deprivation causes high fertility rate.\n**Example:** Seen in lower and lower middle class population segment.\n\nVarious theories tries to provide reason for change in population group as well as how they are faring in their socio-cultural environment, which play significant role in fertility.",
+          "fodder_material": {
+            "data_definitions": "Saddler Theory: Hardship and fertility.",
+            "case_studies": "Doubleday's food scarcity theory.",
+            "mnemonics": "S-H-F (Scarcity, Hardship, Fertility)"
+          }
+        }
+      ]
+    }
+  ]
+}

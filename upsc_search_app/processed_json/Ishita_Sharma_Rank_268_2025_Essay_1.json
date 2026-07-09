@@ -1,0 +1,249 @@
+{
+  "candidate_name": "Ishita Sharma",
+  "candidate_rank": "268",
+  "candidate_year": "2025",
+  "subject": "Essay",
+  "extracted_date": "2026-07-09 00:37:18",
+  "processed_documents": [
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "### **AI is the new electricity**\n\nIt is 6:30 AM in Seattle, USA. Jaya - a software engineer working there wakes up by the voice of **Jarvis** - her home assistant AI. It starts giving her updates on the weather & asks what she'd like to have in breakfast. Toaster connected via **IoT** serves fresh toast on her (Jarvis) command.",
+          "fodder_material": {
+            "data_definitions": "Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, especially computer systems.",
+            "case_studies": "The hypothetical scenario of Jaya using Jarvis, IoT-enabled toasters, and Uber services to illustrate the ubiquity of AI.",
+            "mnemonics": "J-I-A (Jarvis, IoT, AI) - The trinity of modern automated living."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "She takes an **Uber** to office & at the end of trip payment is completed automatically. Her work at an MNC requires her to coordinate with **copilot** (Github's AI). For a last minute meeting before she wraps up, she quickly uses **chatGPT** for effective summary & presentation generation.\n\nNow heading back home, scrolling **Instagram** she stumbles on reel - an influencer asking viewers to comment what life without an AI would look like. This pushes her to ponder on how quickly & closely AI has become integrated in our lives today.\n\nJaya is not alone in this",
+          "fodder_material": {
+            "data_definitions": "Integration of AI in daily workflows: Automation of routine tasks, data synthesis, and content generation.",
+            "case_studies": "Use of GitHub Copilot and ChatGPT in professional software engineering environments.",
+            "mnemonics": "U-C-C-I (Uber, Copilot, ChatGPT, Instagram) - The daily digital footprint."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "thought. from Jarvis to IoT controlled home devices to Uber, chatGPT, Copilot, Instagram - all have one thing in common - **AI**.\n\n**Artificial intelligence (AI)** is powering the latest technology & ultimately lives today. It has become synonymous with electricity.\n\nGoing forward, we shall explore in depth - what is AI, how it has become electricity, how it is not without its pitfalls & finally how can its potential be harnessed in best manner.\n\n### **What is AI : Basics & the buzz**\n\nArtificial intelligence (AI) is the cultivation of human like intelligence in machines [computers].",
+          "fodder_material": {
+            "data_definitions": "AI as the 'new electricity' implies it is a general-purpose technology that will transform every industry.",
+            "case_studies": "N/A",
+            "mnemonics": "A-P-H (AI, Power, Human-like) - Defining the core of AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "It involves algorithms like **machine learning**, **natural language processing**, **expert systems**, **robotics** etc.\n\nWhat differentiates a normal program from AI is the latter's ability to perform/ take decisions autonomously without being trained for it particularly. For instance, for every query to **chat GPT**, it is able to form a \"sui-genesis\" response - specifically for the user.\n\nThis is made possible by the hum-oungous data that AI programs are trained on. For example: **Grok**: Twitter's AI was fed on all the user content",
+          "fodder_material": {
+            "data_definitions": "Sui-genesis response: Unique, self-generated output derived from complex neural networks.",
+            "case_studies": "Grok (Twitter/X) training on massive user-generated datasets.",
+            "mnemonics": "M-N-E-R (Machine learning, NLP, Expert systems, Robotics) - The pillars of AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "generated on Twitter. such training takes huge amount of resources - capital, time, processors, data etc.\n\nWhat this in turn has made possible is - AI's ability of being an assistant, a catalyzer & an artificial brain for humans.\n\nLet's now see how this displays in the world today.\n\n### **AI as the new electricity**\n\nElectricity powers every gadget in modern world. Its all pervasiveness has created a dependency upon it. from phones to factories, homes to electric cars, TVs to data centers & internet : it is the fuel necessary to run these systems.\n\nSimilarly AI is slowly",
+          "fodder_material": {
+            "data_definitions": "AI as a 'catalyzer': Accelerating innovation and productivity across sectors.",
+            "case_studies": "N/A",
+            "mnemonics": "A-C-B (Assistant, Catalyzer, Brain) - The functional roles of AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "creeping into all aspects of human lives, powering the minute to largest things. It has become the fuel of today's knowledge economy. Let us now delve into AI's power manifestation in various sectors.\n\nIn the sphere of science, AI has revolutionized research. Be it the first ever imaging of **M87: Blackhole**, the prediction of structure of protein (that received **Nobel in 2024**), processing massive data for **ITER: nuclear fusion reactor** in Europe - AI is playing a crucial role in advancing human understanding & reach.\n\nFurther, modern economy is witnessing **Industrial Revolution 4.0** powered by AI. It has become the",
+          "fodder_material": {
+            "data_definitions": "Industrial Revolution 4.0: The fusion of technologies that is blurring the lines between the physical, digital, and biological spheres.",
+            "case_studies": "M87 Blackhole imaging, 2024 Nobel Prize in Chemistry (Protein structure prediction), ITER fusion research.",
+            "mnemonics": "S-E-I (Science, Economy, IR 4.0) - Sectors transformed by AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "backbone of gig economy, creative industry, advanced automation etc. All the top 5 companies today - **Google, Meta, Nvidia** owe their dominance to their AI research & tools.\n\nIn addition, social sector are also not left untouched by AI. It has transformed preventive, curative as well as promotive healthcare. For example - cancer detection, discovery of new drugs, personalized therapy etc. Eduction also has been witnessing AI age. Use of **RoboAI** in Kerela school, facial attendance system for teachers, personalized courses in MOOCs are some of AI's applications.\n\nMoreover, AI is powering politics & governance also - for the betterment. Political parties employed AI generated content, AI analytics in",
+          "fodder_material": {
+            "data_definitions": "Gig Economy: A labor market characterized by the prevalence of short-term contracts or freelance work as opposed to permanent jobs.",
+            "case_studies": "RoboAI in Kerala schools, Google/Meta/Nvidia market dominance.",
+            "mnemonics": "H-E-P (Healthcare, Education, Politics) - Social sectors impacted by AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "voter outreach etc. Administrators are employing AI in better service delivery such as - **DigiYatra** (facial recognition), **AB-JAY** (fraud detection to minimize leakage) etc. Police is experimenting with AI based surveillance & criminal tracking for modernizing law & order.\n\nNot just this, leisure life today has also AI in the backend. AI recommendation systems generate our social media feeds, **Netflix** recommendations & the responses of **Siri, Alexa** etc. Internet is also part of this AI cobweb today.\n\nFinally, AI has been integrated in utmost sense in modern warfare. The military strategization, autonomous weapons & drone systems.",
+          "fodder_material": {
+            "data_definitions": "DigiYatra: A biometric-based digital processing system for air travelers.",
+            "case_studies": "DigiYatra, AB-JAY (Ayushman Bharat) fraud detection, Netflix/Siri/Alexa recommendation engines.",
+            "mnemonics": "G-L-W (Governance, Leisure, Warfare) - Advanced AI applications."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "and cyberwarfare have emerged as new fronts of war - all powered by AI.\n\nTherefore, AI, just like electricity has become indispensible today. But this human-made tech is not without its fair share of pitfalls. Let's discuss them next.\n\n### **AI : All not so well**\n\nAI though being integrated into lives rapidly, is still in nascent phase - both in development & regulation. This leads to many-a-problems with AI.\n\nFirstly, the data & algorithms it is being trained on may lead to biases. For example - people of color being more often classified in potential criminal category by facial recognition. Earlier a simple **ChatGPT** search for photos of successful CEO would show just",
+          "fodder_material": {
+            "data_definitions": "Algorithmic Bias: Systematic and repeatable errors in a computer system that create unfair outcomes.",
+            "case_studies": "Facial recognition bias against people of color; ChatGPT gender/racial bias in image generation.",
+            "mnemonics": "B-R-N (Bias, Regulation, Nascent) - Challenges of AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "white men.\n\nSecondly, the integration of AI comes with privacy issues for the users. Further a lot of data that it is trained on can be copyrighted material, leading to violation of laws & claims. such lawsuits against **Meta** & **ChatGPT** by news companies are going on in US.\n\nThirdly, without proper regulation today, misuse of AI remains a threat. deepfake circulation, revenge porn, cybercrimes etc. are such examples that can play with lives.\n\nFourthly, just like majority of electricity, AI is also powered by fossil fuel energy & that too in massive amounts. This may derail the action plan for tackling climate change - **Paris Agreement**, contributing to further pollution & GHG emissions.",
+          "fodder_material": {
+            "data_definitions": "Deepfake: Synthetic media in which a person in an existing image or video is replaced with someone else's likeness.",
+            "case_studies": "Lawsuits against Meta and ChatGPT regarding copyright infringement.",
+            "mnemonics": "P-C-M-E (Privacy, Copyright, Misuse, Environment) - The dark side of AI."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "Lastly, threat of **Artificial General Intelligence** is looming around, with recent announcement of **project strawberry** by **OpenAI**. It can threaten human abilities & can cause further mass-mation led unemployment.\n\nThus, above challenges require us to work towards better regulation & use of this technology.\n\n### **Harnessing the best out of AI**\n\nSeveral initiatives for ensuring safe, ethical & humane AI have been going around such as - **GPAI**, **AI summit in Paris (2024)**, **Hiroshima AI process** by G7 etc.\n\nCompanies like **Google** have announced tie up with nuclear companies for ensuring \"cleaner AI\".",
+          "fodder_material": {
+            "data_definitions": "Artificial General Intelligence (AGI): A type of AI that can perform any intellectual task that a human being can.",
+            "case_studies": "OpenAI's Project Strawberry, GPAI (Global Partnership on AI), Hiroshima AI Process.",
+            "mnemonics": "G-H-P (GPAI, Hiroshima, Paris) - Global AI governance initiatives."
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Essay",
+      "syllabus_section": "Essay Writing",
+      "syllabus_point": "Write essays on multiple topics. Keep closely to the subject of the essay, arrange ideas in orderly fashion, and write concisely. Effective and exact expression.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\I.Essay\\2025\\Ishita_Sharma_Rank_268_2025_Essay_1.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "AI is the new electricity.",
+          "answer": "Further push is required to ensure AI is beneficial for humanity. Skilling & upskilling initiatives can ensure mini-misation of job market disruptions by AI. Light touch regulation can help in effective use of AI by industry.\n\nFurther, steps should be taken to develop \"regional AI systems\" tailored to local needs (for example - **BHASINI AI** of 22 scheduled languages of India).\n\nEnsuring that AI systems comply to humanity - sensitiveness, empathy, human rights & universal access, can turn AI into force for good.\n\nUltimately it can ensure AI leads to AI : **Advanced India (The Viksit Bharat in 2047)**.",
+          "fodder_material": {
+            "data_definitions": "BHASINI: An AI-led language translation mission to bridge the digital divide in India.",
+            "case_studies": "BHASINI AI for regional language support in India.",
+            "mnemonics": "S-R-A (Skilling, Regional, Advanced India) - Path to beneficial AI."
+          }
+        }
+      ]
+    }
+  ]
+}

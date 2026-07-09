@@ -1229,6 +1229,7 @@ def save_processed_json(
         "candidate_name": candidate_name,
         "candidate_rank": candidate_rank,
         "candidate_year": candidate_year,
+        "subject": subject,
         "extracted_date": extracted_date,
         "processed_documents": formatted_docs
     }
