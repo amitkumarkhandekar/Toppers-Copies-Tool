@@ -1,0 +1,1009 @@
+{
+  "candidate_name": "Aniket Ranjan",
+  "candidate_rank": "48",
+  "candidate_year": "2025",
+  "subject": "Anthropology Paper 1",
+  "extracted_date": "2026-07-11 14:04:04",
+  "processed_documents": [
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 3
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (a) Comment on: Chronological vs Biological Ageing",
+          "answer": "### **Chronological Ageing**\n\nChronological Ageing is the age wherein the person has lived the time and it is universal across the time and space.\n\nFeatures of chronological ageing:\n(1) It is incremental in nature.\n(2) It cannot be reversed.\n(3) It is permanent.\n(4) It is the physical growth.\n(5) It doesn't have differential growth pattern.\n(6) It takes into factor of mainly genes, physiology not behaviour and environment.\n\n**Example:** The Birthday denotes our chronological age; Puberty Rituals denotes it.",
+          "fodder_material": {
+            "data_definitions": "Chronological age is the length of time a person has lived, measured in years, months, and days.",
+            "case_studies": "Puberty rituals as markers of chronological age transitions.",
+            "mnemonics": "C-U-P (Chronological, Universal, Permanent)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 4
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (a) Comment on: Chronological vs Biological Ageing",
+          "answer": "### **Biological ageing**\n\nIt is the ageing in which the person is physically and behaviourally growing.\n\nCharacteristics are:\n(1) It is both positive and negative.\n(2) It factors -> genes, environment and the behaviour.\n(3) Not always incremental.\n(4) It is depending upon the cell functional efficiency.\n(5) It also depends upon the kind of nutrition one is having.\n\n**Example:** \n- **SIRT** genes enhances our DNA repair mechanism.\n- **KLOTHO** gene -> for salt absorption.\n- **TSP 27** -> for tumor suppressor.\n\nThus, the both the ageing has the significance in our growth.",
+          "fodder_material": {
+            "data_definitions": "Biological ageing refers to the decline in physiological function and the accumulation of cellular damage over time.",
+            "case_studies": "SIRT and KLOTHO genes as longevity markers.",
+            "mnemonics": "B-E-G (Biological, Environment, Genes)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 5
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (b) Comment on: Eugenics, Euthenics and Euphenics",
+          "answer": "### **Eugenics**\n\nEugenics was coined by the western scholar, **Francis Galton**. It means that better genes are promoted for the reproduction and bad genes are avoid.\n\nBasis -> As per Mendelian law of inheritance, the good character will pass on to the next generation. (shows eurocentrism & Racism)\n\nHow? -> by passing not to have inter-racial marriages. American breeder association. Cloning of the genes + killings also.\n\n### **Euthenics**\n\nEuthenics -> is the process by which the Vital genes are given the best environment to express themselves to the fullest of their ability.",
+          "fodder_material": {
+            "data_definitions": "Eugenics: Improving the genetic quality of a human population by excluding people with 'undesirable' traits.",
+            "case_studies": "American Breeder Association, Francis Galton's studies.",
+            "mnemonics": "E-G-E (Eugenics-Genes, Euthenics-Environment, Euphenics-Expression/Cure)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Human Genetics & Variation",
+      "syllabus_point": "9.5 Race and racism: biological basis of variation, racial criteria, heredity and environment, differentiation, race crossing.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 6
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (b) Comment on: Eugenics, Euthenics and Euphenics",
+          "answer": "**Example:** students in Navodaya school, are enrolled who had got marks more competitive edge, to better excell in their studied.\n\n### **EUPHENICS**\n\nIt is the process in which deleterious gene when diagnosed is cured either at genotypic level or phenotypic level.\n\n#### *Genotypic level*\n- Gene therapy\n- CRISPR CAS 9\n- addition, imprinting etc.\n\n#### *phenotypic level*\n- use of enzymes\n- hormones (eg) Insulin for Diabetes.\n\n### **Criticism for Eugenics**\n-> Humans are 99.9% similar (HGP)\n-> isolation is not too much to cause races.\nIt is the colonical hangover for divide & rule.\n\nThus, these basis shows the element of colonial impact on the physical Anthropology.",
+          "fodder_material": {
+            "data_definitions": "Euphenics: The improvement of the phenotype of an individual by medical or environmental intervention.",
+            "case_studies": "CRISPR-Cas9, Human Genome Project (HGP).",
+            "mnemonics": "E-G-E (Eugenics-Genes, Euthenics-Environment, Euphenics-Expression/Cure)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 7
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (c) Comment on: Demographic Transition Theory",
+          "answer": "Demographic transition theory means that due to factor of disease, health genes and nutrition the demography had changed across the time. It takes into the element of fertility.\n\n### **Stages of the Demographic Transition**\n\n① High Birth rate & Death Rate: Due to infectious disease and no information of the family planning. (Population growing slowing)\n\n② High Birth rate & low death rate :→ Rise of vaccines, medicines, improved. Population was growing rapidly.\n\n③ Low Birth rate & low death rate\n↳ Rise of Contraceptive, even the natural calamities\n↳ Population policies (e.g) Switzerland.",
+          "fodder_material": {
+            "data_definitions": "Demographic Transition Theory: A model that describes population change over time as a country develops.",
+            "case_studies": "Switzerland's population policy.",
+            "mnemonics": "H-H-L (High-High, High-Low, Low-Low)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 8
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (c) Comment on: Demographic Transition Theory",
+          "answer": "(4) Birth rate is equal to Death rate :- stage of stablizing population.\n\n(5) Low birth rate and High Birthrate\n↳ due to rise of infectious disease\n↳ Microorganisms developed resistance and started to spread.\n\n[Diagram: A graph with axes showing stages 1, 2, 3, 4, 5. Lines represent 'Birth rate', 'Death rate', and 'Population growth' intersecting across the stages.]\n\nFig: Population growth: Demographic transition.\n\n### **Criticism**\n→ It did not talk about the time of the stages.\nCant be generalised.\n↳ Switzerland shifted from stage 1 to stage 3, how?\nthus, these demographic transition give us a basis idea of population growth pattern.",
+          "fodder_material": {
+            "data_definitions": "Demographic Transition Theory: A model that describes population change over time as a country develops.",
+            "case_studies": "Switzerland's population policy.",
+            "mnemonics": "H-H-L (High-High, High-Low, Low-Low)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 9
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (d) Comment on: Sheldon's Method of Somatotyping",
+          "answer": "Sheldon's method quantitatively expressed the human physique using three somatotype and 5 components for the measurement-\n\n### **The 5 components used by sheldon**\n\n(1) Head, nek & face\n(2) shoulder, arms & hands\n(3) Thoracic trunk\n(4) spinal trunk\n(5) leg, foot and thighs.\n\n### **Features**\n-> He generalised the somatotype.\n-> Gave Universal number between (1-7)\n-> 3 types given by him.\n-> used the photography.",
+          "fodder_material": {
+            "data_definitions": "Somatotyping: A method of classifying human physique into three categories: Endomorph, Mesomorph, and Ectomorph.",
+            "case_studies": "Sheldon's study of 10-40 year old white males.",
+            "mnemonics": "E-M-E (Endo, Meso, Ecto)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 10
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (d) Comment on: Sheldon's Method of Somatotyping",
+          "answer": "He analysed the white people in the age of 10-40 years and gave the 3 somatotypes.\n\nThere is continuum & gradualness.\n\n### **Sheldon somatotype**\n\n- **Pure Mesomorph (171)**: atheletic, muscular, good physique.\n- **Pure Endomorph (711)**: fat, broad, broad hips.\n- **Pure Ectomorph (117)**: lean & thin, thin body type, narrow chest & waist.\n\n### **Criticism**\n-> Eurocentric body somatotyping.\n-> Can't be generalised as it doesn't take into factor of the environment.\nOnly used photography.\n\nHeath & Carter method is the better method of Somatotyping which was improvised from sheldons.",
+          "fodder_material": {
+            "data_definitions": "Somatotyping: A method of classifying human physique into three categories: Endomorph, Mesomorph, and Ectomorph.",
+            "case_studies": "Sheldon's study of 10-40 year old white males.",
+            "mnemonics": "E-M-E (Endo, Meso, Ecto)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 11
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (e) Comment on: Fertility and Fecundity",
+          "answer": "Fertility refers to the average number of child born to a couple (especially women) in her reproductive age.\n\nFecundity refers to the biological capacity of the women to give birth to the children. It depends upon the hormones, ovaries, eggs and the uterus (her organs).\n\n### **Relation between them**\n\n1) Fertility depends upon the fecundity.\n2) Fertility takes the socio-cultural factor like,\n   - Age of Marriage\n   - Live-in-relation\n   - Family planning & use of contraceptives\n   - other aspects.",
+          "fodder_material": {
+            "data_definitions": "Fertility: Actual reproductive performance. Fecundity: Biological potential to reproduce.",
+            "case_studies": "Herbert Spencer's biology theory on fertility.",
+            "mnemonics": "F-F (Fertility-Actual, Fecundity-Potential)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 12
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.1) (e) Comment on: Fertility and Fecundity",
+          "answer": "(3) Fecundity depends upon the nutrition, genes and the hormonal aspect in the women physiology.\n(4) A women can be fecund but not fertile, but not the vice-versa.\n(5) The urban complexities decide the fertility; more resources more child growth and vice-versa.\n(6) For greater care and nurturing of the grandchildren women can forgone her fertility but it doesn't mean, she is not fecund (Herbert Spencer biology theory).\n\nHence, both fertility and fecundity are the crucial stages in the women reproductive life and the population dynamic.",
+          "fodder_material": {
+            "data_definitions": "Fertility: Actual reproductive performance. Fecundity: Biological potential to reproduce.",
+            "case_studies": "Herbert Spencer's biology theory on fertility.",
+            "mnemonics": "F-F (Fertility-Actual, Fecundity-Potential)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 13
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (a) Discuss physiological and social theories of ageing.",
+          "answer": "Ageing is the process of growing older, our chronological age is increasing and we are tending towards becoming old.\n\nWith the process of growing old, there are physiological or biological theories and social theories connected to ageing.\n\n### **Physiological theories**\n\nThese theories focuss on our biological health and ability of our genes to handle the old age problems.\n\n(1) Genetic blueprint → It is called Hayflick limit → the number of",
+          "fodder_material": {
+            "data_definitions": "Ageing: Progressive decline in physiological function. Hayflick limit: The number of times a normal human cell population will divide before cell division stops.",
+            "case_studies": "Hayflick limit, Disengagement theory (Cumming & Henry).",
+            "mnemonics": "P-S (Physiological-Biological, Social-Societal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 14
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (a) Discuss physiological and social theories of ageing.",
+          "answer": "time, a cell will divide is pre-programmed. It is because of telemere attrition and there is genetic clock embedded in the nucleus of the cell.\n\n(2) Free Radical :→ The reactive O2 species reacts with lipids → forming lipofuscin ⇒ Impacting the functioning of the organs and its functions.\n\n(3) Brain as a pace maker :→ with the age, Catacolamine is not efficiently released by Brain → Causing the imbalance in hormones.\n\n(4) Error theory :→ The DNA repair meachanism is becoming ineffective",
+          "fodder_material": {
+            "data_definitions": "Ageing: Progressive decline in physiological function. Hayflick limit: The number of times a normal human cell population will divide before cell division stops.",
+            "case_studies": "Hayflick limit, Disengagement theory (Cumming & Henry).",
+            "mnemonics": "P-S (Physiological-Biological, Social-Societal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 15
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (a) Discuss physiological and social theories of ageing.",
+          "answer": "(5) Disposable soma theory :- We humans come with definite amount of energy. We can either use it for maintenance of our self-growth or for Reproduction, But, in keeping the energy only for our maintenance, there is risk that we can be killed by Animals or natural Catastrophe; so balance it with reproduction.\n\n### **Social theory of Ageing**\n(1) Disengagement theory (Cumming & Henry)\n↳ The old age individual recede from social gathering.\n**Example:** Male will not take the decision of family & female will not go in child-birth or family functions",
+          "fodder_material": {
+            "data_definitions": "Ageing: Progressive decline in physiological function. Hayflick limit: The number of times a normal human cell population will divide before cell division stops.",
+            "case_studies": "Hayflick limit, Disengagement theory (Cumming & Henry).",
+            "mnemonics": "P-S (Physiological-Biological, Social-Societal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 16
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (a) Discuss physiological and social theories of ageing.",
+          "answer": "② Activity theory (Havighurst) :- older people will continue the activity with same energy but now the priorities have changed, they will do it for their grandchildren.\n\n③ Social clock theory :- Society has fixed certain [social age] for certain socio-cultural activity; like marriage at this & this age.\n\n④ Cultural theory : After earning kama, artha, the people try to find Moksha, meaning of life. It is better realised, when one has the social support, network & family love.\n\nThus, the theories of ageing focus on the social & biological aspect of human growth & development.",
+          "fodder_material": {
+            "data_definitions": "Ageing: Progressive decline in physiological function. Hayflick limit: The number of times a normal human cell population will divide before cell division stops.",
+            "case_studies": "Hayflick limit, Disengagement theory (Cumming & Henry).",
+            "mnemonics": "P-S (Physiological-Biological, Social-Societal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 17
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (b) Menarche and menopause are not only biological events but also cultural constructs. Examine.",
+          "answer": "Menarche is the age of starting cessation of endometrium and onset of the period or menstrual cycle in the women.\n\nMenopause is the complete cessation of period or menstrual cycle in the women, usually it takes 12 months from last period.\n\n### **Menarche as a Biological event**\n\n1) There is pre-programmed gene that will start the onset of the Menarche in women.\n\n2) These gene will express itself on being getting better nutrition body fat of 17%",
+          "fodder_material": {
+            "data_definitions": "Menarche: First menstrual cycle. Menopause: Permanent cessation of menstruation.",
+            "case_studies": "Ndembu society (Nkanga ritual), Marchia Flint's study in Rajasthan.",
+            "mnemonics": "B-C (Biological-Physiological, Cultural-Social)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 18
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (b) Menarche and menopause are not only biological events but also cultural constructs. Examine.",
+          "answer": "3) It tells that womb of the women is ready for the conceiving.\n\n### **Menarche as a cultural construct**\n\n① Rites of passage:→ Cultural belief of various society, where women is transitioning from childhood to motherhood\n\n**Example:** In Ndembu society :→ Under Mudyi tree, Nkanga ritual.\n\n② Concept of temporary pollution:→ Louis Dumont said.\n\n③ she is being worshipped earlier → kanya Pujan in Navratri (pre-menarche)\n\n### **Menopause as Biological event**\n\n① Women organ detoriate after certain age, as the lifespan has increased. → There is attrition in the cell.",
+          "fodder_material": {
+            "data_definitions": "Menarche: First menstrual cycle. Menopause: Permanent cessation of menstruation.",
+            "case_studies": "Ndembu society (Nkanga ritual), Marchia Flint's study in Rajasthan.",
+            "mnemonics": "B-C (Biological-Physiological, Cultural-Social)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 19
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (b) Menarche and menopause are not only biological events but also cultural constructs. Examine.",
+          "answer": "(2) women has limited number of eggs, which they Are born, so they ase over.\n(3) women, has to preserve the energy for her self-growth, so not to invest entirely on menstruation ↳ care for Grand children as well.\n\n### **Menopause as Cultural event**\n(1) In Rajasthan, Marchia Flint studied that women got autonomy, liberty and empowered, post menopause.\n(2) In USA, youth and Blood oozing women is favoured, so menopause women are not liked much.\n(3) Menopausal phase is the one, where she is not given care much as she will not impact the survival of the group.\n\nThus, Menopause and menarche come with both biological & cultural events.",
+          "fodder_material": {
+            "data_definitions": "Menarche: First menstrual cycle. Menopause: Permanent cessation of menstruation.",
+            "case_studies": "Ndembu society (Nkanga ritual), Marchia Flint's study in Rajasthan.",
+            "mnemonics": "B-C (Biological-Physiological, Cultural-Social)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 20
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (c) Discuss the role of forensic anthropology in criminal investigation and disaster victim identification.",
+          "answer": "Forensic anthropology is the branch of Applied anthropology which utilises the concept of biology, archeology, physical anthropology in the legal sphere.\n\n### **Role in Criminal investigation**\n\n① Helps in identification of the victim and the accussed.\n↳ Through the serological methods\n↳ Blood group Matching and testing.\n↳ saliva analysis → throug the Molecular analysis.",
+          "fodder_material": {
+            "data_definitions": "Forensic Anthropology: Application of anthropological methods to legal matters.",
+            "case_studies": "Nithari killings, Ankita Bhandari case, Ahmedabad plane crash, Wayanad landslide.",
+            "mnemonics": "I-D (Investigation, Disaster)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 21
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (c) Discuss the role of forensic anthropology in criminal investigation and disaster victim identification.",
+          "answer": "(2) Helps in analysing the reason of death → any cut mark or healed masses.\n\n(3) In case of burned body, DNA Analysis or facial reconstruction is done.\n\n(4) It also traces the evolutionary history of family, ancestry, age, sex\n**Example:** Nithari killings and Ankita Bhandari Case.\n\nHowever, it must be cross-checked with proper [DNA-profiling] and genomic data in our data base.\n\n### **Role in Disaster victim identification**\n\n(1) It analyses the age, sex, heigth and skeletal feature of the victims.",
+          "fodder_material": {
+            "data_definitions": "Forensic Anthropology: Application of anthropological methods to legal matters.",
+            "case_studies": "Nithari killings, Ankita Bhandari case, Ahmedabad plane crash, Wayanad landslide.",
+            "mnemonics": "I-D (Investigation, Disaster)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 22
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.2) (c) Discuss the role of forensic anthropology in criminal investigation and disaster victim identification.",
+          "answer": "(2) In the psychological front → it analyses the mental trauma and blood clot in the brain, etc.\n\n(3) Focus on cultural analysis to understand the pain of the dead.\n↳ if they had performed any ritual during the death, etc.\n\n(4) It further helps in augmenting our investigating data base.\n\n**Example:** Ahmedabad plane crash → DNA profiling through charred bones, skeletal understanding of child, women, male, elderly, etc. It was also used in Wayanad landslide.\n\nHence, the forensic anthropology focus on cultural & biological aspect - giving the holistic picture.",
+          "fodder_material": {
+            "data_definitions": "Forensic Anthropology: Application of anthropological methods to legal matters.",
+            "case_studies": "Nithari killings, Ankita Bhandari case, Ahmedabad plane crash, Wayanad landslide.",
+            "mnemonics": "I-D (Investigation, Disaster)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 23
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (a) Secular trend in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "Secular trend in human growth refers to the trend which the human growth trajectory follows across the generation, due to biolplasticity of the gene (Eric Trurkheimes).\n\n### **Secular Trend as Positive**\nIt means that growth pattern of population is increasing, consistant and providing long term benefits in Human characteristics across the generation.\nIt can be seen in →\ni) [Height] → is increasing in the subsequent generation\nii) [weight] → is also increasing in subsequent generation.",
+          "fodder_material": {
+            "data_definitions": "Secular Trend: Long-term changes in growth and development across generations.",
+            "case_studies": "Japan height growth (1950-1975), Sweden/Norway growth rates, AM Shah's study on menarche.",
+            "mnemonics": "P-N-N (Positive, Negative, Neutral)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 24
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (a) Secular trend in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "iii) Age of menarche is decreasing in the generation due to better nutrition and socio-cultural impact.\n\n### **Examples supporting Positive trend**\n\n(i) In the Japan, during 1950 - Average height was 160cm but during 1975 it was 175cm, it was growing at 4cm/decade rate initially but later it came to 1cm/decade.\n\n(ii) similarly in Sweden & Norway, the decadal height growth rate during 1952-1982 was 0.3cm/decade.\n\n(iii) AM shah studied the Menarchial age of Gujarati girl was 14.8 and Delhi girl was 11.2 due to more stress -> ↑ cortisol -> ↑ sugar -> ↑ fat\n(f) Better Nutrition -> early 17/ fat.",
+          "fodder_material": {
+            "data_definitions": "Secular Trend: Long-term changes in growth and development across generations.",
+            "case_studies": "Japan height growth (1950-1975), Sweden/Norway growth rates, AM Shah's study on menarche.",
+            "mnemonics": "P-N-N (Positive, Negative, Neutral)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 25
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (a) Secular trend in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "(iv) It was also seen that on an average in Maharastra, the younger generation is getting menarche at rate of 6month/decade.\n\n### **Negative secular Trend**\nIt is the pattern of growth wherein, there is constant, decline in the Human characteristics across the generation.\nReason → Biological factor- like decline in the organ functioning\n→ Genes are not getting fully expressed.\n→ environmental factor - pollution, PM 2.5, PM 10, alcoholism, smoking etc\n\n### **Examples**\n(1) In the Gautemala, when there was intense civil war during",
+          "fodder_material": {
+            "data_definitions": "Secular Trend: Long-term changes in growth and development across generations.",
+            "case_studies": "Japan height growth (1950-1975), Sweden/Norway growth rates, AM Shah's study on menarche.",
+            "mnemonics": "P-N-N (Positive, Negative, Neutral)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 26
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (a) Secular trend in human growth can be positive, negative or neutral. Illustrate with examples.",
+          "answer": "1972-1980's → there was decline in the average height of the people.\n(2) As per NFHS-5, due to low per capita income, the Indian height is declining at rate of 6cm/decade.\n\n### **Neutral secular trend**\nAs per Malina, it means that gene has fully expressed itself in the given environment or it has poorly expressed itself in the environment.\n**Example:** In the Norwegian Country, the height at reached the Maximum so, there is less positive trend.\nSimilarly, in African war ridden countries, due to malnutrition, the growth has contantly declined to its lowest.\nHence we can see secular trend is positive, negative & Neutral.",
+          "fodder_material": {
+            "data_definitions": "Secular Trend: Long-term changes in growth and development across generations.",
+            "case_studies": "Japan height growth (1950-1975), Sweden/Norway growth rates, AM Shah's study on menarche.",
+            "mnemonics": "P-N-N (Positive, Negative, Neutral)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 27
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (b) While genomic research offers immense promise for personalized healthcare, it also raises significant ethical concerns. Critically examine the ethical implications of using genomic data for promoting human welfare.",
+          "answer": "Genomic research refers to the study, evaluation and analysis of the human genome (entire 3.1 billion base pairs).\n\n### **The promise of personalised health care by genomic research**\n\n① It helps in understanding the individuals unique genome\n↳ helps in Pharmacogenomics.\n↳ (eg) in the treatment of Tumour and the cancer cells.\n\nRecently, in the USA, a women was cured from liver cancer using personalised genome analysis.",
+          "fodder_material": {
+            "data_definitions": "Genomic Research: Study of the complete set of DNA in an organism.",
+            "case_studies": "Pabbo's Neanderthal gene research, COVID-19 vaccine development.",
+            "mnemonics": "P-E (Promise, Ethical)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 28
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (b) While genomic research offers immense promise for personalized healthcare, it also raises significant ethical concerns. Critically examine the ethical implications of using genomic data for promoting human welfare.",
+          "answer": "(2) It helps in understanding the evolutionary pattern of the various genes.\n(eg) Pabbo has found out various genes of Neanderthals is present in European population\n→ The issue of late waking up and sleeping sickness is attributed to this.\n(3) helps in catering the endnemic and population disease control.\n(eq) vaccines of COVID developed due to genomic research.\n(4) It further helps in criminal investigation → mental trauma and any kind of health issues can be analysed via the genomic research.",
+          "fodder_material": {
+            "data_definitions": "Genomic Research: Study of the complete set of DNA in an organism.",
+            "case_studies": "Pabbo's Neanderthal gene research, COVID-19 vaccine development.",
+            "mnemonics": "P-E (Promise, Ethical)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 29
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (b) While genomic research offers immense promise for personalized healthcare, it also raises significant ethical concerns. Critically examine the ethical implications of using genomic data for promoting human welfare.",
+          "answer": "### **Ethical implications of using Genomic data**\n(1) Issue of confidentiality :- The biological data are used without the consent.\n(2) Issue of using the data as making clones, designer babies.\neg. china is accused of doing it.\n(3) It generates power equation between the researcher and subject.\n(4) It also pose threat to country's sovereignty. eg. many research, testing are done on developing country.\n(5) It poses threat to life of the human and their dignity.\nHence, it is seen that balanced approach is what needed in the genomic research.",
+          "fodder_material": {
+            "data_definitions": "Genomic Research: Study of the complete set of DNA in an organism.",
+            "case_studies": "Pabbo's Neanderthal gene research, COVID-19 vaccine development.",
+            "mnemonics": "P-E (Promise, Ethical)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 30
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (c) Examine the various methodologies employed in the study of human growth, analysing their strengths and limitations in advancing our understanding of the complex process of human growth and development.",
+          "answer": "As per Malina, growth is the incremental processing of growth older. It includes hypertrophy, hyperplasia and accreation.\n\nTo measure the human growth, three methods are used :-\n\n### **Longitudinal method**\nA set of population is being studied with a age group for longer duration of time.\n\n### **Merits**\n(i) It saves time, energy, money and resources.\n(ii) It helps us to analyse and",
+          "fodder_material": {
+            "data_definitions": "Growth Methodologies: Longitudinal, Semi-longitudinal, Mixed-longitudinal.",
+            "case_studies": "BSID (Balley Scales of Infant Development), Framingham study.",
+            "mnemonics": "L-S-M (Longitudinal, Semi, Mixed)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 31
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (c) Examine the various methodologies employed in the study of human growth, analysing their strengths and limitations in advancing our understanding of the complex process of human growth and development.",
+          "answer": "understand the differential pattern of individual growth.\n(ii) It takes into consideration of variations in growth pattern, depending upon their environment (Cohort effect)\n(iii) It further gives us the reliable data as it is long study.\n\n### **Demerits**\n(i) It is time taking and Resource intensive\n(ii) The problem of attrition of the people\n**Example:** BSID -> chart by Balley for child growth\n\n### **Semi - longitudinal**\nIn this method, different age group people are taken and studied at different intervals. one time\n\n### **Merits**\n(i) It saves time and resources",
+          "fodder_material": {
+            "data_definitions": "Growth Methodologies: Longitudinal, Semi-longitudinal, Mixed-longitudinal.",
+            "case_studies": "BSID (Balley Scales of Infant Development), Framingham study.",
+            "mnemonics": "L-S-M (Longitudinal, Semi, Mixed)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 32
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.3) (c) Examine the various methodologies employed in the study of human growth, analysing their strengths and limitations in advancing our understanding of the complex process of human growth and development.",
+          "answer": "(ii) No issue of attrition of the people.\n(iii) Comparative analysis of the growth pattern across the different group.\n(iv) can be generalised.\n\n### **Demerits**\n(i) Cohort effect\n(ii) differential growth pattern making it complex.\n(iv) Can't be generalised.\n**Example:** Framingham study in UK of the cardiovascular disease; it is genetically during young age and environmentally during elder stage.\n\n### **Mixed Method**\nHere the different age group people are studied at different internal of time.\n\n### **Merit**\nholistic growth chart, differential growth pattern, can be generalised, used by health policy maker.\n\n### **Demerit**\ntime taking, attrition, Resource constraint.\nHence, we can see that these methods are used for growth study.",
+          "fodder_material": {
+            "data_definitions": "Growth Methodologies: Longitudinal, Semi-longitudinal, Mixed-longitudinal.",
+            "case_studies": "BSID (Balley Scales of Infant Development), Framingham study.",
+            "mnemonics": "L-S-M (Longitudinal, Semi, Mixed)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 43
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (a) Anthropological inputs in facial reconstruction",
+          "answer": "Facial reconstruction is the process of rebuilding of the fractured, burnt or butchered face using the science of biology, anthropology and the artistry.\n\n### **Anthropological inputs are:**\n(1) Helps in analysing the Sex, Age, cultural features of the face. (**Example:** women of Korwa tribe used to fit bangles in her lips -> can be reconstructed by the anthropologist.)\n(2) It takes into the analysis of the evolution of the facial features -> like prognathism, masticatory",
+          "fodder_material": {
+            "data_definitions": "Facial Reconstruction: Rebuilding a face from skeletal remains.",
+            "case_studies": "Korwa tribe lip bangles, Russian calamity analysis.",
+            "mnemonics": "A-S-A (Age, Sex, Ancestry)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 44
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (a) Anthropological inputs in facial reconstruction",
+          "answer": "process, saggital crest.\n(3) It will also try to check for teeth, jaws -> Canines or molar teeth.\n↳ can answer the diet is vegetarian or the meat eating.\n(4) use of 3D and 2D model in the artistry for criminal investigation and indentification in the natural calamities.\n(5) The AI tools are also utilised to create the faces for early investigation -> Cross filtered with the anthropological ethnography of the area.\n**Example:** It was used in Russian Calamity analysis.\nHence the facial reconstruction has various usefulness in the anthropological life.",
+          "fodder_material": {
+            "data_definitions": "Facial Reconstruction: Rebuilding a face from skeletal remains.",
+            "case_studies": "Korwa tribe lip bangles, Russian calamity analysis.",
+            "mnemonics": "A-S-A (Age, Sex, Ancestry)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 45
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (b) Use of Osteology in Physical Anthropology",
+          "answer": "Osteology is the field of the Medical science that is focussing on the study of the bones, skeleton, their disease and the effect which it has with muscles, tissues.\n\n### **Use of Osteology in physical Anthropology**\n\n(1) Use in the personal identification through the skeletal remains.\n\n(2) It helps us to analyse the sex, Age, burnt or cut marks on the bones.\n\n(3) It further help us to analyse the pre-death trauma on the victim.",
+          "fodder_material": {
+            "data_definitions": "Osteology: The study of bones.",
+            "case_studies": "Bipedalism evolution, Arthritis/Calcium deficiency analysis.",
+            "mnemonics": "S-A-T (Sex, Age, Trauma)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 46
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (b) Use of Osteology in Physical Anthropology",
+          "answer": "(4) helps us to analyse the evolutionary pattern :- From the Quadrupeds to the Bipedalism.\n↳ Pelvic bones are broad in female\n↳ Narrowing of the birth Canal.\n(Femur are at angle for bipedalism)\nfoot arch for better standing position.\n(5) It will help us know about health and disease like -> Arthritis, bone fracture, nutrition like Calcium deficit etc.\nHowever any findings must be verified with DNA analysis for better results.\nThus, we can see that how the Osteology is useful in physical Anthropology.",
+          "fodder_material": {
+            "data_definitions": "Osteology: The study of bones.",
+            "case_studies": "Bipedalism evolution, Arthritis/Calcium deficiency analysis.",
+            "mnemonics": "S-A-T (Sex, Age, Trauma)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 47
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (c) CRISPR Cas9 technology and its uses",
+          "answer": "CRISPR Cas9 is the tool in DNA recombinant technology for finding the gene of interest and cutting it for gene therapy or enzyme production or various genetic research.\n\n### **The technology involved the process**\n\n[Diagram: Two parallel lines with vertical connectors -> two sets of vertical lines connected at the top]\nDNA strand is now denatured\n<- annealing\nstrands are streched\n\n[Diagram: Arrows pointing down from the previous diagram]\n\n[Diagram: A block labelled \"U A C G\" with an arrow pointing to \"guide RNA\" and another arrow pointing to \"A T G C\" above it]\n<- guide RNA\n\n(Here, the CRISPR -> a guide RNA is sent to attach with palindromic sequence)\n\nRestriction endonuclease will cut it using Cas9 (a molecular scissor) -> TTTT (gene is now moved out)",
+          "fodder_material": {
+            "data_definitions": "CRISPR-Cas9: A genome editing tool.",
+            "case_studies": "CART cell therapy, Pharmaco-genomics.",
+            "mnemonics": "C-A-S (Cut, Anneal, Splice)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "12. Applications of Anthropology: Sports, nutrition, defence designing, forensics, applied genetics, paternity diagnosis, DNA technology in disease/medicine.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 48
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (c) CRISPR Cas9 technology and its uses",
+          "answer": "A T G C\nCan be used for\nGene therapy\nEnzyme production\nMRNA vaccine, etc.\n\n### **The usage of the CRISPR Cas 9 is**\n\n(1) Use in the CART cell therapy of the Cancer treatment.\n(2) In the Pharmaco-genomics - personalised medicine.\n(3) Analyse the genetic load in the population.\n(4) Helps in Genetic theraphy using genetic counselling and screening.\n(5) Helps in determining the genetic evolution through Y-chromosome or Mt DNA diversion rate.\n\nHence, we can see that CRISPR Cas 9 upholds various benefits, but it should not be misused in designer baby or any anethical means.",
+          "fodder_material": {
+            "data_definitions": "CRISPR-Cas9: A genome editing tool.",
+            "case_studies": "CART cell therapy, Pharmaco-genomics.",
+            "mnemonics": "C-A-S (Cut, Anneal, Splice)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 49
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (d) Childhood and infant stage of human growth",
+          "answer": "Infant stage usually last for around (0-3) years of age, wherein the child is at the delicate and nascent stage of development.\n\n### **Biological features**\n(1) It is cephalocaudal and proximodistal growth.\n(2) Brain develops faster at this stage.\n(3) Child height is also increasing rapidly.\n(4) Need mother's milk for Igh.\n(5) Gene + Environment => Better Cognitive, IQ growth.\n\n### **Cultural feature**\n(1) Due to bipedalism, birth canal became narrow, so pre-mature",
+          "fodder_material": {
+            "data_definitions": "Infancy: 0-3 years. Childhood: 3-15 years.",
+            "case_studies": "Bipedalism impact on birth canal.",
+            "mnemonics": "C-P (Cephalocaudal, Proximodistal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 50
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (d) Childhood and infant stage of human growth",
+          "answer": "birth of the human happened\n(2) It needs larger time to learn the skills to develop better.\n\n### **Childhood stage**\nIt last from (3 - 14/15) years of age. It is generally upto the age of puberty.\n\n### **Biological changes**\n(1) Growth rate is decreasing as it is growing towards Adolescent\n(2) Develops to walk, talk and visualise properly.\n\n### **Cultural features**\n(1) Time/phase of learning social skills that will be utilised in Adolescent stage-\n(2) Due to complex society, biologically the child is reaching in Adolescent early but it needs more time to learn social skill- Cultural lag.\nHence, we can see the biological & cultural features in these stages.",
+          "fodder_material": {
+            "data_definitions": "Infancy: 0-3 years. Childhood: 3-15 years.",
+            "case_studies": "Bipedalism impact on birth canal.",
+            "mnemonics": "C-P (Cephalocaudal, Proximodistal)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 51
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (e) Senescence and its features",
+          "answer": "Senescence is the period or phase wherein the organs are detoriating or its functional efficiency is declining as the individual is growing older.\n\n[Diagram: A graph with \"Growth\" on the vertical axis and \"age/time\" on the horizontal axis. A curve shows a rise to \"Peak growth\" and then a decline. An arrow points from the declining section of the curve to the text \"age of Senescence\".]\n\n### **Features of the Senescence are:**\n\n(1) Genetically :- Genes are not responding fully and they are malfunctioning.\n\n(2) Nathan shock: said, those features which required coordinated effort of the multiple organ, it malfunctioned.",
+          "fodder_material": {
+            "data_definitions": "Senescence: Biological ageing process.",
+            "case_studies": "Nathan Shock's theory of ageing.",
+            "mnemonics": "M-P-S (Menopause, Psychological, Social)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 52
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.5) (e) Senescence and its features",
+          "answer": "(3) Women faces the state of menopause: complete cessation of the periods.\n(4) Psychological problem : Memory loss, Irritation, Mood swings, isolation, sleeplessness, hot & cold chillness.\n(5) Culturally they are disengaged as they age.\n(6) chances of Cancer and health issues, Cardivascular, Renal, etc.\n(7) Socially, they are seen as the burden on the family.\n(8) skin become loose, women body become tender.\n(9) Hair become grey and bones are fragile.\nHence, we can see the multiple impact of senescence in the human.",
+          "fodder_material": {
+            "data_definitions": "Senescence: Biological ageing process.",
+            "case_studies": "Nathan Shock's theory of ageing.",
+            "mnemonics": "M-P-S (Menopause, Psychological, Social)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 53
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (a) How does menarche and menopause timing reflect a population's health, environmental health and resources.",
+          "answer": "Menarche means the onset of the period or menstrual cycle in the women. It usually starts when the female attains 17% of the body fat.\n\nMenopause is the complete cessation of the menstrual cycle of the women, usually occurs after 12 months of last period.\n\n[Diagram]\nPopulation -> free from illness\nHealth -> disease, Nutrition\n\nMenarche\nMenopause\ndepends\nupon\n\nResources\n- income\n- diet\n- cultural factor\n\nEnvironmental\nHealth\n- sanitation, hygiene\n- activities, etc\n\nFig: showing Triangulation of 3 component.",
+          "fodder_material": {
+            "data_definitions": "Menarche/Menopause: Reproductive markers influenced by environment.",
+            "case_studies": "JL Hoper & Ego Seimen study on twins.",
+            "mnemonics": "R-E-H (Resources, Environment, Health)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 54
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (a) How does menarche and menopause timing reflect a population's health, environmental health and resources.",
+          "answer": "### **For the menarche :-**\n\nIf there is [decline] in the age of menarche, the various Reasons are:\n\ni) she is not getting proper environment at home\n\n(ii) stress level rises → increasing the cortisol → more hormonal change → early menarche.\n\n(iii) single child → More pampering → early menarche\n\n(iv) mother - father relation → tensed, conflict, broken → stress.\n\n(v) smoking, alcohol → disrupts the endocrine disruptions → early menarche.\n\nWhen there is delay in age\n(i) Better family relation.\n(ii) Less Nutrition → delayed 17% body fat.",
+          "fodder_material": {
+            "data_definitions": "Menarche/Menopause: Reproductive markers influenced by environment.",
+            "case_studies": "JL Hoper & Ego Seimen study on twins.",
+            "mnemonics": "R-E-H (Resources, Environment, Health)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 55
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (a) How does menarche and menopause timing reflect a population's health, environmental health and resources.",
+          "answer": "(iii) Presence of many siblings → less food intake → delay\n(iv) For female Athrete → Amnocheria delayed menarche, due to increase in testosterone or Poly cystic ovarian syndrome.\n**Example:** JL Hoper & Ego Seimen studied the 20 female twins, the one who had smoking habit, had osteoporosis, bone fractures and less nutrition → fluctuations in periods.\n\n### **For the menopause :-**\nDelay in the Age of menopause.\n① some genes of the women have not been able to express fully, due to environmental condition & it takes time to express.\n→ Here the women has greater Reproductive window",
+          "fodder_material": {
+            "data_definitions": "Menarche/Menopause: Reproductive markers influenced by environment.",
+            "case_studies": "JL Hoper & Ego Seimen study on twins.",
+            "mnemonics": "R-E-H (Resources, Environment, Health)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 56
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (a) How does menarche and menopause timing reflect a population's health, environmental health and resources.",
+          "answer": "(2) Due to proper health check up and nutrition it is delayed.\n(3) Due to negative secular trend interplay of bioplasticity\ndecline in the age of menopause\n(1) Impaired ovaries, eggs or organs\n(2) To keep the energy saved for the women growth & development.\n(3) Better health & check up → not given\n↳ issue of ovarian cancer\n(4) Impact of mutagens → chemicals, radiation and pollutants.\n(5) Cultural practice of emotional emptiness → Hormonal stress → declining the age of menopause.\nThus, we can see that both menopause and menarche had the interplay of three factors.",
+          "fodder_material": {
+            "data_definitions": "Menarche/Menopause: Reproductive markers influenced by environment.",
+            "case_studies": "JL Hoper & Ego Seimen study on twins.",
+            "mnemonics": "R-E-H (Resources, Environment, Health)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 57
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (b) How does the Heath-Carter method improve upon Sheldon's original somatotype theory?",
+          "answer": "Somatotype is the expression of the body physique based on certain quantitative, measurable characters.\n\n### **Limitations of sheldon's somatotype**\n\n(1) Focussed only on 5 physical features like -> head, thoracic trunk, spinal trunk, foot, shoulder, etc.\n\n(2) It is eurocentric -> done on the whites of 10-40 age group.\n\n(3) It was based on photographic method\n\n(4) It can't be generalised and it lacks the holistic approach.\n\n(5) Didn't factor the environmental aspect.\n\n(6) Gave the universal type (1-7) only.",
+          "fodder_material": {
+            "data_definitions": "Somatotyping: Classification of physique. Heath-Carter: Anthropometric method.",
+            "case_studies": "Sheldon's 5-component method vs Heath-Carter 10-component method.",
+            "mnemonics": "A-C-H (Anthropometric, Continuum, Holistic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 58
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (b) How does the Heath-Carter method improve upon Sheldon's original somatotype theory?",
+          "answer": "However, the Heath and Carter method is better and improvised\n\nIt takes into anthrometric measurement of 10 bodily features like\n(1) Height\n(2) weight\n(3) Femur biep condyl circumference\n(4) Humerous biep condyl circumference\n(5) Calf diameter\n(6) Mid- upper arm diameter.\n(7) Tricep skinfold\n(8) Calf skinfold\n(9) Sub-scapular skinfold\n(10) Supra-spinal skinfold.\n\nHeath and Carter divided into 3 body type with real-time measurement\n(1) Endomorphic (0.5-16) :- Viscerotonic\n↳ relaxed, comfort seeking\n↳ fat, broad and extrovert.",
+          "fodder_material": {
+            "data_definitions": "Somatotyping: Classification of physique. Heath-Carter: Anthropometric method.",
+            "case_studies": "Sheldon's 5-component method vs Heath-Carter 10-component method.",
+            "mnemonics": "A-C-H (Anthropometric, Continuum, Holistic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "10. Concept of human growth and development: Stages (pre-natal, natal, childhood, adolescence, maturity, senescence), factors affecting growth, somatotypes.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 59
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (b) How does the Heath-Carter method improve upon Sheldon's original somatotype theory?",
+          "answer": "(ii) Mesomorphic (1-7) :- Somatotonic\n↳ lean & fit; aggressive, active and competitive.\n(iii) Ectomorphic (no maxima & Minima)\n↳ linear & thin ⊕ cerebrotonic\n↳ intelligent, introvert and smart.\n\n### **The features of Heath & Carter**\n(1) Gave the real-time measurement.\n(2) did not only focus on the photography.\n(3) It works on the principle of Continuum or gradualness of the body type.\n(4) helps in the generalisation.\nThus, we can see the Heath and Carter method as the improved one.",
+          "fodder_material": {
+            "data_definitions": "Somatotyping: Classification of physique. Heath-Carter: Anthropometric method.",
+            "case_studies": "Sheldon's 5-component method vs Heath-Carter 10-component method.",
+            "mnemonics": "A-C-H (Anthropometric, Continuum, Holistic)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 60
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (c) The recent Covid-19 pandemic has made the forgotten ‘Malthusian fear and survival of the fittest’ a reality. Analyse the statement.",
+          "answer": "The Covid-19 pandemic had witnessed high mortality often realising the fat of Malthusian theory of fecundity and the Darwin concept of survival of fittest.\n\n### **How Malthusian theory was reality in Covid-19 pandemic**\n\n① He told that Humans are fecund and it grows geometrically but the resources are growing arithmetically.\n\n② Therefore, due to this imbalance, the nature will come as solution like epidemic or Calamity to balance the Catastrophe under the Carrying Capacity of the earth.",
+          "fodder_material": {
+            "data_definitions": "Malthusian Theory: Population grows geometrically, resources arithmetically. Survival of the Fittest: Natural selection.",
+            "case_studies": "COVID-19 pandemic, SARS-COV2 resilience.",
+            "mnemonics": "M-S (Malthusian, Survival)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 61
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (c) The recent Covid-19 pandemic has made the forgotten ‘Malthusian fear and survival of the fittest’ a reality. Analyse the statement.",
+          "answer": "[Diagram showing a curve with 'population' and 'agriculture' labels, and an 'optimum point']\n\nHowever, it is false as the ratio is reversed, and we are growing arithmetically.\n\n### **How Survival of fittest is coming into reality**\n① One who had better immune system, survived.\n② One whose genes are able to produce the resilience against the SARS-COV2 virus, they survived.\n③ Nature wiped out the ones who didn't had the survival capacity in the place.",
+          "fodder_material": {
+            "data_definitions": "Malthusian Theory: Population grows geometrically, resources arithmetically. Survival of the Fittest: Natural selection.",
+            "case_studies": "COVID-19 pandemic, SARS-COV2 resilience.",
+            "mnemonics": "M-S (Malthusian, Survival)"
+          }
+        }
+      ]
+    },
+    {
+      "subject": "Anthropology Paper 1",
+      "syllabus_section": "Growth, Demography & Applications",
+      "syllabus_point": "11. Demography: Menarche, menopause, fertility patterns, demographic theories, socio-ecological factors influencing fertility/mortality.",
+      "source_metadata": {
+        "local_file_path": "D:\\UPSC 2026\\Toppers Copies\\Topper Copies\\H.Anthroplogy\\Paper 1\\2025\\Aniket_Ranjan_Rank_48.pdf",
+        "page_number": 62
+      },
+      "qa_pairs": [
+        {
+          "question": "Q.6) (c) The recent Covid-19 pandemic has made the forgotten ‘Malthusian fear and survival of the fittest’ a reality. Analyse the statement.",
+          "answer": "However, the situation is far beyond the biological capacity as:-\n\n(1) It was failure of our healthcare system and preparedness.\n(2) lack of infrastructure and health related disinformation caused it.\n(3) Lack of international stewardship for mutual benefit.\n(4) Technological funding on research and development is less.\n(5) we were not trained -> socially, culturally, economically & politically.\n(6) the large population -> due to health illiteracy also caused the problem.\n\nHence, we must be prepared for future calamity to balance the health & environment.",
+          "fodder_material": {
+            "data_definitions": "Malthusian Theory: Population grows geometrically, resources arithmetically. Survival of the Fittest: Natural selection.",
+            "case_studies": "COVID-19 pandemic, SARS-COV2 resilience.",
+            "mnemonics": "M-S (Malthusian, Survival)"
+          }
+        }
+      ]
+    }
+  ]
+}
