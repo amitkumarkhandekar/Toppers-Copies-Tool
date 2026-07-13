@@ -3100,6 +3100,12 @@ function FormatAnswer({ text }) {
   // Replace literal '\n', '\t', '\r' sequences with actual control characters
   cleanText = cleanText.replace(/\\n/g, '\n').replace(/\\t/g, '\t').replace(/\\r/g, '\r');
 
+  // Fix bold markers (**...**) that span across newlines — join them onto one line
+  cleanText = cleanText.replace(/(\*\*[^*\n]+)\n+([^*\n]*\*\*)/g, '$1 $2');
+
+  // Fix heading markers (### ...) that break across lines — join continuation onto same line
+  cleanText = cleanText.replace(/(#{2,6}\s+[^\n]+)\n+([^\n#()\d-][^\n]{0,40}(?:\*\*)?)\s*\n/g, '$1 $2\n');
+
   const preprocessed = splitInlineListItems(cleanText);
 
   const customComponents = {
@@ -3130,10 +3136,11 @@ function FormatAnswer({ text }) {
             borderLeft: '2px solid rgba(76, 201, 240, 0.4)',
             color: 'var(--text)',
             display: 'flex',
-            gap: '0.5rem'
+            gap: '0.5rem',
+            fontFamily: 'Kalam, cursive'
           }}>
             <b style={{ color: 'var(--primary)', flexShrink: 0, minWidth: '1.8rem', paddingTop: '0.1rem' }}>{marker}</b>
-            <span style={{ flex: 1, lineHeight: '1.65' }}>{processChildren(remainingChildren)}</span>
+            <span style={{ flex: 1, lineHeight: '1.75' }}>{processChildren(remainingChildren)}</span>
           </div>
         );
       }
@@ -3157,12 +3164,13 @@ function FormatAnswer({ text }) {
             margin: '0.2rem 0 0.2rem 0.5rem',
             color: 'var(--accent)',
             opacity: 0.95,
-            fontSize: '0.88rem',
+            fontSize: '1.05rem',
             background: 'rgba(157, 78, 221, 0.05)',
             borderLeft: '2px solid rgba(157, 78, 221, 0.3)',
             padding: '0.3rem 0.5rem 0.3rem 0.75rem',
             borderRadius: '0 4px 4px 0',
-            lineHeight: '1.6'
+            lineHeight: '1.75',
+            fontFamily: 'Kalam, cursive'
           }}>
             └─ <b>Ex:</b> {processChildren(remainingChildren)}
           </p>
@@ -3189,10 +3197,11 @@ function FormatAnswer({ text }) {
             color: 'var(--text)',
             display: 'flex',
             alignItems: 'flex-start',
-            gap: '0.5rem'
+            gap: '0.5rem',
+            fontFamily: 'Kalam, cursive'
           }}>
             <span style={{ color: 'var(--accent)', flexShrink: 0, paddingTop: '0.1rem' }}>•</span>
-            <span style={{ flex: 1, lineHeight: '1.65' }}>{processChildren(remainingChildren)}</span>
+            <span style={{ flex: 1, lineHeight: '1.75' }}>{processChildren(remainingChildren)}</span>
           </div>
         );
       }
@@ -3200,35 +3209,35 @@ function FormatAnswer({ text }) {
       // Bold headings ending in :
       if (rawText.endsWith(':') && rawText.length < 60) {
         return (
-          <h6 style={{ margin: '0.8rem 0 0.3rem 0', fontWeight: '700', color: 'var(--warning)', fontSize: '0.94rem' }}>
+          <h6 style={{ margin: '0.8rem 0 0.3rem 0', fontWeight: '700', color: 'var(--warning)', fontSize: '1.12rem', fontFamily: 'Kalam, cursive' }}>
             {processChildren(children)}
           </h6>
         );
       }
 
       return (
-        <p style={{ margin: 0, color: 'var(--text)', lineHeight: '1.65' }}>
+        <p style={{ margin: 0, color: 'var(--text)', lineHeight: '1.75', fontFamily: 'Kalam, cursive' }}>
           {processChildren(children)}
         </p>
       );
     },
     h3: ({ children }) => (
-      <h5 style={{ margin: '1.4rem 0 0.6rem 0', fontWeight: '700', color: 'var(--warning)', fontSize: '1.05rem', borderBottom: '1px solid rgba(245, 158, 11, 0.15)', paddingBottom: '0.4rem', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+      <h5 style={{ margin: '1.4rem 0 0.6rem 0', fontWeight: '700', color: 'var(--warning)', fontSize: '1.25rem', borderBottom: '1px solid rgba(245, 158, 11, 0.15)', paddingBottom: '0.4rem', textTransform: 'uppercase', letterSpacing: '0.5px', fontFamily: 'Kalam, cursive' }}>
         {processChildren(children)}
       </h5>
     ),
     h4: ({ children }) => (
-      <h6 style={{ margin: '1.2rem 0 0.5rem 0', fontWeight: '700', color: 'var(--accent)', fontSize: '0.98rem', letterSpacing: '0.5px' }}>
+      <h6 style={{ margin: '1.2rem 0 0.5rem 0', fontWeight: '700', color: 'var(--accent)', fontSize: '1.18rem', letterSpacing: '0.5px', fontFamily: 'Kalam, cursive' }}>
         {processChildren(children)}
       </h6>
     ),
     h5: ({ children }) => (
-      <h6 style={{ margin: '1rem 0 0.4rem 0', fontWeight: '700', color: 'var(--text-muted)', fontSize: '0.94rem' }}>
+      <h6 style={{ margin: '1rem 0 0.4rem 0', fontWeight: '700', color: 'var(--text-muted)', fontSize: '1.12rem', fontFamily: 'Kalam, cursive' }}>
         {processChildren(children)}
       </h6>
     ),
     h6: ({ children }) => (
-      <h6 style={{ margin: '1rem 0 0.4rem 0', fontWeight: '700', color: 'var(--text-muted)', fontSize: '0.9rem' }}>
+      <h6 style={{ margin: '1rem 0 0.4rem 0', fontWeight: '700', color: 'var(--text-muted)', fontSize: '1.08rem', fontFamily: 'Kalam, cursive' }}>
         {processChildren(children)}
       </h6>
     ),
@@ -3243,7 +3252,7 @@ function FormatAnswer({ text }) {
       </ol>
     ),
     li: ({ children }) => (
-      <li style={{ color: 'var(--text)', lineHeight: '1.65', paddingLeft: '0.2rem', marginBottom: '0.25rem' }}>
+      <li style={{ color: 'var(--text)', lineHeight: '1.75', paddingLeft: '0.2rem', marginBottom: '0.25rem', fontFamily: 'Kalam, cursive' }}>
         {processChildren(children)}
       </li>
     ),
@@ -3255,7 +3264,7 @@ function FormatAnswer({ text }) {
   };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', lineHeight: '1.65', fontSize: '0.94rem' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', lineHeight: '1.75', fontSize: '1.12rem', fontFamily: 'Kalam, cursive' }}>
       <ReactMarkdown remarkPlugins={[remarkGfm]} components={customComponents}>
         {preprocessed}
       </ReactMarkdown>
