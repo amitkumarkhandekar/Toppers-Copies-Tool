@@ -1,0 +1,6 @@
+{
+  "name": "upsc-search-app",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build"
+  }
+}
