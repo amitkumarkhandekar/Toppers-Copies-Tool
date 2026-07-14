@@ -2,6 +2,14 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { BrowserRouter as Router, Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
+import { pdfjs, Document, Page } from 'react-pdf';
+import 'react-pdf/dist/Page/AnnotationLayer.css';
+import 'react-pdf/dist/Page/TextLayer.css';
+
+pdfjs.GlobalWorkerOptions.workerSrc = new URL(
+  'pdfjs-dist/build/pdf.worker.min.mjs',
+  import.meta.url,
+).toString();
 import {
   Play,
   Search,
@@ -4475,16 +4483,34 @@ function CopyViewer() {
                 </div>
               </div>
             ) : (
-              <div className="viewer-image-wrapper" style={{ transform: `scale(${zoom})` }}>
-                <img
-                  src={imageSrc}
-                  alt={`Topper answer sheet page ${currentPage}`}
-                  className="viewer-pdf-img"
-                  draggable={false}
-                  onError={() => setImageError(true)}
-                  style={{ pointerEvents: 'none' }}
-                />
-              </div>
+              docInfo?.gdrive_id ? (
+                <div className="viewer-image-wrapper" style={{ transform: `scale(${zoom})` }}>
+                  <Document
+                    file={`${API_BASE}/api/document/${docId}/pdf-stream`}
+                    loading={<div style={{padding: '2rem', color: 'var(--text-muted)'}}>Loading Document...</div>}
+                    error={<div style={{padding: '2rem', color: 'var(--danger)'}}>Failed to load Document.</div>}
+                  >
+                    <Page 
+                      pageNumber={currentPage} 
+                      renderTextLayer={false}
+                      renderAnnotationLayer={false}
+                      className="viewer-pdf-img"
+                      loading={null}
+                    />
+                  </Document>
+                </div>
+              ) : (
+                <div className="viewer-image-wrapper" style={{ transform: `scale(${zoom})` }}>
+                  <img
+                    src={imageSrc}
+                    alt={`Topper answer sheet page ${currentPage}`}
+                    className="viewer-pdf-img"
+                    draggable={false}
+                    onError={() => setImageError(true)}
+                    style={{ pointerEvents: 'none' }}
+                  />
+                </div>
+              )
             )}
           </div>
         </div>

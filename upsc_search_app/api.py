@@ -870,7 +870,7 @@ def get_document_details(doc_id: int):
     try:
         doc = conn.execute(
             """
-            SELECT id, file_name, full_path, total_pages, pdf_total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
+            SELECT id, file_name, full_path, gdrive_id, total_pages, pdf_total_pages, candidate_name, candidate_rank, candidate_year, subject, extracted_date, indexed_at
             FROM documents
             WHERE id = ?
             """,
@@ -881,6 +881,42 @@ def get_document_details(doc_id: int):
         return dict(doc)
     finally:
         conn.close()
+
+
+@app.get("/api/document/{doc_id}/pdf-stream")
+def stream_pdf(doc_id: int):
+    """
+    Streams the PDF directly from Google Drive to bypass CORS for react-pdf.
+    """
+    import sqlite3
+    import urllib.request
+    
+    db_path = config.DB_PATH
+    if not os.path.exists(db_path):
+        raise HTTPException(status_code=404, detail="Database not found")
+        
+    conn = sqlite3.connect(db_path)
+    conn.row_factory = sqlite3.Row
+    try:
+        doc = conn.execute("SELECT gdrive_id FROM documents WHERE id = ?", (doc_id,)).fetchone()
+        if not doc or not doc['gdrive_id']:
+            raise HTTPException(status_code=404, detail="Document GDrive ID not found")
+        gdrive_id = doc['gdrive_id']
+    finally:
+        conn.close()
+        
+    url = f"https://drive.google.com/uc?export=download&id={gdrive_id}"
+    
+    def iterfile():
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req) as response:
+            while True:
+                chunk = response.read(8192)
+                if not chunk:
+                    break
+                yield chunk
+                
+    return StreamingResponse(iterfile(), media_type="application/pdf")
 
 
 @app.get("/api/document/{doc_id}/page/{page_number}/qa")
