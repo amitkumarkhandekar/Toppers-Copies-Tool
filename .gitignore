@@ -2,3 +2,8 @@
 **/*.pdf
 **/*.pdf.backup
 *.part
+
+# Environment variable files
+.env
+.env.*
+!.env.example
